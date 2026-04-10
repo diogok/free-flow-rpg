@@ -217,17 +217,68 @@ On base 2D6, crits are 2.8% each way (same as old system). When you focus before
 
 ---
 
+## Resolved: Difficulty Table — Multiples of 3
+
+### Chosen (v6.1): 6 / 9 / 12 / 15
+
+| Target | Name |
+|--------|------|
+| 6 | Easy |
+| **9** | **Standard** |
+| 12 | Hard |
+| 15 | Legendary |
+
+**Why changed from 4/6/8/10/12/14+**: Completes the threes pattern. Four values instead of six simplifies the GM's job — fewer choices, faster rulings. Standard at 9 (instead of 8) makes untrained rolls genuinely difficult (~28% success at +0), which drives more Focus spending and compels. The Lite version independently arrived at 6/9/12, validating the feel.
+
+**Why 15 instead of dropping it**: Legendary difficulty serves a real purpose — "everything must go right" moments. 15 on 2D6+5 (Legendary skill) is ~28%. Achievable with Focus, impossible without. Keeps the ceiling meaningful.
+
+**Discarded**: Keeping 4 (Trivial) as a tier — the "only roll if interesting" principle already handles trivial actions without a number.
+
+---
+
+## Resolved: Healing Dial — 3 Levels
+
+### Chosen (v6.1): Heroic / Standard / Lethal
+
+Dropped Gritty. Three levels, three feels, three genres.
+
+**Why drop Gritty instead of Standard**: Gritty was "Standard but harsher" — it occupied the space between Standard and Lethal without a clear genre identity of its own. Standard covers space opera, cyberpunk, and adventure. Lethal covers horror and survival. Gritty's "damage carries over but isn't permanent" feel is close enough to Standard that the distinction wasn't worth the complexity. Groups wanting a grittier-than-Standard game can use Lethal.
+
+---
+
+## Resolved: Phases — World / Character / Play
+
+### Chosen (v6.1): Three named phases, no numbers
+
+The old Phase 0 (The Table) and Phase 1 (The World) are now **World**. Phase 2 (The Characters) and Phase 3 (The Powers) are now **Character**. Phase 4 (Play) is now **Play**.
+
+**Why**: The five-phase numbering was wearing a three-phase coat. Phase 0 and Phase 4 were bookends, not real phases. Phases 2 and 3 were both character creation. Three named phases — World, Character, Play — describe what actually happens and complete the threes pattern.
+
+---
+
+## Resolved: Focus Stacking Cap — 5D6
+
+### Chosen (v6.1): Maximum 3 extra dice (5D6 total)
+
+Before-focuses are capped at 3 additional dice. After-focuses (+2 flat each) remain uncapped beyond the dice limit.
+
+**Why cap at 3**: The crit table in the system doc already stops at 5D6 — that was the natural ceiling. At 5D6, crit chance is ~20% both ways. Beyond that, the math gets extreme and the physical dice become unwieldy. Three extra dice fits the threes pattern. The economy naturally limits this anyway (spending 3 Focus on one roll is expensive), so the cap is mostly insurance against edge cases.
+
+---
+
+## Resolved: Skill Array — Keep Current
+
+### Chosen (v6.1): 3/2/2/1/1/1/0/0/0 (no change)
+
+**Why keep**: The array works mechanically. The count pattern (one 3, two 2s, three 1s, three 0s) has its own internal logic. Forcing a "threes" pattern would either reduce build freedom or create weird distributions. Not every element needs to be explicitly three — the array serves the game well as-is.
+
+---
+
 ## Open Questions
 
-- **Difficulty table**: Multiples of 3 (6/9/12/15) would complete the threes pattern. With +1D6 focuses, the math may naturally push toward higher targets. Standard at 9 instead of 8 slightly changes the base math — needs testing.
-- **Healing dial**: Could drop to 3 levels (Heroic/Standard/Lethal or Heroic/Gritty/Lethal). Needs evaluation of whether Standard and Gritty are distinct enough to justify both.
-- **Phases**: Could collapse 5 phases into 3 (World / Character / Play). Cosmetic but cleaner.
-- **Skill array**: Current 3/2/2/1/1/1/0/0/0 works but isn't explicitly "threes." Could explore 3/3/1/1/1/0/0/0/0 or other patterns.
-- **Focus cap**: Currently unlimited stacking. May want to cap at 3 extra dice (5D6 max) to keep math manageable. Needs testing.
 - **Healing**: Still requires Power, Facet+roll, or consumable. May simplify for playtesting.
 - **Burden healing**: Fiction-only, paced by healing dial. May need more structure for longer campaigns.
 - **Vehicle/companion rules**: Not designed yet.
-- **Magic system expansion**: Effect + Scope groundwork exists. Needs genre kit.
 
 ---
 

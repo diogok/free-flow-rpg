@@ -31,14 +31,12 @@ Walking across a room doesn't need a roll — it just happens. An impossible fea
 
 | Target | Name | When to Use |
 |--------|------|-------------|
-| 4 | Trivial | Only roll if failure would be genuinely interesting |
 | 6 | Easy | Anyone with basic competence handles this, but things could go wrong |
-| **8** | **Standard** | **The default. Use this for most rolls.** |
-| 10 | Hard | Even an expert needs a good roll |
-| 12 | Very Hard | Requires skill plus a focused Facet or Power on top |
-| 14+ | Legendary | Everything has to go right — skill, Facets, Powers, and luck |
+| **9** | **Standard** | **The default. Use this for most rolls.** |
+| 12 | Hard | Requires skill plus a focused Facet or Power on top |
+| 15 | Legendary | Everything has to go right — skill, Facets, Powers, and luck |
 
-When in doubt, the difficulty is **8**.
+When in doubt, the difficulty is **9**. Multiples of three — like everything else in the system.
 
 ### Opposed Rolls
 
@@ -65,7 +63,7 @@ On a base 2D6 roll, each occurs roughly 2.8% of the time. When you focus before 
 
 #### Crit Dial (Optional)
 
-The genre can adjust the crit rules to match the tone. Set during Phase 1 alongside the healing dial.
+The genre can adjust the crit rules to match the tone. Set during the World phase alongside the healing dial.
 
 | Setting | Crit Success | Crit Failure | Feel |
 |---------|-------------|-------------|------|
@@ -164,7 +162,9 @@ You can focus multiple Facets on the same roll, paying 1 Focus each, mixing befo
 - 1 before + 1 after: 3D6 + Skill + 2 (mean +5.5)
 - 2 after: 2D6 + Skill + 4 (guaranteed +4)
 
-The choice between gambling and certainty is the focus mechanic.s tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
+**Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice. This keeps the math bounded and the crit table complete.
+
+The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
 
 ### Declare
 
@@ -254,7 +254,7 @@ Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This
 
 Skills are what your character has trained in. They provide a numerical bonus to rolls — simple, predictable, and separate from the narrative power of Facets.
 
-Every character has **nine skills**, organized into three Sides of three. All nine are defined during Phase 1 when the table chooses a genre. There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
+Every character has **nine skills**, organized into three Sides of three. All nine are defined during the World phase when the table chooses a genre. There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
 ### Three Sides, Three Skills Each
 
@@ -277,7 +277,7 @@ Two characters can both be "Physical" types but play completely differently. In 
 | School of Magic | Mischief, Athletics, Brawl | Spellcraft, Lore, Perception | Charm, Deception, Reputation |
 | Near-Future Action | Combat, Mobility, Endurance | Tech, Tactics, Awareness | Influence, Contacts, Deception |
 
-These are suggestions, not prescriptions. The table can mix, rename, or invent skills during Phase 1. The only rule is: three per Side, nine total.
+These are suggestions, not prescriptions. The table can mix, rename, or invent skills during the World phase. The only rule is: three per Side, nine total.
 
 ### Which Skill Do I Roll?
 
@@ -478,20 +478,17 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 ### Healing Dial
 
-The genre determines how harm clears. This is set during the Phases when you choose your setting, and it stays visible on the Genre & Tone card for the whole campaign.
+The genre determines how harm clears. This is set during the World phase when you choose your setting, and it stays visible on the Genre & Tone card for the whole campaign.
 
 | Dial | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing |
 |------|------------|------------|------------|---------|-------------------|
 | **Heroic** | Clear end of scene | Clear end of scene | Clear end of scene | Between sessions | Yes — Power, Facet, or consumable |
 | **Standard** | Clear end of scene | Clear end of scene | Lingers, needs treatment | 1–2 sessions + fiction | Limited — Power or consumable only |
-| **Gritty** | Clear end of scene | Carries to slot 1 next scene | Carries to slot 2 next scene | Major arc + significant cost | No. Consumables stabilize only. |
 | **Lethal** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No. |
 
 **Heroic** (high fantasy, superhero): Heroes bounce back. Healers are common and effective. Burdens clear between arcs. Damage is dramatic in the moment but doesn't accumulate across the session.
 
-**Standard** (space opera, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions.
-
-**Gritty** (cyberpunk, noir): Damage accumulates across scenes. Slot 2 and 3 Hits carry over, dropping down one severity between scenes but never fully clearing without help. Burdens are expensive to clear — a whole story arc might revolve around one.
+**Standard** (space opera, cyberpunk, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions.
 
 **Lethal** (horror, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure.
 
@@ -576,23 +573,21 @@ At a Major Milestone, you may combine two existing Powers into one. The combined
 
 ## 13. The Phases (Session Zero)
 
-The Phases are the guided process for starting a new game of Three Fold Prism. They happen once, at the beginning of your first session, and they take about 30 minutes. Each Phase is a step in building the world, the characters, and the shared understanding of the rules. Cards are dealt one at a time — each card teaches one concept.
+Session zero uses three Phases — **World**, **Character**, **Play** — and takes about 30 minutes. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept.
 
 After the Phases are complete, you're in **the game** — the Phases don't repeat.
 
-### Phase 0 — The Table (5 minutes)
+### World (15 minutes)
 
-The GM places three shared reference cards on the table: the Welcome/GM Script card, the Core Roll card, and the Facets & Focus card. These stay on the table for the whole session as quick references.
+The GM places three shared reference cards on the table: the Welcome/GM Script card, the Core Roll card, and the Facets & Focus card. These stay on the table for the whole session as quick references. The GM also places Move cards nearby — they'll be referenced during play.
 
 The GM reads the Core Roll card aloud. This is the first and most important rule: roll 2D6 + Skill to beat a number.
 
-### Phase 1 — The World (10 minutes)
-
-The table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Then everyone collaboratively creates three **World Facets**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
+Then the table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World Facets**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
 
 The healing dial is also set during this Phase — the genre card suggests a default.
 
-### Phase 2 — The Characters (10 minutes)
+### Character (10 minutes)
 
 The GM deals Facet cards **one at a time**, three rounds of dealing. All players fill in the same card before the next one is dealt. This creates a shared rhythm — everyone hears each other's Traits, Troubles, and connections as they emerge.
 
@@ -603,13 +598,11 @@ The GM deals Facet cards **one at a time**, three rounds of dealing. All players
 
 Seven Facets are written. Two blank Edge Fold cards sit in the tableau as visible slots to fill during play.
 
-### Phase 3 — The Powers (5 minutes)
-
-Players assign skills: distribute the array **3/2/2/1/1/1/0/0/0** across their nine skills. Each player picks up the appropriate skill cards (one per skill at the assigned rating). Then each player writes 3 Powers on blank Power cards.
+Then players assign skills: distribute the array **3/2/2/1/1/1/0/0/0** across their nine skills. Each player picks up the appropriate skill cards (one per skill at the assigned rating). Then each player writes 3 Powers on blank Power cards.
 
 Take 3 Focus tokens and 3 PP tokens.
 
-### Phase 4 — Play
+### Play
 
 The GM places a Scene Facet card in the center. Describes the opening. Asks: "What do you do?"
 
@@ -644,10 +637,10 @@ Unlock one per Major Milestone. These apply table-wide. The GM chooses which to 
 | Genre | Physical | Mental | Social | Tone | Healing Dial |
 |-------|----------|--------|--------|------|-------------|
 | High Fantasy | Arms, Athletics, Nature | Lore, Perception, Magic | Charm, Command, Faith | Epic, Heroic | Heroic |
-| Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence | Gritty, Noir | Gritty |
+| Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence | Gritty, Noir | Standard |
 | Space Opera | Combat, Piloting, EVA | Tech, Science, Xeno | Diplomacy, Smuggling, Leadership | Pulpy, Adventurous | Standard |
 | School of Magic | Mischief, Athletics, Brawl | Spellcraft, Lore, Perception | Charm, Deception, Reputation | Whimsical, Darkening | Heroic |
-| Urban Horror | Fight, Stealth, Endurance | Occult, Investigation, Medicine | Manipulation, Empathy, Contacts | Creepy, Paranoid | Gritty |
+| Urban Horror | Fight, Stealth, Endurance | Occult, Investigation, Medicine | Manipulation, Empathy, Contacts | Creepy, Paranoid | Lethal |
 | Superhero | Power, Agility, Toughness | Detection, Strategy, Science | Presence, Connection, Reputation | Hopeful, Dramatic | Heroic |
 | Post-Apocalyptic | Scavenge, Survival, Combat | Repair, Awareness, Navigation | Barter, Intimidation, Leadership | Harsh, Hopeful | Lethal |
 | Near-Future Action | Combat, Mobility, Endurance | Tech, Tactics, Awareness | Influence, Contacts, Deception | Pulpy, Hopeful | Standard |

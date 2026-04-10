@@ -13,7 +13,7 @@ The core system is designed and documented. Near-term: consolidate, validate gen
 
 ## The System in 30 Seconds
 
-- **Roll 2D6 + Skill** vs. difficulty (default 8)
+- **Roll 2D6 + Skill** vs. difficulty (default 9)
 - **9 Facets** in **3 Folds** (Self, Bonds, Edge) — always-true phrases that define who you are
 - **9 Skills** across **3 Sides** (Physical, Mental, Social) — defined by genre at session zero
 - **3 Powers** — "When I ___, I can ___"
@@ -31,18 +31,33 @@ The core system is designed and documented. Near-term: consolidate, validate gen
 | `three-fold-prism-card-spec-v6.md` | Card designs, print specs, page manifests, tableau layouts |
 | `three-fold-prism-decisions-log-v6.md` | Every design choice, what was discarded, and why |
 
-### Printable HTML
+### Printable Sheets (`sheets/`)
 
-Self-contained files with embedded CSS. Open in browser, print or save as PDF.
+HTML files with external CSS. Open in browser, print or save as PDF.
 
 | File | Format |
 |------|--------|
-| `three-fold-prism-lite.html` | Single-page A4 rules summary |
-| `three-fold-prism-a4-sheet.html` | A4 character sheet |
-| `three-fold-prism-a5-trifold.html` | A5 booklet / trifold |
-| `three-fold-prism-sheets-v6.html` | Poker card sheets (US Letter landscape, 8/page) |
-| `three-fold-prism-player-gm-trifolds.html` | Player & GM reference trifold |
-| `three-fold-prism-reference-trifolds.html` | Rules reference trifold |
+| `sheets/lite.html` | Single-page A4 rules summary |
+| `sheets/character-sheet.html` | A4 character sheet |
+| `sheets/character-booklet.html` | A5 booklet / trifold |
+| `sheets/card-sheets.html` | Poker card sheets (US Letter landscape, 8/page) |
+| `sheets/player-gm-reference.html` | Player & GM reference trifold |
+| `sheets/rules-reference.html` | Rules reference trifold |
+
+Shared CSS in `sheets/css/` — `common.css` (variables, typography, colors), `print.css`, `nav.css`, `trifold.css`, `cards.css`. The lite version uses its own standalone `lite.css` (Alegreya font).
+
+### Genre Kits (`genre-kits/`)
+
+| File | What |
+|------|------|
+| `genre-kits/high-fantasy.md` | Complete High Fantasy kit — 3 magic traditions (Arcane/Faith/Nature), sample Powers, D&D translation guide, World Facets, sample characters |
+
+### Session Zero
+
+| File | What |
+|------|------|
+| `session-zero-full.md` | Complete read-aloud GM script with prep checklist, CATS, phase-by-phase walkthrough |
+| `session-zero-quick.md` | Condensed quick reference (~2 pages) — checklists, deal order, key prompts |
 
 ### Other
 
@@ -71,4 +86,4 @@ Three Fold Prism grew out of years of playing Fate (and other systems), accumula
 
 ## Printing
 
-HTML files are styled for print. Open in a browser and print or save as PDF. Card sheets use landscape US Letter, 4×2 = 8 poker-sized cards per page. Recommended: 200–250gsm card stock or standard paper with card sleeves.
+HTML sheets are in `sheets/`. Open in a browser and print or save as PDF. Card sheets use landscape US Letter, 4×2 = 8 poker-sized cards per page. Recommended: 200–250gsm card stock or standard paper with card sleeves.

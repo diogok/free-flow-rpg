@@ -1,0 +1,434 @@
+/* ============================================================
+   Three Fold Prism — Lite Sheet Styles
+   ============================================================
+   Self-contained styles for the one-page A4 rules summary.
+   Uses Alegreya + Alegreya SC (not DM Sans / Fraunces).
+   This file does NOT depend on common.css.
+   ============================================================ */
+
+/* --- Google Fonts ------------------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;0,800;1,400&family=Alegreya+SC:wght@400;700;800&display=swap');
+
+/* --- CSS Variables ----------------------------------------- */
+:root {
+  --bg: #FEFCF8;
+  --text: #1A1814;
+  --mid: #5C564A;
+  --light: #9E9686;
+  --line: #D6CFBF;
+  --faint: #EDE8DC;
+  --accent: #1B6B6D;
+  --accent2: #2D7D4F;
+  --warm: #C4572A;
+  --red: #B91C1C;
+  --blue: #2B5EA7;
+  --green: #2D7D4F;
+  --teal: #1B6B6D;
+}
+
+/* --- Reset ------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Page rules -------------------------------------------- */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body {
+  font-family: 'Alegreya', Georgia, serif;
+  background: #E8E2D6;
+  color: var(--text);
+  line-height: 1.45;
+  display: flex;
+  justify-content: center;
+  padding: 8mm;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  max-height: 297mm;
+  background: var(--bg);
+  padding: 10mm 12mm 8mm;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Header ------------------------------------------------ */
+.header {
+  text-align: center;
+  margin-bottom: 4mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.6mm solid var(--text);
+}
+
+.header h1 {
+  font-family: 'Alegreya SC', Georgia, serif;
+  font-size: 22pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin-bottom: 1mm;
+}
+
+.header .tagline {
+  font-size: 9pt;
+  font-style: italic;
+  color: var(--mid);
+  letter-spacing: 0.03em;
+}
+
+/* --- Two-column layout ------------------------------------- */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  flex: 1;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+}
+
+/* --- Section blocks ---------------------------------------- */
+.section {
+  border: 0.3mm solid var(--line);
+  border-radius: 2mm;
+  padding: 3mm;
+  background: var(--bg);
+}
+
+.section__title {
+  font-family: 'Alegreya SC', Georgia, serif;
+  font-size: 10pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 1.5mm;
+  padding-bottom: 1mm;
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+
+.section__dot {
+  width: 3mm;
+  height: 3mm;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.section p,
+.section li {
+  font-size: 8pt;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.section p + p {
+  margin-top: 1.5mm;
+}
+
+/* --- Section color themes ---------------------------------- */
+.section--roll .section__title { color: var(--accent); }
+.section--roll .section__dot { background: var(--accent); }
+.section--roll { border-color: #B5D5D6; }
+
+.section--facets .section__title { color: var(--blue); }
+.section--facets .section__dot { background: var(--blue); }
+.section--facets { border-color: #B3C8E0; }
+
+.section--focus .section__title { color: var(--teal); }
+.section--focus .section__dot { background: var(--teal); }
+.section--focus { border-color: #B5D5D6; }
+
+.section--light .section__title { color: var(--warm); }
+.section--light .section__dot { background: var(--warm); }
+.section--light { border-color: #E0C4B3; }
+
+.section--harm .section__title { color: var(--red); }
+.section--harm .section__dot { background: var(--red); }
+.section--harm { border-color: #E0B3B3; }
+
+.section--gm .section__title { color: var(--green); }
+.section--gm .section__dot { background: var(--green); }
+.section--gm { border-color: #B3D6BF; }
+
+.section--play .section__title { color: var(--mid); }
+.section--play .section__dot { background: var(--mid); }
+
+/* --- Tables ------------------------------------------------ */
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.5pt;
+  margin: 1.5mm 0;
+}
+
+.summary-table th {
+  text-align: left;
+  font-weight: 700;
+  font-size: 6.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--mid);
+  padding: 0.8mm 1mm;
+  border-bottom: 0.3mm solid var(--line);
+}
+
+.summary-table td {
+  padding: 0.8mm 1mm;
+  border-bottom: 0.15mm solid var(--faint);
+  vertical-align: top;
+}
+
+.summary-table td:first-child {
+  font-weight: 700;
+}
+
+.summary-table .default td {
+  background: #F0EDE4;
+}
+
+/* --- Key terms --------------------------------------------- */
+b, strong {
+  color: var(--text);
+}
+
+.keyword {
+  font-weight: 700;
+}
+
+.accent-text {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.warm-text {
+  color: var(--warm);
+  font-weight: 700;
+}
+
+.blue-text {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.red-text {
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* --- Compact list ------------------------------------------ */
+.compact-list {
+  list-style: none;
+  padding: 0;
+  margin: 1mm 0;
+}
+
+.compact-list li {
+  padding: 0.5mm 0 0.5mm 3mm;
+  position: relative;
+  font-size: 8pt;
+}
+
+.compact-list li::before {
+  content: "\00b7";
+  position: absolute;
+  left: 0;
+  font-weight: 800;
+  color: var(--light);
+}
+
+/* --- Fold box ---------------------------------------------- */
+.fold-box {
+  background: var(--faint);
+  border-radius: 1.5mm;
+  padding: 2mm 2.5mm;
+  margin: 1mm 0;
+}
+
+.fold-box__name {
+  font-family: 'Alegreya SC', Georgia, serif;
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 1mm;
+}
+
+.fold-box__items {
+  display: flex;
+  gap: 1.5mm;
+}
+
+.fold-item {
+  flex: 1;
+  background: var(--bg);
+  border: 0.2mm solid var(--line);
+  border-radius: 1mm;
+  padding: 1.5mm 2mm;
+  font-size: 7pt;
+  text-align: center;
+}
+
+.fold-item__label {
+  font-weight: 700;
+  font-size: 7.5pt;
+  display: block;
+  margin-bottom: 0.5mm;
+}
+
+.fold-item__hint {
+  font-style: italic;
+  color: var(--light);
+  font-size: 6pt;
+}
+
+/* --- Hit track --------------------------------------------- */
+.hit-track {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  margin: 1.5mm 0;
+}
+
+.hit-slot {
+  width: 8mm;
+  height: 8mm;
+  border: 0.4mm solid var(--red);
+  border-radius: 1mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--red);
+}
+
+.hit-arrow {
+  font-size: 8pt;
+  color: var(--light);
+}
+
+.hit-down {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--red);
+  padding: 1mm 2mm;
+  border: 0.4mm solid var(--red);
+  border-radius: 1mm;
+  background: #FEF2F2;
+}
+
+/* --- Invoke comparison ------------------------------------- */
+.invoke-row {
+  display: flex;
+  gap: 2mm;
+  margin: 1.5mm 0;
+}
+
+.invoke-option {
+  flex: 1;
+  background: var(--faint);
+  border-radius: 1.5mm;
+  padding: 2mm;
+  text-align: center;
+}
+
+.invoke-option__label {
+  font-family: 'Alegreya SC', Georgia, serif;
+  font-size: 8pt;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 1mm;
+}
+
+.invoke-option__effect {
+  font-size: 10pt;
+  font-weight: 800;
+  color: var(--accent);
+  display: block;
+}
+
+.invoke-option__note {
+  font-size: 6.5pt;
+  color: var(--mid);
+  font-style: italic;
+}
+
+/* --- Focus track ------------------------------------------- */
+.focus-track {
+  display: flex;
+  align-items: center;
+  gap: 1mm;
+  margin: 1mm 0;
+}
+
+.focus-dot {
+  width: 6mm;
+  height: 6mm;
+  border-radius: 50%;
+  border: 0.4mm solid var(--warm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5.5pt;
+  font-weight: 700;
+  color: var(--warm);
+}
+
+.focus-dot--filled {
+  background: #FDF0EB;
+}
+
+.focus-dot--max {
+  border-style: dashed;
+  opacity: 0.5;
+}
+
+/* --- Footer ------------------------------------------------ */
+.footer {
+  text-align: center;
+  padding-top: 2mm;
+  margin-top: auto;
+  border-top: 0.3mm solid var(--line);
+  font-size: 6pt;
+  color: var(--light);
+  letter-spacing: 0.03em;
+}
+
+/* --- Divider ----------------------------------------------- */
+.divider {
+  height: 0.15mm;
+  background: var(--line);
+  margin: 1.5mm 0;
+}
+
+/* --- Example text ------------------------------------------ */
+.example-text {
+  font-style: italic;
+  color: var(--mid);
+  font-size: 7pt;
+  margin: 0.5mm 0;
+}
+
+/* --- Print ------------------------------------------------- */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+
+  .page {
+    box-shadow: none;
+  }
+}

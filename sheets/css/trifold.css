@@ -1,0 +1,48 @@
+/* ============================================================
+   Three Fold Prism — Trifold Layout
+   ============================================================
+   A4 landscape folded into three panels (99mm each).
+   Used by: character-booklet, card-sheets, player-gm-reference,
+   rules-reference.
+   ============================================================ */
+
+.trifold {
+  display: flex;
+  width: 297mm;
+  min-height: 210mm;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.panel {
+  width: 99mm;
+  min-height: 210mm;
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+}
+
+.panel__inner {
+  padding: 6mm 5.5mm;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.panel__inner--compact {
+  padding: 5mm 5mm;
+}
+
+.fold-line {
+  width: 0;
+  border-left: .3mm dashed #ccc;
+  flex-shrink: 0;
+}
+
+.panel__footer {
+  font-size: 4.5pt;
+  color: var(--light);
+  text-align: center;
+  padding-top: 1.5mm;
+  border-top: .15mm solid #eee;
+  margin-top: auto;
+}

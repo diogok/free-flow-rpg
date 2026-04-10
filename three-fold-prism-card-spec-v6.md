@@ -21,13 +21,11 @@ Cards in Three Fold Prism serve three purposes: **teach rules** (read the card, 
 
 ## Phase Structure
 
-| Phase | Name | Cards | When |
-|-------|------|-------|------|
-| 0 | The Table | Reference cards, Move cards | Session zero start |
-| 1 | The World | 4–6 shared (genre, World Facets) | Session zero |
-| 2 | The Characters | 9 per player (Facet cards, 2 blank) | Session zero |
-| 3 | The Powers | Skill cards + Power cards per player | Session zero |
-| 4 | Play | Dealt during play (Hits, Burdens, Sparks) | Ongoing |
+| Phase | Cards | When |
+|-------|-------|------|
+| **World** | Reference cards, Move cards, 4–6 shared (genre, World Facets) | Session zero start |
+| **Character** | 9 Facet cards per player (2 blank) + Skill cards + Power cards | Session zero |
+| **Play** | Dealt during play (Hits, Burdens, Sparks) | Ongoing |
 
 Phases happen once, during session zero. After that, you're in the game.
 
@@ -37,14 +35,14 @@ Phases happen once, during session zero. After that, you're in the game.
 
 ## Card Inventory
 
-### Phase 0 — The Table (Reference + Move Cards)
+### World Phase — The Table (Reference + Move Cards)
 
 #### Reference Cards (3 cards, center of table, stay out all game)
 
 | ID | Title | Content |
 |----|-------|---------|
 | R.1 | Welcome | Phased dealing instructions. "Deal in order. Each card teaches one rule." |
-| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 4/6/8/10/12/14+. Tie to defender. 6+6 = critical success. 1+1 = critical failure. Failure = gain 1 Focus. |
+| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 6/9/12/15. Default 9. Tie to defender. 6+6 = critical success. 1+1 = critical failure. Failure = gain 1 Focus. |
 | R.3 | Facets | Facets are always true. Brief overview of the four Facet moves: Focus, Declare, Compel, Set Up. Directs to individual Move cards for details. |
 
 #### Move Cards (7 cards, center of table, stay out all game)
@@ -52,7 +50,7 @@ Phases happen once, during session zero. After that, you're in the game.
 | ID | Title | Core Text |
 |----|-------|-----------|
 | M.1 | Overcome | Roll 2D6 + Skill vs. difficulty. Beat = success, miss = failure, tie = defender. Failure = gain 1 Focus. |
-| M.2 | Focus | Spend 1 Focus. **Before roll: +1D6.** **After roll: +2.** Facet must be relevant. Stack multiple, mix freely. |
+| M.2 | Focus | Spend 1 Focus. **Before roll: +1D6.** **After roll: +2.** Facet must be relevant. Stack multiple, mix freely. Before-focuses cap at 5D6. |
 | M.3 | Declare | Spend 1 Focus. State a fact that follows from your Facet. If reasonable, it's true. |
 | M.4 | Compel | GM offers complication on a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus. |
 | M.5 | Set Up | Create a Spark. Power = auto. Skill roll = GM sets difficulty. First focus free, then 1 Focus. Anyone can focus. |
@@ -61,7 +59,7 @@ Phases happen once, during session zero. After that, you're in the game.
 
 All move cards share a color: **Deep Teal (#1B6B6D)**.
 
-### Phase 1 — The World (4–6 cards, shared, center of table)
+### World Phase — Shared Cards (4–6 cards, center of table)
 
 | ID | Title | Content |
 |----|-------|---------|
@@ -73,7 +71,7 @@ All move cards share a color: **Deep Teal (#1B6B6D)**.
 
 Color: **Forest Green (#2D7D4F)**.
 
-### Phase 2 — The Characters (9 cards per player)
+### Character Phase — The Characters (9 cards per player)
 
 Cards are dealt in three rounds matching the three Folds. Each card has a large write field and a prompt. No downside lines — the GM compels based on fiction.
 
@@ -105,13 +103,13 @@ Cards are dealt in three rounds matching the three Folds. Each card has a large 
 
 Color: **Deep Blue (#2B5EA7)**.
 
-### Phase 3 — Skills and Powers
+### Character Phase — Skills and Powers
 
 #### Skill Cards (9 per player — one card per skill at its assigned rating)
 
 Skills are individual cards. Each card shows **one skill at one rating**. All skills are genre-defined (three per Side). When a player assigns Arms = Expert (+3), they take the "Arms — Expert +3" card. At a milestone, they trade it for "Arms — Master +4."
 
-Since all nine skills are defined during Phase 1, **all skill cards are writable** — the player writes the skill name on the card. The Side is pre-printed.
+Since all nine skills are defined during the World phase, **all skill cards are writable** — the player writes the skill name on the card. The Side is pre-printed.
 
 | Card | Content |
 |------|---------|
@@ -145,7 +143,7 @@ Color: **Burnt Orange (#C4572A)**. Side label uses Side color (Physical = Orange
 
 **Simplified print option**: Print only +1/+2/+3 for starting play (36 cards, 5 pages). Print +4/+5 separately when milestones approach.
 
-**Skill Allocation Guide** (1, on table during Phase 3, returned after):
+**Skill Allocation Guide** (1, on table during Character phase, returned after):
 
 | ID | Title | Content |
 |----|-------|---------|
@@ -171,13 +169,13 @@ Color: **Burnt Orange (#C4572A)**. Side label uses Side color (Physical = Orange
 └─────────────────────────────────────┘
 ```
 
-#### Power Reference Card (1, on table during Phase 3, returned after)
+#### Power Reference Card (1, on table during Character phase, returned after)
 
 | ID | Title | Content |
 |----|-------|---------|
 | PR.1 | Power Reference | Example effects: +2 to skill, swap skills, set up Spark (auto, first focus free), custom. |
 
-### Phase 4 — Play (dealt during play)
+### Play Phase (dealt during play)
 
 #### Hit Cards — Side-Specific
 

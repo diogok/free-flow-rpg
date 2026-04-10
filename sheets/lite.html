@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — Lite</title>
+  <link rel="stylesheet" href="css/lite.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ============================== Header ============================== -->
+  <div class="header">
+    <h1>Three Fold Prism</h1>
+    <div class="tagline">Lite — The whole game on one page. 2D6 · Facets · Fiction First.</div>
+  </div>
+
+  <div class="columns">
+
+    <!-- ========================= LEFT COLUMN ========================= -->
+    <div class="column">
+
+      <!-- The Roll -->
+      <div class="section section--roll">
+        <div class="section__title">
+          <span class="section__dot"></span> The Roll
+        </div>
+        <p>When the outcome is uncertain and interesting, <strong>roll 2D6</strong> and compare to the difficulty. Beat it = success. Miss = failure. Tie = defender wins.</p>
+        <table class="summary-table">
+          <tr>
+            <th>Target</th>
+            <th>Difficulty</th>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Easy — could go wrong</td>
+          </tr>
+          <tr class="default">
+            <td><strong>9</strong></td>
+            <td><strong>Standard — the default</strong></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Hard — need help or luck</td>
+          </tr>
+        </table>
+        <p>When in doubt, the difficulty is <strong>9</strong>.</p>
+        <p>
+          <strong>Any two 6s</strong> = Critical Success. Player narrates a bonus.<br>
+          <strong>Any two 1s</strong> = Critical Failure. GM escalates.
+        </p>
+      </div>
+
+      <!-- Facets -->
+      <div class="section section--facets">
+        <div class="section__title">
+          <span class="section__dot"></span> Facets
+        </div>
+        <p>A Facet is a short phrase that is <strong>always true</strong>. It grants narrative permission without rolling. You have <strong>six</strong>, in two Folds of three:</p>
+
+        <div class="fold-box">
+          <div class="fold-box__name" style="color:var(--blue);">Self — Who are you?</div>
+          <div class="fold-box__items">
+            <div class="fold-item">
+              <span class="fold-item__label">Trait</span>
+              <span class="fold-item__hint">adjective</span>
+            </div>
+            <div class="fold-item">
+              <span class="fold-item__label">Role</span>
+              <span class="fold-item__hint">vocation</span>
+            </div>
+            <div class="fold-item">
+              <span class="fold-item__label">Root</span>
+              <span class="fold-item__hint">origin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fold-box">
+          <div class="fold-box__name" style="color:var(--red);">Edge — What makes you dangerous?</div>
+          <div class="fold-box__items">
+            <div class="fold-item">
+              <span class="fold-item__label">Trouble</span>
+              <span class="fold-item__hint">your flaw</span>
+            </div>
+            <div class="fold-item">
+              <span class="fold-item__label">Power</span>
+              <span class="fold-item__hint">"When I…"</span>
+            </div>
+            <div class="fold-item">
+              <span class="fold-item__label">Free</span>
+              <span class="fold-item__hint">anything</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="example-text">Example: Stubborn · Shield-Bearer · of the Thornwall Marches · Never leaves anyone behind · Shield Wall: "When I defend an ally, I can hold the line" · My father's dented shield</p>
+      </div>
+
+      <!-- Focus -->
+      <div class="section section--focus">
+        <div class="section__title">
+          <span class="section__dot"></span> Focus
+        </div>
+        <p>Spend <strong>1 Focus</strong> to focus a relevant Facet. The timing determines the effect:</p>
+        <div class="invoke-row">
+          <div class="invoke-option">
+            <span class="invoke-option__label">Before</span>
+            <span class="invoke-option__effect">+1D6</span>
+            <span class="invoke-option__note">Bold. Volatile. More crits.</span>
+          </div>
+          <div class="invoke-option">
+            <span class="invoke-option__label">After</span>
+            <span class="invoke-option__effect">+2</span>
+            <span class="invoke-option__note">Safe. Tactical. The clutch save.</span>
+          </div>
+        </div>
+        <p>Stack multiple focuses, mix freely. Each before-focus adds another die and increases crit chance both ways.</p>
+        <p><strong>Sparks:</strong> Create a temporary Facet in the scene ("Pinned Down," "High Ground"). First focus is <strong>free</strong>. Then 1 Focus each. Anyone can focus it.</p>
+      </div>
+
+    </div>
+
+    <!-- ========================= RIGHT COLUMN ======================== -->
+    <div class="column">
+
+      <!-- Focus (economy) -->
+      <div class="section section--light">
+        <div class="section__title">
+          <span class="section__dot"></span> Focus
+        </div>
+        <p>One currency for everything. <strong>Start 3. Max 9.</strong></p>
+        <div class="focus-track">
+          <span class="focus-dot focus-dot--filled">1</span>
+          <span class="focus-dot focus-dot--filled">2</span>
+          <span class="focus-dot focus-dot--filled">3</span>
+          <span class="focus-dot focus-dot--max">4</span>
+          <span class="focus-dot focus-dot--max">5</span>
+          <span class="focus-dot focus-dot--max">6</span>
+          <span class="focus-dot focus-dot--max">7</span>
+          <span class="focus-dot focus-dot--max">8</span>
+          <span class="focus-dot focus-dot--max">9</span>
+        </div>
+        <table class="summary-table">
+          <tr>
+            <th>Spend 1 Focus</th>
+            <th>Gain 1 Focus</th>
+          </tr>
+          <tr>
+            <td>Focus a Facet</td>
+            <td>Accept a compel</td>
+          </tr>
+          <tr>
+            <td>Declare a fact</td>
+            <td>Fail a roll</td>
+          </tr>
+          <tr>
+            <td>Refuse a compel</td>
+            <td></td>
+          </tr>
+        </table>
+        <p><strong>Declare:</strong> Spend 1 Focus, state a fact that follows from a Facet. If reasonable, it's true.</p>
+        <p><strong>Compel:</strong> GM offers a complication from a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus.</p>
+      </div>
+
+      <!-- Harm -->
+      <div class="section section--harm">
+        <div class="section__title">
+          <span class="section__dot"></span> Harm
+        </div>
+        <p>When you take harm, fill the next slot. Write what happened — <strong>it's now a Facet</strong> anyone can focus or compel.</p>
+        <div class="hit-track">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p>Down = you can't act. Scene ends for you, or allies rescue you.</p>
+        <p>Hits clear at end of scene (or per genre). Each Hit is a Facet — your "Burned Arms" can help <em>or</em> hinder.</p>
+      </div>
+
+      <!-- GM Guide -->
+      <div class="section section--gm">
+        <div class="section__title">
+          <span class="section__dot"></span> GM Guide
+        </div>
+        <p><strong>Every scene:</strong> Name three obvious things. Place a Scene Facet ("Moonless Night," "Narrow Catwalks"). Ask: what's at stake?</p>
+        <p><strong>Compel often.</strong> Target Troubles, Hits, Powers. Compels are offers, not punishments. They generate story and fuel the Focus economy.</p>
+        <p><strong>When stuck:</strong> Exploit a weakness. Destroy scenery. Introduce urgency. Split the party. Reveal a secret. Let someone shine.</p>
+        <p><strong>Popcorn initiative.</strong> GM picks first. Each character picks who goes next.</p>
+      </div>
+
+      <!-- Starting Play -->
+      <div class="section section--play">
+        <div class="section__title">
+          <span class="section__dot"></span> Starting Play
+        </div>
+        <p><strong>1.</strong> Pick a genre and tone together.</p>
+        <p><strong>2.</strong> Create 3 World Facets: a place, a faction, a threat.</p>
+        <p><strong>3.</strong> Each player writes 6 Facets (Self + Edge).</p>
+        <p><strong>4.</strong> Take 3 Focus. GM places a Scene Facet. Go.</p>
+        <p class="example-text">Session zero in 15 minutes. Rules learned during play.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================== Footer ============================== -->
+  <div class="footer">
+    Three Fold Prism Lite · Every character is a Prism. Every truth is a Facet. · threefoldprism.games
+  </div>
+
+</div>
+</body>
+</html>

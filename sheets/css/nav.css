@@ -1,0 +1,93 @@
+/* ============================================================
+   Three Fold Prism — Navigation Bar
+   ============================================================
+   Sticky nav bar used by multi-layout sheets (booklet, trifold,
+   card sheets). Allows switching between views on screen.
+   Hidden when printing.
+   ============================================================ */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #1a1a1a;
+  border-bottom: 1px solid #444;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav__title {
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: .02em;
+  margin-right: 16px;
+}
+
+.nav__btn {
+  background: #333;
+  color: #ccc;
+  border: 1px solid #555;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-family: var(--sans);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .15s;
+}
+
+.nav__btn:hover {
+  background: #444;
+  color: #fff;
+}
+
+.nav__btn--active {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+}
+
+.nav__note {
+  font-size: 11px;
+  color: #888;
+  margin-left: auto;
+}
+
+/* --- Layout wrappers --------------------------------------- */
+.layout-wrap {
+  display: none;
+  padding: 32px;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.layout-wrap--visible {
+  display: flex;
+}
+
+.layout-wrap--gap-large {
+  gap: 24px;
+}
+
+.layout-label {
+  color: #aaa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.layout-sub {
+  color: #666;
+  font-size: 11px;
+  text-align: center;
+  margin-bottom: 8px;
+}

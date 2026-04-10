@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — High Fantasy Genre Reference</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/print.css">
+  <style>
+    /* ---- Genre card page layout ---- */
+    .genre-page {
+      width: 210mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      padding: 6mm 7mm 5mm;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* ---- Genre header bar ---- */
+    .genre-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 2mm;
+      margin-bottom: 2.5mm;
+      border-bottom: .6mm solid var(--text);
+    }
+    .genre-header__title {
+      font-family: var(--display);
+      font-size: 14pt;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .genre-header__meta {
+      text-align: right;
+      font-size: 6pt;
+      color: var(--mid);
+      line-height: 1.5;
+    }
+    .genre-header__meta b {
+      color: var(--text);
+      font-size: 6.5pt;
+    }
+
+    /* ---- Skills grid (3x3) ---- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2mm;
+      margin-bottom: 2.5mm;
+    }
+    .skill-card {
+      border-radius: 2mm;
+      padding: 2mm 2.5mm;
+    }
+    .skill-card--physical { background: #FDF5F2; border: .3mm solid var(--phys-mid); }
+    .skill-card--mental   { background: #F2F5FB; border: .3mm solid var(--ment-mid); }
+    .skill-card--social   { background: #F2FAF5; border: .3mm solid var(--soci-mid); }
+
+    .skill-card__name {
+      font-family: var(--display);
+      font-size: 7.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      margin-bottom: .5mm;
+    }
+    .skill-card--physical .skill-card__name { color: var(--phys); }
+    .skill-card--mental   .skill-card__name { color: var(--ment); }
+    .skill-card--social   .skill-card__name { color: var(--soci); }
+
+    .skill-card__desc {
+      font-size: 5.5pt;
+      color: var(--mid);
+      line-height: 1.35;
+    }
+
+    /* ---- Side column labels ---- */
+    .side-label {
+      font-family: var(--display);
+      font-size: 6.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      text-align: center;
+      margin-bottom: 1mm;
+    }
+    .side-label--physical { color: var(--phys); }
+    .side-label--mental   { color: var(--ment); }
+    .side-label--social   { color: var(--soci); }
+
+    /* ---- Traditions row ---- */
+    .traditions-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2mm;
+      margin-bottom: 2.5mm;
+    }
+    .tradition-box {
+      border-radius: 2mm;
+      padding: 2mm 2.5mm;
+    }
+    .tradition-box--arcane  { background: #F2F5FB; border: .3mm solid var(--ment-mid); }
+    .tradition-box--faith   { background: #F2FAF5; border: .3mm solid var(--soci-mid); }
+    .tradition-box--nature  { background: #FDF5F2; border: .3mm solid var(--phys-mid); }
+
+    .tradition-box__title {
+      font-family: var(--display);
+      font-size: 7pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      margin-bottom: .5mm;
+    }
+    .tradition-box--arcane .tradition-box__title  { color: var(--ment); }
+    .tradition-box--faith  .tradition-box__title  { color: var(--soci); }
+    .tradition-box--nature .tradition-box__title  { color: var(--phys); }
+
+    .tradition-box__skill {
+      font-size: 5.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .03em;
+      margin-bottom: 1mm;
+    }
+    .tradition-box--arcane .tradition-box__skill  { color: var(--ment); }
+    .tradition-box--faith  .tradition-box__skill  { color: var(--soci); }
+    .tradition-box--nature .tradition-box__skill  { color: var(--phys); }
+
+    .tradition-box__theme {
+      font-size: 5.5pt;
+      color: var(--mid);
+      font-style: italic;
+      line-height: 1.35;
+      margin-bottom: 1mm;
+    }
+
+    .tradition-box__power {
+      font-size: 5.5pt;
+      color: var(--text);
+      line-height: 1.4;
+      padding: .3mm 0;
+    }
+    .tradition-box__power b {
+      font-weight: 700;
+    }
+
+    /* ---- Powers columns ---- */
+    .powers-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      gap: 2mm;
+      margin-bottom: 2.5mm;
+    }
+    .archetype-box {
+      background: #FAFAF8;
+      border: .2mm solid var(--faint);
+      border-radius: 2mm;
+      padding: 2mm 2.5mm;
+    }
+    .archetype-box__title {
+      font-family: var(--display);
+      font-size: 6.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--teal);
+      margin-bottom: 1mm;
+    }
+    .archetype-box__power {
+      font-size: 5.5pt;
+      color: var(--mid);
+      line-height: 1.4;
+      padding: .5mm 0;
+      border-bottom: .1mm solid #eee;
+    }
+    .archetype-box__power:last-child {
+      border-bottom: none;
+    }
+    .archetype-box__power b {
+      color: var(--text);
+    }
+
+    /* ---- World facet seeds ---- */
+    .seeds-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2mm;
+    }
+    .seed-group {
+      background: #FAFAF8;
+      border: .2mm solid var(--faint);
+      border-radius: 2mm;
+      padding: 2mm 2.5mm;
+    }
+    .seed-group__title {
+      font-size: 6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--teal);
+      margin-bottom: 1mm;
+    }
+    .seed-item {
+      font-size: 5.5pt;
+      color: var(--mid);
+      line-height: 1.35;
+      padding: .4mm 0;
+    }
+    .seed-item b {
+      color: var(--text);
+    }
+
+    /* ---- Section title override for compact spacing ---- */
+    .genre-section {
+      font-family: var(--display);
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: var(--teal);
+      margin-bottom: 1.5mm;
+    }
+
+    /* ---- Footer ---- */
+    .genre-footer {
+      font-size: 4.5pt;
+      color: var(--light);
+      text-align: center;
+      padding-top: 1.5mm;
+      border-top: .15mm solid #eee;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body style="background:#2a2a2a;">
+
+<!-- ================================================================
+     HIGH FANTASY GENRE REFERENCE CARD — A4 Portrait, Single Page
+     ================================================================ -->
+<div class="page page--a4 genre-page">
+
+  <!-- ======================== GENRE HEADER ======================== -->
+  <div class="genre-header">
+    <div class="genre-header__title">High Fantasy</div>
+    <div class="genre-header__meta">
+      <b>Tone:</b> Epic, Heroic<br>
+      <b>Healing Dial:</b> Heroic &mdash; Hits 1&ndash;3 clear end of scene<br>
+      <b>Crit Dial:</b> Heroic &mdash; focusing is pure upside
+    </div>
+  </div>
+
+  <!-- ======================== THE NINE SKILLS ======================== -->
+  <div class="genre-section">The Nine Skills</div>
+
+  <!-- Side labels -->
+  <div class="skills-grid">
+    <!-- Physical column -->
+    <div style="text-align:center;">
+      <div class="side-label side-label--physical">Physical</div>
+    </div>
+    <div style="text-align:center;">
+      <div class="side-label side-label--mental">Mental</div>
+    </div>
+    <div style="text-align:center;">
+      <div class="side-label side-label--social">Social</div>
+    </div>
+  </div>
+
+  <div class="skills-grid" style="margin-top:-1mm;">
+    <!-- Physical: Arms -->
+    <div class="skill-card skill-card--physical">
+      <div class="skill-card__name">Arms</div>
+      <div class="skill-card__desc">Fighting with weapons and shields. Attack, defend, disarm.</div>
+    </div>
+    <!-- Mental: Lore -->
+    <div class="skill-card skill-card--mental">
+      <div class="skill-card__name">Lore</div>
+      <div class="skill-card__desc">Accumulated knowledge and study. History, scripts, customs.</div>
+    </div>
+    <!-- Social: Charm -->
+    <div class="skill-card skill-card--social">
+      <div class="skill-card__name">Charm</div>
+      <div class="skill-card__desc">Likability, persuasion, social grace. Win trust and favors.</div>
+    </div>
+
+    <!-- Physical: Athletics -->
+    <div class="skill-card skill-card--physical">
+      <div class="skill-card__name">Athletics</div>
+      <div class="skill-card__desc">Raw physical capability. Climb, leap, swim, run, break free.</div>
+    </div>
+    <!-- Mental: Perception -->
+    <div class="skill-card skill-card--mental">
+      <div class="skill-card__name">Perception</div>
+      <div class="skill-card__desc">Awareness and senses. Spot threats, catch lies, find traps.</div>
+    </div>
+    <!-- Social: Command -->
+    <div class="skill-card skill-card--social">
+      <div class="skill-card__name">Command</div>
+      <div class="skill-card__desc">Authority, leadership, force of will. Rally, intimidate, order.</div>
+    </div>
+
+    <!-- Physical: Nature -->
+    <div class="skill-card skill-card--physical">
+      <div class="skill-card__name">Nature</div>
+      <div class="skill-card__desc">Surviving the wild. Track, forage, read weather, calm beasts.</div>
+    </div>
+    <!-- Mental: Magic -->
+    <div class="skill-card skill-card--mental">
+      <div class="skill-card__name">Magic</div>
+      <div class="skill-card__desc">Arcane forces. Cast spells, sense auras, resist enchantments.</div>
+    </div>
+    <!-- Social: Faith -->
+    <div class="skill-card skill-card--social">
+      <div class="skill-card__name">Faith</div>
+      <div class="skill-card__desc">Divine connection. Channel blessings, turn undead, perform rites.</div>
+    </div>
+  </div>
+
+  <!-- ======================== MAGIC TRADITIONS ======================== -->
+  <div class="genre-section">Magic Traditions</div>
+
+  <div class="traditions-row">
+    <!-- Arcane -->
+    <div class="tradition-box tradition-box--arcane">
+      <div class="tradition-box__title">Arcane</div>
+      <div class="tradition-box__skill">Magic &middot; Mental Side</div>
+      <div class="tradition-box__theme">Learned or innate. Flexible and dangerous. Wizards, sorcerers, enchanters.</div>
+      <div class="tradition-box__power"><b>Arcane Bolt</b> &mdash; +2 to Magic for attack</div>
+      <div class="tradition-box__power"><b>Ward of Shielding</b> &mdash; set up "Warded" Spark on self/ally</div>
+      <div class="tradition-box__power"><b>Veil of Illusion</b> &mdash; use Magic instead of Charm to deceive</div>
+    </div>
+
+    <!-- Faith -->
+    <div class="tradition-box tradition-box--faith">
+      <div class="tradition-box__title">Faith</div>
+      <div class="tradition-box__skill">Faith &middot; Social Side</div>
+      <div class="tradition-box__theme">Granted by devotion. Steady and reliable. Clerics, paladins, priests.</div>
+      <div class="tradition-box__power"><b>Healing Touch</b> &mdash; clear one Hit on an ally (no roll)</div>
+      <div class="tradition-box__power"><b>Shield of the Faithful</b> &mdash; set up "Blessed Aegis" Spark</div>
+      <div class="tradition-box__power"><b>Turn Undead</b> &mdash; +2 to Faith vs. undead</div>
+    </div>
+
+    <!-- Nature -->
+    <div class="tradition-box tradition-box--nature">
+      <div class="tradition-box__title">Nature</div>
+      <div class="tradition-box__skill">Nature &middot; Physical Side</div>
+      <div class="tradition-box__theme">Earned from the wild. Situational and creative. Druids, rangers, shamans.</div>
+      <div class="tradition-box__power"><b>Beast Tongue</b> &mdash; use Nature instead of Charm with animals</div>
+      <div class="tradition-box__power"><b>Entangling Growth</b> &mdash; set up "Tangled in Vines" Spark</div>
+      <div class="tradition-box__power"><b>Stormcaller</b> &mdash; +2 to Nature for ranged attack</div>
+    </div>
+  </div>
+
+  <!-- ======================== SAMPLE POWERS ======================== -->
+  <div class="genre-section">Sample Powers &mdash; Non-Magic Archetypes</div>
+
+  <div class="powers-row">
+    <!-- Fighter -->
+    <div class="archetype-box">
+      <div class="archetype-box__title">Fighter</div>
+      <div class="archetype-box__power"><b>Shield Wall</b> &mdash; "When I defend an ally adjacent to me, I get +2 to Arms."</div>
+      <div class="archetype-box__power"><b>Cleaving Strike</b> &mdash; "When I attack with overwhelming force, I can harm two adjacent enemies."</div>
+      <div class="archetype-box__power"><b>Battle Cry</b> &mdash; "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."</div>
+    </div>
+
+    <!-- Rogue -->
+    <div class="archetype-box">
+      <div class="archetype-box__title">Rogue</div>
+      <div class="archetype-box__power"><b>Backstab</b> &mdash; "When I attack from hiding, I get +2 to Arms."</div>
+      <div class="archetype-box__power"><b>Vanish</b> &mdash; "When I slip into shadow, I set up a 'Hidden' Spark on myself."</div>
+      <div class="archetype-box__power"><b>Silver Tongue</b> &mdash; "When I spin a lie on the spot, I get +2 to Charm to deceive."</div>
+    </div>
+
+    <!-- Ranger -->
+    <div class="archetype-box">
+      <div class="archetype-box__title">Ranger</div>
+      <div class="archetype-box__power"><b>Hunter's Mark</b> &mdash; "When I mark a quarry, I set up a 'Marked Prey' Spark on one enemy."</div>
+      <div class="archetype-box__power"><b>Deadeye</b> &mdash; "When I take careful aim, I get +2 to Arms for ranged attack."</div>
+      <div class="archetype-box__power"><b>Beast Companion</b> &mdash; "When my animal acts on my behalf, I use Nature instead of the relevant skill."</div>
+    </div>
+
+    <!-- Bard -->
+    <div class="archetype-box">
+      <div class="archetype-box__title">Bard</div>
+      <div class="archetype-box__power"><b>Inspiring Ballad</b> &mdash; "When I perform to lift spirits, I set up an 'Inspired' Spark on all allies."</div>
+      <div class="archetype-box__power"><b>Cutting Words</b> &mdash; "When I mock an enemy, I set up a 'Flustered' Spark on them."</div>
+      <div class="archetype-box__power"><b>Diplomat's Tongue</b> &mdash; "When I negotiate with authority, I get +2 to Charm."</div>
+    </div>
+  </div>
+
+  <!-- ======================== WORLD FACET SEEDS ======================== -->
+  <div class="genre-section">World Facet Seeds</div>
+
+  <div class="seeds-row">
+    <!-- Places -->
+    <div class="seed-group">
+      <div class="seed-group__title">Place</div>
+      <div class="seed-item"><b>The Shattered Span</b> &mdash; A broken imperial bridge over a mile-deep chasm. Both sides settled. Something ancient below.</div>
+      <div class="seed-item"><b>The Thornwood</b> &mdash; An ancient forest that grows back thicker wherever cut. The deeper you go, the stranger it gets.</div>
+    </div>
+
+    <!-- Factions -->
+    <div class="seed-group">
+      <div class="seed-group__title">Faction</div>
+      <div class="seed-item"><b>The Silver Tower</b> &mdash; Arcane college, politically "neutral," graduates entangled in every kingdom's affairs.</div>
+      <div class="seed-item"><b>The Order of the Dawning Sun</b> &mdash; Temples as hospitals, paladins as judges. Light and justice, without compromise.</div>
+    </div>
+
+    <!-- Threats -->
+    <div class="seed-group">
+      <div class="seed-group__title">Threat</div>
+      <div class="seed-item"><b>The Hollow King</b> &mdash; A lich wandering his ruined palace. His crown-phylactery is lost. Someone is looking for it.</div>
+      <div class="seed-item"><b>The Blight</b> &mdash; Something kills the land. Not natural, not magical, not divine. It's accelerating.</div>
+    </div>
+  </div>
+
+  <!-- ======================== FOOTER ======================== -->
+  <div class="genre-footer">
+    Three Fold Prism &middot; High Fantasy Genre Reference &middot; v6
+  </div>
+
+</div><!-- /genre-page -->
+
+</body>
+</html>

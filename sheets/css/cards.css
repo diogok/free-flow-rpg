@@ -1,0 +1,15 @@
+/* ============================================================
+   Three Fold Prism — Card Sheets (v6)
+   ============================================================
+   Specific styles for the poker-card-sized character sheets.
+   This file extends common.css with styles unique to the
+   card-sheets.html multi-layout file.
+
+   The card sheets include A5 Booklet, A4 Compact, and Trifold
+   layouts — all in one file with nav-bar switching.
+   ============================================================ */
+
+/* Dark background for multi-view mode */
+body {
+  background: #2a2a2a;
+}

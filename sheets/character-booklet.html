@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — A5 Booklet &amp; Trifold</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/trifold.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body style="background:#2a2a2a;">
+
+<!-- ============================== Nav Bar ============================== -->
+<div class="nav">
+  <span class="nav__title">Three Fold Prism</span>
+  <button class="nav__btn nav__btn--active" onclick="show('all')">All</button>
+  <button class="nav__btn" onclick="show('a5')">A5 Booklet</button>
+  <button class="nav__btn" onclick="show('tri')">Trifold</button>
+</div>
+
+
+<!-- ================================================================
+     A5 BOOKLET — 4 PAGES
+     ================================================================ -->
+<div class="layout-wrap layout-wrap--visible" id="a5">
+<div class="layout-label">A5 Booklet — 4 Pages</div>
+
+<!-- Page 1: Facets + Focus -->
+<div class="page page--a5" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+  <div class="header">
+    <span class="header__logo">Three Fold Prism</span>
+    <span class="header__right">Facets</span>
+  </div>
+
+  <!-- Character info -->
+  <div style="display:flex;gap:4mm;margin-bottom:3mm;">
+    <div style="flex:2;">
+      <div class="facet-label" style="font-size:7pt;color:var(--ment);">Character Name</div>
+      <div class="facet-input" style="border-width:.5mm;"></div>
+    </div>
+    <div style="flex:.6;">
+      <div class="facet-label" style="font-size:6pt;color:var(--mid);">Pronouns</div>
+      <div class="facet-input"></div>
+    </div>
+  </div>
+
+  <!-- Self Fold -->
+  <div class="fold-box fold-box--compact">
+    <div class="fold-box__title">Self — who you are</div>
+    <div class="facet"><div class="facet-label">Trait</div><div class="facet-subtitle">One word — personality, temperament, quality</div><div class="facet-input facet-input--medium"></div></div>
+    <div class="facet"><div class="facet-label">Role</div><div class="facet-subtitle">What you do — vocation, calling, function</div><div class="facet-input facet-input--medium"></div></div>
+    <div class="facet" style="margin-bottom:0;"><div class="facet-label">Root</div><div class="facet-subtitle">Where you're from, what shaped you</div><div class="facet-input facet-input--medium"></div></div>
+  </div>
+
+  <!-- Bonds Fold -->
+  <div class="fold-box fold-box--compact">
+    <div class="fold-box__title">Bonds — who you're connected to</div>
+    <div class="facet">
+      <div class="facet-label">World Bond</div>
+      <div class="facet-subtitle">A person or faction you have history with</div>
+      <div class="facet-split">
+        <div class="facet-split__part"><div class="facet-input"></div><div class="facet-subtitle">name / faction</div></div>
+        <div class="facet-split__colon">:</div>
+        <div class="facet-split__part"><div class="facet-input"></div><div class="facet-subtitle">feeling</div></div>
+      </div>
+    </div>
+    <div class="facet">
+      <div class="facet-label">Drive</div>
+      <div class="facet-subtitle">What pushes you right now — can change between sessions</div>
+      <div class="facet-input"></div>
+    </div>
+    <div class="facet" style="margin-bottom:0;">
+      <div class="facet-label">Party Bond</div>
+      <div class="facet-subtitle">Written last — after everyone knows each other</div>
+      <div class="facet-split">
+        <div class="facet-split__part"><div class="facet-input"></div><div class="facet-subtitle">character</div></div>
+        <div class="facet-split__colon">:</div>
+        <div class="facet-split__part"><div class="facet-input"></div><div class="facet-subtitle">feeling</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edge Fold -->
+  <div class="fold-box fold-box--compact">
+    <div class="fold-box__title">Edge — what makes you dangerous</div>
+    <div class="facet"><div class="facet-label">Trouble</div><div class="facet-subtitle">What keeps getting you into trouble? Required at session zero.</div><div class="facet-input facet-input--medium"></div></div>
+    <div class="facet"><div class="facet-label">Free Facet</div><div class="facet-subtitle">Fill during play — item, trait, catchphrase, reputation, secret</div><div class="facet-input facet-input--medium"></div></div>
+    <div class="facet" style="margin-bottom:0;"><div class="facet-label">Free Facet</div><div class="facet-subtitle">Fill during play — anything that becomes true about you</div><div class="facet-input facet-input--medium"></div></div>
+  </div>
+
+  <!-- Focus track -->
+  <div style="margin-top:1mm;">
+    <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+      <span style="font-size:7pt;font-weight:700;color:var(--teal);">Focus</span>
+      <span style="font-size:6pt;color:var(--mid);">Max: 9</span>
+      <span style="font-size:6pt;color:var(--mid);margin-left:auto;">Starting: ___</span>
+    </div>
+    <div class="token-track" style="margin-bottom:.5mm;">
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+      <div class="token-dot token-dot--focus"></div>
+    </div>
+    <div style="display:flex;gap:1.5mm;">
+      <div class="token-number">1</div>
+      <div class="token-number">2</div>
+      <div class="token-number token-number--highlight-focus">3</div>
+      <div class="token-number">4</div>
+      <div class="token-number">5</div>
+      <div class="token-number">6</div>
+      <div class="token-number">7</div>
+      <div class="token-number">8</div>
+      <div class="token-number">9</div>
+    </div>
+  </div>
+
+  <div style="flex:1;"></div>
+  <div class="footer">Three Fold Prism · Page 1 of 4</div>
+</div>
+
+<!-- Page 2: Skills + Health -->
+<div class="page page--a5" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+  <div class="header">
+    <span class="header__logo">Three Fold Prism</span>
+    <span class="header__right">Skills &amp; Health</span>
+  </div>
+
+  <div class="section-title">Skills</div>
+  <div class="hint">3 per Side. Array: 3/2/2/1/1/1/0/0/0. Untrained skills (+0) — you can still try.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;">
+    <div class="side side--physical"><div class="side__title">Physical</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div></div>
+    <div class="side side--mental"><div class="side__title">Mental</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div></div>
+    <div class="side side--social"><div class="side__title">Social</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div></div>
+  </div>
+
+  <div class="rules-box" style="margin:3mm 0;">
+    <div class="rules-box__title">How to Roll</div>
+    Roll <b>2D6 + relevant skill</b>. Spend 1 PP to activate a Power if it applies. GM sets difficulty — beat it to succeed, tie to defender.<br>
+    <b>Focus before</b> (1 Focus): <b>+1D6</b>. <b>Focus after</b> (1 Focus): <b>+2</b>. Stack and mix freely.<br>
+    <b>6+6</b> = Critical Success. <b>1+1</b> = Critical Failure. <b>On failure</b> = gain <b style="color:var(--teal);">1 Focus</b>.
+  </div>
+
+  <div class="section-title">Health</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;flex:1;">
+    <div class="side side--physical" style="display:flex;flex-direction:column;"><div class="side__title">Physical</div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div></div></div>
+    <div class="side side--mental" style="display:flex;flex-direction:column;"><div class="side__title">Mental</div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div></div></div>
+    <div class="side side--social" style="display:flex;flex-direction:column;"><div class="side__title">Social</div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div></div></div>
+  </div>
+
+  <div class="rules-box" style="margin-top:3mm;">
+    <div class="rules-box__title">Health &amp; Recovery</div>
+    Mark one hit on the <b>matching Side</b>. Write what happened — it's a Facet now. <b>Big hit</b> (4+ margin) = two slots. When full, <b>The Choice</b>: go Down or take a Burden (cleared at milestone).<br>
+    <b>Healing</b> requires a Power (1 PP), Facet + roll, or consumable. Self-heal: +2 diff. Cross-side: medic&rarr;Phys, friend&rarr;Ment, ally&rarr;Soc.<br>
+    <b>Healing Dial</b> (circle): &#9675; Heroic · &#9675; Standard · &#9675; Gritty · &#9675; Lethal
+  </div>
+  <div class="footer">Three Fold Prism · Page 2 of 4</div>
+</div>
+
+<!-- Page 3: Powers & Gear + PP + Items -->
+<div class="page page--a5" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+  <div class="header">
+    <span class="header__logo">Three Fold Prism</span>
+    <span class="header__right">Powers &amp; Gear</span>
+  </div>
+
+  <div class="section-title">Powers &amp; Gear</div>
+  <div class="hint">"When I ___, I can ___." · 1 PP each · Special gear works the same way. Powers are Facets.</div>
+
+  <div class="power-box power-box--compact"><div class="power-label">Power 1</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
+  <div class="power-box power-box--compact"><div class="power-label">Power 2</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
+  <div class="power-box power-box--compact"><div class="power-label">Power 3</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
+  <div class="power-box power-box--compact"><div class="power-label">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input"></div></div>
+  <div class="power-box power-box--compact"><div class="power-label">Power 5 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input"></div></div>
+  <div class="power-box power-box--compact"><div class="power-label">Power 6 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input"></div></div>
+
+  <!-- PP track -->
+  <div style="margin-top:2mm;margin-bottom:3mm;">
+    <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+      <span style="font-size:7pt;font-weight:700;color:var(--phys);">Power Points (PP)</span>
+      <span style="font-size:6pt;color:var(--mid);">Max: 9 · Recover 1/scene</span>
+      <span style="font-size:6pt;color:var(--mid);margin-left:auto;">Starting: ___</span>
+    </div>
+    <div class="token-track" style="margin-bottom:.5mm;">
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+      <div class="token-dot token-dot--power"></div>
+    </div>
+    <div style="display:flex;gap:1.5mm;">
+      <div class="token-number">1</div>
+      <div class="token-number">2</div>
+      <div class="token-number token-number--highlight-power">3</div>
+      <div class="token-number">4</div>
+      <div class="token-number">5</div>
+      <div class="token-number">6</div>
+      <div class="token-number">7</div>
+      <div class="token-number">8</div>
+      <div class="token-number">9</div>
+    </div>
+  </div>
+
+  <!-- Items & Notes -->
+  <div class="section-title section-title--small">Items &amp; Notes</div>
+  <div style="flex:1;display:flex;flex-direction:column;gap:0;">
+    <div style="border-bottom:.2mm solid #eee;flex:1;min-height:5.5mm;"></div>
+    <div style="border-bottom:.2mm solid #eee;flex:1;min-height:5.5mm;"></div>
+    <div style="border-bottom:.2mm solid #eee;flex:1;min-height:5.5mm;"></div>
+    <div style="border-bottom:.2mm solid #eee;flex:1;min-height:5.5mm;"></div>
+    <div style="border-bottom:.2mm solid #eee;flex:1;min-height:5.5mm;"></div>
+    <div style="flex:1;min-height:5.5mm;"></div>
+  </div>
+  <div class="footer">Three Fold Prism · Page 3 of 4</div>
+</div>
+
+<!-- Page 4: Reference -->
+<div class="page page--a5" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+  <div class="header">
+    <span class="header__logo">Three Fold Prism</span>
+    <span class="header__right">Reference</span>
+  </div>
+
+  <div class="rules-box" style="margin-bottom:3mm;">
+    <div class="rules-box__title">Using Facets</div>
+    Facets are <b>always true</b>. They shape the narrative — what you can do, how the world reacts, and where trouble finds you. Spend Focus to make them shine. Accept compels to earn Focus back.<br><br>
+    <b>Focus before</b> (1 Focus): Add <b>+1D6</b>. Bold, volatile. More crits both ways.<br>
+    <b>Focus after</b> (1 Focus): Add flat <b>+2</b>. Safe, tactical. Stack and mix freely.<br>
+    <b>Declare</b> (1 Focus): State a true fact from your Facet.<br>
+    <b>Compel</b> (&plusmn;1 Focus): Accept a complication = gain 1 Focus. Refuse = spend 1 Focus.<br>
+    Focus can substitute for PP at 1:1.
+  </div>
+
+  <div class="rules-box" style="margin-bottom:3mm;">
+    <div class="rules-box__title">Moves</div>
+    <b>Overcome</b> — Roll 2D6 + Skill vs. difficulty. Beat = success. Tie = defender.<br>
+    <b>Focus before</b> (1 Focus) — +1D6. Bold, volatile. More crits both ways.<br>
+    <b>Focus after</b> (1 Focus) — +2. Safe, tactical. Stack and mix freely.<br>
+    <b>Declare</b> (1 Focus) — State a fact from your Facet. If reasonable, true.<br>
+    <b>Compel</b> (&plusmn;1 Focus) — GM offers complication. Accept = +1 Focus. Refuse = &minus;1 Focus.<br>
+    <b>Set Up</b> — Create a Spark. Power = auto. Skill = roll. First focus free.<br>
+    <b>Help</b> (your turn) — Ally gets +1. No roll. Max +3.<br>
+    <b>Use Power</b> (1 PP) — Activate Power card. Focus can sub for PP 1:1.
+  </div>
+
+  <div class="rules-box" style="margin-bottom:3mm;">
+    <div class="rules-box__title">Growth</div>
+    <b>End of session:</b> Reset Focus/PP to starting values. Rewrite one Facet. Hits clear per healing dial.<br>
+    <b>Milestone:</b> Choose <b>+1 starting Focus</b> <i>or</i> <b>+1 starting PP</b>. Then: new Power <i>or</i> +1 skill (max +5). Clear one Burden.
+  </div>
+
+  <div class="spark-box spark-box--compact">
+    <div class="spark-title">Sparks</div>
+    <div style="font-size:6.5pt;color:var(--mid);font-style:italic;margin-bottom:1.5mm;">Temporary Facets you create during play.</div>
+    <div class="spark-rule spark-rule--compact"><span class="spark-bullet">&rsaquo;</span><div class="spark-text"><b>Create</b> with Set Up Power (auto) or skill (roll).</div></div>
+    <div class="spark-rule spark-rule--compact"><span class="spark-bullet">&rsaquo;</span><div class="spark-text"><b>First focus free.</b> Then 1 Focus each.</div></div>
+    <div class="spark-rule spark-rule--compact"><span class="spark-bullet">&rsaquo;</span><div class="spark-text"><b>Anyone</b> can focus — allies and enemies.</div></div>
+    <div class="spark-rule spark-rule--compact"><span class="spark-bullet">&rsaquo;</span><div class="spark-text"><b>Disappears</b> when fiction no longer supports it.</div></div>
+  </div>
+
+  <div style="flex:1;"></div>
+  <div class="footer">Three Fold Prism · Page 4 of 4</div>
+</div>
+</div>
+
+
+<!-- ================================================================
+     TRIFOLD — FRONT
+     ================================================================ -->
+<div class="layout-wrap" id="tri">
+<div class="layout-label">Trifold — A4 Landscape (front)</div>
+
+<div class="trifold">
+
+  <!-- Left Panel: Facets + LP -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Three Fold Prism</span>
+      <span class="header__right">Facets</span>
+    </div>
+    <div style="display:flex;gap:3mm;margin-bottom:3mm;">
+      <div style="flex:2;"><div class="facet-label" style="font-size:7pt;color:var(--ment);">Character</div><div class="facet-input" style="border-width:.5mm;"></div></div>
+      <div style="flex:.5;"><div class="facet-label" style="font-size:5.5pt;color:var(--mid);">Pron.</div><div class="facet-input"></div></div>
+    </div>
+
+    <div class="fold-box fold-box--compact">
+      <div class="fold-box__title" style="font-size:6pt;">Self</div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">Trait</div><div class="facet-subtitle">Personality, quality</div><div class="facet-input" style="min-height:8mm;"></div></div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">Role</div><div class="facet-subtitle">Vocation, function</div><div class="facet-input" style="min-height:8mm;"></div></div>
+      <div class="facet" style="margin-bottom:0;"><div class="facet-label" style="font-size:6pt;">Root</div><div class="facet-subtitle">Origin, background</div><div class="facet-input" style="min-height:8mm;"></div></div>
+    </div>
+    <div class="fold-box fold-box--compact">
+      <div class="fold-box__title" style="font-size:6pt;">Bonds</div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">World</div><div class="facet-split"><div class="facet-split__part"><div class="facet-input" style="min-height:5mm;"></div></div><div class="facet-split__colon" style="font-size:8pt;">:</div><div class="facet-split__part"><div class="facet-input" style="min-height:5mm;"></div></div></div></div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">Drive</div><div class="facet-subtitle">Can change between sessions</div><div class="facet-input" style="min-height:5mm;"></div></div>
+      <div class="facet" style="margin-bottom:0;"><div class="facet-label" style="font-size:6pt;">Party</div><div class="facet-split"><div class="facet-split__part"><div class="facet-input" style="min-height:5mm;"></div></div><div class="facet-split__colon" style="font-size:8pt;">:</div><div class="facet-split__part"><div class="facet-input" style="min-height:5mm;"></div></div></div></div>
+    </div>
+    <div class="fold-box fold-box--compact">
+      <div class="fold-box__title" style="font-size:6pt;">Edge</div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">Trouble</div><div class="facet-subtitle">Required at session zero</div><div class="facet-input" style="min-height:8mm;"></div></div>
+      <div class="facet"><div class="facet-label" style="font-size:6pt;">Free Facet</div><div class="facet-subtitle">Fill during play</div><div class="facet-input" style="min-height:7mm;"></div></div>
+      <div class="facet" style="margin-bottom:0;"><div class="facet-label" style="font-size:6pt;">Free Facet</div><div class="facet-subtitle">Fill during play</div><div class="facet-input" style="min-height:7mm;"></div></div>
+    </div>
+
+    <div style="margin-top:1mm;">
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:1mm;">
+        <span style="font-size:6.5pt;font-weight:700;color:var(--teal);">Focus</span>
+        <span style="font-size:5pt;color:var(--mid);">Max 9</span>
+        <span style="font-size:5pt;color:var(--mid);margin-left:auto;">Start: ___</span>
+      </div>
+      <div class="token-track" style="margin-bottom:.5mm;">
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+        <div class="token-dot token-dot--small token-dot--focus"></div>
+      </div>
+    </div>
+    <div class="panel__footer">Left · Facets</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Center Panel: Skills + Health -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Three Fold Prism</span>
+      <span class="header__right">Skills &amp; Health</span>
+    </div>
+    <div class="section-title section-title--small">Skills</div>
+    <div class="hint hint--centered hint--small">Array: 3/2/2/1/1/1/0/0/0 · Untrained (+0) — still try</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;">
+      <div class="side side--physical"><div class="side__title">Physical</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--phys);"></div><div class="skill-input"></div></div></div>
+      <div class="side side--mental"><div class="side__title">Mental</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--ment);"></div><div class="skill-input"></div></div></div>
+      <div class="side side--social"><div class="side__title">Social</div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div><div class="skill-row"><div class="skill-circle" style="border-color:var(--soci);"></div><div class="skill-input"></div></div></div>
+    </div>
+
+    <div class="rules-box" style="margin:3mm 0;">
+      <div class="rules-box__title">How to Roll</div>
+      <b>2D6 + Skill</b> vs. difficulty. Focus Facets: before <b>+1D6</b>, after <b>+2</b> (1 Focus each). Power (1 PP).<br>
+      <b>6+6</b> crit success · <b>1+1</b> crit fail · Fail = <b style="color:var(--teal);">+1 Focus</b>
+    </div>
+
+    <div class="section-title section-title--small">Health</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;flex:1;">
+      <div class="side side--physical" style="display:flex;flex-direction:column;"><div class="side__title">Physical</div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:4pt;color:var(--light);font-style:italic;text-align:center;padding:.3mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">B:</div><div class="burden-input"></div></div></div></div>
+      <div class="side side--mental" style="display:flex;flex-direction:column;"><div class="side__title">Mental</div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:4pt;color:var(--light);font-style:italic;text-align:center;padding:.3mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">B:</div><div class="burden-input"></div></div></div></div>
+      <div class="side side--social" style="display:flex;flex-direction:column;"><div class="side__title">Social</div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">1</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">2</div><div class="hit-input"></div></div><div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">3</div><div class="hit-input"></div></div><div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;"><div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div><div style="font-size:4pt;color:var(--light);font-style:italic;text-align:center;padding:.3mm 0;">or</div><div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">B:</div><div class="burden-input"></div></div></div></div>
+    </div>
+    <div class="panel__footer">Center — always visible when open</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Right Panel: Powers + LP/PP + Moves -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Three Fold Prism</span>
+      <span class="header__right">Powers &amp; Ref</span>
+    </div>
+    <div class="section-title section-title--small">Powers &amp; Gear</div>
+    <div class="hint" style="font-size:5.5pt;">"When I ___, I can ___." · 1 PP · Also Facets</div>
+    <div class="power-box power-box--compact"><div class="power-label">P1</div><div class="power-input" style="min-height:5mm;"></div></div>
+    <div class="power-box power-box--compact"><div class="power-label">P2</div><div class="power-input" style="min-height:5mm;"></div></div>
+    <div class="power-box power-box--compact"><div class="power-label">P3</div><div class="power-input" style="min-height:5mm;"></div></div>
+    <div class="power-box power-box--compact"><div class="power-label">P4 <span style="font-weight:400;text-transform:none">(ms)</span></div><div class="power-input" style="min-height:4mm;"></div></div>
+    <div class="power-box power-box--compact"><div class="power-label">P5 <span style="font-weight:400;text-transform:none">(ms)</span></div><div class="power-input" style="min-height:4mm;"></div></div>
+    <div class="power-box power-box--compact"><div class="power-label">P6 <span style="font-weight:400;text-transform:none">(ms)</span></div><div class="power-input" style="min-height:4mm;"></div></div>
+
+    <div style="margin-top:2mm;margin-bottom:2mm;">
+      <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:1mm;">
+        <span style="font-size:6.5pt;font-weight:700;color:var(--phys);">PP</span>
+        <span style="font-size:5pt;color:var(--mid);">Max 9 · 1/scene</span>
+        <span style="font-size:5pt;color:var(--mid);margin-left:auto;">Start: ___</span>
+      </div>
+      <div class="token-track" style="margin-bottom:.5mm;">
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+        <div class="token-dot token-dot--small token-dot--power"></div>
+      </div>
+    </div>
+
+    <div class="rules-box">
+      <div class="rules-box__title">Moves</div>
+      <b>Focus</b> (1 Focus) — Before: +1D6. After: +2.<br>
+      <b>Declare</b> (1 Focus) — True fact from Facet.<br>
+      <b>Compel</b> (&plusmn;1 Focus) — Accept +1 / Refuse &minus;1.<br>
+      <b>Set Up</b> — Spark. Power=auto. 1st free.<br>
+      <b>Help</b> — Turn &rarr; ally +1 (max +3).<br>
+      <b>Power</b> (1 PP) — Focus subs 1:1.
+    </div>
+    <div class="panel__footer">Right · "cover" when folded</div>
+  </div></div>
+
+</div>
+</div>
+
+
+<script>
+function show(id) {
+  document.querySelectorAll('.layout-wrap').forEach(el => el.classList.remove('layout-wrap--visible'));
+  document.querySelectorAll('.nav__btn').forEach(btn => btn.classList.remove('nav__btn--active'));
+  if (id === 'all') {
+    document.querySelectorAll('.layout-wrap').forEach(el => el.classList.add('layout-wrap--visible'));
+  } else {
+    document.getElementById(id).classList.add('layout-wrap--visible');
+  }
+  event.target.classList.add('nav__btn--active');
+}
+</script>
+</body>
+</html>
