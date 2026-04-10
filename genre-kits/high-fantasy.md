@@ -53,11 +53,55 @@ Any character can have Powers from any tradition. A ranger might have one Nature
 
 ### How Magic Works in Three Fold Prism
 
-There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 Power to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
+There are no spell slots and no daily limits. Magic is Powers. Each Power costs 1 Power to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
+
+This kit includes a **full spell catalog** organized by tradition. Players pick three starting Powers from the catalog, modify one, or build their own using the Advanced Power Building framework in the core rules. The catalog is a menu, not a cage.
 
 Bigger effects come from stacking: activating a Power (1 Power) then focusing a relevant Facet on the same roll (1 Focus) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Power, +2 to Arcane for attack) and then focuses "Graduate of the Silver Tower" (1 Focus, +1D6 before) is rolling 3D6 + Arcane + 2 — a serious strike.
 
-Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks (the optional mod) or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending Power and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
+Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending Power and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
+
+### Spell Catalog — Quick Reference
+
+Each Power lists its **Effect** (Boost/Swap/Spark/Special), **Scope** (Self/Touch/Reach/Area), and **Use** (Combat/Exploration/Social). Pick three at character creation. Gain more at milestones.
+
+| Tradition | Power | Effect | Scope | Use |
+|-----------|-------|--------|-------|-----|
+| **Arcane** | Arcane Bolt | Boost | Reach | Combat |
+| | Ward of Shielding | Spark | Touch | Combat/Exploration |
+| | Veil of Illusion | Swap | Reach | Social/Exploration |
+| | Arcane Sight | Swap | Self | Exploration |
+| | Counterspell | Boost | Reach | Combat/Exploration |
+| | Telekinetic Grasp | Swap | Reach | Combat/Exploration |
+| | Lorekeeper's Recall | Spark | Self | Exploration/Social |
+| | Circle of Binding | Boost | Reach | Combat/Exploration |
+| | Storm of Elements | Special | Area | Combat |
+| | Arcane Lock | Special | Touch | Exploration |
+| | Dimension Step | Special | Self | Combat/Exploration |
+| | Mirror Image | Spark | Self | Combat |
+| **Faith** | Healing Touch | Special | Touch | Combat/Exploration |
+| | Shield of the Faithful | Spark | Touch | Combat |
+| | Turn Undead | Boost | Area | Combat |
+| | Blessing of Resolve | Swap | Self | Combat/Social |
+| | Divine Judgment | Boost | Reach | Combat |
+| | Consecrate Ground | Spark | Area | Exploration/Combat |
+| | Aura of Truth | Swap | Self | Social/Exploration |
+| | Oath of Sacrifice | Special | Touch | Combat |
+| | Revive the Fallen | Special | Touch | Combat |
+| | Sanctuary | Spark | Touch | Combat/Social |
+| | Divine Command | Boost | Reach | Social/Combat |
+| | Purify | Special | Touch | Exploration |
+| **Nature** | Beast Tongue | Swap | Reach | Exploration/Social |
+| | Entangling Growth | Spark | Reach | Combat |
+| | Stormcaller | Boost | Reach | Combat |
+| | Healer's Poultice | Special | Touch | Exploration/Combat |
+| | Shapeshifter | Swap | Self | Combat/Exploration |
+| | Warden's Sense | Spark | Self | Exploration |
+| | Earthquake | Special | Area | Combat |
+| | Ironbark Skin | Boost | Self | Combat |
+| | Commune with Spirits | Swap | Self | Exploration/Social |
+| | Thornwall | Spark | Area | Combat/Exploration |
+| | Poison Cloud | Special | Area | Combat |
 
 ---
 
@@ -67,13 +111,13 @@ Arcane magic is learned. It comes from study, innate talent honed through practi
 
 Arcane magic is the most flexible tradition. It covers direct damage, protection, deception, information gathering, and reality manipulation. That flexibility is its strength — and its danger. Arcane Powers that fail or crit-fail tend to produce spectacular, unpredictable side effects. The GM should lean into this when compelling a caster's Facets or narrating critical failures.
 
-#### Sample Arcane Powers
+#### Arcane Spell Catalog
 
 **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack."
 *Type: Skill bonus. Use: Combat. The classic damage spell — fire, lightning, force, whatever matches the caster's style. Reliable, efficient, and what you reach for when talking has failed.*
 
 **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
-*Type: Spark creation. Use: Combat/Exploration. The magical shield. Anyone can focus the Spark — the warded character gets the first focus free, turning a hit into a near-miss. Disappears when the ward shatters in the fiction.*
+*Type: Spark creation. Use: Combat/Exploration. The magical shield. Anyone can focus the Spark — the warded character can take the free Focus token, turning a hit into a near-miss. Disappears when the ward shatters in the fiction.*
 
 **Veil of Illusion** — "When I weave an illusion, I use Arcane instead of Charm to deceive."
 *Type: Skill swap. Use: Social/Exploration. Lets a wizard use their best skill where they'd normally be weak. Creating a false face, an illusory wall, phantom sounds — all of it rolls Arcane instead of Charm. The deception is magical, not social.*
@@ -88,13 +132,22 @@ Arcane magic is the most flexible tradition. It covers direct damage, protection
 *Type: Skill swap. Use: Combat/Exploration. Move things at a distance. Yank a weapon from an enemy's hand, catch a falling ally, hurl a boulder, hold a door shut. All the physical feats, but from across the room and using your best skill.*
 
 **Lorekeeper's Recall** — "When I consult my arcane memory, I set up a 'The Texts Mentioned This' Spark."
-*Type: Spark creation. Use: Exploration/Social. The wizard remembers a relevant passage, ancient map, or historical precedent. Creates a Spark that anyone in the party can focus — the first use is free, representing the shared knowledge.*
+*Type: Spark creation. Use: Exploration/Social. The wizard remembers a relevant passage, ancient map, or historical precedent. Creates a Spark that anyone in the party can focus — comes with one free Focus token, representing the shared knowledge.*
 
 **Circle of Binding** — "When I inscribe a binding circle, I get +2 to Arcane to contain or banish a creature."
 *Type: Skill bonus. Use: Combat/Exploration. Trapping demons, holding summoned creatures, sealing rifts. Requires fictional setup — you need time and materials to draw the circle, which means this Power rewards planning over improvisation.*
 
 **Storm of Elements** — "When I unleash raw elemental destruction, I can harm all enemies in the area."
-*Type: Custom effect. Use: Combat. The area-of-effect spell. Fire, ice, lightning, or raw arcane energy sweeps across the battlefield. Against Mobs, this is devastating — area effects remove two Mooks instead of one. Against scattered enemies, the GM may require separate rolls or set higher difficulty.*
+*Effect: Special / Area. Use: Combat. The area-of-effect spell. Fire, ice, lightning, or raw arcane energy sweeps across the battlefield. Against Mobs, this is devastating — area effects remove two Mooks instead of one. Against scattered enemies, the GM may require separate rolls or set higher difficulty.*
+
+**Arcane Lock** — "When I seal a door, chest, or passage with arcane energy, only I can open it without a Hard Arcane roll."
+*Effect: Special / Touch. Use: Exploration. Seal an entrance behind you, protect a vault, lock a creature in a room. The seal persists until dispelled or until you release it. Others can attempt to break it with Arcane vs. difficulty 12.*
+
+**Dimension Step** — "When I tear a brief hole in space, I can move to any point I can see."
+*Effect: Special / Self. Use: Combat/Exploration. Teleportation — short range, line of sight. Cross a chasm, escape a grapple, reposition behind enemy lines. One action, no roll needed, costs 1 Power. The fiction determines what "line of sight" means in each scene.*
+
+**Mirror Image** — "When I split my presence into illusory copies, I set up a 'Which One Is Real?' Spark on myself."
+*Effect: Spark / Self. Use: Combat. Enemies don't know which one to hit. Anyone attacking you can be compelled by the Spark. The copies shatter one at a time — the Spark disappears when the fiction no longer supports them, usually after one or two hits.*
 
 ---
 
@@ -104,13 +157,13 @@ Faith is granted. It flows from devotion to a god, an oath sworn to a sacred ord
 
 Faith magic is the most reliable tradition. Where arcane magic is flexible and nature magic is wild, faith is steady — healing, protection, bolstering, and banishing. Its limitation is moral: the power comes with expectations. A cleric's Facets almost always include their deity, their order, or their oath, and those Facets are rich compel material. The GM should use divine expectations as a source of interesting complications. Power doesn't come free.
 
-#### Sample Faith Powers
+#### Faith Spell Catalog
 
 **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
 *Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Power, no roll required, clears one Hit. This is the most valuable single Power in the Heroic healing dial — it keeps the party in the fight without waiting for end of scene.*
 
 **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Spark on an ally."
-*Type: Spark creation. Use: Combat. A divine shield that the target or anyone nearby can focus. First focus is free. Particularly effective when protecting a fragile ally — the wizard behind a Blessed Aegis is much harder to drop.*
+*Type: Spark creation. Use: Combat. A divine shield that the target or anyone nearby can focus. Comes with one free Focus token. Particularly effective when protecting a fragile ally — the wizard behind a Blessed Aegis is much harder to drop.*
 
 **Turn Undead** — "When I present my holy symbol against the undead, I get +2 to Faith to drive them back or destroy them."
 *Type: Skill bonus. Use: Combat. The classic cleric ability. Against undead Mooks, this is terrifying — Faith +2 plus area narrative effect can scatter an entire horde. Against a vampire Boss, it's still a powerful tool but won't end the fight alone.*
@@ -131,7 +184,16 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 *Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 Power and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
 
 **Revive the Fallen** — "When I pray over a Downed ally, I can bring them back with one Hit cleared."
-*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Power) but worth every point.*
+*Effect: Special / Touch. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Power) but worth every point.*
+
+**Sanctuary** — "When I invoke divine protection on an ally, I set up a 'Sanctuary' Spark on them."
+*Effect: Spark / Touch. Use: Combat/Social. The protected creature radiates calm authority. Enemies must overcome the Spark to attack them — the GM can compel hostile NPCs with it. Disappears the moment the protected character attacks or acts aggressively.*
+
+**Divine Command** — "When I speak with the voice of my god, I get +2 to Faith to command obedience."
+*Effect: Boost / Reach. Use: Social/Combat. The word of god brooks no argument. Command a demon to kneel, order a crowd to part, demand a confessor speak the truth. Rolls Faith +2 — not persuasion, but divine authority. Compel-rich: the GM should lean on "the gods demand much from those who wield their voice."*
+
+**Purify** — "When I cleanse corruption from a person or place, I can remove one poison, disease, or curse."
+*Effect: Special / Touch. Use: Exploration. The healer's complement to Healing Touch — this clears conditions, not Hits. Remove a magical poison, lift a minor curse, cleanse blighted ground. Major curses or ancient enchantments may require a Challenge Stack instead of a single use.*
 
 ---
 
@@ -141,7 +203,7 @@ Nature magic is earned. It comes from a bond with the living world — years spe
 
 Nature magic is the most situational tradition. In the wilderness, a druid is unmatched. In a dungeon or a city, their power is diminished but not gone — stone and water and vermin are nature too. The tradition rewards creativity and environmental awareness. A nature caster should always be asking: what is alive here, and how can I work with it?
 
-#### Sample Nature Powers
+#### Nature Spell Catalog
 
 **Beast Tongue** — "When I speak to an animal, I use Nature instead of Charm to communicate and persuade it."
 *Type: Skill swap. Use: Exploration/Social. Animals understand you and you understand them. Roll Nature instead of Charm to calm a guard dog, ask a crow what it saw, or convince a bear you're not a threat. Not mind control — animals have their own priorities.*
@@ -159,13 +221,22 @@ Nature magic is the most situational tradition. In the wilderness, a druid is un
 *Type: Skill swap. Use: Combat/Exploration. You become the animal. A hawk for scouting, a wolf for tracking, a bear for fighting. All physical actions in beast form roll Nature instead of Athletics. You keep your Facets but can't speak or use equipment. Returning to your own shape is free.*
 
 **Warden's Sense** — "When I read the land for signs of corruption or danger, I set up a 'The Forest Warns Me' Spark."
-*Type: Spark creation. Use: Exploration. The land speaks to you. Unnatural presences, blighted areas, hidden predators, poisoned water — you sense it and create a Spark the party can focus. First focus free. Particularly useful for avoiding ambushes and identifying cursed terrain.*
+*Type: Spark creation. Use: Exploration. The land speaks to you. Unnatural presences, blighted areas, hidden predators, poisoned water — you sense it and create a Spark the party can focus. Comes with one free Focus token. Particularly useful for avoiding ambushes and identifying cursed terrain.*
 
 **Earthquake** — "When I strike the ground and call on the deep stone, I can harm all enemies standing on the earth."
 *Type: Custom effect. Use: Combat. The druid's area attack. The ground buckles, stones crack, enemies stumble and fall. Like Storm of Elements, area effects remove two Mooks from Mobs. Requires contact with natural ground — won't work on a ship or a flying island without creative fiction.*
 
 **Ironbark Skin** — "When I harden my body with nature's resilience, I get +2 to Nature when defending against physical attacks."
-*Type: Skill bonus. Use: Combat. Your skin takes on the toughness of ancient wood or stone. A defensive Power that turns a druid into a surprisingly durable frontliner. Stacks with Facet focuses — a druid with Ironbark active, focusing "One With the Old Growth," is very hard to hurt.*
+*Effect: Boost / Self. Use: Combat. Your skin takes on the toughness of ancient wood or stone. A defensive Power that turns a druid into a surprisingly durable frontliner. Stacks with tag focuses — a druid with Ironbark active, focusing "One With the Old Growth," is very hard to hurt.*
+
+**Commune with Spirits** — "When I seek guidance from the spirits of the land, I use Nature instead of Lore to learn about a place's history."
+*Effect: Swap / Self. Use: Exploration/Social. The land remembers. Old battlefields, sacred groves, cursed ruins — the spirits of the place tell you what happened here. Rolls Nature instead of Lore, giving druids and shamans access to knowledge they never studied.*
+
+**Thornwall** — "When I call on the wild growth to form a barrier, I set up a 'Wall of Thorns' Spark across an area."
+*Effect: Spark / Area. Use: Combat/Exploration. A wall of thick, piercing thorns erupts from the ground. Blocks a passage, splits a battlefield, traps enemies on one side. Anyone forcing through the wall can be compelled by the Spark. Requires soil or growing things — doesn't work on bare stone.*
+
+**Poison Cloud** — "When I call forth the toxic breath of the deep earth, I can poison all enemies in an area."
+*Effect: Special / Area. Use: Combat. Spores, volcanic gas, swamp miasma — a choking cloud fills the space. Deals Mental harm (confusion, choking, hallucination) rather than Physical. Against Mobs, area effects remove two Mooks. Requires some connection to the natural environment.*
 
 ---
 
@@ -198,13 +269,13 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 ### Fighter / Warrior
 
 **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
-*Type: Skill bonus. Use: Combat. The defender's core. Plant yourself between danger and your friends. The +2 stacks with Facet focuses, making a dedicated defender very hard to get past.*
+*Type: Skill bonus. Use: Combat. The defender's core. Plant yourself between danger and your friends. The +2 stacks with tag focuses, making a dedicated defender very hard to get past.*
 
 **Cleaving Strike** — "When I attack with overwhelming force, I can deal harm to two adjacent enemies with one roll."
 *Type: Custom effect. Use: Combat. Swing through one and into the next. Against Mobs, this is devastating — two Mooks down in one action. Against two separate enemies, roll once, both take the result.*
 
 **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
-*Type: Spark creation. Use: Combat/Social. Intimidation as a weapon. The Spark is on the enemy — anyone attacking them can focus it. First focus free. Even outside combat, a warrior's fury can set the tone for a negotiation.*
+*Type: Spark creation. Use: Combat/Social. Intimidation as a weapon. The Spark is on the enemy — anyone attacking them can focus it. Comes with one free Focus token. Even outside combat, a warrior's fury can set the tone for a negotiation.*
 
 **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself."
 *Type: Custom effect. Use: Combat. Self-healing, but only Physical. The fighter digs deep — bandages the wound mid-fight, shrugs off the blow, keeps going. Note: self-healing in the system is normally harder, but this Power bypasses that because it's a Power, not a Facet-and-roll.*
@@ -224,13 +295,13 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 *Type: Skill swap. Use: Exploration. Practical knowledge, not book learning. You feel the pins, hear the tumblers, sense the tension. Rolls Perception — the rogue's senses are their toolkit.*
 
 **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Spark on myself."
-*Type: Spark creation. Use: Combat/Exploration/Social. You disappear. Not literally invisible — you're just suddenly not where anyone was looking. The Hidden Spark can be focused on your next action (first focus free) for a devastating surprise.*
+*Type: Spark creation. Use: Combat/Exploration/Social. You disappear. Not literally invisible — you're just suddenly not where anyone was looking. The Hidden Spark can be focused on your next action (take the free Focus token) for a devastating surprise.*
 
 **Silver Tongue** — "When I spin a lie on the spot, I get +2 to Charm to deceive."
 *Type: Skill bonus. Use: Social. The fast talker. Not an illusion spell — just pure, practiced, convincing deception. Works in interrogations, negotiations, bluffs, and cons. The +2 makes even weak lies land.*
 
 **Trapmaker** — "When I rig a trap using available materials, I set up a 'Trapped' Spark on a location."
-*Type: Spark creation. Use: Exploration/Combat. Tripwires, pit traps, rigged doors, falling rocks. The Trapped Spark triggers when someone enters the area — first focus free, deals harm or creates a complication.*
+*Type: Spark creation. Use: Exploration/Combat. Tripwires, pit traps, rigged doors, falling rocks. The Trapped Spark triggers when someone enters the area — comes with one free Focus token, deals harm or creates a complication.*
 
 **Evasion** — "When I dodge an area attack or trap, I use Perception instead of Athletics to avoid it."
 *Type: Skill swap. Use: Combat/Exploration. You saw it coming. The dragon's breath, the collapsing ceiling, the wizard's fireball — you read the signs and moved before it hit. Rolls Perception instead of Athletics, rewarding awareness over raw speed.*
@@ -247,7 +318,7 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 *Type: Skill swap. Use: Exploration. You don't search for the path — you read the land. Animal trails, water flow, sun position, wind patterns. Rolls Nature instead of Perception, making a skilled ranger nearly impossible to lose in the wild.*
 
 **Beast Companion** — "When my animal companion acts on my behalf, I use Nature instead of the relevant skill."
-*Type: Skill swap. Use: Combat/Exploration/Social. Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Fight), your horse carries you through danger (Nature instead of Athletics). The companion is a Facet as well — the GM can compel it.*
+*Type: Skill swap. Use: Combat/Exploration/Social. Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Fight), your horse carries you through danger (Nature instead of Athletics). The companion is a tag as well — the GM can compel it.*
 
 **Ambush** — "When I attack from a prepared position in natural terrain, I get +2 to Fight."
 *Type: Skill bonus. Use: Combat. Like Backstab, but for the wilderness. You chose the ground, set the trap, waited for the moment. Requires being in natural terrain and having fictional setup — you planned this.*
@@ -258,7 +329,7 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 ### Bard / Diplomat
 
 **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Spark on all allies."
-*Type: Spark creation. Use: Combat/Social/Exploration. The bard plays and everyone fights harder, thinks clearer, speaks with more conviction. A Spark that covers the whole party — each ally's first focus on it is free. Powerful in a long fight.*
+*Type: Spark creation. Use: Combat/Social/Exploration. The bard plays and everyone fights harder, thinks clearer, speaks with more conviction. A Spark that covers the whole party — comes with one free Focus token. Powerful in a long fight.*
 
 **Cutting Words** — "When I mock or distract an enemy, I set up a 'Flustered' Spark on them."
 *Type: Spark creation. Use: Combat/Social. A precise insult, a distracting quip, a cruel observation that gets under their skin. The enemy is Flustered — anyone acting against them can focus it.*

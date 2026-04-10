@@ -367,6 +367,28 @@ The path from Fate Points to the current Focus/Power split:
 | v5 | Split AP (start 5, max 7) / Power (start 3, max 5) | Narrative and mechanical spending stop competing. But asymmetric values (5/7 vs 3/5) felt arbitrary |
 | **v6** | **Focus (3/9) / Power (3/9)** | **Symmetric. Clean threes. Milestone choice between them is a genuine identity decision.** |
 
+### Resolved (v6.1): Mods Dissolved Into Core
+
+The Optional Mods section was a holding pen for mechanics that hadn't found their place yet. With playtesting approaching, it was time to commit.
+
+**Moved to core rules:**
+- **Succeed at a Cost** — Added to The Roll (Section 1). Miss by 1–2, GM offers success with a complication. This is a standard fiction-first mechanic that every session uses.
+- **Success Tiers** — Added to The Roll (Section 1). Beat by 3+ or miss by 3+ for stronger outcomes. Natural extension of the roll.
+- **Challenge Stacks** — Promoted to its own section (Section 11). Multi-stage challenges are a core play need, not a niche option.
+
+**Promoted to standalone section:**
+- **Advanced Power Building** — Now Section 15. Framework for systematic Power design: Effect types (Boost/Swap/Spark/Special), Scope (Self/Touch/Reach/Area). Powers the spell catalogs in genre kits.
+
+**Folded into existing sections as optional dials:**
+- **Safe Focus** — Note in the Focus move section. Focus After grants +3 instead of +2.
+- **Genre Resource Tracks** — Note in the Focus and Power section. Split Power into 3 named tracks.
+
+**Why dissolve Mods?** The "unlock at milestone" framing made core-quality mechanics feel optional. Succeed at a Cost and Success Tiers should be available from session one. Challenge Stacks are how you run heists and rituals — not a reward for leveling up.
+
+### Added (v6.1): Safety Tool Cards
+
+CATS (Concept, Aim, Tone, Subject Matter), X Card, and Script Change are now part of the card set. CATS runs during the World Phase before genre selection. X Card and Script Change stay on the table all game. These follow the "cards teach rules" principle — the card tells you how to use it, no rulebook needed.
+
 ### Tabled Ideas (Not Rejected, Just Waiting)
 
 **Edge Deck** — 36 cards matching 2D6 probability distribution. Every 2D6 combination represented. 6 critical results (doubles). Draw instead of rolling. Would enable fully card-based play with no dice. Tabled until the core card system is proven.

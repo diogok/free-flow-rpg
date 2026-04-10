@@ -77,6 +77,22 @@ When you fail a roll, you gain **1 Focus**. This is the system's way of rewardin
 
 This applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus.
 
+### Succeed at a Cost
+
+When you miss a roll by **1–2**, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
+
+This isn't a consolation prize — it's a dramatic choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+
+The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
+
+### Success Tiers
+
+Beat the difficulty by **3 or more** for a **strong success** — extra information, extra damage, a narrative advantage the character didn't expect. The player narrates the bonus.
+
+Miss the difficulty by **3 or more** for a **hard failure** — things get worse than simple failure. The GM escalates: a new complication, an enemy gains ground, the situation worsens in a way that demands a response.
+
+These tiers layer naturally over the base roll. Most rolls land in the standard range. Tiers reward investment (focusing, helping) and raise the stakes on bad rolls.
+
 ---
 
 ## 2. Facets
@@ -167,6 +183,10 @@ You can focus multiple tags on the same roll, paying 1 Focus each, mixing before
 
 The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
 
+#### Focus Dial (Optional)
+
+Some genres want to close the gap between the two options. If the table sets the **Safe Focus** dial, Focus After grants **+3** instead of +2 — making the safe option more competitive with the gamble.
+
 ### Declare
 
 When a tag suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
@@ -256,6 +276,10 @@ Both currencies share the same structure: start 3, max 9. At milestones, you cho
 Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible on the table. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
 
 Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the table and the GM.
+
+#### Genre Resource Tracks (Optional)
+
+For genres where different kinds of energy feel distinct, split Power into **three named tracks** — Mana / Stamina / Gold, or whatever fits the setting. Each starts at 2 (total 6, vs. the default 3). Specific Powers draw from specific tracks. This adds tactical depth and genre flavor at the cost of more tracking.
 
 ---
 
@@ -529,7 +553,51 @@ Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" 
 
 ---
 
-## 11. NPCs
+## 11. Challenge Stacks
+
+A **Challenge Stack** is a multi-roll challenge broken into stages — a chase, a ritual, a heist, a siege, a complex negotiation. Each stage is a card with a situation and a skill check. The balance of successes and failures determines the outcome.
+
+Use Challenge Stacks when a single roll would flatten something that deserves more space, when different skills should be relevant at different moments, and when you want escalating tension with a clear endpoint.
+
+### Building a Stack
+
+The GM builds a Challenge Stack before the scene (or improvises one). A typical stack has **3 to 5 stage cards**.
+
+Each stage card has:
+- **A situation**: What's happening right now. "The guards spot you crossing the courtyard." "The ritual circle flares and fights back."
+- **A skill** (or choice of skills) to resolve it.
+- **A difficulty**: Usually 9. Key moments can be 12.
+
+### Running a Stack
+
+1. The GM reveals the top stage card and describes the situation.
+2. One or more characters attempt it. Help, Focus, and Powers all work normally.
+3. On success, the card goes to the **success column**. On failure, the **failure column**.
+4. Each failure has an **immediate fictional consequence** — a guard raises the alarm, the ritual destabilizes, the target spots the tail. The stack isn't just a countdown; each stage is a scene beat.
+5. Reveal the next card. Repeat until the stack is empty.
+
+### Outcomes
+
+| Result | What Happens |
+|--------|-------------|
+| **More successes** | The challenge succeeds. The heroes get what they wanted. |
+| **More failures** | The challenge fails. Consequences from the fiction. |
+| **Tied** | Success at a cost — the GM names the price. |
+
+### Example: Heist (4-stage stack)
+
+| Stage | Situation | Skill |
+|-------|-----------|-------|
+| 1 | Get past the outer guards without raising the alarm | Stealth or Charm |
+| 2 | Bypass the vault's mechanical lock | Perception or Lore |
+| 3 | The floor is trapped — pressure plates | Athletics or Perception |
+| 4 | The alarm triggers as you grab the prize — escape now | Athletics |
+
+Three successes out of four: clean getaway. Two and two: you got the prize but the city watch is already looking for you. One success: you barely escape, empty-handed, and they know your face.
+
+---
+
+## 12. NPCs
 
 NPCs come in six types, scaled by complexity and threat level.
 
@@ -552,7 +620,7 @@ Each Hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob sh
 
 ---
 
-## 12. Character Growth
+## 13. Character Growth
 
 ### End of Session
 
@@ -570,7 +638,7 @@ When the table completes a significant story arc — the mystery is solved, the 
 - Choose one: **+1 starting Focus** OR **+1 starting Power** (max 9 for either).
 - Choose one: **new Power** OR **+1 to a skill** (max +5).
 - Clear a Burden narratively.
-- **Unlock 1 optional mod** (GM's discretion — see Mods below).
+- Optionally: **gain a new Power from the genre kit's catalog** (if using Advanced Power Building).
 
 The Focus vs. Power choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high Power).
 
@@ -580,7 +648,7 @@ At a Major Milestone, you may combine two existing Powers into one. The combined
 
 ---
 
-## 13. The Phases (Session Zero)
+## 14. The Phases (Session Zero)
 
 Session zero uses three Phases — **World**, **Character**, **Play** — and takes about 30 minutes. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept.
 
@@ -588,13 +656,33 @@ After the Phases are complete, you're in **the game** — the Phases don't repea
 
 ### World (15 minutes)
 
-The GM places three shared reference cards on the table: the Welcome/GM Script card, the Core Roll card, and the Facets & Focus card. These stay on the table for the whole session as quick references. The GM also places Move cards nearby — they'll be referenced during play.
+The GM places shared reference cards on the table: the Welcome/GM Script card, the Core Roll card, and the Facets & Focus card. These stay on the table for the whole session as quick references. The GM also places Move cards and **safety tool cards** (see below) nearby.
 
 The GM reads the Core Roll card aloud. This is the first and most important rule: roll 2D6 + Skill to beat a number.
+
+Before picking a genre, the table runs **CATS** — Concept, Aim, Tone, Subject Matter. The CATS card guides this conversation:
+- **Concept**: What kind of story are we telling? One sentence.
+- **Aim**: What are the characters trying to do? What's the big-picture goal?
+- **Tone**: Lighthearted, dark, gritty, epic, comedic? Where on the spectrum?
+- **Subject matter**: What's off-limits? What should we lean into? What might be sensitive?
 
 Then the table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World tags**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
 
 The healing dial is also set during this Phase — the genre card suggests a default.
+
+### Safety Tools
+
+Three Fold Prism includes safety tool cards that stay on the table during play. These are as much a part of the game as Move cards — they're there for anyone to use, any time, no questions asked.
+
+**X Card** — Tap or hold up the X Card to remove or skip content that's making you uncomfortable. No explanation needed. The table adjusts and moves on. This is a hard stop — when someone uses it, the content is gone.
+
+**Script Change** — Four signals for adjusting the fiction in progress:
+- **Pause** — "I need a moment." The game stops, the table checks in.
+- **Rewind** — "Can we redo that?" Go back to before the uncomfortable moment and take the scene in a different direction.
+- **Fast Forward** — "Let's skip past this part." The fiction jumps ahead.
+- **Resume** — "I'm good, let's keep going."
+
+Safety tools work because they're visible, physical, and require zero justification. Place them in the center of the table at session zero. The GM should use them once early — even casually — to normalize their use.
 
 ### Character (10 minutes)
 
@@ -623,25 +711,65 @@ The rules teach themselves as they become relevant.
 
 ---
 
-## 14. Optional Mods
+## 15. Advanced Power Building
 
-Unlock one per Major Milestone. These apply table-wide. The GM chooses which to offer.
+The standard Power template — "When I ___, I can ___" — handles most character concepts with three Powers and a one-line description. Advanced Power Building adds structure for tables that want systematic Power design, pre-built spell catalogs, or crunchier differentiation between Powers.
 
-**Succeed at a Cost.** When you miss a roll by 1–2, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
+This system is **optional**. The base game works without it. Genre kits (like High Fantasy) use it to provide spell lists that feel familiar to players coming from crunchier systems.
 
-**Success Tiers.** Beat the difficulty by 3 or more for a **strong success** — extra information, extra damage, extra narrative advantage. Miss by 3 or more for a **hard failure** — things get worse than simple failure.
+### Effect Types
 
-**Challenge Stacks.** Multi-roll challenges represented as a small card deck. Stage cards are played into success or failure columns as rolls resolve. Great for chases, rituals, heists, or any extended challenge with escalating stakes.
+Every Power does one of four things:
 
-**Advanced Power Building.** Point-buy Powers using an Effect + Scope system (Personal / Reach / Wide). Replaces the simple template for groups that want crunchier mechanical differentiation.
+| Effect | What It Does | Example |
+|--------|-------------|---------|
+| **Boost** | +2 to a skill under specific conditions | "When I defend an ally, +2 to Fight" |
+| **Swap** | Use one skill in place of another | "When I sense magic, Arcane instead of Perception" |
+| **Spark** | Automatically create a named Spark (no roll) | "When I pin them down, create 'Pinned Down' Spark" |
+| **Special** | Unique effect: clear a Hit, redirect harm, affect area, transform | "When I lay hands on an ally, clear one Hit" |
 
-**Genre Resource Tracks.** Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
+Most Powers are one type. Some combine two — a Power that creates a Spark *and* gives +2 is more powerful and should have a narrower trigger.
 
-**Safe Focus.** Focus after grants +3 instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses.
+### Scope
+
+How wide the Power reaches:
+
+| Scope | Description | Example |
+|-------|-------------|---------|
+| **Self** | Affects only you | Ironbark Skin, Second Wind |
+| **Touch** | One willing or reachable target | Healing Touch, Ward of Shielding |
+| **Reach** | One target at range | Arcane Bolt, Deadeye |
+| **Area** | All enemies or allies in a zone, or a wide environmental effect | Storm of Elements, Inspiring Ballad |
+
+Area-scope Powers are narratively powerful. Balance them with narrow triggers or fictional requirements (outdoors only, requires natural terrain, needs time to prepare).
+
+### Building a Power
+
+1. Pick an **Effect type** (Boost, Swap, Spark, or Special).
+2. Pick a **Scope** (Self, Touch, Reach, or Area).
+3. Write the **trigger** — "When I ___." Specific enough to create interesting choices. "When I attack" is too broad. "When I defend an ally adjacent to me" creates positioning decisions.
+4. Write the **effect** — "I can ___." Clear, one sentence, no ambiguity.
+5. Cost is always **1 Power** unless the table agrees otherwise for exceptionally powerful effects.
+
+### Power Balance Guidelines
+
+The four effect types are roughly equivalent:
+- **Boost** (+2) is reliable but narrow — it only helps one specific situation.
+- **Swap** is flexible but requires a skill mismatch to matter — if your swapped skills are close in rating, the Power is weak.
+- **Spark** benefits the whole team (anyone can focus it) but the Spark can also be focused by enemies.
+- **Special** is unique and potent but has the hardest-to-predict impact on the game.
+
+A character with three Boosts is a focused specialist. A character with three Sparks is a team enabler. A character with a mix is versatile. All are valid.
+
+### Power Catalogs
+
+Genre kits include pre-built Power catalogs organized by tradition, archetype, or theme. Players can pick from the catalog, modify a catalog entry, or build their own using the template. The catalog is a menu, not a cage.
+
+See the **High Fantasy Genre Kit** for a full spell catalog with Powers for Arcane, Faith, and Nature traditions, plus martial and skill-based archetypes.
 
 ---
 
-## 15. Genre Suggestion Table
+## 16. Genre Suggestion Table
 
 | Genre | Physical | Mental | Social | Tone | Healing Dial |
 |-------|----------|--------|--------|------|-------------|
@@ -656,7 +784,7 @@ Unlock one per Major Milestone. These apply table-wide. The GM chooses which to 
 
 ---
 
-## 16. Character Summary
+## 17. Character Summary
 
 | Component | Starting | Maximum | Tracking |
 |-----------|----------|---------|---------|
@@ -676,7 +804,7 @@ Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hi
 
 ---
 
-## 17. Glossary
+## 18. Glossary
 
 | Term | Definition |
 |------|-----------|
@@ -692,3 +820,7 @@ Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hi
 | **Hit** | Harm in a Side's track (Minor / Moderate / Severe). A tag once written. |
 | **Burden** | Lasting harm that persists between sessions. A tag once written. |
 | **The Choice** | Down or Burden — triggered by a 4th Hit in one Side |
+| **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |
+| **Succeed at a Cost** | When you miss by 1–2, the GM can offer success with a complication. |
+| **Strong Success** | Beat difficulty by 3+. Extra narrative advantage. |
+| **Hard Failure** | Miss difficulty by 3+. Things get worse than simple failure. |

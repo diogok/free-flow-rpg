@@ -7,7 +7,7 @@
 
 ## Design Philosophy
 
-Cards in Three Fold Prism serve three purposes: **teach rules** (read the card, learn the mechanic), **track state** (your character's current situation is visible in your tableau), and **create shared space** (Sparks, Scene Facets, and World Facets sit in the center for everyone).
+Cards in Three Fold Prism serve three purposes: **teach rules** (read the card, learn the mechanic), **track state** (your character's current situation is visible in your tableau), and **create shared space** (Sparks, Scene tags, and World tags sit in the center for everyone).
 
 **Readability over density.** A card with three lines of 10pt text is better than a card with ten lines of 6pt text. If a concept requires more text than fits legibly on one card, split it across two cards. The GM should be able to glance at a player's tableau from across the table and understand their character's state.
 
@@ -23,7 +23,7 @@ Cards in Three Fold Prism serve three purposes: **teach rules** (read the card, 
 
 | Phase | Cards | When |
 |-------|-------|------|
-| **World** | Reference cards, Move cards, 4–6 shared (genre, World Facets) | Session zero start |
+| **World** | Reference cards, Move cards, Safety tools, 4–6 shared (genre, World tags) | Session zero start |
 | **Character** | 9 Facet cards per player (2 blank) + Skill cards + Power cards | Session zero |
 | **Play** | Dealt during play (Hits, Burdens, Sparks) | Ongoing |
 
@@ -37,38 +37,49 @@ Phases happen once, during session zero. After that, you're in the game.
 
 ### World Phase — The Table (Reference + Move Cards)
 
-#### Reference Cards (3 cards, center of table, stay out all game)
+#### Reference Cards (4 cards, center of table, stay out all game)
 
 | ID | Title | Content |
 |----|-------|---------|
 | R.1 | Welcome | Phased dealing instructions. "Deal in order. Each card teaches one rule." |
-| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 6/9/12/15. Default 9. Tie to defender. Any two 6s = critical success. Any two 1s = critical failure. Failure = gain 1 Focus. |
-| R.3 | Facets | Facets are always true. Brief overview of the five Facet moves: Focus, Declare, Compel, Set Up, Take a Risk. Directs to individual Move cards for details. |
+| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 6/9/12/15. Default 9. Tie to defender. Any two 6s = critical success. Any two 1s = critical failure. Failure = gain 1 Focus. **Miss by 1–2**: GM may offer succeed at a cost. **Beat by 3+**: strong success. **Miss by 3+**: hard failure. |
+| R.3 | Tags & Facets | Tags are anything you can focus or compel: Facets, Powers, Hits, Burdens, Sparks, World/Scene tags. Skills are NOT tags. Brief overview of the tag moves: Focus, Declare, Compel, Set Up, Take a Risk. |
+| R.4 | Challenge Stacks | Multi-roll challenges: 3–5 stage cards, each with a situation + skill. Successes and failures accumulate. More successes = success. More failures = failure. Tied = succeed at a cost. |
 
 #### Move Cards (8 cards, center of table, stay out all game)
 
 | ID | Title | Core Text |
 |----|-------|-----------|
 | M.1 | Overcome | Roll 2D6 + Skill vs. difficulty. Beat = success, miss = failure, tie = defender. Failure = gain 1 Focus. |
-| M.2 | Focus | Spend 1 Focus. **Before roll: +1D6.** **After roll: +2.** Facet must be relevant. Stack multiple, mix freely. Before-focuses cap at 5D6. |
-| M.3 | Declare | Spend 1 Focus. State a fact that follows from your Facet. If reasonable, it's true. |
-| M.4 | Compel | GM offers complication on a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus. |
-| M.5 | Set Up | Create a Spark. Power = auto. Skill roll = GM sets difficulty. First focus free, then 1 Focus. Anyone can focus. |
+| M.2 | Focus | Spend 1 Focus. **Before roll: +1D6.** **After roll: +2.** Tag must be relevant. Stack multiple, mix freely. Before-focuses cap at 5D6. |
+| M.3 | Declare | Spend 1 Focus. State a fact that follows from a tag. If reasonable, it's true. |
+| M.4 | Compel | GM offers complication on a tag. Accept = gain 1 Focus. Refuse = spend 1 Focus. |
+| M.5 | Set Up | Create a Spark. Power = auto. Skill roll = GM sets difficulty. Place one free Focus token on it. Anyone can focus. |
 | M.6 | Help | Spend your turn. Ally gets +1 on next roll. No roll. Max +3 from helpers. |
 | M.7 | Use a Power | Spend 1 Power. Effect as written on Power card. Focus can substitute for Power. |
-| M.8 | Take a Risk | Volunteer a complication on your Facet. Gain 1 Focus. GM can veto if it doesn't make things harder. |
+| M.8 | Take a Risk | Volunteer a complication on a tag. Gain 1 Focus. GM can veto if it doesn't make things harder. |
 
 All move cards share a color: **Deep Teal (#1B6B6D)**.
+
+#### Safety Tool Cards (3 cards, center of table, stay out all game)
+
+| ID | Title | Content |
+|----|-------|---------|
+| ST.1 | CATS | **C**oncept: What story are we telling? **A**im: What are the characters trying to do? **T**one: Light, dark, gritty, epic? **S**ubject Matter: What's off-limits? What should we lean into? *(Use during World Phase, keep on table for reference.)* |
+| ST.2 | X Card | **Tap this card to remove or skip content. No explanation needed.** The table adjusts and moves on. Anyone can use it, any time. |
+| ST.3 | Script Change | **Pause** — "I need a moment." **Rewind** — "Can we redo that?" **Fast Forward** — "Let's skip past this." **Resume** — "I'm good." Anyone can call these, any time. |
+
+Color: **Neutral grey (#6B7280)** — visually distinct from game mechanics, always visible.
 
 ### World Phase — Shared Cards (4–6 cards, center of table)
 
 | ID | Title | Content |
 |----|-------|---------|
 | W.1 | Genre & Tone | Pick genre. Name 9 skills (3 per Side). Set tone. Set healing dial. |
-| W.2 | A Place Everyone Knows | World Facet — a famous or feared location. |
-| W.3 | A Faction That Matters | World Facet — an organization, what they want. |
-| W.4 | A Threat or Mystery | World Facet — biggest danger or conflict right now. |
-| W.5–W.6 | Blank World Facet | Optional extras. |
+| W.2 | A Place Everyone Knows | World tag — a famous or feared location. |
+| W.3 | A Faction That Matters | World tag — an organization, what they want. |
+| W.4 | A Threat or Mystery | World tag — biggest danger or conflict right now. |
+| W.5–W.6 | Blank World Tag | Optional extras. |
 
 Color: **Forest Green (#2D7D4F)**.
 
@@ -166,7 +177,7 @@ Color: **Burnt Orange (#C4572A)**. Side label uses Side color (Physical = Orange
 │  ________________________________   │
 │                                     │
 ├─────────────────────────────────────┤
-│  COST: 1 Power  ·  THIS IS A FACET  │  Bottom strip
+│  COST: 1 Power  ·  THIS IS A TAG    │  Bottom strip
 └─────────────────────────────────────┘
 ```
 
@@ -197,7 +208,7 @@ Three separate card designs, one per Side. Each has pre-printed common examples 
 │  ________________________________   │  Write-in line
 │                                     │
 ├─────────────────────────────────────┤
-│  This is a Facet. Focus (1 Focus)     │  8pt, bottom strip
+│  This is a tag. Focus (1 Focus)       │  8pt, bottom strip
 │  and compel.                        │
 └─────────────────────────────────────┘
 ```
@@ -224,7 +235,7 @@ Three designs, one per Side. Heavy red border.
 │  ■ DOWN                             │  12pt, bold
 │  Can't move, fight, or endure.      │  9pt
 │  You can still talk, think, and     │
-│  focus Facets.                     │
+│  focus tags.                       │
 │                                     │
 │  — or —                             │
 │                                     │
@@ -249,7 +260,7 @@ Three designs, one per Side. Dark red (#991B1B) heavy border.
 
 **Social Burden**: Examples: Known Liar · Exiled · Debt Owed · Enemy of the Crown · Disgraced Name
 
-Each has a write-in line and the note: "Persists between sessions. Heals through fiction. This is a Facet."
+Each has a write-in line and the note: "Persists between sessions. Heals through fiction. This is a tag."
 
 #### Spark Cards (blank, 8+)
 
@@ -262,15 +273,15 @@ Each has a write-in line and the note: "Persists between sessions. Heals through
 │                                     │
 │  Created by: ___________________    │  10pt
 │                                     │
-│  First focus FREE.                 │  10pt, bold
-│  Then 1 Focus each.                    │
+│  Place one FREE Focus token on it. │  10pt, bold
+│  Then 1 Focus each.               │
 │  Anyone can focus.                 │  9pt
 │                                     │
 │  Gone when fiction doesn't          │  8pt, italic
 │  support it.                        │
 │                                     │
 ├─────────────────────────────────────┤
-│  THIS IS A FACET                    │  8pt, bottom strip
+│  THIS IS A TAG                      │  8pt, bottom strip
 └─────────────────────────────────────┘
 ```
 
@@ -286,7 +297,7 @@ Each has a write-in line and the note: "Persists between sessions. Heals through
 | NPC — Boss | 2 blanks | 5 Facets, +5/+4/+3/+2 skills, 3 hits + Burden, 2 Powers. Focus 3, Power 2. **2 actions/round.** |
 | Mob | 4 blanks | Facet, base +2, +1 per extra mook, mook track |
 | Genre Suggestion | 6 + 2 blank | Genre name, 3 skills per Side, tone, healing dial, sample Powers |
-| Scene Facet | 8 blanks | Writable. GM places at start of scene. |
+| Scene Tag | 8 blanks | Writable. GM places at start of scene. |
 | GM Move — Challenge | 4 | Pre-written challenge prompts for when the GM is stuck |
 | GM Move — Compel | 4 | Pre-written compel prompts keyed to common Facet types |
 | GM Move — Reward | 4 | Pre-written reward ideas |
@@ -300,7 +311,7 @@ Each has a write-in line and the note: "Persists between sessions. Heals through
 | Category | Color | Hex |
 |----------|-------|-----|
 | Reference & Moves | Deep Teal | #1B6B6D |
-| World Facets | Forest Green | #2D7D4F |
+| World Tags | Forest Green | #2D7D4F |
 | Character Facets | Deep Blue | #2B5EA7 |
 | Skills & Powers | Burnt Orange | #C4572A |
 | Physical (Side) | Burnt Orange | #C4572A |
@@ -342,14 +353,15 @@ Sans-serif: Libre Franklin (or Arial). Serif: Lora (or Georgia).
 
 | Page | Content | Cards |
 |------|---------|-------|
-| S1 | Reference cards (3) + World core (5) | 8 |
+| S1 | Reference cards (4) + Safety tools (3) + CATS (1) | 8 |
 | S2 | Move cards (8) | 8 |
-| S3 | Genre suggestion cards (8) | 8 |
-| S4 | GM Move cards (12) → 2 pages | 8 |
-| S5 | GM Move cards continued + Scene Facets | 8 |
-| S6 | NPC: Mook ×6 + Hitter ×2 | 8 |
-| S7 | NPC: Tank ×2 + Talker ×2 + Supporter ×2 + Boss ×2 | 8 |
-| S8 | Mob ×4 + Scene Facet ×4 | 8 |
+| S3 | World core (5) + Genre suggestion cards (3) | 8 |
+| S4 | Genre suggestion cards continued (5) + blank (3) | 8 |
+| S5 | GM Move cards (8) | 8 |
+| S6 | GM Move cards continued (4) + Scene Tags (4) | 8 |
+| S7 | NPC: Mook ×6 + Hitter ×2 | 8 |
+| S8 | NPC: Tank ×2 + Talker ×2 + Supporter ×2 + Boss ×2 | 8 |
+| S9 | Mob ×4 + Scene Tag ×4 | 8 |
 
 ### Per-Player Pages (×4 players)
 
@@ -386,12 +398,12 @@ Sans-serif: Libre Franklin (or Arial). Serif: Lora (or Georgia).
 
 | Category | Pages |
 |----------|-------|
-| Shared (reference, moves, genre, GM, NPCs) | 8 |
+| Shared (reference, safety, moves, genre, GM, NPCs) | 9 |
 | Per-player (×4) | 8 |
 | Skill cards | 6 |
 | Play cards (hits, choices, burdens) | 6 |
 | Tokens | 2 |
-| **Total** | **~30 pages** |
+| **Total** | **~31 pages** |
 
 ### Minimal Print (solo + GM, 1 player)
 
