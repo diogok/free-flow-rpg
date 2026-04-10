@@ -18,8 +18,8 @@ Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban 
 
     1. **[Session Zero](playing/session-zero.md)** — The complete read-aloud script. Print it and run a session cold in 30 minutes.
     2. **[The Rules](rules/the-roll.md)** — Start with The Roll and read through the core system.
-    3. **[GM Guide](playing/gm-guide.md)** — Practical advice for running the game well.
-    4. **[High Fantasy Genre Kit](high-fantasy/genre-kit.md)** — A complete genre with skills, magic, sample characters, and world seeds.
+    3. **[GM Guide](playing/gm-guide/index.md)** — Practical advice for running the game well.
+    4. **[High Fantasy Genre Kit](high-fantasy/index.md)** — A complete genre with skills, magic, sample characters, and world seeds.
 
 ---
 
@@ -43,8 +43,8 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 | [NPCs](rules/npcs.md) | Six NPC types, from Mooks to Bosses |
 | [Character Growth](rules/growth.md) | Milestones and the Focus vs. Power growth axis |
 | [Session Zero](playing/session-zero.md) | Full read-aloud GM script |
-| [GM Guide](playing/gm-guide.md) | Running scenes, compels, and NPCs |
-| [High Fantasy](high-fantasy/genre-kit.md) | Complete genre kit with magic and sample characters |
+| [GM Guide](playing/gm-guide/index.md) | Running scenes, compels, and NPCs |
+| [High Fantasy](high-fantasy/index.md) | Complete genre kit with magic and sample characters |
 | [The Hollow Crown](high-fantasy/the-hollow-crown.md) | A one-shot adventure for High Fantasy |
 | [Glossary](reference/glossary.md) | Every game term, organized by concept |
 | [Power Catalog](reference/power-catalog.md) | Genre-agnostic Power reference |

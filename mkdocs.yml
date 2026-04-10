@@ -50,7 +50,7 @@ nav:
     - The Roll: rules/the-roll.md
     - Facets: rules/facets.md
     - Moves: rules/moves.md
-    - Focus & Power Points: rules/economy.md
+    - Focus & Power: rules/economy.md
     - Skills: rules/skills.md
     - Powers: rules/powers.md
     - Sparks: rules/sparks.md
@@ -63,9 +63,22 @@ nav:
   - Playing:
     - Session Zero: playing/session-zero.md
     - Quick Reference: playing/session-zero-quick.md
-    - GM Guide: playing/gm-guide.md
+    - GM Guide:
+      - Running the Game: playing/gm-guide/index.md
+      - The Compel Engine: playing/gm-guide/compels.md
+      - NPCs: playing/gm-guide/npcs.md
+      - Combat: playing/gm-guide/combat.md
+      - Harm & Healing: playing/gm-guide/harm.md
+      - Sparks & Scenes: playing/gm-guide/sparks.md
+      - Advanced Topics: playing/gm-guide/advanced.md
   - High Fantasy:
-    - Genre Kit: high-fantasy/genre-kit.md
+    - Overview: high-fantasy/index.md
+    - Skills: high-fantasy/skills.md
+    - Magic System: high-fantasy/magic.md
+    - Sample Powers: high-fantasy/powers.md
+    - D&D Bridge: high-fantasy/dnd-bridge.md
+    - World Facets: high-fantasy/world-facets.md
+    - Sample Characters: high-fantasy/characters.md
     - The Hollow Crown: high-fantasy/the-hollow-crown.md
   - Reference:
     - Glossary: reference/glossary.md

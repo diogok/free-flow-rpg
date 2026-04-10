@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — Player Reference</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/trifold.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body style="background:#f0efec;">
+
+<!-- ================================================================
+     PLAYER REFERENCE — GAMEPLAY
+     Lives next to your character sheet. Everything you look up mid-scene.
+     ================================================================ -->
+
+<!-- FRONT -->
+<div class="trifold" style="margin:20px auto;box-shadow:0 4px 24px rgba(0,0,0,.15);">
+
+  <!-- Left: Cover -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+      <div style="font-family:var(--display);font-size:22pt;font-weight:800;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;line-height:1.15;margin-bottom:5mm;">Player<br>Reference</div>
+      <div style="width:20mm;border-top:.8mm solid var(--text);margin-bottom:5mm;"></div>
+      <div style="font-size:8pt;color:var(--mid);line-height:1.7;max-width:70mm;">
+        <b style="color:var(--text);">Three Fold Prism</b><br><br>
+        Keep this next to your<br>character sheet during play.<br><br>
+        <span style="font-size:7pt;">Moves · Rolling · Focus Timing<br>Sparks · Health · Healing</span>
+      </div>
+      <div style="margin-top:10mm;font-size:6.5pt;color:var(--light);">Gameplay Reference · v6</div>
+    </div>
+    <div class="panel__footer">Cover · fold on top</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Center: The Roll + Focus Timing -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Player Ref</span>
+      <span class="header__right header__right--small">Rolling &amp; Focusing</span>
+    </div>
+
+    <div class="section-title" style="font-size:8pt;">The Roll</div>
+    <div class="intro-body" style="font-size:6.5pt;">
+      <b>Roll 2D6 + your most relevant skill bonus.</b> If a Power applies, spend 1 Power to activate it before or during the roll. The GM sets the difficulty — beat it to succeed, miss it to fail, tie goes to the defender.<br><br>
+      <b>On any failure</b>, gain 1 Focus. The economy rewards you for getting hit.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Focus — Before Rolling (1 Focus)</div>
+      Add <b>+1D6</b> to your roll. You now roll 3D6 + Skill instead of 2D6. Stack more focuses for 4D6, up to <b>5D6 max</b> (3 extra before-focus dice). After-focuses are uncapped.<br><br>
+      <b>Average bonus: +3.5</b> — better than the +2 you'd get after, but the result is a range from +1 to +6. You might barely help or wildly overshoot.<br><br>
+      <b>Crit impact:</b> More dice = more chance of any two 6s (crit success) AND any two 1s (crit failure). Pushing harder is inherently volatile.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Focus — After Rolling (1 Focus)</div>
+      See your result first. Add a flat <b>+2</b> to your total. No dice, no risk, no crit change.<br><br>
+      <b>Best when:</b> You missed by 1 or 2 and need the exact save. You don't want to risk a crit fail. You've already rolled well and just need a little more.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:0;">
+      <div class="rules-box__title">Mixing &amp; Stacking</div>
+      You can focus <b>multiple Facets</b> on one roll, mixing before and after freely. Each focus must use a <b>different Facet</b> that's narratively relevant.<br><br>
+      <b>2 before</b> = 4D6 + Skill (very volatile, ~13% crit chance both ways)<br>
+      <b>1 before + 1 after</b> = 3D6 + Skill + 2 (volatile base, safe boost)<br>
+      <b>2 after</b> = 2D6 + Skill + 4 (safe, expensive, no crit change)
+    </div>
+
+    <div class="panel__footer">Rolling &amp; Focusing</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Right: All Moves -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Player Ref</span>
+      <span class="header__right header__right--small">Moves</span>
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Overcome — (no cost)</div>
+      Roll <b>2D6 + Skill</b> vs. difficulty set by the GM. Beat = success. Tie = defender wins. This is the default move for any uncertain action.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Focus — (1 Focus each)</div>
+      Facet must be <b>narratively relevant</b>. Describe how it applies.<br>
+      <b>Before</b>: +1D6 (volatile). <b>After</b>: +2 (safe). Stack and mix freely.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Declare — (1 Focus)</div>
+      State a fact that follows from your Facet. If it's <b>reasonable</b>, it's true. "As a <i>Former City Guard</i>, I know the patrol schedule." The GM can veto unreasonable declarations.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Compel — (&plusmn;1 Focus)</div>
+      The GM offers a <b>complication</b> tied to one of your Facets. <b>Accept</b>: the complication happens, you gain 1 Focus. <b>Refuse</b>: it doesn't happen, you spend 1 Focus. Players can also suggest compels on themselves.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Set Up — (varies)</div>
+      Create a <b>Spark</b> (temporary Facet). With a Power = automatic. With a skill = roll vs. difficulty. The first focus of any Spark is <b>free</b>.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Help — (costs your turn)</div>
+      Give an ally <b>+1</b> on their next roll. No roll needed. Up to 3 helpers = <b>+3</b> maximum.
+    </div>
+    <div class="rules-box" style="margin-bottom:0;">
+      <div class="rules-box__title">Use Power — (1 Power)</div>
+      Activate a Power on your sheet. Effect as written. <b>Focus can substitute for Power</b> at 1:1 — expensive but always available.
+    </div>
+
+    <div class="panel__footer">All Moves</div>
+  </div></div>
+</div>
+
+<!-- BACK -->
+<div class="trifold" style="margin:20px auto;box-shadow:0 4px 24px rgba(0,0,0,.15);">
+
+  <!-- Left: Sparks -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Player Ref</span>
+      <span class="header__right header__right--small">Sparks</span>
+    </div>
+
+    <div class="spark-box" style="margin-bottom:2.5mm;">
+      <div class="spark-title">What are Sparks?</div>
+      <div style="font-size:6.5pt;color:var(--mid);line-height:1.5;">
+        Sparks are <b>temporary Facets</b> that exist in the fiction. They sit on the table — everyone can see them, everyone can use them. They represent a situation you've created: a tactical advantage, an environmental condition, or a narrative truth that lasts until the fiction changes.
+      </div>
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Creating Sparks</div>
+      Use the <b>Set Up</b> move. If you use a Power that creates a Spark, it's <b>automatic</b> — no roll needed. If you use a skill ("I kick sand in his eyes"), roll vs. difficulty set by the GM.<br><br>
+      <b>Name the Spark</b> something vivid and short: <i>Blinded</i>, <i>Pinned Down</i>, <i>Eyes Everywhere</i>, <i>Smoke Cover</i>, <i>Rattled</i>.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Using Sparks</div>
+      Sparks are focused exactly like Facets. The <b>first focus is free</b> — anyone at the table can use it once without spending Focus. After that, each focus costs <b>1 Focus</b>.<br><br>
+      <b>Allies and enemies alike</b> can focus a Spark. If you create "Smoke Cover," the enemy can focus it too. Think carefully about what you put on the table.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">When Sparks Disappear</div>
+      A Spark lasts as long as the <b>fiction supports it</b>. "Blinded" disappears when they wipe the sand out. "Pinned Down" disappears when they find cover. "On Fire" disappears when someone puts it out (or there's nothing left to burn). The GM adjudicates, but the table can discuss.
+    </div>
+
+    <div class="intro-pull" style="font-size:7pt;margin-bottom:0;">
+      Sparks are the system's way of rewarding creative play. Describe something interesting, make it mechanically real, and watch the table build on it.
+    </div>
+
+    <div class="panel__footer">Sparks — deep dive</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Center: Health & Healing -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Player Ref</span>
+      <span class="header__right header__right--small">Health &amp; Healing</span>
+    </div>
+
+    <div class="section-title" style="font-size:8pt;">Taking Harm</div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Which Side?</div>
+      Harm lands on the <b>matching Side</b>:<br>
+      <b style="color:var(--phys);">Physical</b> — Punches, swords, falls, poison, exhaustion.<br>
+      <b style="color:var(--ment);">Mental</b> — Fear, confusion, psychic attack, overwhelming data.<br>
+      <b style="color:var(--soci);">Social</b> — Betrayal, public humiliation, broken trust, blackmail.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Marking Hits</div>
+      Mark the <b>next open slot</b> on that Side. Write what happened — "Broken Ribs", "Shaken Confidence", "Publicly Exposed." Each hit is now a <b>Facet</b> that can be focused (by you or against you) and compelled.<br><br>
+      <b>Big hit</b> (attack exceeds difficulty by 4+): Mark <b>two slots</b> at once.
+    </div>
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">The Choice (4th hit on a Side)</div>
+      When all 3 slots are full and you'd take another hit:<br><br>
+      <b style="color:var(--red);">Down</b> — Physical: unconscious. Mental: frozen/dissociated. Social: isolated/silenced. You're out of the scene until someone helps you.<br><br>
+      <b style="color:var(--darkred);">Burden</b> — A lasting consequence you write in. A limp. A rattled mind. A burned bridge. Stays until cleared at a milestone. Burdens are compellable Facets.
+    </div>
+
+    <div class="section-title" style="font-size:8pt;margin-top:1mm;">Healing</div>
+    <div class="rules-box" style="margin-bottom:0;">
+      <div class="rules-box__title">Three Ways to Heal</div>
+      <b>Healing Power</b> (1 Power): Automatic success. If you built a healer, this is your thing.<br>
+      <b>Facet + Roll</b>: Focus a relevant Facet and roll vs. difficulty. Creative but uncertain.<br>
+      <b>Consumable</b>: Use an item. One-time use, no roll needed.<br><br>
+      <b>Self-healing</b> is harder: +2 to difficulty, and it creates a complication.<br>
+      <b>Cross-side</b> healing requires the right relationship: medic &rarr; Physical, friend &rarr; Mental, ally &rarr; Social.
+    </div>
+    <div class="panel__footer">Health &amp; Healing</div>
+  </div></div>
+  <div class="fold-line"></div>
+
+  <!-- Right: Dials + Economy Tips -->
+  <div class="panel"><div class="panel__inner panel__inner--compact">
+    <div class="header">
+      <span class="header__logo">Player Ref</span>
+      <span class="header__right header__right--small">Dials &amp; Economy</span>
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Healing Dial</div>
+      Your table picks one. It sets how fast you recover between sessions.<br><br>
+      &#9675; <b>Heroic</b> — All hits clear at end of session. Action-movie pacing.<br>
+      &#9675; <b>Standard</b> — Slots 1&ndash;2 clear. Slot 3 lingers into next session.<br>
+      &#9675; <b>Lethal</b> — Hits carry over AND require in-fiction treatment to clear.
+    </div>
+
+    <div class="rules-box" style="margin-bottom:2.5mm;">
+      <div class="rules-box__title">Crit Dial</div>
+      Controls how risky focusing before rolling feels.<br><br>
+      &#9675; <b>Heroic</b> — Crit success: any two 6s. Crit fail: <i>all</i> dice show 1.<br>
+      <span style="font-size:5.5pt;color:var(--light);">Pushing is safe. Extra dice almost never backfire catastrophically.</span><br><br>
+      &#9675; <b>Standard</b> — Crit success: any two 6s. Crit fail: any two 1s.<br>
+      <span style="font-size:5.5pt;color:var(--light);">Symmetric. More dice = more glory AND more danger. Default.</span><br><br>
+      &#9675; <b>Gritty</b> — Crit success: <i>all</i> dice show 6. Crit fail: any two 1s.<br>
+      <span style="font-size:5.5pt;color:var(--light);">Brilliance is almost impossible. Catastrophe scales normally. Horror and noir.</span>
+    </div>
+
+    <hr class="divider">
+
+    <div class="section-title" style="font-size:8pt;">Focus Economy Tips</div>
+    <div class="intro-body" style="font-size:6.5pt;margin-bottom:0;">
+      <b>Don't hoard Focus.</b> You start each session with your starting value regardless. Spend it. The game rewards you for using your Facets, not for saving resources for a rainy day.<br><br>
+      <b>Accept compels.</b> Every complication the GM offers is 1 Focus you didn't have. A compel that makes the story more interesting is pure profit — you get a better scene AND mechanical fuel.<br><br>
+      <b>Fail forward.</b> Missing a roll gives you 1 Focus. Two failures and a focus later, you're rolling with +1D6 or +4. The system self-corrects — bad luck leads to dramatic comebacks.<br><br>
+      <b>Focus before on big moments.</b> The +1D6 averages better than +2, and the crit chance makes it exciting at the table. Save "after" for when you can see you need exactly +1 or +2 more.
+    </div>
+
+    <div class="panel__footer">Dials &amp; Economy</div>
+  </div></div>
+</div>
+
+</body>
+</html>

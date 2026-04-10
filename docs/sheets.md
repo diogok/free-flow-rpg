@@ -2,33 +2,52 @@
 
 Everything you need to play Three Fold Prism at the table. Open any sheet in your browser, then print or save as PDF.
 
-## Available Sheets
+## Character Sheets
 
-[Lite Rules](sheets/lite.html){target=_blank}
-:   The entire game on one page. Perfect for handing to new players or keeping at the table as a quick reference.
+[Character Sheet — A4](sheets/character-sheet.html){target=_blank}
+:   Full A4 character sheet with all nine Facets, six Skill slots, three Powers, Hit tracks, and token counters.
 
-[Character Sheet](sheets/character-sheet.html){target=_blank}
-:   A4 character sheet with space for all nine Facets, six Skill cards, three Powers, Hit tracks, and token counters.
+[Character Booklet — A5](sheets/character-booklet-a5.html){target=_blank}
+:   A5 booklet format (4 pages). Compact and portable.
 
-[Character Booklet](sheets/character-booklet.html){target=_blank}
-:   A5 booklet / trifold format. Compact and portable — fold it up and take your character home.
+[Character Sheet — A5](sheets/character-a5.html){target=_blank}
+:   A5 card-style variant with fold labels, ghost slots, and compact economy tracks.
 
-[Card Sheets](sheets/card-sheets.html){target=_blank}
-:   Poker-sized card print sheets for Facet cards, Skill cards, Power cards, Hit cards, and Burden cards. Print, cut, and play.
+[Character Sheet — Compact A4](sheets/character-compact.html){target=_blank}
+:   Compact A4 layout — all character info on one dense page.
 
-[Player & GM Reference](sheets/player-gm-reference.html){target=_blank}
-:   A trifold reference card with the seven Moves, difficulty table, Focus economy, and healing dial on one side, and GM reference (NPC types, Scene Facet examples, compel guide) on the other.
+[Character Trifold](sheets/character-trifold.html){target=_blank}
+:   Trifold character sheet — fold it up and take your character home.
 
-[Rules Reference](sheets/rules-reference.html){target=_blank}
-:   A trifold rules reference covering the core mechanics. Keep it on the table for the first few sessions.
+## Reference Trifolds
+
+[Player Reference](sheets/player-reference.html){target=_blank}
+:   All seven Moves, Focus timing, Sparks, Health & Healing, Dials, and economy tips. Lives next to your character sheet.
+
+[GM Reference](sheets/gm-reference.html){target=_blank}
+:   Difficulty table, compel guide, NPC building (3 tiers), scene pacing, and session structure. Behind the screen.
+
+[Rules Intro — "The Prism"](sheets/rules-intro.html){target=_blank}
+:   Hand to a new player. Explains the whole game in 6 panels — what it is, how turns work, the economy, character anatomy, powers, and a quick reference.
+
+[Character Creation Guide](sheets/rules-chargen.html){target=_blank}
+:   Step-by-step trifold walking through all 11 steps of session zero, from Trait to final checklist.
+
+## Genre & Lite
 
 [High Fantasy Genre Card](sheets/genre-high-fantasy.html){target=_blank}
-:   A reference card for the High Fantasy genre kit — the nine skills, magic traditions, healing/crit dial settings, and skill descriptions.
+:   Reference card for the High Fantasy genre kit — nine skills, magic traditions, sample Powers, World Facet seeds.
+
+[Lite Rules](sheets/lite.html){target=_blank}
+:   The entire Lite game on one page. 6 Facets, no Skills, single Focus economy.
+
+[Lite Card Deck](sheets/lite-cards.html){target=_blank}
+:   Complete Lite game as printable cards (8 pages). Reference cards, player Facets, Hit/Spark cards, NPC templates, Focus tokens. Just add 2D6.
 
 ## Print Instructions
 
 1. Open the sheet in your browser using the links above.
 2. Print directly or save as PDF (File > Print > Save as PDF).
-3. **Card sheets** use **landscape US Letter** orientation for correct card sizing. All other sheets use portrait A4 or US Letter.
-4. For best results, set margins to "None" or "Minimum" in your print dialog.
-5. Card stock (200-300gsm) works well for cards and reference trifolds. Standard paper is fine for character sheets.
+3. **Lite cards** use **landscape US Letter** for poker-card sizing. Trifolds print best on **landscape A4**. Character sheets use **portrait A4**.
+4. Set margins to "None" or "Minimum" in your print dialog.
+5. Card stock (200-300gsm) works well for cards and trifolds. Standard paper is fine for character sheets.
