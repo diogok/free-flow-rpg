@@ -1,8 +1,10 @@
 # Sparks
 
-A **Spark** is a temporary tag created during play. It represents something in the scene that didn't exist a moment ago — a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
+A **Spark** is a temporary tag created during play. 
 
-Sparks are the second half of the game's tag philosophy. Facets define who you are. Sparks define what you create in the moment. Together, they're the two kinds of tags every character has access to.
+It represents something in the scene that didn't exist a moment ago — a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
+
+Sparks define what you create in the moment.
 
 ## How Sparks Work
 

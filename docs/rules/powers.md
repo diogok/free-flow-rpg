@@ -2,7 +2,7 @@
 
 Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 Power token** to activate and follows a simple template:
 
-> **"When I ___, I can ___."**
+> **"When I \_\_\_, I can \_\_\_."**
 
 That's it. The trigger describes the situation. The effect describes what happens. The template is universal.
 
@@ -22,8 +22,10 @@ Characters start with **3 Powers**, each written on the character sheet. With Po
 
 ## Powers Are Tags
 
-Every Power is also a tag. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a tag (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power token), then focus it as a tag for +1D6 or +2 (1 Focus token).
+Every Power is also a tag. 
 
-## Anyone Can Try
+That means the GM can Compel. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." 
 
-You don't need a Set Up Power to create a Spark. Any character can try — roll a relevant skill vs. GM difficulty. The Power just removes the roll, making it automatic. Having the Power means your setup always works; not having it means you have to earn it.
+It also means you can focus your Power as a tag (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). 
+
+The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power token), then focus it as a tag for +1D6 or +2 (1 Focus token).

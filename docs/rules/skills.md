@@ -2,7 +2,9 @@
 
 Skills are what your character has trained in. They provide a numerical bonus to rolls — simple, predictable, and separate from the narrative power of Facets.
 
-Every character has **nine skills**, organized into three Sides of three. All nine are defined during the World phase when the table chooses a genre. There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
+Every character has **nine skills**, organized into three Sides of three. All nine are defined during the World phase when the table chooses a genre.
+
+There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
 ## Three Sides, Three Skills Each
 
@@ -16,14 +18,14 @@ Two characters can both be "Physical" types but play completely differently. In 
 
 | Genre | Physical | Mental | Social |
 |-------|----------|--------|--------|
-| High Fantasy | Fight, Athletics, Nature | Lore, Perception, Arcane | Charm, Command, Faith |
-| Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence |
-| Space Opera | Combat, Piloting, EVA | Tech, Science, Xeno | Diplomacy, Smuggling, Leadership |
-| Urban Horror | Fight, Stealth, Endurance | Occult, Investigation, Medicine | Manipulation, Empathy, Contacts |
-| Superhero | Power, Agility, Toughness | Detection, Strategy, Science | Presence, Connection, Reputation |
-| Post-Apocalyptic | Scavenge, Survival, Combat | Repair, Awareness, Navigation | Barter, Intimidation, Leadership |
-| School of Magic | Mischief, Athletics, Brawl | Spellcraft, Lore, Perception | Charm, Deception, Reputation |
-| Near-Future Action | Combat, Mobility, Endurance | Tech, Tactics, Awareness | Influence, Contacts, Deception |
+| High Fantasy | Fight<br /> Athletics<br /> Nature | Lore<br /> Perception<br /> Arcane | Charm<br /> Command<br /> Faith |
+| Cyberpunk | Chrome<br /> Reflex<br /> Stealth | Netrunning<br /> Analysis<br /> Medicine | Streetwise<br /> Deception<br /> Influence |
+| Space Opera | Combat<br /> Piloting<br /> EVA | Tech<br /> Science<br /> Xeno | Diplomacy<br /> Smuggling<br /> Leadership |
+| Urban Horror | Fight<br /> Stealth<br /> Endurance | Occult<br /> Investigation<br /> Medicine | Manipulation<br /> Empathy<br /> Contacts |
+| Superhero | Power<br /> Agility<br /> Toughness | Detection<br /> Strategy<br /> Science | Presence<br /> Connection<br /> Reputation |
+| Post-Apocalyptic | Scavenge<br /> Survival<br /> Combat | Repair<br /> Awareness<br /> Navigation | Barter<br /> Intimidation<br /> Leadership |
+| School of Magic | Mischief<br /> Athletics<br /> Brawl | Spellcraft<br /> Lore<br /> Perception | Charm<br /> Deception<br /> Reputation |
+| Near-Future Action | Combat<br /> Mobility<br /> Endurance | Tech<br /> Tactics<br /> Awareness | Influence<br /> Contacts<br /> Deception |
 
 These are suggestions, not prescriptions. The table can mix, rename, or invent skills during the World phase. The only rule is: three per Side, nine total.
 
@@ -54,9 +56,7 @@ At character creation, you distribute this array across your nine skills — one
 
 This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
-The three zeros are important. They create real gaps — things your character genuinely can't do well. A scholar with Combat 0, Stealth 0, and Endurance 0 is in real trouble when the fight starts. Those gaps drive the fiction, create opportunities for teamwork, and give the GM clear pressure points.
-
-Maximum starting rating: **+3 (Expert)**. Growth cap: **+5 (Legendary)**.
+Maximum starting rating: **+3 (Expert)**. Growth limit: **+5 (Legendary)**.
 
 ## Harm and Skills
 

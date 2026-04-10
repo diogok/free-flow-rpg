@@ -36,11 +36,11 @@ When you take harm, fill the next open slot in the relevant Side. Write what hap
 
 When you take a Hit, write it in the next open slot on the relevant Side of your character sheet. Name the injury — use the examples below or write your own.
 
-**Physical Hit examples**: Scratched / Winded / Bruised / Sprained / Burned / Bleeding / ___________
+**Physical Hit examples**: Scratched / Winded / Bruised / Sprained / Burned / Bleeding
 
-**Mental Hit examples**: Rattled / Distracted / Confused / Frightened / Deceived / Dazed / ___________
+**Mental Hit examples**: Rattled / Distracted / Confused / Frightened / Deceived / Dazed
 
-**Social Hit examples**: Embarrassed / Insulted / Doubted / Caught Lying / Snubbed / Ignored / ___________
+**Social Hit examples**: Embarrassed / Insulted / Doubted / Caught Lying / Snubbed / Ignored
 
 ## The Choice
 
@@ -66,15 +66,15 @@ All three follow the same pattern: **lose one Side, keep the other two.** This c
 
 ## Burdens (Lasting Harm)
 
-A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused (before +1D6 or after +2), and the GM can compel them.
+A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused, and the GM can compel them.
 
 Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The healing dial (below) determines exactly how hard they are to clear.
 
-**Physical Burden examples**: Broken Arm / Chronic Pain / Scarred Face / Missing Eye / Poisoned Blood / ___________
+**Physical Burden examples**: Broken Arm / Chronic Pain / Scarred / Missing Eye / Poisoned
 
-**Mental Burden examples**: Haunted / Paranoid / Flashbacks / Trust Issues / Phobia / ___________
+**Mental Burden examples**: Haunted / Paranoid / Flashbacks / Trust Issues / Phobia
 
-**Social Burden examples**: Known Liar / Exiled / Debt Owed / Enemy of the Crown / Disgraced Name / ___________
+**Social Burden examples**: Known Liar / Exiled / Debt Owed / Enemy of the Crown / Disgraced 
 
 Burdens are written on the character sheet in the relevant Side's Burden slot. Use the examples below or write your own.
 
@@ -114,10 +114,10 @@ The genre determines how harm clears. This is set during the World phase when yo
 |------|------------|------------|------------|---------|-------------------|
 | **Heroic** | Clear end of scene | Clear end of scene | Clear end of scene | Between sessions | Yes — Power, Facet, or consumable |
 | **Standard** | Clear end of scene | Clear end of scene | Lingers, needs treatment | 1-2 sessions + fiction | Limited — Power or consumable only |
-| **Lethal** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No. |
+| **Hardcore** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No. |
 
 **Heroic** (high fantasy, superhero): Heroes bounce back. Healers are common and effective. Burdens clear between arcs. Damage is dramatic in the moment but doesn't accumulate across the session.
 
 **Standard** (space opera, cyberpunk, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions.
 
-**Lethal** (horror, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure.
+**Hardcore** (horror, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure.
