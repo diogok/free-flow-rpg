@@ -7,9 +7,9 @@ Sparks are the second half of the game's design philosophy. Facets define who yo
 ## How Sparks Work
 
 - Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
-- Placed on the table as a card or note. Everyone can see them.
+- Written down where everyone can see them — a shared notepad, index card, or whiteboard.
 - **The first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus.
-- **Anyone at the table can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
+- **Anyone can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
 - Sparks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Spark is gone.
 
 ## Scene Facets vs. Sparks

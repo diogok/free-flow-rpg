@@ -15,7 +15,7 @@ Good Scene Facets create opportunities for both sides:
 | Space station | "Zero Gravity Corridor" | Focus it for unexpected movement; compel it for loss of control |
 | Underground | "Ankle-Deep Water" | Focus it to track enemies by sound; compel it for slowed movement |
 
-**Change Scene Facets during the scene.** "Dense Undergrowth" becomes "Forest Fire" when someone tips over a lantern. Cross out the old card, write a new one. The environment just changed, and everyone's tactics need to change with it.
+**Change Scene Facets during the scene.** "Dense Undergrowth" becomes "Forest Fire" when someone tips over a lantern. Cross out the old one, write the new one. The environment just changed, and everyone's tactics need to change with it.
 
 ---
 

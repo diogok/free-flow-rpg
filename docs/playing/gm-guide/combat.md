@@ -4,7 +4,7 @@
 
 Before the first punch is thrown:
 
-1. **Place Scene Facets.** Every combat scene needs at least one Scene Facet. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." The Scene Facet makes the environment a participant in the fight, not just a backdrop. It's a Facet — players can focus it, and you can compel it.
+1. **Establish Scene tags.** Every combat scene needs at least one Scene tag. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." Write it where everyone can see it. The Scene tag makes the environment a participant in the fight, not just a backdrop — players can focus it, and you can compel it.
 2. **Establish positioning.** You don't need a grid, but everyone should know roughly where they are. "The Mooks are blocking the door. The Boss is on the balcony. The Supporter is behind the pillar." This gives players tactical context for their decisions.
 3. **Decide who goes first.** Popcorn initiative starts with the GM picking who acts first based on the fiction. Who started this? Who was ready? If the players ambushed the NPCs, a player goes first. If the NPCs kicked in the door, an NPC goes first.
 
@@ -28,7 +28,7 @@ After your turn, you pick who goes next. This is a real tactical decision, and i
 
 Static fights are boring. After two rounds of "I attack, they attack," the scene dies. Keep things moving:
 
-**Shift the Scene Facet.** The "Crowded Marketplace" becomes "Panicking Crowd" when the fighting starts. The "Burning Building" becomes "Collapsing Burning Building" after three rounds. Change the card. The environment isn't static, and the players need to adapt.
+**Shift the Scene tag.** The "Crowded Marketplace" becomes "Panicking Crowd" when the fighting starts. The "Burning Building" becomes "Collapsing Burning Building" after three rounds. Cross out the old one, write the new one. The environment isn't static, and the players need to adapt.
 
 **Introduce new elements.** Reinforcements arrive. The floor gives way. A civilian runs into the crossfire. A door that was locked swings open. New elements force new decisions.
 

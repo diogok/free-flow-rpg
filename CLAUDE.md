@@ -2,12 +2,15 @@
 
 ## What This Is
 
-Three Fold Prism is a tabletop RPG system, currently at v6. This project contains the canonical rules, design rationale, card specifications, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
+Three Fold Prism is a traditional tabletop RPG system, currently at v6. This project contains the canonical rules, design rationale, card specifications, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
+
+The system has two play modes: **traditional** (character sheet + dice + tokens, no cards required) and **Card Edition** (same rules, but cards replace the character sheet and structure session zero). The traditional mode is the default; the Card Edition is a guided variant.
 
 ## Canonical Files (Read These First)
 
-- `system-design.md` — Full rules reference. All mechanics, moves, economy, harm, NPCs, milestones, mods.
-- `card-specs.md` — Card designs, print specs, page manifests, tableau layouts.
+- `system-design.md` — Full rules reference (card-neutral). All mechanics, moves, economy, harm, NPCs, milestones, mods.
+- `card-specs.md` — Card Edition designs, print specs, page manifests, tableau layouts.
+- `docs/playing/card-edition.md` — Card Edition player/GM guide.
 - `decision-log.md` — **Why** every design choice was made, including what was tried and rejected. Read this before suggesting changes.
 
 ## v6 Vocabulary (Always Use These)

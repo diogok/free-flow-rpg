@@ -1,6 +1,6 @@
 # World Facet Seeds
 
-During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. These are tags -- always true, focusable, and compellable. They sit in the center of the table on cards, reminding everyone what the world looks like.
+During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. These are tags -- always true, focusable, and compellable. Write them where everyone can see them, reminding everyone what the world looks like.
 
 Below are three complete sets, each evoking a different flavor of modern horror. Pick a set, mix and match between sets, or use them as starting points and change everything. The horror should feel specific to your table.
 

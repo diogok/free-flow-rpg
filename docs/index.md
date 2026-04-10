@@ -1,6 +1,6 @@
 # Three Fold Prism
 
-**2D6 · Card-Based · Fiction First**
+**2D6 · Fiction First**
 
 *"Every character is a Prism. Every truth is a Facet."*
 
@@ -8,9 +8,11 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities), and characters defined by short phrases that are always true. Characters are built in minutes, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
+
+> **Card Edition.** There's also a [Card Edition](playing/card-edition.md) — the same rules, but played entirely with cards instead of character sheets. Cards structure session zero, teach rules as they're dealt, and make all game state physically visible on the table. More guided, more tactile, same game.
 
 !!! tip "Start Here"
 
@@ -49,4 +51,5 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 | [Glossary](reference/glossary.md) | Every game term, organized by concept |
 | [Power Catalog](reference/power-catalog.md) | Genre-agnostic Power reference |
 | [Lite](../drafts/lite.md) | The whole game on one page (draft) |
+| [Card Edition](playing/card-edition.md) | The same game, played entirely with cards |
 | [Sheets & Printables](sheets.md) | Character sheets, reference cards, and print materials |

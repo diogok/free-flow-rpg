@@ -135,7 +135,7 @@ Refreshing World tags is lighter than session zero. It takes one scene — ten m
 
 1. **Lay out the current World tags.** Look at them together. Ask: "Which of these still have story left in them?" Keep the ones that still generate tension. Replace the ones that don't.
 2. **For each replacement, use the same prompts from session zero.** A new Place Everyone Knows. A new Faction That Matters. A new Threat or Mystery. The table collaborates, same as before.
-3. **Write the new tags on cards and put them on the table.** The world has shifted. The characters are in a different story now.
+3. **Write the new tags where everyone can see them.** The world has shifted. The characters are in a different story now.
 
 You don't have to replace all three. If the Faction still has legs but the Threat is resolved, replace only the Threat. If the Place has changed (the Burned Library was rebuilt), update the tag to reflect the new reality — "The Rebuilt Library" is a different Facet than "The Burned Library," with different compel angles.
 
@@ -149,11 +149,11 @@ After a World tag ceremony, go around the table and ask each player: "Does your 
 
 Characters can rewrite one Facet between sessions. Over a long campaign, this quiet mechanic becomes the primary vehicle for character development.
 
-A character who started as a "Paranoid Hacker" might become a "Cautious Hacker" after learning to trust the party. That is mechanical growth with no milestone involved — the player chose to update who their character is based on what happened in play. The compel angles change, the narrative permission shifts, and the character's story is visible in the history of their cards.
+A character who started as a "Paranoid Hacker" might become a "Cautious Hacker" after learning to trust the party. That is mechanical growth with no milestone involved — the player chose to update who their character is based on what happened in play. The compel angles change, the narrative permission shifts, and the character's story is visible in how their sheet has changed.
 
 Encourage Facet rewrites at arc boundaries. After a Major Milestone, the character has changed — the fiction says so. Their Facets should reflect that change. A character who took a Burden and then cleared it at the milestone might rewrite their Trait to reflect the experience. "Stubborn" becomes "Hardened." The scar is gone mechanically, but it left its mark on who the character is.
 
-Watch for Facet rewrites that remove compel hooks. If a player rewrites their Trouble to something less compellable, talk to them about it. Trouble needs teeth. The rest of the tableau is the player's to shape — but Trouble is the contract between the player and the GM.
+Watch for Facet rewrites that remove compel hooks. If a player rewrites their Trouble to something less compellable, talk to them about it. Trouble needs teeth. The rest of the character is the player's to shape — but Trouble is the contract between the player and the GM.
 
 ---
 
@@ -227,11 +227,11 @@ Every character should have a current Drive heading into the new arc. If a playe
 
 ### Edge Fold Slots
 
-Check whether any blank Edge Fold slots were filled during the previous arc. If both are filled, the character's tableau is complete at 9 Facets. If one or both are still blank, that is fine — some characters take longer to reveal themselves.
+Check whether any blank Edge Fold slots were filled during the previous arc. If both are filled, the character is complete at 9 Facets. If one or both are still blank, that is fine — some characters take longer to reveal themselves.
 
 ### Player Turnover
 
-The card system handles player turnover gracefully. A player who leaves takes their cards home. A player who returns brings them back. A new player runs through an abbreviated session zero — twenty minutes to fill in their Facets, assign skills, and write Powers. The existing World tags and current arc give the new character immediate context.
+Three Fold Prism handles player turnover gracefully. A player who leaves takes their character sheet home. A player who returns brings it back. A new player runs through an abbreviated session zero — twenty minutes to fill in their Facets, assign skills, and write Powers. The existing World tags and current arc give the new character immediate context.
 
 For open tables where the group changes regularly, keep a brief session log: one sentence per session noting which World tags changed and what major events occurred. When a player returns after missing several sessions, hand them the log and the current World tags. That is usually enough context to jump back in. Facet rewrites between sessions let a returning player update their character to reflect time away — "I've been traveling" or "I heard what happened to the Iron Covenant" — without requiring mechanical changes.
 

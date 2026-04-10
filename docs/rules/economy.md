@@ -34,6 +34,6 @@ Both currencies share the same structure: start 3, max 9. At milestones, you cho
 
 ## Physical Play
 
-Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible on the table. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
+Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
 
-Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the table and the GM.
+Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM.

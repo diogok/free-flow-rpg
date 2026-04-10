@@ -1,6 +1,6 @@
 # Three Fold Prism — System Reference v6
 
-> *2D6 · Card-Based · Fiction First*
+> *2D6 · Fiction First*
 > *"Every character is a Prism. Every truth is a tag."*
 
 ---
@@ -9,9 +9,11 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities), and characters defined by short phrases that are always true. Characters are built in minutes, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
+
+> **Card Edition.** Three Fold Prism also has a Card Edition — the same rules, but played entirely with cards instead of character sheets. Cards structure session zero, teach rules as they're dealt, and make all game state physically visible on the table. See the [Card Edition guide](docs/playing/card-edition.md) for details.
 
 ### The Rule of Threes
 
@@ -115,7 +117,7 @@ The Self Fold breaks apart the core of your identity into three distinct angles,
 
 **Root** — Where you're from, what shaped you, or what you carry from your past. "Of the Thornwall Marches." "From the Stacks." "Of the Floating Markets." This grounds your character in the fiction and gives the GM a world to pull from.
 
-Together, the Self Fold reads like the old Identity — "Stubborn Shield-Bearer of the Thornwall Marches" — but each part is a separate Facet with its own card, its own focus, and its own compel hooks.
+Together, the Self Fold reads like the old Identity — "Stubborn Shield-Bearer of the Thornwall Marches" — but each part is a separate Facet with its own focus and its own compel hooks.
 
 #### Bonds Fold — Who are you connected to?
 
@@ -137,7 +139,7 @@ Characters begin with **7 Facets** at session zero (Self 3 + Bonds 3 + Trouble).
 
 ### Tags
 
-A **tag** is anything in the game that can be focused and compelled. Tags are always true — if it's on the table, it's part of the fiction. Your character Facets are tags, but so are many other things:
+A **tag** is anything in the game that can be focused and compelled. Tags are always true — if it's in play, it's part of the fiction. Your character Facets are tags, but so are many other things:
 
 - **Facets** — Your character identity (the 9 Facets in your three Folds).
 - **Hits** — When you take harm, the injury you write down ("Burned Arms," "Shaken Confidence") is a tag immediately.
@@ -153,7 +155,7 @@ A **tag** is anything in the game that can be focused and compelled. Tags are al
 
 ## 3. Moves
 
-Moves are the things you can do when the fiction reaches a turning point. They're the verbs of the system — the specific mechanical actions available to players and the GM. Each move has its own card on the table, so anyone can read the rules at a glance.
+Moves are the things you can do when the fiction reaches a turning point. They're the verbs of the system — the specific mechanical actions available to players and the GM.
 
 There are seven player moves in Three Fold Prism.
 
@@ -167,7 +169,7 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 When a tag is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the tag helps — a sentence is enough.
 
-**Any tag on the table is fair game** — your own Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. If it's visible and relevant, you can focus it. An enemy's Hit ("Your 'Bleeding Leg' slows you down — I press the advantage"), a Scene tag ("The 'Narrow Catwalks' force single file — I block the path"), or an NPC's Facet ("Your 'Arrogance' blinds you to my approach") all work. NPCs with Focus can do the same to player tags.
+**Any tag in play is fair game** — your own Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. If it's active and relevant, you can focus it. An enemy's Hit ("Your 'Bleeding Leg' slows you down — I press the advantage"), a Scene tag ("The 'Narrow Catwalks' force single file — I block the path"), or an NPC's Facet ("Your 'Arrogance' blinds you to my approach") all work. NPCs with Focus can do the same to player tags.
 
 The timing of your focus determines its effect:
 
@@ -205,7 +207,7 @@ If you **accept** the compel, something interesting and difficult happens, and y
 
 Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
-Compels can target any tag on the table: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
+Compels can target any tag in play: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
 
 **Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus) or refuses (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
@@ -225,7 +227,7 @@ You can Set Up in two ways:
 - **With a Power** that creates Sparks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-The Spark goes on the table as a card or note, visible to everyone. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal. Anyone at the table can focus it, ally or enemy.
+Write the Spark down where everyone can see it — a shared notepad, index card, or whiteboard. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal. Anyone can focus it, ally or enemy.
 
 Sparks disappear when the fiction no longer supports them.
 
@@ -237,7 +239,7 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ### Use a Power
 
-You activate one of your Powers. This costs **1 Power**. The effect is whatever your Power card says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
+You activate one of your Powers. This costs **1 Power**. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
 Using a Power is a distinct move because it draws from a different resource pool. Your Focus fuels your narrative actions (focusing tags, declaring, refusing compels); your Power fuels your specialized abilities.
 
@@ -279,9 +281,9 @@ Both currencies share the same structure: start 3, max 9. At milestones, you cho
 
 ### Physical Play
 
-Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible on the table. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
+Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
 
-Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the table and the GM.
+Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM.
 
 #### Genre Resource Tracks (Optional)
 
@@ -326,7 +328,7 @@ When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a bou
 
 ### Skill Ratings
 
-Skills are rated from +0 to +5. Each rating has a name that doubles as a narrative description — when you look at your skill card, you see both the number and what it means about your character.
+Skills are rated from +0 to +5. Each rating has a name that doubles as a narrative description — the number and what it means about your character.
 
 | Rating | Name | What It Means |
 |--------|------|---------------|
@@ -337,13 +339,13 @@ Skills are rated from +0 to +5. Each rating has a name that doubles as a narrati
 | +4 | Master | Exceptional and renowned. A lifetime of dedication. |
 | +5 | Legendary | The best alive. Stories are told about you. |
 
-Each skill level has its own card. When you start with Fight at +3 (Expert), you hold a card that says "Fight — Expert +3." At a milestone, you might trade it for "Fight — Master +4." The card explains itself — no lookup tables needed.
+When you start with Fight at +3 (Expert), write "Fight — Expert +3" on your character sheet. At a milestone, you might upgrade it to "Fight — Master +4."
 
 ### Skill Array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
 
 At character creation, you distribute this array across your nine skills — one number to each. No restrictions on which Side gets what; you build the character you want.
 
-This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible in your card tableau.
+This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
 The three zeros are important. They create real gaps — things your character genuinely can't do well. A scholar with Combat 0, Stealth 0, and Endurance 0 is in real trouble when the fight starts. Those gaps drive the fiction, create opportunities for teamwork, and give the GM clear pressure points.
 
@@ -361,7 +363,7 @@ Powers are special abilities, spells, equipment effects, or techniques that set 
 
 > **"When I ___, I can ___."**
 
-That's it. The trigger describes the situation. The effect describes what happens. A reference card on the table lists example effects to guide creation, but the template is universal.
+That's it. The trigger describes the situation. The effect describes what happens. The template is universal.
 
 ### Example Effects
 
@@ -375,7 +377,7 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ### Starting Powers
 
-Characters start with **3 Powers**. Each is written on its own card. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
+Characters start with **3 Powers**, each written on the character sheet. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
 ### Powers Are Tags
 
@@ -396,14 +398,14 @@ Sparks are the second half of the game's design philosophy. Your Facets define w
 ### How Sparks Work
 
 - Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
-- Placed on the table as a card or note. Everyone can see them.
+- Written down where everyone can see them — a shared notepad, index card, or whiteboard.
 - **When a Spark is created, place one Focus token on it.** This token is free to use — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal.
-- **Anyone at the table can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
+- **Anyone can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
 - Sparks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Spark is gone.
 
 ### Scene Tags vs. Sparks
 
-The GM places **Scene tags** at the start of a scene — things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These are tags (focus, compel) but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting.
+The GM establishes **Scene tags** at the start of a scene — things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These are tags (focus, compel) but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting. Write them where everyone can see them.
 
 ---
 
@@ -441,9 +443,9 @@ When you take harm, fill the next open slot in the relevant Side. Write what hap
 
 **Big Hits**: When you fail a roll by a margin of 4 or more, you take **two Hits** in the same Side at once. A devastating blow skips past "scratch" straight to "real wound."
 
-### Hit Cards
+### Recording Hits
 
-Each Side has its own Hit cards, color-coded and pre-printed with common examples. When you take a Physical Hit, the GM hands you a **Physical Hit** card. You circle one of the pre-printed examples or write your own, and the slot is marked. Fast, physical, no ambiguity.
+When you take a Hit, write it in the next open slot on the relevant Side of your character sheet. Name the injury — "Burned Arms," "Shaken Confidence," "Caught Lying." It's now a tag immediately and can be focused and compelled.
 
 **Physical Hit examples**: Scratched / Winded / Bruised / Sprained / Burned / Bleeding / ___________
 
@@ -485,7 +487,7 @@ Burdens persist between sessions. They clear through fiction: time, treatment, a
 
 **Social Burden examples**: Known Liar / Exiled / Debt Owed / Enemy of the Crown / Disgraced Name / ___________
 
-Like Hit cards, Burden cards are Side-specific with pre-printed examples to circle or write in.
+Burdens are written on the character sheet in the relevant Side's Burden slot. Use the examples below or write your own.
 
 ### Hits Outside Combat
 
@@ -517,7 +519,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 ### Healing Dial
 
-The genre determines how harm clears. This is set during the World phase when you choose your setting, and it stays visible on the Genre & Tone card for the whole campaign.
+The genre determines how harm clears. This is set during the World phase when you choose your setting, and should be noted where everyone can reference it during play.
 
 | Dial | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing |
 |------|------------|------------|------------|---------|-------------------|
@@ -561,26 +563,26 @@ Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" 
 
 ## 11. Challenge Stacks
 
-A **Challenge Stack** is a multi-roll challenge broken into stages — a chase, a ritual, a heist, a siege, a complex negotiation. Each stage is a card with a situation and a skill check. The balance of successes and failures determines the outcome.
+A **Challenge Stack** is a multi-roll challenge broken into stages — a chase, a ritual, a heist, a siege, a complex negotiation. Each stage has a situation and a skill check. The balance of successes and failures determines the outcome.
 
 Use Challenge Stacks when a single roll would flatten something that deserves more space, when different skills should be relevant at different moments, and when you want escalating tension with a clear endpoint.
 
 ### Building a Stack
 
-The GM builds a Challenge Stack before the scene (or improvises one). A typical stack has **3 to 5 stage cards**.
+The GM builds a Challenge Stack before the scene (or improvises one). A typical stack has **3 to 5 stages**.
 
-Each stage card has:
+Each stage has:
 - **A situation**: What's happening right now. "The guards spot you crossing the courtyard." "The ritual circle flares and fights back."
 - **A skill** (or choice of skills) to resolve it.
 - **A difficulty**: Usually 9. Key moments can be 12.
 
 ### Running a Stack
 
-1. The GM reveals the top stage card and describes the situation.
+1. The GM describes the current stage.
 2. One or more characters attempt it. Help, Focus, and Powers all work normally.
-3. On success, the card goes to the **success column**. On failure, the **failure column**.
+3. Track the result as a **success** or **failure**.
 4. Each failure has an **immediate fictional consequence** — a guard raises the alarm, the ritual destabilizes, the target spots the tail. The stack isn't just a countdown; each stage is a scene beat.
-5. Reveal the next card. Repeat until the stack is empty.
+5. Move to the next stage. Repeat until the stack is done.
 
 ### Outcomes
 
@@ -656,31 +658,29 @@ At a Major Milestone, you may combine two existing Powers into one. The combined
 
 ## 14. The Phases (Session Zero)
 
-Session zero uses three Phases — **World**, **Character**, **Play** — and takes about 30 minutes. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept.
+Session zero uses three Phases — **World**, **Character**, **Play** — and takes about 30 minutes. Each Phase builds on the last.
 
 After the Phases are complete, you're in **the game** — the Phases don't repeat.
 
 ### World (15 minutes)
 
-The GM places shared reference cards on the table: the Welcome/GM Script card, the Core Roll card, and the Facets & Focus card. These stay on the table for the whole session as quick references. The GM also places Move cards and **safety tool cards** (see below) nearby.
+The GM explains the core rule: roll 2D6 + Skill to beat a number. Default difficulty is 9. That's the most important rule — everything else builds on it.
 
-The GM reads the Core Roll card aloud. This is the first and most important rule: roll 2D6 + Skill to beat a number.
-
-Before picking a genre, the table runs **CATS** — Concept, Aim, Tone, Subject Matter. The CATS card guides this conversation:
+Before picking a genre, the table runs **CATS** — Concept, Aim, Tone, Subject Matter:
 - **Concept**: What kind of story are we telling? One sentence.
 - **Aim**: What are the characters trying to do? What's the big-picture goal?
 - **Tone**: Lighthearted, dark, gritty, epic, comedic? Where on the spectrum?
 - **Subject matter**: What's off-limits? What should we lean into? What might be sensitive?
 
-Then the table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World tags**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
+Then the table picks a genre, names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World tags**: a place everyone has heard of, a faction that matters, and a threat or mystery. Write these where everyone can see them.
 
-The healing dial is also set during this Phase — the genre card suggests a default.
+The healing dial is also set during this Phase.
 
 ### Safety Tools
 
-Three Fold Prism includes safety tool cards that stay on the table during play. These are as much a part of the game as Move cards — they're there for anyone to use, any time, no questions asked.
+Three Fold Prism uses safety tools that are available throughout play — they're as much a part of the game as any rule, and anyone can use them at any time, no questions asked.
 
-**X Card** — Tap or hold up the X Card to remove or skip content that's making you uncomfortable. No explanation needed. The table adjusts and moves on. This is a hard stop — when someone uses it, the content is gone.
+**X Card** — Signal to remove or skip content that's making you uncomfortable. No explanation needed. The table adjusts and moves on. This is a hard stop — when someone uses it, the content is gone.
 
 **Script Change** — Four signals for adjusting the fiction in progress:
 - **Pause** — "I need a moment." The game stops, the table checks in.
@@ -688,30 +688,30 @@ Three Fold Prism includes safety tool cards that stay on the table during play. 
 - **Fast Forward** — "Let's skip past this part." The fiction jumps ahead.
 - **Resume** — "I'm good, let's keep going."
 
-Safety tools work because they're visible, physical, and require zero justification. Place them in the center of the table at session zero. The GM should use them once early — even casually — to normalize their use.
+Safety tools work because they're visible and require zero justification. Establish them at session zero. The GM should use them once early — even casually — to normalize their use.
 
 ### Character (10 minutes)
 
-The GM deals Facet cards **one at a time**, three rounds of dealing. All players fill in the same card before the next one is dealt. This creates a shared rhythm — everyone hears each other's Traits, Troubles, and connections as they emerge.
+The GM guides players through Facets **one at a time**. Everyone fills in the same Facet on their character sheet before moving to the next. This creates a shared rhythm — everyone hears each other's Traits, Troubles, and connections as they emerge.
 
-**Deal order**:
+**Order**:
 - **Self Fold**: Trait → Role → Root
 - **Bonds Fold**: World Bond → Drive → Party Bond (last, after everyone knows each other)
-- **Edge Fold**: Trouble (required) → two empty Free slots stay in the tableau
+- **Edge Fold**: Trouble (required) → two Free slots left blank for now
 
-Seven Facets are written. Two blank Edge Fold cards sit in the tableau as visible slots to fill during play.
+Seven Facets are written. The two Free Facet slots fill organically during play.
 
-Then players assign skills: distribute the array **3/2/2/1/1/1/0/0/0** across their nine skills. Each player picks up the appropriate skill cards (one per skill at the assigned rating). Then each player writes 3 Powers on blank Power cards.
+Then players assign skills: distribute the array **3/2/2/1/1/1/0/0/0** across their nine skills. Then each player writes 3 Powers on their character sheet.
 
 Take 3 Focus tokens and 3 Power tokens.
 
 ### Play
 
-The GM places a Scene tag card in the center. Describes the opening. Asks: "What do you do?"
+The GM establishes a Scene tag. Describes the opening. Asks: "What do you do?"
 
-The first Hit happens → the GM hands out the appropriate Side Hit card and explains how harm works.
+The first Hit happens → the GM explains how harm works and the player writes it on their sheet.
 
-The first Spark is set up → the GM places it on the table and explains how Sparks work.
+The first Spark is set up → the GM explains how Sparks work and it's written where everyone can see it.
 
 The rules teach themselves as they become relevant.
 
@@ -808,15 +808,13 @@ See the **High Fantasy Genre Kit** for a full spell catalog with Powers for Arca
 
 | Component | Starting | Maximum | Tracking |
 |-----------|----------|---------|---------|
-| Facets | 7 at session zero (grows to 9) | 9 (3 Folds × 3) | Cards |
-| Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | — | 6 cards (skills at +0 don't get a card) |
-| Powers | 3 | — | 3 cards |
-| Focus (Focus) | 3 | 9 | Tokens |
+| Facets | 7 at session zero (grows to 9) | 9 (3 Folds × 3) | Character sheet |
+| Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | +5 | Character sheet |
+| Powers | 3 | — | Character sheet |
+| Focus | 3 | 9 | Tokens |
 | Power (currency) | 3 | 9 | Tokens (different from Focus) |
-| Hits | 3 slots × 3 Sides (Physical / Mental / Social) | — | Side-specific Hit cards |
-| Burdens | 0 | 1 per Side (3 total) | Side-specific Burden cards |
-
-**Starting tableau**: 16 cards (7 Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers) + tokens. Skills at +0 don't get a card. Hits and Burdens are dealt as cards during play.
+| Hits | 3 slots × 3 Sides (Physical / Mental / Social) | — | Character sheet (per Side) |
+| Burdens | 0 | 1 per Side (3 total) | Character sheet (per Side) |
 
 ### The Threes
 
@@ -840,7 +838,7 @@ Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hi
 | **Hit** | Harm in a Side's track (Minor / Moderate / Severe). A tag once written. |
 | **Burden** | Lasting harm that persists between sessions. A tag once written. |
 | **The Choice** | Down or Burden — triggered by a 4th Hit in one Side |
-| **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |
+| **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. The GM prepares stages in advance or improvises them. |
 | **Succeed at a Cost** | When you miss by 1–2, the GM can offer success with a complication. |
 | **Strong Success** | Beat difficulty by 3+. Extra narrative advantage. |
 | **Hard Failure** | Miss difficulty by 3+. Things get worse than simple failure. |

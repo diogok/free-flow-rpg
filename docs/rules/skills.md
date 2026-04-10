@@ -35,7 +35,7 @@ When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a bou
 
 ## Skill Ratings
 
-Skills are rated from +0 to +5. Each rating has a name that doubles as a narrative description — when you look at your skill card, you see both the number and what it means about your character.
+Skills are rated from +0 to +5. Each rating has a name that doubles as a narrative description — the number and what it means about your character.
 
 | Rating | Name | What It Means |
 |--------|------|---------------|
@@ -46,13 +46,13 @@ Skills are rated from +0 to +5. Each rating has a name that doubles as a narrati
 | +4 | Master | Exceptional and renowned. A lifetime of dedication. |
 | +5 | Legendary | The best alive. Stories are told about you. |
 
-Each skill level has its own card. When you start with Fight at +3 (Expert), you hold a card that says "Fight — Expert +3." At a milestone, you might trade it for "Fight — Master +4." The card explains itself — no lookup tables needed.
+When you start with Fight at +3 (Expert), write "Fight — Expert +3" on your character sheet. At a milestone, you might upgrade it to "Fight — Master +4."
 
 ## Skill Array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
 
 At character creation, you distribute this array across your nine skills — one number to each. No restrictions on which Side gets what; you build the character you want.
 
-This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible in your card tableau.
+This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
 The three zeros are important. They create real gaps — things your character genuinely can't do well. A scholar with Combat 0, Stealth 0, and Endurance 0 is in real trouble when the fight starts. Those gaps drive the fiction, create opportunities for teamwork, and give the GM clear pressure points.
 

@@ -9,32 +9,16 @@
 
 Get everything ready before anyone sits down. Session zero runs smoothly when the materials are organized in advance.
 
-### Cards to Sort and Stack
+### What You Need
 
-- [ ] **Reference cards** (3): Welcome, The Roll, Facets
-- [ ] **Move cards** (7): Overcome, Focus, Compel, Declare, Set Up, Help, Use a Power
-- [ ] **Genre Suggestion cards** (6+): Pre-printed genre options, plus blank cards if the table wants to invent their own
-- [ ] **World Facet cards** (3): A Place Everyone Knows, A Faction That Matters, A Threat or Mystery
-- [ ] **Facet cards** per player (9 each): Trait, Role, Root, World Bond, Drive, Party Bond, Trouble, two blank Free Facet cards
-- [ ] **Skill cards**: Sorted by Side (Physical, Mental, Social) and rating (+1, +2, +3). Keep the +4 and +5 cards stored away — those come at milestones
-- [ ] **Blank Power cards** (3 per player)
-- [ ] **Skill Allocation Guide** card (1, shared)
-- [ ] **Power Reference** card (1, shared)
-
-### Tokens
-
+- [ ] **Character sheets** — one per player
 - [ ] **Focus tokens** — coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
 - [ ] **Power tokens** — a visually distinct second type. Same quantities
+- [ ] **Pencils** — one per player
+- [ ] **Scratch paper or index cards** — for World tags, Scene tags, and Sparks during play
+- [ ] **This script** — or your own notes from it
 
-### Other Materials
-
-- [ ] Pencils or fine-tip markers (one per player, for writing on cards)
-- [ ] Scratch paper (for notes, doodling, thinking)
-- [ ] The Genre & Tone card (the group will fill this in during the World phase)
-
-### Table Layout
-
-Clear the center of the table. You will place shared cards there throughout the process. Each player needs enough space in front of them for a tableau of about 16 cards arranged in rows.
+> **Card Edition?** If you're running the [Card Edition](card-edition.md), see that guide for the full card preparation checklist and dealing sequence. The process below works with just character sheets and tokens.
 
 ---
 
@@ -46,7 +30,7 @@ Before you start the Phases, take two minutes for a brief safety and consent che
 
 **Concept** — What is this game about?
 
-> "Three Fold Prism is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. The rules are built into the cards — you'll learn them as we go."
+> "Three Fold Prism is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. I'll walk you through the rules as we go — you don't need to read anything in advance."
 
 **Aim** — What kind of experience are we going for?
 
@@ -64,43 +48,30 @@ Give everyone a moment to speak. If your group uses safety tools like the X-Card
 
 ---
 
-## World Phase — The Table
+## World Phase — The Rules
 
-**Goal**: Place the shared reference cards and teach the one rule players need to know right now.
-
-### What to Do
-
-Place the three **Reference cards** in the center of the table where everyone can see them:
-- **Welcome** (R.1)
-- **The Roll** (R.2)
-- **Facets** (R.3)
-
-Place the seven **Move cards** nearby — these stay on the table for the whole game:
-- Overcome, Focus, Compel, Declare, Set Up, Help, Use a Power
-
-Don't explain the Move cards yet. They're there for reference. Players will encounter them naturally.
+**Goal**: Teach the one rule players need to know right now.
 
 ### What to Say
 
 > "Welcome to Three Fold Prism. We're going to build a world, create characters, and start playing."
 >
-> "Here's how this works. I'm going to deal you cards, one at a time. Each card teaches you one rule. By the time you've filled in all your cards, you'll know the system. You don't need to read a rulebook. You don't need to memorize anything. The cards will teach you as we go."
+> "I'll introduce the rules one at a time as we go. You don't need to read a rulebook or memorize anything. You'll learn by doing."
 
-Pick up the **Core Roll** reference card (R.2) and read it aloud:
+Explain the core roll:
 
 > "There's one rule to know right now: when the outcome of an action is uncertain and both success and failure would be interesting, you roll 2D6 plus a Skill and try to beat a target number. The default target is 9. That's it — 2D6 plus Skill, beat the number."
 >
 > "If you fail, something bad happens — but you also gain 1 Focus, which is a resource you can spend later to push your luck or shape the story. We'll get to that."
 
-Place the **Facets** reference card (R.3) visibly but don't read it in full yet.
+Then briefly introduce Facets:
 
-> "You'll also see this card about Facets. A Facet is a short phrase that's always true about your character. We're about to start creating those. Everything else — the moves, the economy, the combat — you'll learn by playing. Let's build a world."
+> "A Facet is a short phrase that's always true about your character. We're about to start creating those. Everything else — the moves, the economy, the combat — you'll learn by playing. Let's build a world."
 
 ### Tips
 
-- Don't over-explain. The temptation is to cover every rule. Resist it. The whole point of the card-based system is that players learn by doing.
-- If someone asks about a specific mechanic ("How does combat work?" "What are Powers?"), say: "Great question — we'll get to that. There's a card for it."
-- The Move cards sitting on the table will catch curious players' eyes. That's fine. Let them browse if they want, but don't walk through them.
+- Don't over-explain. The temptation is to cover every rule. Resist it. Players learn by doing.
+- If someone asks about a specific mechanic ("How does combat work?" "What are Powers?"), say: "Great question — we'll get to that."
 
 ### Transition
 
@@ -114,7 +85,7 @@ Place the **Facets** reference card (R.3) visibly but don't read it in full yet.
 
 ### Step 1: Choose the Genre
 
-Spread the **Genre Suggestion cards** across the center of the table.
+Present the genre options to the table. You can list them verbally, write them on the board, or use the genre table from the rules.
 
 ### What to Say
 
@@ -131,7 +102,7 @@ Give the group 2–3 minutes to browse, discuss, and settle on a genre. Common p
 
 ### What to Do
 
-Once a genre is chosen, fill in the **Genre & Tone card** (W.1) with:
+Once a genre is chosen, note the following where everyone can see them:
 - The genre name
 - The nine skills (three Physical, three Mental, three Social)
 - The tone
@@ -149,13 +120,11 @@ Read the skills aloud as you write them.
 
 ### Step 2: Create the World Facets
 
-Place the three **World Facet cards** (W.2, W.3, W.4) in the center of the table.
+Prepare three index cards, sticky notes, or a shared space to write the World tags.
 
 ### What to Say
 
 > "Now we're going to build three facts about this world — things everyone knows. These are World Facets. Like character Facets, they're always true, and they'll come up during play. We're going to fill these in together."
-
-Pick up W.2:
 
 > "First: **A Place Everyone Knows.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest — somewhere that matters. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of. What comes to mind?"
 
@@ -163,13 +132,9 @@ Pick up W.2:
 
 Let the table riff. Someone will throw out an idea. Others will build on it. Write down what the group agrees on. Don't overthink it — the first good idea is usually the right one.
 
-Pick up W.3:
-
 > "Next: **A Faction That Matters.** What's an organization, group, or power in this world? A guild, a government, a corporation, a cult, a resistance — who's pulling strings? What do they want?"
 
 Same process. Let the table talk, then capture the answer.
-
-Pick up W.4:
 
 > "Last: **A Threat or Mystery.** What's the biggest danger or unanswered question in this world right now? Something everyone is worried about, scared of, or trying to solve."
 
@@ -188,19 +153,19 @@ Pick up W.4:
 
 ## Character Phase — The Characters
 
-**Goal**: Deal Facet cards one at a time. Everyone fills in the same card before the next one is dealt. By the end, each player has seven written Facets and two blank Edge slots.
+**Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Edge slots.
 
-This is the heart of session zero. The deal order is deliberate: each card builds on the last, and the Party Bond comes last because players need to know each other's characters first.
+This is the heart of session zero. The order is deliberate: each Facet builds on the last, and the Party Bond comes last because players need to know each other's characters first.
 
-**Deal order**: Trait, Role, Root, World Bond, Drive, Trouble, Party Bond.
+**Order**: Trait, Role, Root, World Bond, Drive, Trouble, Party Bond.
 
 ### Ground Rules
 
-> "I'm going to deal you cards one at a time. Each card has a prompt on it — it tells you what to write. Fill it in, then read what you wrote aloud to the table. Everyone shares before we move to the next card. This is how we learn about each other's characters."
+> "I'm going to walk you through your Facets one at a time. I'll tell you what each one is, you'll write it on your character sheet, then read it aloud to the table. Everyone shares before we move on. This is how we learn about each other's characters."
 
 ### Card 1: Trait (Self Fold)
 
-Deal one **Trait card** (F.1) to each player.
+Have each player find the **Trait** line on their character sheet (Self Fold).
 
 ### What to Say
 
@@ -228,7 +193,7 @@ Once everyone has written, go around the table:
 
 ### Card 2: Role (Self Fold)
 
-Deal one **Role card** (F.2) to each player.
+Move to the **Role** line on the character sheet (Self Fold).
 
 ### What to Say
 
@@ -251,7 +216,7 @@ Same rhythm. Write, then share aloud. Together with the Trait, characters start 
 
 ### Card 3: Root (Self Fold)
 
-Deal one **Root card** (F.3) to each player.
+Move to the **Root** line (Self Fold).
 
 ### What to Say
 
@@ -268,13 +233,13 @@ Sharing Roots often sparks conversation. Players start connecting their backstor
 ### Tips
 
 - The Self Fold now reads as a single identity: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
-  > "Notice how your three Self Fold cards read together like a title. But each one is a separate Facet — each one can be focused independently, and the GM can compel each one separately."
+  > "Notice how your three Self Fold Facets read together like a title. But each one is separate — each one can be focused independently, and the GM can compel each one separately."
 - This is a good moment to briefly reinforce what Facets do:
   > "Remember: Facets are always true. If your Root says you're from the Thornwall Marches, that's a fact — people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
 
 ### Card 4: World Bond (Bonds Fold)
 
-Deal one **World Bond card** (F.4) to each player.
+Move to the **World Bond** line (Bonds Fold).
 
 ### What to Say
 
@@ -296,7 +261,7 @@ This card takes a bit longer. Players are making a choice about how their charac
 
 ### Card 5: Drive (Bonds Fold)
 
-Deal one **Drive card** (F.5) to each player.
+Move to the **Drive** line (Bonds Fold).
 
 ### What to Say
 
@@ -318,7 +283,7 @@ Drives often align with or respond to the World Facets. If the Threat is "The Bl
 
 ### Card 6: Trouble (Edge Fold)
 
-Deal one **Trouble card** (F.7) to each player.
+Move to the **Trouble** line (Edge Fold).
 
 ### What to Say
 
@@ -341,7 +306,7 @@ Some players write Trouble easily — they already know their character's flaw. 
 
 ### Card 7: Party Bond (Bonds Fold — LAST)
 
-This card comes last for a reason. Now deal one **Party Bond card** (F.6) to each player.
+This comes last for a reason. Now move to the **Party Bond** line (Bonds Fold).
 
 ### What to Say
 
@@ -368,22 +333,21 @@ This is often the most fun card. Players laugh, point at each other, negotiate. 
 
 ### The Blank Slots
 
-Now deal the two **Free Facet cards** (F.8 and F.9) to each player.
+Point out the two **Free Facet** lines on the character sheet (Edge Fold).
 
 ### What to Say
 
-> "These last two cards go into your Edge Fold, but you leave them blank. These are your Free Facet slots. During play, when you discover something about your character — a signature item, a catchphrase, a secret, a reputation — you write it on one of these cards and it's immediately a Facet."
+> "These last two spots in your Edge Fold stay blank for now. These are your Free Facet slots. During play, when you discover something about your character — a signature item, a catchphrase, a secret, a reputation — you write it here and it's immediately a Facet."
 >
 > "Don't worry about your character being 'incomplete.' Seven Facets is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
 
 ### Tips
 
 - Some players will want to fill these immediately. Gently redirect: "Save them. The best Free Facets are the ones you discover in play."
-- Place the blank cards visibly in the tableau. They're slots, not missing cards.
 
-### Tableau Check
+### Character Sheet Check
 
-At this point, each player's tableau should have nine Facet cards arranged in three rows:
+At this point, each player's character sheet should have nine Facets arranged in three Folds:
 
 ```
 SELF FOLD:   [Trait]       [Role]        [Root]
@@ -399,11 +363,9 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 ## Character Phase — The Powers
 
-**Goal**: Assign skills, pick skill cards, write three Powers, take tokens.
+**Goal**: Assign skills, write three Powers, take tokens.
 
 ### Step 1: Assign Skills
-
-Place the **Skill Allocation Guide** card (SA.1) in the center of the table.
 
 ### What to Say
 
@@ -419,13 +381,11 @@ Give players a minute or two. This is usually fast — most players know what th
 
 ### What to Do
 
-Once a player has assigned their numbers, hand them the matching **Skill cards** — one card per skill at the assigned rating.
-
-> "Find the card for each skill at its rating. If you put Fight at Expert +3, take the Physical Skill card that says Expert +3, and write 'Fight' on it."
+Once a player has assigned their numbers, have them write each skill and its rating on their character sheet.
 
 ### What to Say About the Zeros
 
-> "Skills rated +0 don't get a card. That's deliberate. The three gaps in your tableau show your weaknesses at a glance. When you look at your cards, you can immediately see what you can't do."
+> "Skills rated +0 are still skills — you just don't have any training. Those gaps show your weaknesses at a glance. When you look at your sheet, you can immediately see what you can and can't do."
 
 ### Tips
 
@@ -435,7 +395,7 @@ Once a player has assigned their numbers, hand them the matching **Skill cards**
 
 ### Step 2: Write Powers
 
-Place the **Power Reference** card (PR.1) on the table. Deal three blank **Power cards** to each player.
+Have each player find the Powers section on their character sheet.
 
 ### What to Say
 
@@ -445,7 +405,7 @@ Place the **Power Reference** card (PR.1) on the table. Deal three blank **Power
 >
 > "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Power to use."
 
-Read examples from the Power Reference card:
+Give some example effects:
 
 > "Here are some example effects:"
 >
@@ -459,7 +419,7 @@ Read examples from the Power Reference card:
 
 ### What to Wait For
 
-Powers take the longest of any card in this Phase. Players want to get these right. Give them 2–3 minutes.
+Powers take the longest of any step in this Phase. Players want to get these right. Give them 2–3 minutes.
 
 > "You have three Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
 
@@ -483,25 +443,25 @@ Powers take the longest of any card in this Phase. Players want to get these rig
 >
 > "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
 
-### Tableau Check
+### Character Sheet Check
 
-Each player should now have their full starting tableau:
+Each player's character sheet should now be complete:
 
 ```
 SELF FOLD:   [Trait]       [Role]        [Root]
 BONDS FOLD:  [World Bond]  [Drive]       [Party Bond]
 EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
-SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  (3 gaps for +0 skills)
+SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  [+0]  [+0]  [+0]
 POWERS:      [Power 1]     [Power 2]     [Power 3]
 
 Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 ```
 
-16 cards total (7 Facets + 2 blank Edge slots + 6 Skill cards + 3 Powers) plus tokens. This is a complete starting character.
+Seven Facets, nine skills, three Powers, plus tokens. This is a complete starting character.
 
 ### Transition
 
-> "You've got your characters. You've got a world. You've got skills and powers. There's nothing left to explain — everything you need is on the table in front of you."
+> "You've got your characters. You've got a world. You've got skills and powers. There's nothing left to explain — everything you need is on your sheet."
 >
 > "Let's play."
 
@@ -513,13 +473,13 @@ Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 
 ### What to Do
 
-1. Place a **Scene Facet card** in the center of the table. Write something evocative on it — the environment, the mood, the immediate situation.
+1. Establish a **Scene tag**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
 2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Bond.
 3. Ask the question.
 
 ### What to Say
 
-Place the Scene Facet and describe the scene. Here's an example structure:
+Write the Scene tag and describe the scene. Here's an example structure:
 
 > "The scene is [Scene Facet — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
 >
@@ -531,11 +491,11 @@ Place the Scene Facet and describe the scene. Here's an example structure:
 
 You don't explain the remaining rules up front. You teach them as they become relevant. Here's when each rule typically first appears:
 
-**The first roll**: A player tries something uncertain. Point to the Overcome card.
+**The first roll**: A player tries something uncertain.
 > "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
 
 **The first Focus**: A player rolls and wants to push the result, or a Facet is clearly relevant.
-> "Your Facet is relevant here. You can spend 1 Focus to Focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
+> "Your Facet is relevant here. You can spend 1 Focus to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
 
 **The first failure**: A player misses a roll.
 > "You fail. But you gain 1 Focus — take a token. That failure just fueled your next big moment."
@@ -544,10 +504,10 @@ You don't explain the remaining rules up front. You teach them as they become re
 > "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus — you go in. Refuse it and spend 1 Focus — you push past the instinct. What do you do?"
 
 **The first Hit**: A player takes harm.
-> "You take a Physical Hit." Hand them a Physical Hit card. "Circle one of these or write your own — Scratched, Winded, Bruised, whatever fits. This is now a Facet. It's always true. You can Focus it, and I can Compel it."
+> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can compel it."
 
 **The first Spark**: A player tries to create an advantage.
-> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Place a Spark card on the table. "The first time anyone Focuses this Spark, it's free. After that, it costs 1 Focus like any other. And anyone can Focus it — your allies or your enemies."
+> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus like any other. And anyone can focus it — your allies or your enemies."
 
 **The first Power use**: A player activates a Power.
 > "Spend 1 Power. Your Power fires. Read the effect — that's what happens."
@@ -557,7 +517,7 @@ You don't explain the remaining rules up front. You teach them as they become re
 - Start with action or tension. Don't open with "you're in a tavern." Open with "the tavern door splinters inward and three figures in iron masks step through."
 - Touch at least two players' Facets in the first scene. Compel early. Let players see the Focus economy in motion.
 - The first combat doesn't need to be hard. A few Mooks (+2, 1 Hit each) let players learn the system without anyone facing The Choice.
-- If a player forgets a rule, point to the card. "Read the Focus card — it's right there." The cards are the rules.
+- If a player forgets a rule, explain it briefly. The rules are simple enough to restate in a sentence.
 - Don't rush. The first scene is where the game clicks. Let players explore their characters.
 
 ### Common First-Session Questions
@@ -571,14 +531,14 @@ You don't explain the remaining rules up front. You teach them as they become re
 **"When do I get Focus back?"**
 > Accept a compel: +1 Focus. Fail a roll: +1 Focus. Take a risk: +1 Focus. You reset to your starting amount at the end of the session.
 
-**"What are the blank Edge cards for?"**
-> When you discover something about your character during play — a signature item, a catchphrase, a secret — write it on a blank card. It becomes a Facet immediately.
+**"What are the blank Edge slots for?"**
+> When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
 
 **"What happens when I run out of Focus?"**
 > You can't Focus Facets, Declare facts, or refuse compels. You'll want to accept the next compel that comes your way to refill.
 
 **"How does healing work?"**
-> Point to the healing dial on the Genre & Tone card. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
+> Check the healing dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
 
 ---
 
@@ -587,11 +547,11 @@ You don't explain the remaining rules up front. You teach them as they become re
 | Phase | What Happens |
 |-------|--------------|
 | CATS | Safety, consent, expectations |
-| World — The Table | Place reference cards, read the core roll aloud |
+| World — The Rules | Explain the core roll |
 | World — The World | Pick genre, name 9 skills, set tone/healing dial, create 3 World tags |
-| Character — The Characters | Deal 7 Facet cards one at a time, place 2 blank Edge slots |
-| Character — The Powers | Assign skill array, pick skill cards, write 3 Powers, take tokens |
-| Play | Place Scene tag, describe opening, "What do you do?" |
+| Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
+| Character — The Powers | Assign skill array, write 3 Powers, take tokens |
+| Play | Establish Scene tag, describe opening, "What do you do?" |
 
 ---
 
@@ -599,14 +559,14 @@ You don't explain the remaining rules up front. You teach them as they become re
 
 **Use the [First Session Guide](first-session.md).** It covers round-the-table teaching during session zero, which rules to hold back until play, and a scene-by-scene blueprint for introducing mechanics through fiction. Read it before your first game.
 
-**Trust the cards.** The entire system is designed so the cards teach the rules. You don't need to front-load explanations. Deal the card, read the prompt, let the player fill it in. By the end, they know the system — they just don't realize they learned it.
+**Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 
-**The blanks are a feature.** Two blank Edge Fold slots and three gaps where +0 skills would be. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, six skill cards, and three Powers is a full starting character. The blanks are room to grow.
+**The blanks are a feature.** Two blank Edge Fold slots and three untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, nine skills, and three Powers is a full starting character. The blanks are room to grow.
 
 **Compel early, compel often.** The Focus economy depends on compels. If you don't offer compels, players run out of Focus and the game stalls. Compel in the first scene. Compel Trouble. Compel Traits. Compel the Scene Facet. Every compel is an offer: "Something interesting happens, and you get paid."
 
 **Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Bond of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
 
-**The Party Bond is last for a reason.** Players need to hear each other's Traits, Roles, and Troubles before they can form meaningful connections. If you deal the Party Bond too early, you get generic bonds. Dealt last, you get specificity: "Marcus : He reminds me of someone I failed."
+**The Party Bond is last for a reason.** Players need to hear each other's Traits, Roles, and Troubles before they can form meaningful connections. If you introduce the Party Bond too early, you get generic bonds. Done last, you get specificity: "Marcus : He reminds me of someone I failed."
 
 **Have fun.** Session zero is collaborative creation. The table is building something together. If people are laughing, arguing about the world, and getting excited about their characters, you're doing it right. The rules will come. The story will come. Start with the people.

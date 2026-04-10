@@ -5,6 +5,22 @@
 
 ---
 
+## Traditional vs. Card Edition
+
+### Chosen (v6.2): Two play modes, traditional is default
+
+The system is a **traditional RPG** — character sheet, dice, tokens. Cards are an optional play mode called the **Card Edition** that adds a guided, tactile layer on top of the same rules.
+
+**Why the split**: The mechanics were never card-dependent. 2D6 + Skill, written Facets, token economies — none of that requires cards. But the original v6 writing treated cards as *the* way to play, which made the system feel like it required them. This created a false barrier to entry and obscured that Three Fold Prism works perfectly with just a character sheet and dice.
+
+**Traditional mode** (default): Character sheet + pencil + dice + tokens. Session zero is a guided conversation. Hits are written on the sheet. Scene tags and Sparks are written on a shared notepad or index cards. No printing required beyond the character sheet.
+
+**Card Edition**: Same rules, but cards replace the character sheet (a "tableau"), structure session zero through a dealing sequence, and make all game state physically visible. More guided, more tactile, more prep. Ideal for new groups, conventions, and tables that want the game to teach itself.
+
+**What this resolved**: The game is no longer described as "card-based" in any tagline or introduction. The core rules reference (`system-design.md`) is fully card-neutral. Card-specific content lives in `card-specs.md` (design/print specs) and `docs/playing/card-edition.md` (the player/GM guide for card play).
+
+---
+
 ## Game Name
 
 ### Chosen (v6): Three Fold Prism (codename)

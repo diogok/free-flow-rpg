@@ -100,9 +100,9 @@ These aren't part of the Three Fold Prism rules — they're table tools that wor
 
 Some groups don't have the same players every session. Three Fold Prism supports this by design:
 
-- Characters are self-contained on cards. A player who misses a session takes their cards home.
+- Characters are self-contained on a single sheet. A player who misses a session takes their sheet home.
 - Session-end resets (Focus and Power return to starting values) mean no one is disadvantaged by missing a session.
-- World Facets and Scene Facets are shared knowledge — a returning player can look at the table and know where the story is.
+- World tags and Scene tags are shared knowledge — a returning player can review them and know where the story is.
 - Facet rewriting between sessions lets a player update their character to reflect what happened while they were away.
 
 For open tables, keep a brief log of World Facet changes and major events. A sentence per session is enough.
@@ -119,7 +119,7 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not offering enough compels. The Focus economy depends on compels as its primary fuel source. Failure gives Focus too, but compels are the mechanism you control.
 
-**The fix**: Target 2-3 compel offers per scene. Not all will be accepted — that's fine. Scan the tableau: every Facet, every Hit, every Burden is a compel opportunity. Trouble is always there. Use it.
+**The fix**: Target 2-3 compel offers per scene. Not all will be accepted — that's fine. Scan each character sheet: every Facet, every Hit, every Burden is a compel opportunity. Trouble is always there. Use it.
 
 ### Setting Difficulties Too High
 
@@ -151,7 +151,7 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not placing Scene Facets, or you're placing them and forgetting they exist.
 
-**The fix**: Every scene gets at least one Scene Facet. In combat, write it on a card and put it in the center of the table. Reference it in your descriptions. Compel it. When a player looks for an opportunity, point them at the Scene Facet. "The Scene Facet is 'Narrow Catwalks.' What does that mean for your plan?"
+**The fix**: Every scene gets at least one Scene tag. In combat, write it where everyone can see it. Reference it in your descriptions. Compel it. When a player looks for an opportunity, point them at the Scene tag. "The Scene tag is 'Narrow Catwalks.' What does that mean for your plan?"
 
 ### Treating Combat as the Only Source of Hits
 
@@ -159,7 +159,7 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not inflicting harm outside of combat. A cutting insult is a Social Hit. A terrifying revelation is a Mental Hit. A public betrayal is a Social Hit. Harm happens in every kind of scene, not just fights.
 
-**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — "Humiliated" goes on the card. When a player learns something horrifying, that's a Mental Hit — "Shaken" goes on the card. Apply Hits wherever the fiction supports them, across all three Sides.
+**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — write "Humiliated" on the sheet. When a player learns something horrifying, that's a Mental Hit — write "Shaken" on the sheet. Apply Hits wherever the fiction supports them, across all three Sides.
 
 ---
 
@@ -169,7 +169,7 @@ Use this at the start and end of each session.
 
 ### Start of Session
 
-- [ ] Review each PC's tableau: Facets, Hits, Burdens, Focus, Power
+- [ ] Review each PC's sheet: Facets, Hits, Burdens, Focus, Power
 - [ ] Note which Facets you want to target for compels this session
 - [ ] Prepare 1-2 Scene Facets for your opening scene
 - [ ] Check the healing dial — which Hits carried over?

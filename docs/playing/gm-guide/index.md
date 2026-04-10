@@ -11,7 +11,7 @@ You have three jobs at the table:
 
 **Make the world feel real.** When a player says "I walk into the market," you don't say "there's a market." You say "the awnings are dripping from last night's rain, and a fishmonger is shouting at a dockhand who just dropped a crate of eels." The world exists whether the players look at it or not. NPCs have their own problems. Weather happens. Things break. The Blight keeps spreading even when nobody's investigating it.
 
-**Make the characters' lives interesting.** Not easy. Not hard. Interesting. A character with the Facet "Stubborn" should face situations where stubbornness is both their greatest strength and the thing that gets them into the worst trouble. Look at every Facet on every character's tableau and ask yourself: "How can I put pressure on this?"
+**Make the characters' lives interesting.** Not easy. Not hard. Interesting. A character with the Facet "Stubborn" should face situations where stubbornness is both their greatest strength and the thing that gets them into the worst trouble. Look at every Facet on every character sheet and ask yourself: "How can I put pressure on this?"
 
 **Play to find out what happens.** You don't know the ending. You don't have a script. You have a world, a threat, and a handful of NPCs with agendas — and then the players walk in and everything shifts. Your job is to present situations, not outcomes. Let the dice and the fiction surprise you.
 
@@ -26,7 +26,7 @@ You are not the enemy. You are not trying to kill the characters. You are the wo
 Every scene needs four things:
 
 1. **A location.** Where are we? Ground it in a specific place, not a vague space.
-2. **A Scene Facet.** Write it on a card and put it in the center of the table. "Rain-Soaked Docks at Midnight." "The Senate Chamber, All Eyes on You." "Collapsing Mine Shaft." This is a Facet — it's always true, it can be focused, and you can compel it.
+2. **A Scene tag.** Write it where everyone can see it. "Rain-Soaked Docks at Midnight." "The Senate Chamber, All Eyes on You." "Collapsing Mine Shaft." This is a tag — it's always true, it can be focused, and you can compel it.
 3. **Stakes.** What's at risk? What happens if the players do nothing? If there's nothing at stake, it's not a scene — it's a transition. Summarize the transition and move on.
 4. **The question.** "What do you do?" This is the most powerful sentence in the game. Ask it and shut up. Let the players drive.
 

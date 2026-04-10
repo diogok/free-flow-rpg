@@ -1,5 +1,5 @@
 site_name: Three Fold Prism
-site_description: "2D6 · Card-Based · Fiction First — A genre-agnostic tabletop RPG"
+site_description: "2D6 · Fiction First — A genre-agnostic tabletop RPG"
 
 theme:
   name: material
@@ -64,6 +64,7 @@ nav:
     - Session Zero: playing/session-zero.md
     - First Session Guide: playing/first-session.md
     - Quick Reference: playing/session-zero-quick.md
+    - Card Edition: playing/card-edition.md
     - GM Guide:
       - Running the Game: playing/gm-guide/index.md
       - The Compel Engine: playing/gm-guide/compels.md
@@ -72,6 +73,9 @@ nav:
       - Harm & Healing: playing/gm-guide/harm.md
       - Sparks & Scenes: playing/gm-guide/sparks.md
       - Advanced Topics: playing/gm-guide/advanced.md
+      - Campaign Pacing: playing/gm-guide/pacing.md
+      - Social & Mental Encounters: playing/gm-guide/social-mental.md
+      - Consumables: playing/gm-guide/consumables.md
   - High Fantasy:
     - Overview: high-fantasy/index.md
     - Skills: high-fantasy/skills.md
@@ -81,9 +85,20 @@ nav:
     - World Facets: high-fantasy/world-facets.md
     - Sample Characters: high-fantasy/characters.md
     - The Hollow Crown: high-fantasy/the-hollow-crown.md
+  - Cyberpunk:
+    - Overview: cyberpunk/index.md
+    - Skills: cyberpunk/skills.md
+    - Sample Powers: cyberpunk/powers.md
+    - Sample Characters: cyberpunk/characters.md
+    - World Facets: cyberpunk/world-facets.md
+  - Modern Horror:
+    - Overview: modern-horror/index.md
+    - Skills: modern-horror/skills.md
+    - Sample Powers: modern-horror/powers.md
+    - Sample Characters: modern-horror/characters.md
+    - World Facets: modern-horror/world-facets.md
   - Reference:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
     - Genre Table: reference/genre-table.md
-  - Lite: lite.md
   - Sheets: sheets.md

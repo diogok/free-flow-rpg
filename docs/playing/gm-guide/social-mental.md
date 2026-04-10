@@ -38,7 +38,7 @@ Play Talkers like Hitters play in combat -- aggressively. A Talker doesn't wait 
 
 **Compel player Facets.** A Talker who knows a character's Trouble will use it. "Your Trouble says 'I can't resist a deal.' The merchant prince is offering you terms that are too good, and he knows you know it. He's counting on your greed." That's a compel -- the Talker is using the character's own nature against them.
 
-**Deal Social Hits.** When a character fails a social roll against a Talker, the consequence is a Social Hit. Write it on the card. It's a tag now, and it's true.
+**Inflict Social Hits.** When a character fails a social roll against a Talker, the consequence is a Social Hit. Write it on the character sheet. It's a tag now, and it's true.
 
 ### Social Harm Examples
 

@@ -86,7 +86,7 @@ This makes consumable Facets quietly powerful. A character with "Herbalist's Sat
 
 Sometimes a consumable shows up during play rather than being part of a Facet. A character finds a healing potion in a dungeon, picks up a grenade from a fallen enemy, or receives a single-use scroll from an NPC.
 
-Handle these as Sparks. Write "Healing Potion" on a card and place it with the character's tableau. It's a tag -- it can be focused. When the character uses it (focuses it to clear 1 Hit, or focuses it for some other appropriate effect), it's consumed. Discard the card.
+Handle these as Sparks. Write "Healing Potion" on the character sheet or an index card. It's a tag -- it can be focused. When the character uses it (focuses it to clear 1 Hit, or focuses it for some other appropriate effect), it's consumed. Cross it off.
 
 The first focus on any Spark is free. That means a found consumable costs nothing to use -- which is exactly what a consumable should be. After the first use, if somehow the Spark persists (a multi-dose potion, for example), subsequent focuses cost 1 Focus each.
 

@@ -1,6 +1,6 @@
 # Moves
 
-Moves are the things you can do when the fiction reaches a turning point. They're the verbs of the system — the specific mechanical actions available to players and the GM. Each move has its own card on the table, so anyone can read the rules at a glance.
+Moves are the things you can do when the fiction reaches a turning point. They're the verbs of the system — the specific mechanical actions available to players and the GM.
 
 There are seven player moves in Three Fold Prism.
 
@@ -12,7 +12,7 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 ## Focus
 
-When a tag is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how the tag helps — a sentence is enough. **Any tag on the table works** — your Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. NPCs with Focus tokens can focus player tags the same way.
+When a tag is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how the tag helps — a sentence is enough. **Any tag in play works** — your Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. NPCs with Focus tokens can focus player tags the same way.
 
 The timing of your focus determines its effect:
 
@@ -47,7 +47,7 @@ If you **accept** the compel, something interesting and difficult happens, and y
 
 Compels are the engine of the game. They generate story, fuel the Focus economy, and make Facets matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
-Compels can target any tag: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks on the table. The best sessions are the ones where compels flow naturally from the fiction.
+Compels can target any tag in play: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
 
 **Players can suggest compels on NPC tags too.** "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." The GM decides whether to run it.
 
@@ -60,7 +60,7 @@ You can Set Up in two ways:
 - **With a Power** that creates Sparks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-The Spark goes on the table as a card or note, visible to everyone. The **first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus. Anyone at the table can focus it, ally or enemy.
+Write the Spark down where everyone can see it. The **first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus. Anyone can focus it, ally or enemy.
 
 Sparks disappear when the fiction no longer supports them.
 
@@ -72,6 +72,6 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ## Use a Power
 
-You activate one of your Powers. This costs **1 Power** (Power Point). The effect is whatever your Power card says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
+You activate one of your Powers. This costs **1 Power**. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
 Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.

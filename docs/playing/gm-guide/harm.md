@@ -44,7 +44,7 @@ Big Hits are dramatic moments. Narrate them accordingly. Don't just say "you tak
 
 ## Making Burdens Meaningful
 
-A Burden isn't just a mechanical penalty — it's a Facet, which means it's always true. "Broken Arm" doesn't just sit on a card. It means you can't climb easily, you struggle to hold a shield, and the pain keeps you up at night.
+A Burden isn't just a mechanical penalty — it's a tag, which means it's always true. "Broken Arm" doesn't just sit on the character sheet. It means you can't climb easily, you struggle to hold a shield, and the pain keeps you up at night.
 
 **Work the Burden into the fiction.** Reference it when it's relevant. When the character with "Chronic Pain" tries to sprint, mention the pain flaring up — even if you're not compelling it. The Burden exists in every scene, not just when it's mechanically convenient.
 

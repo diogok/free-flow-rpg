@@ -4,7 +4,7 @@ Powers are special abilities, spells, equipment effects, or techniques that set 
 
 > **"When I ___, I can ___."**
 
-That's it. The trigger describes the situation. The effect describes what happens. A reference card on the table lists example effects to guide creation, but the template is universal.
+That's it. The trigger describes the situation. The effect describes what happens. The template is universal.
 
 ## Example Effects
 
@@ -18,7 +18,7 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ## Starting Powers
 
-Characters start with **3 Powers**. Each is written on its own card. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
+Characters start with **3 Powers**, each written on the character sheet. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
 ## Powers Are Facets
 

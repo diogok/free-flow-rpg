@@ -4,7 +4,7 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities), and characters defined by short phrases that are always true. Characters are built in minutes, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
 
@@ -16,19 +16,17 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 
 | Component | Starting | Maximum | Tracking |
 |-----------|----------|---------|---------|
-| Facets | 7 at session zero (grows to 9) | 9 (3 Folds x 3) | Cards |
-| Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | -- | 6 cards (skills at +0 don't get a card) |
-| Powers | 3 | -- | 3 cards |
+| Facets | 7 at session zero (grows to 9) | 9 (3 Folds x 3) | Character sheet |
+| Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | +5 | Character sheet |
+| Powers | 3 | -- | Character sheet |
 | Focus | 3 | 9 | Tokens |
 | Power | 3 | 9 | Tokens (different from Focus) |
-| Hits | 3 slots x 3 Sides (Physical / Mental / Social) | -- | Side-specific Hit cards |
-| Burdens | 0 | 1 per Side (3 total) | Side-specific Burden cards |
-
-**Starting tableau**: 16 cards (7 Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers) + tokens. Skills at +0 don't get a card. Hits and Burdens are dealt as cards during play.
+| Hits | 3 slots x 3 Sides (Physical / Mental / Social) | -- | Character sheet (per Side) |
+| Burdens | 0 | 1 per Side (3 total) | Character sheet (per Side) |
 
 ## The Three Phases
 
-Session zero uses three Phases — **World**, **Character**, **Play**. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept. After the Phases are complete, you're in the game.
+Session zero uses three Phases — **World**, **Character**, **Play**. Each Phase builds on the last. The GM guides each step, introducing one concept at a time. After the Phases are complete, you're in the game.
 
 For the full session zero process, see the [Session Zero Script](../playing/session-zero.md) or the [Quick Reference](../playing/session-zero-quick.md).
 

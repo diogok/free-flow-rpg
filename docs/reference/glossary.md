@@ -27,7 +27,7 @@
 | **Drive** | Bonds Fold. What drives you right now. Can change between sessions. |
 | **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best compel hook. Required at session zero. |
 | **Free Facet** | Edge Fold (×2). Anything — item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Tableau** | The physical spread of cards in front of a player. Starting: 16 cards (7 Facets + 2 blank Edge + 6 Skills + 3 Powers) + tokens. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 9 Skills, 3 Powers, Hit/Burden tracks, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
 
 ---
 
@@ -42,7 +42,7 @@
 | **Take a Risk** | Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated compel. GM can veto if it doesn't make things harder. |
 | **Set Up** | Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Help** | Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
-| **Use a Power** | Activate a Power. Cost: 1 Power token. Effect as written on the Power card. |
+| **Use a Power** | Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
 
 ---
 
@@ -63,7 +63,7 @@
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a tag** — cannot be focused or compelled. |
 | **Side** | A domain of action and harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has three Skills and three Hit slots. |
 | **Skill Array** | Starting allocation: 3/2/2/1/1/1/0/0/0 across nine skills. |
-| **Untrained (+0)** | No card in the tableau — gaps show weaknesses. |
+| **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
 | **Practiced (+2)** | Reliable under pressure. You do this regularly. |
 | **Expert (+3)** | Among the best around. People seek you out. Starting maximum. |
@@ -87,7 +87,7 @@
 |------|-----------|
 | **Spark** | A temporary tag created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it — allies or enemies. Disappears when fiction no longer supports it. |
 | **Scene tag** | A tag placed by the GM at the start of a scene. "Moonless Night." "Narrow Catwalks." Works like a Spark but isn't created by player action. |
-| **World tag** | A tag about the setting, created during session zero. A place, a faction, or a threat. Stays on the table all game. |
+| **World tag** | A tag about the setting, created during session zero. A place, a faction, or a threat. Active for the whole campaign. |
 
 ---
 
@@ -123,7 +123,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World tags), **Character** (Facets dealt one at a time, skills, Powers), **Play** (ongoing). |
+| **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World tags), **Character** (Facets filled one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
 | **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 starting Power. Choose new Power or +1 Skill. Clear a Burden. |
 | **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |

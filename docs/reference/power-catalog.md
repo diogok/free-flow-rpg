@@ -21,7 +21,7 @@ The first blank is the **trigger** — the fictional situation that must be true
 
 **Focus as Power substitute.** Because Powers are Facets, you can spend Focus in place of Power at a 1:1 rate. This is the emergency play — when you're out of Power but the moment demands your signature move.
 
-**Starting Powers.** Every character begins with 3 Powers, each on its own card. At Major Milestones, you can gain new Powers (or improve a skill instead). Over time, your Power set grows to define your character's mechanical identity.
+**Starting Powers.** Every character begins with 3 Powers, each written on the character sheet. At Major Milestones, you can gain new Powers (or improve a skill instead). Over time, your Power set grows to define your character's mechanical identity.
 
 ---
 

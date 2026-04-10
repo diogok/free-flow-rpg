@@ -32,9 +32,9 @@ When you take harm, fill the next open slot in the relevant Side. Write what hap
 
 **Big Hits**: When you fail a roll by a margin of 4 or more, you take **two Hits** in the same Side at once. A devastating blow skips past "scratch" straight to "real wound."
 
-## Hit Cards
+## Recording Hits
 
-Each Side has its own Hit cards, color-coded and pre-printed with common examples. When you take a Physical Hit, the GM hands you a **Physical Hit** card. You circle one of the pre-printed examples or write your own, and the slot is marked. Fast, physical, no ambiguity.
+When you take a Hit, write it in the next open slot on the relevant Side of your character sheet. Name the injury — use the examples below or write your own.
 
 **Physical Hit examples**: Scratched / Winded / Bruised / Sprained / Burned / Bleeding / ___________
 
@@ -76,7 +76,7 @@ Burdens persist between sessions. They clear through fiction: time, treatment, a
 
 **Social Burden examples**: Known Liar / Exiled / Debt Owed / Enemy of the Crown / Disgraced Name / ___________
 
-Like Hit cards, Burden cards are Side-specific with pre-printed examples to circle or write in.
+Burdens are written on the character sheet in the relevant Side's Burden slot. Use the examples below or write your own.
 
 ## Hits Outside Combat
 
@@ -108,7 +108,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 ## Healing Dial
 
-The genre determines how harm clears. This is set during the World phase when you choose your setting, and it stays visible on the Genre & Tone card for the whole campaign.
+The genre determines how harm clears. This is set during the World phase when you choose your setting, and should be noted where everyone can reference it during play.
 
 | Dial | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing |
 |------|------------|------------|------------|---------|-------------------|

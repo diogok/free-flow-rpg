@@ -7,7 +7,7 @@
 
 ## Philosophy: Learn by Playing
 
-Three Fold Prism is designed so players never need to read a rulebook. The cards teach rules. The fiction triggers mechanics. But that only works if the GM controls **when** each rule appears.
+Three Fold Prism is designed so players never need to read a rulebook. The fiction triggers mechanics, and rules are introduced at the moment they become relevant. But that only works if the GM controls **when** each rule appears.
 
 Three principles:
 
@@ -27,19 +27,19 @@ Go around the table. Each person reads one block, explains it in their own words
 
 | # | Who | What They Explain |
 |---|-----|-------------------|
-| 1 | GM | **How This Works** — "I'll deal you cards. Each teaches one rule. No rulebook." Then run the CATS safety check. |
-| 2 | Player A | **The Roll** — "2D6 + Skill vs. target. Default 9. Fail and you gain 1 Focus." Place the Roll reference card on the table. |
-| 3 | Player B | **Facets** — "Short phrases that are always true. No roll, no cost. You're about to create seven." Place the Facets reference card. |
+| 1 | GM | **How This Works** — "I'll walk you through the rules one at a time. No rulebook needed." Then run the CATS safety check. |
+| 2 | Player A | **The Roll** — "2D6 + Skill vs. target. Default 9. Fail and you gain 1 Focus." |
+| 3 | Player B | **Facets** — "Short phrases that are always true. No roll, no cost. You're about to create seven." |
 | 4 | Player C | **The World** — "Before characters, we build the world. Genre, nine skills, three truths." Then the GM leads world-building. |
 | 5 | Player D | **Skills** — "Nine skills, array 3/2/2/1/1/1/0/0/0. Gaps show your weaknesses." Everyone assigns skills. |
 | 6 | Next player | **Powers** — "'When I ___, I can ___.' Trigger and effect. Powers are also Facets." Everyone writes Powers. |
 | 7 | Next player | **Two Currencies** — "Focus: narrative fuel. Power: ability fuel. Separate on purpose." Everyone takes tokens. |
 
-For the card version, there are dedicated Guide Cards (SZ.1–SZ.7) — the GM passes each to the next player to read. For the traditional version, use this table as your script.
+In the [Card Edition](card-edition.md), there are dedicated Guide Cards (SZ.1–SZ.7) that the GM passes to each player to read aloud.
 
 ### Tips for Readers
 
-- **You don't need to understand it deeply.** You just need to read it clearly. The card (or the text above) is the script.
+- **You don't need to understand it deeply.** You just need to read it clearly. The text above is the script.
 - **Add your own words.** After reading, restate it: "So basically, if I roll and fail, I get a Focus token? Cool."
 - **Ask questions.** If the reader is confused, that's valuable — it tells the GM what to clarify. Better now than mid-scene.
 
@@ -70,13 +70,13 @@ The GM introduces these when the fiction calls for them. **Don't explain them in
 | **Focus Before/After** | First time a Facet is clearly relevant to a roll | "Your Facet applies here. Spend 1 Focus — before the roll for +1D6, after for +2." |
 | **Failure = Focus** | First failed roll | "You fail — but you gain 1 Focus. That failure just fueled your next big moment." |
 | **Compel** | First time a Trouble (or any Facet) creates a natural complication | "Your Trouble says ___. Here's what happens. Accept = +1 Focus. Refuse = spend 1 Focus." |
-| **Hits** | First time someone takes harm | Deal a Hit card. "Write what happened. This is a Facet now — always true, can be focused and compelled." |
+| **Hits** | First time someone takes harm | "Write what happened on your sheet. This is a tag now — always true, can be focused and compelled." |
 | **Help** | First time a player wants to assist | "That's Help. Spend your turn, they get +1. No roll. Max +3 from helpers." |
 | **Use a Power** | First time a player wants to activate a Power | "Spend 1 Power. Read your effect — that's what happens." |
 
 ### Tier 3 — Teach When It Happens
 
-These may not come up in the first session. Don't introduce them until they're needed. The cards will handle the explanation when the moment arrives.
+These may not come up in the first session. Don't introduce them until they're needed. The rules will come up naturally when the moment arrives.
 
 - **Sparks / Set Up** — When someone tries to create an advantage
 - **Declare** — When a Facet clearly implies a fact about the world
@@ -139,7 +139,7 @@ Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Hit each)
 
 When a character takes harm:
 
-> "You take a Physical Hit." Deal a Hit card. "Circle one of those examples or write your own — Scratched, Winded, whatever fits the fiction. This Hit is a Facet now. It's always true. I can Compel it, and you can Focus it."
+> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, whatever fits the fiction. This Hit is a tag now. It's always true. I can Compel it, and you can Focus it."
 
 When a player wants to assist:
 
@@ -153,7 +153,7 @@ When a player wants to assist:
 
 If the opportunity arises — terrain to exploit, a trap to prepare, a distraction to create — introduce Set Up and Sparks.
 
-> "You want to kick the table into him? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Pinned Behind Cover' Spark." Place a Spark card. "The first time anyone Focuses this Spark, it's free. After that, 1 Focus like anything else."
+> "You want to kick the table into him? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Pinned Behind Cover' Spark." Write it where everyone can see it. "The first time anyone Focuses this Spark, it's free. After that, 1 Focus like anything else."
 
 If no player initiates this naturally, have an NPC do it — an enemy sets up an advantage, and the players see how Sparks work from the other side.
 
@@ -170,13 +170,13 @@ Track which rules you've introduced during the first session. Don't force all of
 □ Failure = Focus — Someone failed and gained Focus
 □ Focus           — Someone spent Focus before or after a roll
 □ Compel          — Someone accepted or refused a Compel
-□ Hit             — Someone took harm and got a Hit card
+□ Hit             — Someone took harm and wrote a Hit on their sheet
 □ Help            — Someone spent their turn to help an ally
 □ Set Up / Spark  — Someone created a temporary advantage (optional session 1)
 □ Use a Power     — Someone activated a Power (optional session 1)
 ```
 
-For the card version, this checklist is a physical card (FS.0) that stays on the table.
+In the [Card Edition](card-edition.md), this checklist is a physical card (FS.0) that stays on the table.
 
 ---
 
@@ -190,4 +190,4 @@ By the end of the first session, players should understand the core loop without
 - Compels are story offers, not penalties
 - Hits are Facets — harm is fiction
 
-Everything else — Declare, Take a Risk, The Choice, Burdens, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. The cards are on the table. The rules are in the cards. Trust the system.
+Everything else — Declare, Take a Risk, The Choice, Burdens, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.

@@ -1,6 +1,6 @@
 # World Facet Seeds
 
-During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. These are Facets -- always true, focusable, and compellable. They sit in the center of the table on cards, reminding everyone what the city looks like.
+During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. These are tags -- always true, focusable, and compellable. Write them where everyone can see them, reminding everyone what the city looks like.
 
 Below are three sets of seeds organized by cyberpunk subgenre. Pick the set that fits your table's vision, mix and match across sets, or use them as starting points and make them your own.
 
