@@ -39,7 +39,6 @@ HTML files with external CSS. Open in browser, print or save as PDF.
 |------|--------|
 | `sheets/lite.html` | Single-page A4 rules summary |
 | `sheets/character-sheet.html` | A4 character sheet |
-| `sheets/character-booklet.html` | A5 booklet / trifold |
 | `sheets/card-sheets.html` | Poker card sheets (US Letter landscape, 8/page) |
 | `sheets/player-gm-reference.html` | Player & GM reference trifold |
 | `sheets/rules-reference.html` | Rules reference trifold |

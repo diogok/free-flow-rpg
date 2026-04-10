@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — Character Sheet (Slim)</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body style="background:#f0efec;">
+
+<div class="page page--a4" style="padding:6mm 7mm;display:flex;flex-direction:column;">
+  <div class="header">
+    <span class="header__logo header__logo--large">Three Fold Prism</span>
+    <span class="header__right">Character Sheet</span>
+  </div>
+
+  <!-- Character info row -->
+  <div style="display:flex;gap:5mm;margin-bottom:4mm;">
+    <div style="flex:2;">
+      <div class="facet-label" style="font-size:7.5pt;color:var(--ment);">Character Name</div>
+      <div class="facet-input" style="border-width:.5mm;"></div>
+    </div>
+    <div style="flex:1;">
+      <div class="facet-label" style="font-size:6.5pt;color:var(--mid);">Player</div>
+      <div class="facet-input"></div>
+    </div>
+    <div style="flex:.6;">
+      <div class="facet-label" style="font-size:6.5pt;color:var(--mid);">Pronouns</div>
+      <div class="facet-input"></div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:5mm;flex:1;">
+
+    <!-- ========================= Left: Facets + Focus + Skills ========================= -->
+    <div style="display:flex;flex-direction:column;">
+      <div class="section-title section-title--large">Facets</div>
+
+      <!-- Self Fold -->
+      <div class="fold-box">
+        <div class="fold-box__title">Self — who you are</div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">Trait</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">One word — personality, temperament, quality</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">Role</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">What you do — vocation, calling, function</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+        <div class="facet" style="margin-bottom:0;">
+          <div class="facet-label" style="font-size:7pt;">Root</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">Where you're from, what shaped you</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+      </div>
+
+      <!-- Bonds Fold -->
+      <div class="fold-box">
+        <div class="fold-box__title">Bonds — who you're connected to</div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">World Bond</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">A person or faction you have history with</div>
+          <div class="facet-split">
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle" style="font-size:5pt;">name / faction</div>
+            </div>
+            <div class="facet-split__colon">:</div>
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle" style="font-size:5pt;">feeling</div>
+            </div>
+          </div>
+        </div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">Drive</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">What pushes you right now — can change between sessions</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet" style="margin-bottom:0;">
+          <div class="facet-label" style="font-size:7pt;">Party Bond</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">Written last — after everyone knows each other</div>
+          <div class="facet-split">
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle" style="font-size:5pt;">character</div>
+            </div>
+            <div class="facet-split__colon">:</div>
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle" style="font-size:5pt;">feeling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edge Fold -->
+      <div class="fold-box">
+        <div class="fold-box__title">Edge — what makes you dangerous</div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">Trouble</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">What keeps getting you into trouble? Required at session zero.</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+        <div class="facet" style="margin-bottom:2mm;">
+          <div class="facet-label" style="font-size:7pt;">Free Facet</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">Fill during play — item, trait, catchphrase, reputation, secret</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+        <div class="facet" style="margin-bottom:0;">
+          <div class="facet-label" style="font-size:7pt;">Free Facet</div>
+          <div class="facet-subtitle" style="font-size:5.5pt;">Fill during play — anything that becomes true about you</div>
+          <div class="facet-input facet-input--tall"></div>
+        </div>
+      </div>
+
+      <!-- Focus track -->
+      <div style="margin-bottom:4mm;">
+        <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+          <span style="font-size:7.5pt;font-weight:700;color:var(--teal);">Focus</span>
+          <span style="font-size:6pt;color:var(--mid);">Max: 9</span>
+          <span style="font-size:6pt;color:var(--mid);margin-left:auto;">Starting: ___</span>
+        </div>
+        <div class="token-track" style="margin-bottom:.5mm;">
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+          <div class="token-dot token-dot--large token-dot--focus"></div>
+        </div>
+        <div style="display:flex;gap:1.5mm;">
+          <div class="token-number token-number--large">1</div>
+          <div class="token-number token-number--large">2</div>
+          <div class="token-number token-number--large token-number--highlight-focus">3</div>
+          <div class="token-number token-number--large">4</div>
+          <div class="token-number token-number--large">5</div>
+          <div class="token-number token-number--large">6</div>
+          <div class="token-number token-number--large">7</div>
+          <div class="token-number token-number--large">8</div>
+          <div class="token-number token-number--large">9</div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="section-title section-title--large">Skills</div>
+
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;">
+        <div class="side side--physical">
+          <div class="side__title" style="font-size:8.5pt;">Physical</div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--phys);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--phys);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--phys);"></div><div class="skill-input"></div></div>
+        </div>
+        <div class="side side--mental">
+          <div class="side__title" style="font-size:8.5pt;">Mental</div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--ment);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--ment);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--ment);"></div><div class="skill-input"></div></div>
+        </div>
+        <div class="side side--social">
+          <div class="side__title" style="font-size:8.5pt;">Social</div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--soci);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--soci);"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle skill-circle--large" style="border-color:var(--soci);"></div><div class="skill-input"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================= Right: Powers + Power + Health ========================= -->
+    <div style="display:flex;flex-direction:column;">
+
+      <!-- Powers -->
+      <div class="section-title section-title--large">Powers</div>
+
+
+      <div class="power-box" style="margin-bottom:2mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 1</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+      <div class="power-box" style="margin-bottom:2mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 2</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+      <div class="power-box" style="margin-bottom:2mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 3</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+      <div class="power-box" style="margin-bottom:2mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 4</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+      <div class="power-box" style="margin-bottom:2mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 5</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+      <div class="power-box" style="margin-bottom:3mm;">
+        <div class="power-label" style="font-size:6.5pt;">Power 6</div>
+        <div class="power-input" style="min-height:14mm;"></div>
+        <div class="power-cost">1 Power · Also a Facet</div>
+      </div>
+
+      <!-- Power track -->
+      <div style="margin-bottom:4mm;">
+        <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+          <span style="font-size:7.5pt;font-weight:700;color:var(--phys);">Power</span>
+          <span style="font-size:6pt;color:var(--mid);">Max: 9 · Recover 1/scene</span>
+          <span style="font-size:6pt;color:var(--mid);margin-left:auto;">Starting: ___</span>
+        </div>
+        <div class="token-track" style="margin-bottom:.5mm;">
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+          <div class="token-dot token-dot--large token-dot--power"></div>
+        </div>
+        <div style="display:flex;gap:1.5mm;">
+          <div class="token-number token-number--large">1</div>
+          <div class="token-number token-number--large">2</div>
+          <div class="token-number token-number--large token-number--highlight-power">3</div>
+          <div class="token-number token-number--large">4</div>
+          <div class="token-number token-number--large">5</div>
+          <div class="token-number token-number--large">6</div>
+          <div class="token-number token-number--large">7</div>
+          <div class="token-number token-number--large">8</div>
+          <div class="token-number token-number--large">9</div>
+        </div>
+      </div>
+
+      <!-- Health -->
+      <div class="section-title section-title--large">Health</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;">
+        <div class="side side--physical" style="display:flex;flex-direction:column;">
+          <div class="side__title" style="font-size:8.5pt;">Physical</div>
+          <div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">1</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">2</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--physical"></div><div class="hit-num">3</div><div class="hit-input"></div></div>
+          <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+            <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+            <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+            <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div>
+          </div>
+        </div>
+        <div class="side side--mental" style="display:flex;flex-direction:column;">
+          <div class="side__title" style="font-size:8.5pt;">Mental</div>
+          <div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">1</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">2</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--mental"></div><div class="hit-num">3</div><div class="hit-input"></div></div>
+          <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+            <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+            <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+            <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div>
+          </div>
+        </div>
+        <div class="side side--social" style="display:flex;flex-direction:column;">
+          <div class="side__title" style="font-size:8.5pt;">Social</div>
+          <div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">1</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">2</div><div class="hit-input"></div></div>
+          <div class="hit-row"><div class="hit-check hit-check--social"></div><div class="hit-num">3</div><div class="hit-input"></div></div>
+          <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+            <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+            <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+            <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-input"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer" style="margin-top:2mm;">Three Fold Prism</div>
+</div>
+
+</body>
+</html>

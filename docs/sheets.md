@@ -5,19 +5,10 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 ## Character Sheets
 
 [Character Sheet — A4](sheets/character-sheet.html){target=_blank}
-:   Full A4 character sheet with all nine Facets, six Skill slots, three Powers, Hit tracks, and token counters.
+:   Full A4 character sheet with all nine Facets, six Skill slots, three Powers, Hit tracks, and token counters. Includes rules reference boxes. Two pages (front + back).
 
-[Character Booklet — A5](sheets/character-booklet-a5.html){target=_blank}
-:   A5 booklet format (4 pages). Compact and portable.
-
-[Character Sheet — A5](sheets/character-a5.html){target=_blank}
-:   A5 card-style variant with fold labels, ghost slots, and compact economy tracks.
-
-[Character Sheet — Compact A4](sheets/character-compact.html){target=_blank}
-:   Compact A4 layout — all character info on one dense page.
-
-[Character Trifold](sheets/character-trifold.html){target=_blank}
-:   Trifold character sheet — fold it up and take your character home.
+[Character Sheet — Slim](sheets/character-sheet-slim.html){target=_blank}
+:   Single-page A4 sheet with all the same fields but no rules boxes. For players who already know the system.
 
 ## Reference Trifolds
 
