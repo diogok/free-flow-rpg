@@ -68,11 +68,13 @@ One currency for everything. **Start 3. Max 9.**
 |----------------|--------------|
 | Focus a Facet | Accept a compel |
 | Declare a fact | Fail a roll |
-| Refuse a compel | |
+| Refuse a compel | Take a risk |
 
 **Declare:** Spend 1 Focus, state a fact that follows from a Facet. If reasonable, it's true.
 
 **Compel:** GM offers a complication from a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus.
+
+**Take a Risk:** Volunteer a complication from one of your Facets. Gain 1 Focus. The GM runs with it.
 
 ---
 

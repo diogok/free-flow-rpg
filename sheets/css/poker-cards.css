@@ -1,0 +1,307 @@
+/* ============================================================
+   Three Fold Prism — Poker Card Grid System
+   ============================================================
+   Shared CSS for all printable poker-card pages.
+   63.5 × 88mm cards. US Letter landscape, 4×2 grid.
+   DM Sans (body) + Fraunces (display).
+
+   COLOR SYSTEM:
+   Physical / Skills & Powers = Burnt Orange  #C4572A
+   Mental / Character Facets  = Deep Blue     #2B5EA7
+   Social / World Facets      = Forest Green  #2D7D4F
+   Moves / Sparks             = Deep Teal     #1B6B6D
+   The Choice                 = Red           #DC2626
+   Burdens                    = Dark Red      #991B1B
+
+   CARD ANATOMY:
+   .card                      — 63.5×88mm box with cut border
+   .card__bar                 — Colored top strip (category + phase)
+   .card__title               — 12–16pt bold title
+   .card__body                — 9–10pt content area
+   .card__strip               — 8pt bottom rule/cost strip
+   ============================================================ */
+
+/* --- Google Fonts ------------------------------------------ */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,300;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&display=swap');
+
+/* --- Variables --------------------------------------------- */
+:root {
+  /* Card dimensions */
+  --card-w: 63.5mm;
+  --card-h: 88mm;
+  --safe: 3mm;
+  --cut: 0.5pt;
+  --cut-color: #ccc;
+
+  /* Side / category colors */
+  --phys: #C4572A;
+  --phys-light: #FDF0EB;
+  --ment: #2B5EA7;
+  --ment-light: #EBF0FD;
+  --soci: #2D7D4F;
+  --soci-light: #EBFDF2;
+  --teal: #1B6B6D;
+  --teal-light: #EBF7F7;
+  --red: #DC2626;
+  --red-light: #FDF0F0;
+  --darkred: #991B1B;
+  --darkred-light: #F5EBEB;
+
+  /* Neutral palette */
+  --text: #1a1a1a;
+  --mid: #666;
+  --light: #999;
+  --faint: #e5e5e5;
+  --paper: #fff;
+
+  /* Fonts */
+  --sans: 'DM Sans', sans-serif;
+  --display: 'Fraunces', serif;
+}
+
+/* --- Reset ------------------------------------------------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Page -------------------------------------------------- */
+@page {
+  size: letter landscape;
+  margin: 0;
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  background: #e0ddd6;
+}
+
+/* --- Card Grid (4×2 per page) ------------------------------ */
+.card-page {
+  width: 279.4mm;   /* Letter height = landscape width */
+  height: 215.9mm;  /* Letter width = landscape height */
+  display: grid;
+  grid-template-columns: repeat(4, var(--card-w));
+  grid-template-rows: repeat(2, var(--card-h));
+  justify-content: center;
+  align-content: center;
+  gap: 0;
+  page-break-after: always;
+  background: var(--paper);
+  position: relative;
+  margin: 0 auto;
+}
+
+.card-page:last-child {
+  page-break-after: auto;
+}
+
+/* --- Card -------------------------------------------------- */
+.card {
+  width: var(--card-w);
+  height: var(--card-h);
+  border: var(--cut) solid var(--cut-color);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--paper);
+  position: relative;
+}
+
+/* Colored top bar */
+.card__bar {
+  padding: 2mm var(--safe) 1.5mm;
+  color: #fff;
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Color bar modifiers */
+.card--teal .card__bar   { background: var(--teal); }
+.card--phys .card__bar   { background: var(--phys); }
+.card--ment .card__bar   { background: var(--ment); }
+.card--soci .card__bar   { background: var(--soci); }
+.card--red .card__bar    { background: var(--red); }
+.card--darkred .card__bar { background: var(--darkred); }
+.card--green .card__bar  { background: var(--soci); }
+
+/* Title */
+.card__title {
+  font-family: var(--display);
+  font-size: 13pt;
+  font-weight: 700;
+  padding: 2mm var(--safe) 0;
+  line-height: 1.15;
+}
+
+/* Body content */
+.card__body {
+  flex: 1;
+  padding: 1.5mm var(--safe);
+  font-size: 9pt;
+  line-height: 1.35;
+}
+
+.card__body p {
+  margin-bottom: 1mm;
+}
+
+.card__body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Bold keywords inline */
+.card__body strong {
+  font-weight: 700;
+}
+
+/* Emphasis / hints */
+.card__body em {
+  font-size: 8pt;
+  color: var(--mid);
+}
+
+/* Write-in line */
+.card__write {
+  display: block;
+  border-bottom: 0.5pt solid var(--faint);
+  min-height: 5mm;
+  margin: 1mm 0;
+}
+
+/* Large write-in (for names, Facets) */
+.card__write--lg {
+  min-height: 8mm;
+  font-size: 12pt;
+}
+
+/* Bottom strip */
+.card__strip {
+  padding: 1.5mm var(--safe);
+  font-size: 7.5pt;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-top: 0.5pt solid var(--faint);
+  color: var(--mid);
+  flex-shrink: 0;
+}
+
+/* Heavy border variant (The Choice) */
+.card--heavy {
+  border: 2pt solid var(--red);
+}
+
+/* Burden heavy border */
+.card--burden {
+  border: 2pt solid var(--darkred);
+}
+
+/* Example list (for Hits, Burdens) */
+.card__examples {
+  font-size: 9pt;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text);
+}
+
+.card__examples span {
+  white-space: nowrap;
+}
+
+.card__examples span + span::before {
+  content: " · ";
+  color: var(--light);
+}
+
+/* Difficulty table / compact table */
+.card__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8pt;
+  margin: 1mm 0;
+}
+
+.card__table th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.5mm 1mm;
+  border-bottom: 0.5pt solid var(--faint);
+}
+
+.card__table td {
+  padding: 0.5mm 1mm;
+}
+
+/* Hit slot circles */
+.card__slots {
+  font-size: 10pt;
+  letter-spacing: 2pt;
+}
+
+/* Split field (for Bonds: Name : Feeling) */
+.card__split {
+  display: flex;
+  gap: 2mm;
+  align-items: flex-end;
+}
+
+.card__split-field {
+  flex: 1;
+  border-bottom: 0.5pt solid var(--faint);
+  min-height: 5mm;
+}
+
+.card__split-label {
+  font-size: 7pt;
+  color: var(--light);
+  text-transform: uppercase;
+}
+
+/* Blank / empty card (for gaps, print fill) */
+.card--blank {
+  border: var(--cut) dashed var(--faint);
+}
+
+/* --- Page label (screen only) ------------------------------ */
+.page-label {
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 10pt;
+  color: var(--mid);
+  padding: 4mm 0 2mm;
+}
+
+/* --- Print ------------------------------------------------- */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .page-label {
+    display: none;
+  }
+
+  .card-page {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+/* --- Screen spacing ---------------------------------------- */
+@media screen {
+  .card-page {
+    margin: 8mm auto;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  }
+}

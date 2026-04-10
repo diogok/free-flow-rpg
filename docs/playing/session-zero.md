@@ -568,7 +568,7 @@ You don't explain the remaining rules up front. You teach them as they become re
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Accept a compel: +1 Focus. Fail a roll: +1 Focus. You reset to your starting amount at the end of the session.
+> Accept a compel: +1 Focus. Fail a roll: +1 Focus. Take a risk: +1 Focus. You reset to your starting amount at the end of the session.
 
 **"What are the blank Edge cards for?"**
 > When you discover something about your character during play — a signature item, a catchphrase, a secret — write it on a blank card. It becomes a Facet immediately.

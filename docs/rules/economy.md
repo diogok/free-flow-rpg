@@ -6,7 +6,7 @@ Three Fold Prism uses two currencies. **Focus** fuels narrative moves — focusi
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a compel (1 Focus) / Fail a roll (1 Focus) | Focus before (+1D6) or after (+2), 1 Focus / Declare (1 Focus) / Refuse a compel (1 Focus) |
+| 3 | 9 | Accept a compel (1 Focus) / Fail a roll (1 Focus) / Take a risk (1 Focus) | Focus before (+1D6) or after (+2), 1 Focus / Declare (1 Focus) / Refuse a compel (1 Focus) |
 
 Focus resets to your starting value at the end of each session. Permanent Focus increases come from major milestones.
 

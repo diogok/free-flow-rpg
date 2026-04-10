@@ -11,7 +11,7 @@
        ============================================================
        Self-contained. Alegreya + Alegreya SC from Google Fonts.
        Poker cards: 63.5 x 88mm. US Letter landscape, 4x2 grid.
-       8 pages = complete game.
+       7 pages = complete game. Print Player Facets multiple times.
        ============================================================ */
 
     /* --- Variables --------------------------------------------- */
@@ -428,7 +428,35 @@
       margin: 0.5mm 0;
     }
 
-    /* --- Token grid (Page 8) ----------------------------------- */
+    /* --- Step list (character creation) -------------------------- */
+    .step-list {
+      list-style: none;
+      margin: 1mm 0;
+      counter-reset: step;
+    }
+
+    .step-list li {
+      font-size: 7pt;
+      padding: 0.6mm 0 0.6mm 4mm;
+      position: relative;
+      line-height: 1.35;
+      counter-increment: step;
+    }
+
+    .step-list li::before {
+      content: counter(step) ".";
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: var(--teal);
+      font-size: 6.5pt;
+    }
+
+    .step-list li + li {
+      border-top: 0.15mm solid var(--faint);
+    }
+
+    /* --- Token grid --------------------------------------------- */
     .token-grid {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
@@ -513,7 +541,7 @@
           2D6 &middot; Facets &middot; Fiction First.<br><br>
           Deal cards in order.<br>
           Each card teaches one rule.<br><br>
-          Session zero: ~15 minutes.
+          Print Player Facets once per player.
         </div>
       </div>
     </div>
@@ -561,7 +589,7 @@
           <tr><th>Spend 1 Focus</th><th>Gain 1 Focus</th></tr>
           <tr><td>Focus a Facet</td><td>Accept a compel</td></tr>
           <tr><td>Declare a fact</td><td>Fail a roll</td></tr>
-          <tr><td>Refuse a compel</td><td></td></tr>
+          <tr><td>Refuse a compel</td><td>Take a risk</td></tr>
         </table>
       </div>
       <div class="card__footer">Start 3. Max 9.</div>
@@ -640,9 +668,10 @@
 </div>
 
 <!-- ================================================================
-     PAGE 2 — Player 1 Facets (6 cards) + 2 blanks
+     PAGE 2 — Player Facets (6 cards) + Character Creation + Extra
+     Print this page once per player.
      ================================================================ -->
-<div class="page-label">Page 2 — Player 1 Facets</div>
+<div class="page-label">Page 2 — Player Facets (print once per player)</div>
 <div class="sheet">
   <div class="card-grid">
 
@@ -735,358 +764,120 @@
       <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
     </div>
 
-    <!-- Blank cards (spacers / extras) -->
+    <!-- Character Creation -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">Starting Play</div>
+        <div class="card__subtitle">Follow these steps in order</div>
+      </div>
+      <div class="card__body">
+        <ol class="step-list">
+          <li>Pick <strong>Genre &amp; Tone</strong> as a group.</li>
+          <li>Create <strong>3 World Facets</strong>: a Place, a Faction, a Threat.</li>
+          <li>Each player writes <strong>6 Facets</strong> (Self + Edge).</li>
+          <li>Take <strong>3 Focus</strong> tokens each.</li>
+          <li>GM places a <strong>Scene Facet</strong>. Go!</li>
+        </ol>
+        <p style="margin-top: 2mm; font-size: 7pt;">Rules teach themselves during play. The first Hit, the first Spark &mdash; explain when they happen.</p>
+      </div>
+      <div class="card__footer">Session zero: ~15 minutes.</div>
+    </div>
+
+    <!-- Extra blank -->
     <div class="card card--none" style="opacity: 0.3;">
       <div class="card__body" style="display:flex;align-items:center;justify-content:center;text-align:center;">
         <p class="hint">Extra card &mdash; leave blank or use for notes</p>
       </div>
     </div>
 
-    <div class="card card--none" style="opacity: 0.3;">
-      <div class="card__body" style="display:flex;align-items:center;justify-content:center;text-align:center;">
-        <p class="hint">Extra card &mdash; leave blank or use for notes</p>
-      </div>
-    </div>
-
   </div>
 </div>
 
 <!-- ================================================================
-     PAGE 3 — Player 2 Facets (6 cards) + 2 blanks
+     PAGE 3 — All Sparks (8 cards)
      ================================================================ -->
-<div class="page-label">Page 3 — Player 2 Facets</div>
+<div class="page-label">Page 3 — Sparks</div>
 <div class="sheet">
   <div class="card-grid">
 
-    <div class="card card--blue">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">1 &middot; Trait</div>
-        <div class="card__subtitle">Self Fold &mdash; Who are you?</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">One word that defines you &mdash; personality, temperament, quality.</p>
-        <div class="examples">Stubborn &middot; Paranoid &middot; Charming &middot; Reckless &middot; Gentle</div>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--blue">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">2 &middot; Role</div>
-        <div class="card__subtitle">Self Fold</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">What you do &mdash; vocation, calling, function.</p>
-        <div class="examples">Shield-Bearer &middot; Hacker &middot; Con Artist &middot; Scholar &middot; Hunter</div>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--blue">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">3 &middot; Root</div>
-        <div class="card__subtitle">Self Fold</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">Where you're from, what shaped you.</p>
-        <div class="examples">of the Thornwall Marches &middot; from the Stacks &middot; of the Floating Markets</div>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--red">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">4 &middot; Trouble</div>
-        <div class="card__subtitle">Edge Fold &mdash; What makes you dangerous?</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">What keeps getting you into trouble?</p>
-        <div class="examples">Never leaves anyone behind &middot; I'll take any bet &middot; The authorities want me dead</div>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. The GM's best compel hook.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--warm">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">5 &middot; Power</div>
-        <div class="card__subtitle">Edge Fold</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">A special ability.</p>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>When I</strong></p>
-        <div class="write-line"></div>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>I can</strong></p>
-        <div class="write-line"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Costs 1 Focus to activate. Can be compelled.</div>
-    </div>
-
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">6 &middot; Free</div>
-        <div class="card__subtitle">Edge Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">Anything &mdash; item, trait, catchphrase, reputation, secret.</p>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--none" style="opacity: 0.3;">
-      <div class="card__body" style="display:flex;align-items:center;justify-content:center;text-align:center;">
-        <p class="hint">Extra card</p>
-      </div>
-    </div>
-
-    <div class="card card--none" style="opacity: 0.3;">
-      <div class="card__body" style="display:flex;align-items:center;justify-content:center;text-align:center;">
-        <p class="hint">Extra card</p>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ================================================================
-     PAGE 4 — Player 3 Facets (6 cards) + Player 4 first 2
-     ================================================================ -->
-<div class="page-label">Page 4 — Player 3 Facets + Player 4 Start</div>
-<div class="sheet">
-  <div class="card-grid">
-
-    <div class="card card--blue">
+    <div class="card card--teal">
       <div class="card__head">
-        <div class="card__title">1 &middot; Trait</div>
-        <div class="card__subtitle">Self Fold &mdash; Who are you?</div>
+        <div class="card__title">Spark</div>
       </div>
       <div class="card__body">
-        <p class="prompt">One word that defines you &mdash; personality, temperament, quality.</p>
-        <div class="examples">Stubborn &middot; Paranoid &middot; Charming &middot; Reckless &middot; Gentle</div>
         <div class="write-line--large"></div>
+        <p style="font-size: 7pt;">Created by: ___________________</p>
+        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
+        <p>Anyone can focus it.</p>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">Gone when the fiction doesn't support it.</div>
     </div>
 
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">2 &middot; Role</div>
-        <div class="card__subtitle">Self Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">What you do &mdash; vocation, calling, function.</p>
-        <div class="examples">Shield-Bearer &middot; Hacker &middot; Con Artist &middot; Scholar &middot; Hunter</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">3 &middot; Root</div>
-        <div class="card__subtitle">Self Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">Where you're from, what shaped you.</p>
-        <div class="examples">of the Thornwall Marches &middot; from the Stacks &middot; of the Floating Markets</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <div class="card card--red">
-      <div class="card__head">
-        <div class="card__title">4 &middot; Trouble</div>
-        <div class="card__subtitle">Edge Fold &mdash; What makes you dangerous?</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">What keeps getting you into trouble?</p>
-        <div class="examples">Never leaves anyone behind &middot; I'll take any bet &middot; The authorities want me dead</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. The GM's best compel hook.</div>
-    </div>
-
-    <div class="card card--warm">
-      <div class="card__head">
-        <div class="card__title">5 &middot; Power</div>
-        <div class="card__subtitle">Edge Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">A special ability.</p>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>When I</strong></p>
-        <div class="write-line"></div>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>I can</strong></p>
-        <div class="write-line"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Costs 1 Focus to activate. Can be compelled.</div>
-    </div>
-
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">6 &middot; Free</div>
-        <div class="card__subtitle">Edge Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">Anything &mdash; item, trait, catchphrase, reputation, secret.</p>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <!-- Player 4 starts here -->
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">1 &middot; Trait</div>
-        <div class="card__subtitle">Self Fold &mdash; Who are you?</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">One word that defines you &mdash; personality, temperament, quality.</p>
-        <div class="examples">Stubborn &middot; Paranoid &middot; Charming &middot; Reckless &middot; Gentle</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">2 &middot; Role</div>
-        <div class="card__subtitle">Self Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">What you do &mdash; vocation, calling, function.</p>
-        <div class="examples">Shield-Bearer &middot; Hacker &middot; Con Artist &middot; Scholar &middot; Hunter</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ================================================================
-     PAGE 5 — Player 4 remaining 4 Facets + Harm/Sparks start
-     ================================================================ -->
-<div class="page-label">Page 5 — Player 4 Facets + Hit &amp; Spark Cards</div>
-<div class="sheet">
-  <div class="card-grid">
-
-    <!-- Player 4 continued -->
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">3 &middot; Root</div>
-        <div class="card__subtitle">Self Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">Where you're from, what shaped you.</p>
-        <div class="examples">of the Thornwall Marches &middot; from the Stacks &middot; of the Floating Markets</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <div class="card card--red">
-      <div class="card__head">
-        <div class="card__title">4 &middot; Trouble</div>
-        <div class="card__subtitle">Edge Fold &mdash; What makes you dangerous?</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">What keeps getting you into trouble?</p>
-        <div class="examples">Never leaves anyone behind &middot; I'll take any bet &middot; The authorities want me dead</div>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. The GM's best compel hook.</div>
-    </div>
-
-    <div class="card card--warm">
-      <div class="card__head">
-        <div class="card__title">5 &middot; Power</div>
-        <div class="card__subtitle">Edge Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">A special ability.</p>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>When I</strong></p>
-        <div class="write-line"></div>
-        <p style="font-size: 7.5pt; margin: 1.5mm 0;"><strong>I can</strong></p>
-        <div class="write-line"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Costs 1 Focus to activate. Can be compelled.</div>
-    </div>
-
-    <div class="card card--blue">
-      <div class="card__head">
-        <div class="card__title">6 &middot; Free</div>
-        <div class="card__subtitle">Edge Fold</div>
-      </div>
-      <div class="card__body">
-        <p class="prompt">Anything &mdash; item, trait, catchphrase, reputation, secret.</p>
-        <div class="write-line--large"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
-    </div>
-
-    <!-- Hit Cards -->
-    <div class="card card--red">
-      <div class="card__head">
-        <div class="card__title">Hit</div>
-      </div>
-      <div class="card__body">
-        <div class="hit-slots">
-          <div class="hit-slot">1</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-slot">2</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-slot">3</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
-        </div>
-        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
-        <div class="circle-options">
-          <span>Scratched</span>
-          <span>Winded</span>
-          <span>Bruised</span>
-          <span>Rattled</span>
-          <span>Insulted</span>
-          <span>Shaken</span>
-        </div>
-        <div class="write-line--small"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
-    </div>
-
-    <div class="card card--red">
-      <div class="card__head">
-        <div class="card__title">Hit</div>
-      </div>
-      <div class="card__body">
-        <div class="hit-slots">
-          <div class="hit-slot">1</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-slot">2</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-slot">3</div>
-          <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
-        </div>
-        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
-        <div class="circle-options">
-          <span>Scratched</span>
-          <span>Winded</span>
-          <span>Bruised</span>
-          <span>Rattled</span>
-          <span>Insulted</span>
-          <span>Shaken</span>
-        </div>
-        <div class="write-line--small"></div>
-      </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
-    </div>
-
-    <!-- Spark Cards -->
     <div class="card card--teal">
       <div class="card__head">
         <div class="card__title">Spark</div>
@@ -1117,13 +908,12 @@
 </div>
 
 <!-- ================================================================
-     PAGE 6 — More Hit + Spark + Scene Facet Cards
+     PAGE 4 — All Hits (8 cards, single track, no sides)
      ================================================================ -->
-<div class="page-label">Page 6 — Hits, Sparks, Scene Facets</div>
+<div class="page-label">Page 4 — Hits</div>
 <div class="sheet">
   <div class="card-grid">
 
-    <!-- Hit Cards -->
     <div class="card card--red">
       <div class="card__head">
         <div class="card__title">Hit</div>
@@ -1208,45 +998,155 @@
       <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
     </div>
 
-    <!-- Spark Cards -->
-    <div class="card card--teal">
+    <div class="card card--red">
       <div class="card__head">
-        <div class="card__title">Spark</div>
+        <div class="card__title">Hit</div>
       </div>
       <div class="card__body">
-        <div class="write-line--large"></div>
-        <p style="font-size: 7pt;">Created by: ___________________</p>
-        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
-        <p>Anyone can focus it.</p>
+        <div class="hit-slots">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
+        <div class="circle-options">
+          <span>Scratched</span>
+          <span>Winded</span>
+          <span>Bruised</span>
+          <span>Rattled</span>
+          <span>Insulted</span>
+          <span>Shaken</span>
+        </div>
+        <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">Gone when the fiction doesn't support it.</div>
+      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
     </div>
 
-    <div class="card card--teal">
+    <div class="card card--red">
       <div class="card__head">
-        <div class="card__title">Spark</div>
+        <div class="card__title">Hit</div>
       </div>
       <div class="card__body">
-        <div class="write-line--large"></div>
-        <p style="font-size: 7pt;">Created by: ___________________</p>
-        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
-        <p>Anyone can focus it.</p>
+        <div class="hit-slots">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
+        <div class="circle-options">
+          <span>Scratched</span>
+          <span>Winded</span>
+          <span>Bruised</span>
+          <span>Rattled</span>
+          <span>Insulted</span>
+          <span>Shaken</span>
+        </div>
+        <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">Gone when the fiction doesn't support it.</div>
+      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
     </div>
 
-    <div class="card card--teal">
+    <div class="card card--red">
       <div class="card__head">
-        <div class="card__title">Spark</div>
+        <div class="card__title">Hit</div>
       </div>
       <div class="card__body">
-        <div class="write-line--large"></div>
-        <p style="font-size: 7pt;">Created by: ___________________</p>
-        <p style="margin-top: 2mm;"><strong>First focus FREE.</strong> Then 1 Focus each.</p>
-        <p>Anyone can focus it.</p>
+        <div class="hit-slots">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
+        <div class="circle-options">
+          <span>Scratched</span>
+          <span>Winded</span>
+          <span>Bruised</span>
+          <span>Rattled</span>
+          <span>Insulted</span>
+          <span>Shaken</span>
+        </div>
+        <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">Gone when the fiction doesn't support it.</div>
+      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
     </div>
+
+    <div class="card card--red">
+      <div class="card__head">
+        <div class="card__title">Hit</div>
+      </div>
+      <div class="card__body">
+        <div class="hit-slots">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
+        <div class="circle-options">
+          <span>Scratched</span>
+          <span>Winded</span>
+          <span>Bruised</span>
+          <span>Rattled</span>
+          <span>Insulted</span>
+          <span>Shaken</span>
+        </div>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+    </div>
+
+    <div class="card card--red">
+      <div class="card__head">
+        <div class="card__title">Hit</div>
+      </div>
+      <div class="card__body">
+        <div class="hit-slots">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">&rarr;</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
+        <div class="circle-options">
+          <span>Scratched</span>
+          <span>Winded</span>
+          <span>Bruised</span>
+          <span>Rattled</span>
+          <span>Insulted</span>
+          <span>Shaken</span>
+        </div>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================================================================
+     PAGE 5 — Scene Facets (4) + NPCs (3) + GM Moves (1)
+     ================================================================ -->
+<div class="page-label">Page 5 — Scene Facets, NPCs, GM Moves</div>
+<div class="sheet">
+  <div class="card-grid">
 
     <!-- Scene Facet Cards -->
     <div class="card card--green">
@@ -1261,29 +1161,6 @@
       <div class="card__footer">Moonless Night &middot; Narrow Catwalks &middot; Burning Building</div>
     </div>
 
-    <div class="card card--green">
-      <div class="card__head">
-        <div class="card__title">Scene Facet</div>
-      </div>
-      <div class="card__body">
-        <div class="write-area"></div>
-        <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
-      </div>
-      <div class="card__footer">Moonless Night &middot; Narrow Catwalks &middot; Burning Building</div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ================================================================
-     PAGE 7 — Scene Facets + NPC Cards + GM Moves
-     ================================================================ -->
-<div class="page-label">Page 7 — Scene Facets, NPCs, GM Moves</div>
-<div class="sheet">
-  <div class="card-grid">
-
-    <!-- Scene Facet Cards -->
     <div class="card card--green">
       <div class="card__head">
         <div class="card__title">Scene Facet</div>
@@ -1294,18 +1171,6 @@
         <p>Anyone can focus or compel.</p>
       </div>
       <div class="card__footer">Crowded Bazaar &middot; Howling Storm &middot; Dead Silence</div>
-    </div>
-
-    <div class="card card--green">
-      <div class="card__head">
-        <div class="card__title">Scene Facet</div>
-      </div>
-      <div class="card__body">
-        <div class="write-area"></div>
-        <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
-      </div>
-      <div class="card__footer">Waist-Deep Water &middot; Pitch Dark &middot; Smoke-Filled Room</div>
     </div>
 
     <div class="card card--green">
@@ -1329,7 +1194,7 @@
         <p>GM places at start of scene.</p>
         <p>Anyone can focus or compel.</p>
       </div>
-      <div class="card__footer">Sacred Ground &middot; Collapsing Floor &middot; Thick Fog</div>
+      <div class="card__footer">Waist-Deep Water &middot; Pitch Dark &middot; Thick Fog</div>
     </div>
 
     <!-- NPC — Mook x2 -->
@@ -1401,9 +1266,167 @@
 </div>
 
 <!-- ================================================================
-     PAGE 8 — Focus Tokens (32 tokens, 8x4 grid)
+     PAGE 6 — NPCs (8 cards: full type roster)
      ================================================================ -->
-<div class="page-label">Page 8 — Focus Tokens (cut apart)</div>
+<div class="page-label">Page 6 — NPCs</div>
+<div class="sheet">
+  <div class="card-grid">
+
+    <!-- Mook x2 -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Mook</div>
+        <div class="card__subtitle">Fodder. One hit and they're done.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet:</p>
+        <div class="write-line"></div>
+        <p class="npc-stat"><strong>1 Hit &rarr; Down</strong></p>
+        <p class="npc-stat">No Focus. No Power.</p>
+        <p style="margin-top: 2mm; font-size: 7pt;">Group 3+ into a <strong>Mob</strong>: +1 per extra mook.</p>
+      </div>
+      <div class="card__footer">This is a Facet.</div>
+    </div>
+
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Mook</div>
+        <div class="card__subtitle">Fodder. One hit and they're done.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet:</p>
+        <div class="write-line"></div>
+        <p class="npc-stat"><strong>1 Hit &rarr; Down</strong></p>
+        <p class="npc-stat">No Focus. No Power.</p>
+        <p style="margin-top: 2mm; font-size: 7pt;">Group 3+ into a <strong>Mob</strong>: +1 per extra mook.</p>
+      </div>
+      <div class="card__footer">This is a Facet.</div>
+    </div>
+
+    <!-- Hitter x2 -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Hitter</div>
+        <div class="card__subtitle">Dangerous but fragile.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>2 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">1 Focus &middot; 1 Power</p>
+        <p class="small" style="margin-top: 1.5mm;">Power:</p>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">These are Facets. Compel them.</div>
+    </div>
+
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Hitter</div>
+        <div class="card__subtitle">Dangerous but fragile.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>2 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">1 Focus &middot; 1 Power</p>
+        <p class="small" style="margin-top: 1.5mm;">Power:</p>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">These are Facets. Compel them.</div>
+    </div>
+
+    <!-- Tough -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Tough</div>
+        <div class="card__subtitle">Hard to take down.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>3 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">1 Focus &middot; 1 Power</p>
+        <p class="small" style="margin-top: 1.5mm;">Power:</p>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">These are Facets. Compel them.</div>
+    </div>
+
+    <!-- Talker -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Talker</div>
+        <div class="card__subtitle">Facet-heavy. Compels hard.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 3:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>2 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">2 Focus &middot; 1 Power</p>
+        <p class="small" style="margin-top: 1.5mm;">Power:</p>
+        <div class="write-line--small"></div>
+      </div>
+      <div class="card__footer">3 Facets = lots of compel hooks.</div>
+    </div>
+
+    <!-- Supporter -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Supporter</div>
+        <div class="card__subtitle">Creates Sparks for allies.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>2 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">1 Focus &middot; 1 Power</p>
+        <p style="margin-top: 1.5mm; font-size: 7pt;"><strong>Set Up Power:</strong> creates a Spark automatically (no roll). First focus free.</p>
+      </div>
+      <div class="card__footer">Take out the Supporter first.</div>
+    </div>
+
+    <!-- Boss -->
+    <div class="card card--teal">
+      <div class="card__head">
+        <div class="card__title">NPC &mdash; Boss</div>
+        <div class="card__subtitle">The big threat.</div>
+      </div>
+      <div class="card__body">
+        <p class="small">Facet 1:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 2:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 3:</p>
+        <div class="write-line--small"></div>
+        <p class="small">Facet 4:</p>
+        <div class="write-line--small"></div>
+        <p class="npc-stat"><strong>3 Hits &rarr; Down</strong></p>
+        <p class="npc-stat">3 Focus &middot; 2 Powers</p>
+        <p class="npc-stat" style="color: var(--red);"><strong>2 ACTIONS PER ROUND</strong></p>
+      </div>
+      <div class="card__footer">Focus Facets and compel often.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================================================================
+     PAGE 7 — Focus Tokens (32 tokens, 8x4 grid)
+     ================================================================ -->
+<div class="page-label">Page 7 — Focus Tokens (cut apart)</div>
 <div class="sheet">
   <div class="token-grid">
 

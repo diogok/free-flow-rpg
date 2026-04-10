@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — GM Tableau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       Three Fold Prism — GM Tableau (A3 Landscape)
+       ============================================================
+       Printable organizational playmat for the GM side of the table.
+       A3 landscape (420 x 297 mm), poker-card-sized slots, color-coded.
+
+       COLOR SYSTEM (project palette):
+       NPCs / Physical  = Burnt Orange  #C4572A
+       Scene Facets      = Forest Green  #2D7D4F
+       GM Moves / Sparks = Deep Teal     #1B6B6D
+       Mental            = Deep Blue     #2B5EA7
+       The Choice        = Red           #DC2626
+       Burdens           = Dark Red      #991B1B
+
+       LAYOUT:
+       Page: 420 x 297mm.  Padding: 6mm all sides.
+       Usable: 408 x 285mm.
+       Card slot: 63.5 x 88mm portrait.  Slot gap: 3mm.
+       Max 6 portrait slots per row: 6*63.5 + 5*3 = 396mm < 408mm.
+
+       Three horizontal bands with card slots:
+       Band 1:  Scene Facets (4, green) + Active NPCs (2, orange)
+       Band 2:  GM Moves (3, teal) + NPC Reserve (3, orange dotted)
+       Band 3:  Supply draw piles (6, tinted) centered
+
+       Vertical budget: 3*88mm cards + 3*4mm labels + 2*2.5mm dividers
+       = 264 + 12 + 5 = 281mm < 285mm.
+
+       The Scene Facets draw pile is omitted from Supply since scene
+       facets have their own dedicated zone in Band 1.
+       ============================================================ */
+
+    @page {
+      size: A3 landscape;
+      margin: 0;
+    }
+
+    :root {
+      --card-w: 63.5mm;
+      --card-h: 88mm;
+      --gap: 3mm;
+
+      --phys: #C4572A;
+      --ment: #2B5EA7;
+      --soci: #2D7D4F;
+      --teal: #1B6B6D;
+      --red: #DC2626;
+      --darkred: #991B1B;
+
+      --text: #1a1a1a;
+      --mid: #666;
+      --light: #999;
+      --faint: #ddd;
+      --paper: #FAF8F5;
+
+      --sans: 'DM Sans', sans-serif;
+      --display: 'Fraunces', serif;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--sans);
+      background: #e8e6e2;
+      color: var(--text);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .screen-title {
+      text-align: center;
+      font-family: var(--display);
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--mid);
+      padding: 12mm 0 6mm;
+    }
+
+    @media print {
+      .screen-title { display: none; }
+      body { background: none; }
+    }
+
+    /* --- Tableau page -------------------------------------------- */
+    .tableau {
+      width: 420mm;
+      height: 297mm;
+      margin: 0 auto;
+      background: var(--paper);
+      position: relative;
+      padding: 6mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    @media screen {
+      .tableau {
+        box-shadow: 0 4px 24px rgba(0,0,0,.15);
+        margin-bottom: 20mm;
+      }
+    }
+
+    /* --- Band (horizontal strip: labels row + slots row) --------- */
+    .band {
+      flex-shrink: 0;
+    }
+
+    .band + .band {
+      margin-top: 2.5mm;
+      padding-top: 2mm;
+      border-top: 0.4pt solid #ece9e4;
+    }
+
+    .band__labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.5mm;
+      padding: 0 0.5mm;
+    }
+
+    .band__zone-label {
+      display: flex;
+      align-items: baseline;
+      gap: 2.5mm;
+    }
+
+    .band__slots {
+      display: flex;
+      gap: var(--gap);
+    }
+
+    /* --- Zone label text ----------------------------------------- */
+    .zone-name {
+      font-family: var(--display);
+      font-size: 10pt;
+      font-weight: 700;
+      font-variant: small-caps;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .zone-sub {
+      font-family: var(--sans);
+      font-size: 6.5pt;
+      color: var(--light);
+      font-style: italic;
+    }
+
+    .zone-name--scene   { color: var(--soci); }
+    .zone-name--npc     { color: var(--phys); }
+    .zone-name--reserve { color: var(--phys); opacity: 0.65; }
+    .zone-name--moves   { color: var(--teal); }
+    .zone-name--supply  { color: var(--mid); }
+
+    /* --- Card slot ----------------------------------------------- */
+    .slot {
+      width: var(--card-w);
+      height: var(--card-h);
+      border: 0.6pt dashed var(--faint);
+      border-radius: 2mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .slot__ghost {
+      font-family: var(--display);
+      font-size: 22pt;
+      font-weight: 300;
+      color: #eae7e2;
+      user-select: none;
+    }
+
+    .slot__label {
+      position: absolute;
+      bottom: 2mm;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 6.5pt;
+      color: var(--light);
+      white-space: nowrap;
+    }
+
+    /* --- Slot color themes --------------------------------------- */
+    .slot--scene   { border-color: rgba(45, 125, 79, 0.30); }
+    .slot--npc     { border-color: rgba(196, 87, 42, 0.30); }
+    .slot--reserve { border-color: rgba(196, 87, 42, 0.20); border-style: dotted; }
+    .slot--moves   { border-color: rgba(27, 107, 109, 0.30); }
+    .slot--supply  { border-color: rgba(0, 0, 0, 0.15); }
+
+    /* Supply tinted backgrounds */
+    .slot--supply.tint-phys  { background: rgba(196, 87, 42, 0.05); }
+    .slot--supply.tint-ment  { background: rgba(43, 94, 167, 0.05); }
+    .slot--supply.tint-soci  { background: rgba(45, 125, 79, 0.05); }
+    .slot--supply.tint-red   { background: rgba(220, 38, 38, 0.05); }
+    .slot--supply.tint-dkred { background: rgba(153, 27, 27, 0.05); }
+    .slot--supply.tint-teal  { background: rgba(27, 107, 109, 0.05); }
+
+    /* --- Spacer between zone groups in a band -------------------- */
+    .slot-spacer {
+      width: 6mm;
+      flex-shrink: 0;
+    }
+
+    /* --- Footer ------------------------------------------------- */
+    .tableau__footer {
+      position: absolute;
+      bottom: 2mm;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 5.5pt;
+      color: #ccc;
+      letter-spacing: 0.06em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="screen-title">GM Tableau &mdash; Print on A3</div>
+
+<div class="tableau">
+
+  <!-- ============================================================
+       BAND 1: Scene Facets (4 green) + Active NPCs (2 orange)
+       ============================================================ -->
+  <div class="band">
+    <div class="band__labels">
+      <div class="band__zone-label">
+        <span class="zone-name zone-name--scene">Scene Facets</span>
+        <span class="zone-sub">current scene &mdash; swap each scene</span>
+      </div>
+      <div class="band__zone-label">
+        <span class="zone-name zone-name--npc">Active NPCs</span>
+        <span class="zone-sub">in the scene</span>
+      </div>
+    </div>
+    <div class="band__slots">
+      <div class="slot slot--scene"><span class="slot__ghost">1</span></div>
+      <div class="slot slot--scene"><span class="slot__ghost">2</span></div>
+      <div class="slot slot--scene"><span class="slot__ghost">3</span></div>
+      <div class="slot slot--scene"><span class="slot__ghost">4</span></div>
+      <div class="slot-spacer"></div>
+      <div class="slot slot--npc"><span class="slot__ghost">1</span></div>
+      <div class="slot slot--npc"><span class="slot__ghost">2</span></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BAND 2: GM Moves (3 teal) + NPC Reserve (3 dotted orange)
+       ============================================================ -->
+  <div class="band">
+    <div class="band__labels">
+      <div class="band__zone-label">
+        <span class="zone-name zone-name--moves">GM Moves</span>
+        <span class="zone-sub">Challenge &middot; Compel &middot; Reward</span>
+      </div>
+      <div class="band__zone-label">
+        <span class="zone-name zone-name--reserve">NPC Reserve</span>
+        <span class="zone-sub">upcoming &mdash; not yet revealed</span>
+      </div>
+    </div>
+    <div class="band__slots">
+      <div class="slot slot--moves"><span class="slot__ghost">C</span></div>
+      <div class="slot slot--moves"><span class="slot__ghost">C</span></div>
+      <div class="slot slot--moves"><span class="slot__ghost">R</span></div>
+      <div class="slot-spacer"></div>
+      <div class="slot slot--reserve"><span class="slot__ghost">1</span></div>
+      <div class="slot slot--reserve"><span class="slot__ghost">2</span></div>
+      <div class="slot slot--reserve"><span class="slot__ghost">3</span></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BAND 3: Supply draw piles (6 slots, tinted)
+       ============================================================ -->
+  <div class="band">
+    <div class="band__labels">
+      <div class="band__zone-label">
+        <span class="zone-name zone-name--supply">Supply</span>
+        <span class="zone-sub">face-down draw piles</span>
+      </div>
+    </div>
+    <div class="band__slots">
+      <div class="slot slot--supply tint-phys">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Phys Hits</span>
+      </div>
+      <div class="slot slot--supply tint-ment">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Ment Hits</span>
+      </div>
+      <div class="slot slot--supply tint-soci">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Soc Hits</span>
+      </div>
+      <div class="slot slot--supply tint-red">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Choice</span>
+      </div>
+      <div class="slot slot--supply tint-dkred">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Burden</span>
+      </div>
+      <div class="slot slot--supply tint-teal">
+        <span class="slot__ghost">&bull;</span>
+        <span class="slot__label">Spark Blanks</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tableau__footer">Three Fold Prism v6 &mdash; GM Tableau &mdash; A3 Landscape</div>
+
+</div><!-- .tableau -->
+
+</body>
+</html>
