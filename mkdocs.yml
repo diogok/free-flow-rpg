@@ -1,0 +1,75 @@
+site_name: Three Fold Prism
+site_description: "2D6 · Card-Based · Fiction First — A genre-agnostic tabletop RPG"
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: DM Sans
+    code: DM Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Rules:
+    - The Roll: rules/the-roll.md
+    - Facets: rules/facets.md
+    - Moves: rules/moves.md
+    - Focus & Power Points: rules/economy.md
+    - Skills: rules/skills.md
+    - Powers: rules/powers.md
+    - Sparks: rules/sparks.md
+    - Harm & Healing: rules/harm.md
+    - Combat: rules/combat.md
+    - NPCs: rules/npcs.md
+    - Character Growth: rules/growth.md
+    - Optional Mods: rules/mods.md
+    - Character Summary: rules/summary.md
+  - Playing:
+    - Session Zero: playing/session-zero.md
+    - Quick Reference: playing/session-zero-quick.md
+    - GM Guide: playing/gm-guide.md
+  - High Fantasy:
+    - Genre Kit: high-fantasy/genre-kit.md
+    - The Hollow Crown: high-fantasy/the-hollow-crown.md
+  - Reference:
+    - Glossary: reference/glossary.md
+    - Power Catalog: reference/power-catalog.md
+    - Genre Table: reference/genre-table.md
+  - Lite: lite.md
+  - Sheets: sheets.md
