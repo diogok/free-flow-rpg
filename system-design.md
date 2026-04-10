@@ -7,7 +7,7 @@
 
 ## What Is Three Fold Prism?
 
-Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
+Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **turning point** — the moment where who you are shapes what happens next.
 
 The system runs on **2D6 + Skill** rolls, a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities), and characters defined by short phrases that are always true. Characters are built in minutes, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 
@@ -71,7 +71,7 @@ The genre can adjust the crit rules to match the tone. Set during the World phas
 |---------|-------------|-------------|------|
 | **Heroic** | Any two 6s | All dice show 1 | Focusing is pure upside. Catastrophe fades as you push harder. |
 | **Standard** | Any two 6s | Any two 1s | Symmetric. High risk, high reward. The default. |
-| **Gritty** | All dice show 6 | Any two 1s | Brilliance is rare. Danger lurks everywhere. |
+| **Hardcore** | All dice show 6 | Any two 1s | Brilliance is rare. Danger lurks everywhere. |
 
 ### Failure and Focus
 

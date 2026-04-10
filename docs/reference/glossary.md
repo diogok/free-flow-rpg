@@ -112,7 +112,7 @@
 | **Opposed Roll** | Both sides roll 2D6 + Skill. Higher wins. Ties to defender. Used when both sides are actively engaged. |
 | **Critical Success** | Any two 6s among dice rolled. Something exceptional beyond simple success. |
 | **Critical Failure** | Any two 1s among dice rolled. Something dramatically wrong beyond simple failure. |
-| **Crit Dial** | Optional genre setting. **Heroic**: crit fail only on all 1s. **Standard**: symmetric (any two). **Gritty**: crit success only on all 6s. |
+| **Crit Dial** | Optional genre setting. **Heroic**: crit fail only on all 1s. **Standard**: symmetric (any two). **Hardcore**: crit success only on all 6s. |
 | **Succeed at a Cost** | When you miss by 1–2, the GM can offer success with a complication. |
 | **Strong Success** | Beat difficulty by 3+. Extra narrative advantage. |
 | **Hard Failure** | Miss difficulty by 3+. Things get worse than simple failure. |

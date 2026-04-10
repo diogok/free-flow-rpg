@@ -30,15 +30,7 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 **Any two 6s** — Critical Success. Something exceptional happens beyond simple success. The player narrates a bonus: extra information, a dramatic flourish, an unexpected Spark. The best possible outcome.
 
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
-
-On a base 2D6 roll, each occurs roughly 2.8% of the time. When you focus before rolling (adding extra dice), both crit chances increase — more dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
-
-| Dice | Crit Success (any 2x6) | Crit Failure (any 2x1) |
-|------|----------------------|----------------------|
-| 2D6 (base) | 2.8% | 2.8% |
-| 3D6 (1 focus before) | 7.4% | 7.4% |
-| 4D6 (2 focuses before) | 13.2% | 13.2% |
-| 5D6 (3 focuses before) | 19.6% | 19.6% |
+More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
 ### Crit Dial (Optional)
 
@@ -46,12 +38,14 @@ The genre can adjust the crit rules to match the tone. Set during the World phas
 
 | Setting | Crit Success | Crit Failure | Feel |
 |---------|-------------|-------------|------|
-| **Heroic** | Any two 6s | All dice show 1 | Focusing is pure upside. Catastrophe fades as you push harder. |
+| **Heroic** | Any two 6s | All 1s | Focusing is pure upside. <br />Catastrophe fades as you push harder. |
 | **Standard** | Any two 6s | Any two 1s | Symmetric. High risk, high reward. The default. |
-| **Gritty** | All dice show 6 | Any two 1s | Brilliance is rare. Danger lurks everywhere. |
+| **Hardcore** | All 6s | Any two 1s | Brilliance is rare. Danger lurks everywhere. |
 
 ## Failure and Focus
 
-When you fail a roll, you gain **1 Focus**. This is the system's way of rewarding risk. Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
+When you fail a roll, you gain **1 Focus**. This is the system's way of rewarding risk. 
+
+Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
 
 This applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus.

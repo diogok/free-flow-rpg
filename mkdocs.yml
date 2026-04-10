@@ -1,4 +1,4 @@
-site_name: Three Fold Prism
+site_name: Three Fold Prism - RPG
 site_description: "2D6 · Fiction First — A genre-agnostic tabletop RPG"
 
 theme:
@@ -59,12 +59,10 @@ nav:
     - NPCs: rules/npcs.md
     - Character Growth: rules/growth.md
     - Optional Mods: rules/mods.md
-    - Character Summary: rules/summary.md
   - Playing:
     - Session Zero: playing/session-zero.md
     - First Session Guide: playing/first-session.md
     - Quick Reference: playing/session-zero-quick.md
-    - Card Edition: playing/card-edition.md
     - GM Guide:
       - Running the Game: playing/gm-guide/index.md
       - The Compel Engine: playing/gm-guide/compels.md
@@ -76,29 +74,34 @@ nav:
       - Campaign Pacing: playing/gm-guide/pacing.md
       - Social & Mental Encounters: playing/gm-guide/social-mental.md
       - Consumables: playing/gm-guide/consumables.md
-  - High Fantasy:
-    - Overview: high-fantasy/index.md
-    - Skills: high-fantasy/skills.md
-    - Magic System: high-fantasy/magic.md
-    - Sample Powers: high-fantasy/powers.md
-    - D&D Bridge: high-fantasy/dnd-bridge.md
-    - World Facets: high-fantasy/world-facets.md
-    - Sample Characters: high-fantasy/characters.md
-    - The Hollow Crown: high-fantasy/the-hollow-crown.md
-  - Cyberpunk:
-    - Overview: cyberpunk/index.md
-    - Skills: cyberpunk/skills.md
-    - Sample Powers: cyberpunk/powers.md
-    - Sample Characters: cyberpunk/characters.md
-    - World Facets: cyberpunk/world-facets.md
-  - Modern Horror:
-    - Overview: modern-horror/index.md
-    - Skills: modern-horror/skills.md
-    - Sample Powers: modern-horror/powers.md
-    - Sample Characters: modern-horror/characters.md
-    - World Facets: modern-horror/world-facets.md
+  - Genre Kits:
+    - High Fantasy:
+        - Overview: high-fantasy/index.md
+        - Skills: high-fantasy/skills.md
+        - Magic System: high-fantasy/magic.md
+        - Sample Powers: high-fantasy/powers.md
+        - D&D Bridge: high-fantasy/dnd-bridge.md
+        - World Facets: high-fantasy/world-facets.md
+        - Sample Characters: high-fantasy/characters.md
+        - The Hollow Crown: high-fantasy/the-hollow-crown.md
+    - Cyberpunk:
+        - Overview: cyberpunk/index.md
+        - Skills: cyberpunk/skills.md
+        - Sample Powers: cyberpunk/powers.md
+        - Sample Characters: cyberpunk/characters.md
+        - World Facets: cyberpunk/world-facets.md
+    - Modern Horror:
+        - Overview: modern-horror/index.md
+        - Skills: modern-horror/skills.md
+        - Sample Powers: modern-horror/powers.md
+        - Sample Characters: modern-horror/characters.md
+        - World Facets: modern-horror/world-facets.md
+  - Extras:
+    - Card Edition: playing/card-edition.md
+    - GM-Less Play: playing/gmless.md
+    - Adventure Card Game: playing/adventure-mode.md
   - Reference:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
-    - Genre Table: reference/genre-table.md
-  - Sheets: sheets.md
+    - Genres: reference/genre-table.md
+  - Assets: assets.md

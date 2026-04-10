@@ -6,7 +6,7 @@ setup:
 
 # Dev server with auto-reload
 serve: setup
-	uvx --with mkdocs-material mkdocs serve
+	uvx --with mkdocs-material mkdocs serve --livereload
 
 # Build static site to site/
 build: setup

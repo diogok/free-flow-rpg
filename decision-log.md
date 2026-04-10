@@ -260,9 +260,9 @@ On base 2D6, crits are 2.8% each way (same as old system). When you focus before
 |---------|-------------|-------------|------|
 | **Heroic** | Any two 6s | All dice show 1 | Focusing is pure upside. Safe to push. |
 | **Standard** | Any two 6s | Any two 1s | Symmetric risk/reward. Default. |
-| **Gritty** | All dice show 6 | Any two 1s | Brilliance is rare, danger is constant. |
+| **Hardcore** | All dice show 6 | Any two 1s | Brilliance is rare, danger is constant. |
 
-**Why a dial**: Same philosophy as the healing dial — one mechanic, genre-adjustable lethality. Heroic games (high fantasy, superhero) want focuses to feel empowering. Gritty games (cyberpunk, horror) want every push to feel dangerous. The dial maps cleanly to existing genre settings.
+**Why a dial**: Same philosophy as the healing dial — one mechanic, genre-adjustable lethality. Heroic games (high fantasy, superhero) want focuses to feel empowering. Hardcore games (cyberpunk, horror) want every push to feel dangerous. The dial maps cleanly to existing genre settings.
 
 **Considered folding into healing dial**: Could unify — Heroic healing + Heroic crits, etc. One dial, multiple effects. Decided to keep as separate optional dial for now. Groups may want gritty healing with heroic crits or vice versa.
 
@@ -434,4 +434,4 @@ The Focus move and Compel were clarified to be explicit: **any tag visible on th
 | v3 | Consolidated. Succeed at cost → mod. Resources → flat 3/3/3. Aspects always true. Declare a detail. |
 | v4 | Unified EP. 2 stunts. Universal stunt template. Identity/Edge/Set Up vocabulary. Hits & Burdens (3 domains × 3 slots). Healing dial. Minor milestones removed. |
 | v5 | Renamed to Flashpoint. Split AP/Power economy. 9 skills (3 Pillars × 3). Genre-defined skills. Powers replace Stunts. Advantage replaces Edge. Failure = gain 1 AP. |
-| **v6** | **Renamed to Three Fold Prism. Full vocabulary overhaul (Facet/Side/Fold/Spark/Focus). Identity exploded into Trait/Role/Root. 9 Facets in 3 Folds. Downsides removed. Edge Fold emergent. 3 starting Powers. Focus/Power symmetric at 3/9. Milestone growth axis (Focus vs Power). Focus before (+1D6) / after (+2). Crit dial (Heroic/Standard/Gritty).** |
+| **v6** | **Renamed to Three Fold Prism. Full vocabulary overhaul (Facet/Side/Fold/Spark/Focus). Identity exploded into Trait/Role/Root. 9 Facets in 3 Folds. Downsides removed. Edge Fold emergent. 3 starting Powers. Focus/Power symmetric at 3/9. Milestone growth axis (Focus vs Power). Focus before (+1D6) / after (+2). Crit dial (Heroic/Standard/Hardcore).** |
