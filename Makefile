@@ -1,8 +1,8 @@
 .PHONY: serve build clean setup pdfs
 
-# Link printable HTML sheets into docs for serving
+# Link printable assets into docs for serving
 setup:
-	@ln -sfn ../sheets docs/sheets
+	@ln -sfn ../assets docs/assets
 
 # Dev server with auto-reload
 serve: setup
@@ -13,7 +13,7 @@ build: setup
 	uvx --with mkdocs-material mkdocs build
 
 clean:
-	rm -rf site docs/sheets
+	rm -rf site docs/assets
 
 # Generate PDF versions of printable sheets
 pdfs:

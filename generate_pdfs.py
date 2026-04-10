@@ -8,21 +8,21 @@ import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-SHEETS_DIR = Path(__file__).parent / "sheets"
-PDF_DIR = Path(__file__).parent / "pdfs"
+ASSETS_DIR = Path(__file__).parent / "assets"
+PDF_DIR = ASSETS_DIR / "pdf"
 
-# (html_filename, landscape)
+# (subdir/html_filename, landscape)
 SHEETS = [
-    ("character-sheet-slim.html", False),
-    ("player-reference-a4.html", False),
-    ("gm-reference-a4.html", False),
-    ("rules-intro-a4.html", False),
-    ("rules-chargen-a4.html", False),
+    ("sheets/character-sheet-slim.html", False),
+    ("reference/player-reference-a4.html", False),
+    ("reference/gm-reference-a4.html", False),
+    ("reference/rules-intro-a4.html", False),
+    ("reference/rules-chargen-a4.html", False),
 ]
 
 
 def generate(sheet: str, landscape: bool) -> None:
-    html_path = SHEETS_DIR / sheet
+    html_path = ASSETS_DIR / sheet
     pdf_path = PDF_DIR / html_path.with_suffix(".pdf").name
 
     if not html_path.exists():

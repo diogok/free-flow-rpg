@@ -6,9 +6,9 @@ Three Fold Prism is a tabletop RPG system, currently at v6. This project contain
 
 ## Canonical Files (Read These First)
 
-- `three-fold-prism-system-v6.md` — Full rules reference. All mechanics, moves, economy, harm, NPCs, milestones, mods.
-- `three-fold-prism-card-spec-v6.md` — Card designs, print specs, page manifests, tableau layouts.
-- `three-fold-prism-decisions-log-v6.md` — **Why** every design choice was made, including what was tried and rejected. Read this before suggesting changes.
+- `system-design.md` — Full rules reference. All mechanics, moves, economy, harm, NPCs, milestones, mods.
+- `card-specs.md` — Card designs, print specs, page manifests, tableau layouts.
+- `decision-log.md` — **Why** every design choice was made, including what was tried and rejected. Read this before suggesting changes.
 
 ## v6 Vocabulary (Always Use These)
 
@@ -47,9 +47,15 @@ Specific things not to touch without careful consideration:
 - **Trouble required at session zero**: The GM needs at least one guaranteed compel hook per character from the start.
 - **Skills are NOT tags**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
 
-## Printable Sheets (`sheets/`)
+## Printable Assets (`assets/`)
 
-HTML files with external CSS in `sheets/css/`. No build step. External dependency: Google Fonts only.
+HTML files organized by type. No build step. External dependency: Google Fonts only.
+
+- `assets/sheets/` — Character sheets (full, slim, lite)
+- `assets/cards/` — Poker-size card decks, tableaux, lite cards
+- `assets/reference/` — Trifolds, A4 references, genre cards
+- `assets/css/` — All stylesheets
+- `assets/pdf/` — Generated PDFs (via `generate_pdfs.py`)
 
 **CSS architecture:**
 - `common.css` — Shared variables, typography, colors, base components (DM Sans + Fraunces)
@@ -57,6 +63,7 @@ HTML files with external CSS in `sheets/css/`. No build step. External dependenc
 - `nav.css` — Sticky dark nav bar for multi-view files
 - `trifold.css` — 3-panel A4 landscape layout
 - `cards.css` — Poker card grid layout
+- `poker-cards.css` — Standalone poker-card layout for card decks
 - `lite.css` — Standalone Alegreya-based styles (does NOT depend on common.css)
 
 **Class naming convention** (documented in `common.css` header):
@@ -78,17 +85,6 @@ HTML files with external CSS in `sheets/css/`. No build step. External dependenc
 
 **Card dimensions:** 63.5 × 88mm poker size. US Letter landscape, 4×2 grid. No bleed, 3mm safe zone, 0.5pt cut lines.
 
-## Genre Kits (`genre-kits/`)
-
-Genre kits define a playable setting: 9 skills, sample Powers, World Facet seeds, and tone. Each kit should be self-contained — someone should be able to read it and run a session.
-
-- `high-fantasy.md` — Complete kit with 3 magic traditions, D&D translation guide, sample characters.
-
-## Session Zero Scripts
-
-- `session-zero-full.md` — Read-aloud GM script with prep, CATS, phase walkthrough
-- `session-zero-quick.md` — Condensed checklist (~2 pages)
-
 ## Open Design Questions
 
 These are active areas for exploration (documented in the decisions log):
@@ -103,6 +99,12 @@ These are active areas for exploration (documented in the decisions log):
 - Phases: collapsed to 3 named phases (World/Character/Play)
 - Focus stacking cap: resolved to 5D6 maximum (3 extra before-focus dice). After-focuses remain uncapped.
 
-## extras/
+## Content (`docs/`)
 
-Contains writing style references, tone examples, and content earmarked for incorporation into the final version. Not system rules — inspiration and voice reference.
+All written content lives in `docs/`, organized for mkdocs:
+
+- `docs/rules/` — Core rules, split by topic
+- `docs/playing/` — Session zero scripts, GM guide
+- `docs/high-fantasy/` — Genre kit (skills, magic, powers, scenario)
+- `docs/reference/` — Glossary, power catalog, genre table
+- `docs/lite.md` — Lite ruleset

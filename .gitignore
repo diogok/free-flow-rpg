@@ -1,5 +1,5 @@
 *.swp
 *~
 site/
-docs/sheets
-pdfs/
+docs/assets
+assets/pdf/
