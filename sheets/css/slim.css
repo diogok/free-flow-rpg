@@ -1,0 +1,147 @@
+/* ============================================================
+   Three Fold Prism — Slim Character Sheet
+   ============================================================
+   Single-page A4 layout, no rules boxes.
+   Depends on common.css for base components.
+   ============================================================ */
+
+/* --- Page layout ------------------------------------------ */
+.slim-page {
+  padding: 6mm 7mm;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Character info row ----------------------------------- */
+.slim-info {
+  display: flex;
+  gap: 5mm;
+  margin-bottom: 4mm;
+}
+
+.slim-info__name    { flex: 2; }
+.slim-info__field   { flex: 1; }
+.slim-info__field--narrow { flex: .6; }
+
+/* --- Two-column main grid --------------------------------- */
+.slim-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 5mm;
+  flex: 1;
+}
+
+.slim-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Three-column grid (skills, health) ------------------- */
+.slim-3col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2.5mm;
+}
+
+/* --- Compact facet overrides ------------------------------ */
+.slim-page .facet             { margin-bottom: 2mm; }
+.slim-page .facet:last-child  { margin-bottom: 0; }
+.slim-page .facet-label       { font-size: 7pt; }
+.slim-page .facet-subtitle    { font-size: 5.5pt; }
+
+.slim-page .facet-split .facet-subtitle { font-size: 5pt; }
+
+/* --- Character name field --------------------------------- */
+.facet-label--name {
+  font-size: 7.5pt;
+  color: var(--ment);
+}
+
+.facet-input--name {
+  border-width: .5mm;
+}
+
+.facet-label--secondary {
+  font-size: 6.5pt;
+  color: var(--mid);
+}
+
+/* --- Side title override ---------------------------------- */
+.slim-page .side__title { font-size: 8.5pt; }
+
+/* --- Skill circle colors (inherit from parent Side) ------- */
+.side--physical .skill-circle { border-color: var(--phys); }
+.side--mental   .skill-circle { border-color: var(--ment); }
+.side--social   .skill-circle { border-color: var(--soci); }
+
+/* --- Power overrides -------------------------------------- */
+.slim-page .power-label { font-size: 6.5pt; }
+.slim-page .power-input { min-height: 18mm; }
+.slim-page .power-box   { margin-bottom: 2mm; }
+.slim-page .power-box:last-of-type { margin-bottom: 3mm; }
+
+/* --- Token track header ----------------------------------- */
+.token-header {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  margin-bottom: 1.5mm;
+}
+
+.token-title {
+  font-size: 7.5pt;
+  font-weight: 700;
+}
+
+.token-title--focus { color: var(--teal); }
+.token-title--power { color: var(--phys); margin-top: 5mm; }
+
+.token-meta {
+  font-size: 6pt;
+  color: var(--mid);
+}
+
+.token-meta--right { margin-left: auto; }
+
+.token-numbers {
+  display: flex;
+  gap: 1.5mm;
+}
+
+/* --- Health choice area ----------------------------------- */
+.choice-area {
+  border-top: .15mm solid #eee;
+  padding-top: 1.5mm;
+  margin-top: 1mm;
+}
+
+.choice-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+}
+
+.choice-or {
+  font-size: 5pt;
+  color: var(--light);
+  font-style: italic;
+  text-align: center;
+  padding: .5mm 0;
+}
+
+.burden-row {
+  display: flex;
+  align-items: center;
+  gap: 1mm;
+}
+
+/* --- Row overrides ---------------------------------------- */
+.slim-page .hit-row,
+.slim-page .skill-row      { border-bottom: none; }
+
+/* --- Section spacing -------------------------------------- */
+.slim-page .section-title { margin-bottom: 2mm; }
+.slim-page .token-track    { margin-bottom: .5mm; }
+
+.slim-mb-3 { margin-bottom: 3mm; }
+.slim-mb-4 { margin-bottom: 4mm; }
