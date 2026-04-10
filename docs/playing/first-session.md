@@ -1,8 +1,38 @@
 # First Session Guide
 
 > How to teach Three Fold Prism as you play it.
-> Session zero builds the world and characters. 
-> This guide covers is a suggestion on what happens next.
+> Session zero builds the world and characters; this guide picks up at "What do you do?" and carries the teaching through the rest of play.
+
+---
+
+## Launching Play
+
+Session zero hands you a full table: characters with seven Facets, a world with three World Facets, nine skills, tokens in front of every player. The character sheet is the whole reference — there is nothing left to explain before play begins.
+
+Your job now is to start a scene and ask a question.
+
+### What to Do
+
+1. Establish a **Scene tag**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
+2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Bond.
+3. Ask the question.
+
+### What to Say
+
+Write the Scene tag and describe the scene. Here's an example structure:
+
+> "The scene is [Scene tag — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
+
+Then turn to the players:
+
+> "What do you do?"
+
+### Tips for the Opening Scene
+
+- **Start with action or tension.** Don't open with "you're in a tavern." Open with "the tavern door splinters inward and three figures in iron masks step through."
+- **Touch at least two players' Facets in the first scene.** Compel early. Let players see the Focus economy in motion.
+- **Don't rush.** The first scene is where the game clicks. Let players explore their characters.
+- **If a player forgets a rule, restate it in a sentence.** The rules are simple enough to explain on the fly.
 
 ---
 
@@ -82,6 +112,33 @@ If no player initiates this naturally, have an NPC do it — an enemy sets up an
 
 ---
 
+## Rule-Trigger Reference
+
+The blueprint above engineers the right scenes. This reference is what to say the first time each rule surfaces at the table, whichever scene it happens in. You don't explain the remaining rules up front — you teach them as they become relevant.
+
+**The first roll** — A player tries something uncertain.
+> "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
+
+**The first Focus** — A player rolls and wants to push the result, or a Facet is clearly relevant.
+> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
+
+**The first failure** — A player misses a roll.
+> "You fail. But you gain 1 Focus token — take a token. That failure just fueled your next big moment."
+
+**The first Compel** — A player's Facet creates a natural complication.
+> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus token — you go in. Refuse it and spend 1 Focus token — you push past the instinct. What do you do?"
+
+**The first Hit** — A player takes harm.
+> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can compel it."
+
+**The first Spark** — A player tries to create an advantage.
+> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
+
+**The first Power use** — A player activates a Power.
+> "Spend 1 Power token. Your Power fires. Read the effect — that's what happens."
+
+---
+
 ## GM Checklist
 
 Track which rules you've introduced during the first session. Don't force all of them — some may wait until session two. The goal is Overcome through Help by the end of the first session.
@@ -96,6 +153,28 @@ Track which rules you've introduced during the first session. Don't force all of
 □ Set Up / Spark  — Someone created a temporary advantage (optional session 1)
 □ Use a Power     — Someone activated a Power (optional session 1)
 ```
+
+---
+
+## Common First-Session Questions
+
+**"Can I focus more than one Facet on the same roll?"**
+> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
+
+**"Can I focus my Power?"**
+> Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
+
+**"When do I get Focus back?"**
+> Accept a compel: +1 Focus token. Fail a roll: +1 Focus token. Take a risk: +1 Focus token. You reset to your starting amount at the end of the session.
+
+**"What are the blank Edge slots for?"**
+> When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
+
+**"What happens when I run out of Focus?"**
+> You can't Focus Facets, Declare facts, or refuse compels. You'll want to accept the next compel that comes your way to refill.
+
+**"How does healing work?"**
+> Check the healing dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
 
 ---
 

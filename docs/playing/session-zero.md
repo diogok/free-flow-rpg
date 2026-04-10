@@ -470,81 +470,6 @@ Seven Facets, nine skills, three Powers, plus tokens. This is a complete startin
 
 ---
 
-## Play Phase
-
-**Goal**: Launch the first scene. The remaining rules teach themselves as they come up.
-
-### What to Do
-
-1. Establish a **Scene tag**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
-2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Bond.
-3. Ask the question.
-
-### What to Say
-
-Write the Scene tag and describe the scene. Here's an example structure:
-
-> "The scene is [Scene Facet — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
->
-> Then turn to the players:
->
-> "What do you do?"
-
-### Teach Rules as They Arise
-
-You don't explain the remaining rules up front. You teach them as they become relevant. Here's when each rule typically first appears:
-
-**The first roll**: A player tries something uncertain.
-> "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
-
-**The first Focus**: A player rolls and wants to push the result, or a Facet is clearly relevant.
-> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
-
-**The first failure**: A player misses a roll.
-> "You fail. But you gain 1 Focus token — take a token. That failure just fueled your next big moment."
-
-**The first Compel**: A player's Facet creates a natural complication.
-> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus token — you go in. Refuse it and spend 1 Focus token — you push past the instinct. What do you do?"
-
-**The first Hit**: A player takes harm.
-> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can compel it."
-
-**The first Spark**: A player tries to create an advantage.
-> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
-
-**The first Power use**: A player activates a Power.
-> "Spend 1 Power token. Your Power fires. Read the effect — that's what happens."
-
-### Tips for the First Scene
-
-- Start with action or tension. Don't open with "you're in a tavern." Open with "the tavern door splinters inward and three figures in iron masks step through."
-- Touch at least two players' Facets in the first scene. Compel early. Let players see the Focus economy in motion.
-- The first combat doesn't need to be hard. A few Mooks (+2, 1 Hit each) let players learn the system without anyone facing The Choice.
-- If a player forgets a rule, explain it briefly. The rules are simple enough to restate in a sentence.
-- Don't rush. The first scene is where the game clicks. Let players explore their characters.
-
-### Common First-Session Questions
-
-**"Can I focus more than one Facet on the same roll?"**
-> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
-
-**"Can I focus my Power?"**
-> Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
-
-**"When do I get Focus back?"**
-> Accept a compel: +1 Focus token. Fail a roll: +1 Focus token. Take a risk: +1 Focus token. You reset to your starting amount at the end of the session.
-
-**"What are the blank Edge slots for?"**
-> When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
-
-**"What happens when I run out of Focus?"**
-> You can't Focus Facets, Declare facts, or refuse compels. You'll want to accept the next compel that comes your way to refill.
-
-**"How does healing work?"**
-> Check the healing dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
-
----
-
 ## Pacing Summary
 
 | Phase | What Happens |
@@ -554,13 +479,14 @@ You don't explain the remaining rules up front. You teach them as they become re
 | World — The World | Pick genre, name 9 skills, set tone/healing dial, create 3 World tags |
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
 | Character — The Powers | Assign skill array, write 3 Powers, take tokens |
-| Play | Establish Scene tag, describe opening, "What do you do?" |
+
+When the table is ready to play, continue with the **[First Session Guide](first-session.md)** — it picks up at the opening scene and carries teaching through the rest of play.
 
 ---
 
 ## Final Notes for the GM
 
-**Use the [First Session Guide](first-session.md).** It covers round-the-table teaching during session zero, which rules to hold back until play, and a scene-by-scene blueprint for introducing mechanics through fiction. Read it before your first game.
+**Read the [First Session Guide](first-session.md) before your first game.** It picks up where session zero ends — launching the opening scene, a scene-by-scene blueprint for teaching the remaining rules through play, and read-aloud scripts for the first time each rule surfaces.
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 
