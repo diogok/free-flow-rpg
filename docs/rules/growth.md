@@ -21,4 +21,4 @@ The Focus vs. Power choice is the axis of character growth. Over time, a charact
 
 ## Advanced Powers
 
-At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power** to activate. This frees up a Power slot for something new.
+At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power tokens** to activate. This frees up a Power slot for something new.

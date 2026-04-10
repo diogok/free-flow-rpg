@@ -62,7 +62,7 @@ Explain the core roll:
 
 > "There's one rule to know right now: when the outcome of an action is uncertain and both success and failure would be interesting, you roll 2D6 plus a Skill and try to beat a target number. The default target is 9. That's it — 2D6 plus Skill, beat the number."
 >
-> "If you fail, something bad happens — but you also gain 1 Focus, which is a resource you can spend later to push your luck or shape the story. We'll get to that."
+> "If you fail, something bad happens — but you also gain 1 Focus token, which is a resource you can spend later to push your luck or shape the story. We'll get to that."
 
 Then briefly introduce Facets:
 
@@ -291,7 +291,7 @@ Move to the **Trouble** line (Edge Fold).
 >
 > "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
 >
-> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will compel it. When I do, you'll have a choice: accept the complication and gain 1 Focus, or refuse it and spend 1 Focus. Either way, your Trouble makes the game better."
+> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will compel it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or refuse it and spend 1 Focus token. Either way, your Trouble makes the game better."
 
 ### What to Wait For
 
@@ -403,7 +403,7 @@ Have each player find the Powers section on their character sheet.
 >
 > "'When I ___, I can ___.'"
 >
-> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Power to use."
+> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Power token to use."
 
 Give some example effects:
 
@@ -427,7 +427,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 
 - The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
 - Powers are also Facets. Mention this:
-  > "Your Powers are Facets, which means two things. One, the GM can compel them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus for +1D6 or +2, on top of the Power's own effect."
+  > "Your Powers are Facets, which means two things. One, the GM can compel them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
 - If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
@@ -439,7 +439,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 >
 > "Focus is your narrative fuel. You spend it to Focus your Facets — to push a roll higher, to declare a fact about the world, or to refuse a complication. You earn it by accepting compels and by failing rolls."
 >
-> "Power — Power — fuel your Powers. You spend 1 Power to activate a Power. You recover 1 Power at the start of each scene."
+> "Power — Power — fuel your Powers. You spend 1 Power token to activate a Power. You recover 1 Power token at the start of each scene."
 >
 > "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
 
@@ -495,22 +495,22 @@ You don't explain the remaining rules up front. You teach them as they become re
 > "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
 
 **The first Focus**: A player rolls and wants to push the result, or a Facet is clearly relevant.
-> "Your Facet is relevant here. You can spend 1 Focus to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
+> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
 
 **The first failure**: A player misses a roll.
-> "You fail. But you gain 1 Focus — take a token. That failure just fueled your next big moment."
+> "You fail. But you gain 1 Focus token — take a token. That failure just fueled your next big moment."
 
 **The first Compel**: A player's Facet creates a natural complication.
-> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus — you go in. Refuse it and spend 1 Focus — you push past the instinct. What do you do?"
+> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus token — you go in. Refuse it and spend 1 Focus token — you push past the instinct. What do you do?"
 
 **The first Hit**: A player takes harm.
 > "You take a Physical Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can compel it."
 
 **The first Spark**: A player tries to create an advantage.
-> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus like any other. And anyone can focus it — your allies or your enemies."
+> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
 
 **The first Power use**: A player activates a Power.
-> "Spend 1 Power. Your Power fires. Read the effect — that's what happens."
+> "Spend 1 Power token. Your Power fires. Read the effect — that's what happens."
 
 ### Tips for the First Scene
 
@@ -523,13 +523,13 @@ You don't explain the remaining rules up front. You teach them as they become re
 ### Common First-Session Questions
 
 **"Can I focus more than one Facet on the same roll?"**
-> Yes. Each costs 1 Focus. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
+> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
 
 **"Can I focus my Power?"**
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Accept a compel: +1 Focus. Fail a roll: +1 Focus. Take a risk: +1 Focus. You reset to your starting amount at the end of the session.
+> Accept a compel: +1 Focus token. Fail a roll: +1 Focus token. Take a risk: +1 Focus token. You reset to your starting amount at the end of the session.
 
 **"What are the blank Edge slots for?"**
 > When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.

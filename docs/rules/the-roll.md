@@ -44,7 +44,7 @@ The genre can adjust the crit rules to match the tone. Set during the World phas
 
 ## Failure and Focus
 
-When you fail a roll, you gain **1 Focus**. This is the system's way of rewarding risk. 
+When you fail a roll, you gain **1 Focus token**. This is the system's way of rewarding risk. 
 
 Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
 

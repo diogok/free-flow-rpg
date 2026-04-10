@@ -6,7 +6,7 @@ Three Fold Prism uses two currencies. **Focus** fuels narrative moves — focusi
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a compel (1 Focus) / Fail a roll (1 Focus) / Take a risk (1 Focus) | Focus before (+1D6) or after (+2), 1 Focus / Declare (1 Focus) / Refuse a compel (1 Focus) |
+| 3 | 9 | Accept a compel (1 Focus token) / Fail a roll (1 Focus token) / Take a risk (1 Focus token) | Focus before (+1D6) or after (+2), 1 Focus token / Declare (1 Focus token) / Refuse a compel (1 Focus token) |
 
 Focus resets to your starting value at the end of each session. Permanent Focus increases come from major milestones.
 
@@ -16,7 +16,7 @@ Focus is tight at session start — deliberately so. With 9 Facets but only 3 Fo
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Recover 1 per scene (fiction permitting) / Rest or resupply | Activate a Power (1 Power) |
+| 3 | 9 | Recover 1 per scene (fiction permitting) / Rest or resupply | Activate a Power (1 Power token) |
 
 Power recovers more readily than Focus because Powers are meant to be used. A warrior should be able to use Shield Wall more than once per session. The per-scene recovery ensures characters can use their signature abilities regularly without trivializing the economy.
 

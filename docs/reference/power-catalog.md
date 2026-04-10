@@ -12,12 +12,12 @@ A **Power** is a special ability, spell, technique, or piece of signature gear t
 
 The first blank is the **trigger** — the fictional situation that must be true before the Power fires. The second blank is the **effect** — what mechanically happens.
 
-**Cost.** Activating a Power costs **1 Power** (Power Point). Characters start with 3 Power and 3 Powers, so you can fire each Power exactly once before per-scene recovery kicks in. Choosing *which* Power matters right now is a core tactical decision.
+**Cost.** Activating a Power costs **1 Power token**. Characters start with 3 Power and 3 Powers, so you can fire each Power exactly once before per-scene recovery kicks in. Choosing *which* Power matters right now is a core tactical decision.
 
 **Powers are Facets.** Every Power is also a Facet, which means two things:
 
-- **Focusable.** You can spend Focus to focus a Power the same way you focus any Facet — +1D6 before or +2 after the roll. This is separate from the 1 Power activation cost and can stack with it.
-- **Compellable.** The GM can compel your Power. "Your Shield Wall — you're so focused on defending that you don't see the flanker." Accept for 1 Focus, or refuse and spend 1 Focus. Every Power you take is a compel target you hand the GM.
+- **Focusable.** You can spend Focus to focus a Power the same way you focus any Facet — +1D6 before or +2 after the roll. This is separate from the 1 Power token activation cost and can stack with it.
+- **Compellable.** The GM can compel your Power. "Your Shield Wall — you're so focused on defending that you don't see the flanker." Accept for 1 Focus token, or refuse and spend 1 Focus token. Every Power you take is a compel target you hand the GM.
 
 **Focus as Power substitute.** Because Powers are Facets, you can spend Focus in place of Power at a 1:1 rate. This is the emergency play — when you're out of Power but the moment demands your signature move.
 
@@ -35,7 +35,7 @@ There are four main categories of Power effects. Each follows a distinct pattern
 
 **Pattern:** "When I [specific situation], I get +2 to [Skill]."
 
-**When to use:** The simplest, most reliable Power type. You pay 1 Power, and a specific skill gets a +2 bonus for that action. Best for characters who want to excel in particular situations — the sniper who never misses at range, the diplomat who owns the negotiating table, the engineer who always patches the hull in time.
+**When to use:** The simplest, most reliable Power type. You pay 1 Power token, and a specific skill gets a +2 bonus for that action. Best for characters who want to excel in particular situations — the sniper who never misses at range, the diplomat who owns the negotiating table, the engineer who always patches the hull in time.
 
 The +2 is significant on a 2D6 curve. Combined with a Facet focus (+1D6 before or +2 after), a Skill Bonus Power lets a character hit numbers that would otherwise be out of reach.
 
@@ -51,7 +51,7 @@ The +2 is significant on a 2D6 curve. Combined with a Facet focus (+1D6 before o
 
 3. **Counterspell** — "When I unravel another caster's magic, I get +2 to Arcane to resist or dispel."
    *Type: Skill Bonus. Shines in: Combat / Exploration. Genre: Fantasy.*
-   The reactive counter. Spend 1 Power to oppose with Arcane +2 when hostile magic targets you or your allies. Also useful for breaking enchantments and magical traps.
+   The reactive counter. Spend 1 Power token to oppose with Arcane +2 when hostile magic targets you or your allies. Also useful for breaking enchantments and magical traps.
 
 4. **Deadeye** — "When I take careful aim at a distant target, I get +2 to Fight for the ranged attack."
    *Type: Skill Bonus. Shines in: Combat. Genre: Fantasy / Near-future.*
@@ -167,11 +167,11 @@ Skill Swaps are the most flexible Power type. They don't add a bonus — they re
 
 **How Sparks work as a reminder:**
 - The **first focus of a Spark is free** — no Focus cost.
-- After that first use, each focus costs **1 Focus**.
+- After that first use, each focus costs **1 Focus token**.
 - **Anyone at the table can focus a Spark** — allies or enemies.
 - Sparks disappear when the fiction no longer supports them.
 
-This means a single Spark Creation Power generates value for the whole party. You spend 1 Power, and every ally gains access to a free +1D6 or +2 on a relevant action. In a party of four, that's potentially four free focuses from a single Power activation.
+This means a single Spark Creation Power generates value for the whole party. You spend 1 Power token, and every ally gains access to a free +1D6 or +2 on a relevant action. In a party of four, that's potentially four free focuses from a single Power activation.
 
 **Anyone can try to create a Spark** by rolling a relevant skill vs. GM difficulty. The Power removes the roll, making it automatic. Having the Power means your setup always works; not having it means you have to earn it with dice.
 
@@ -207,7 +207,7 @@ This means a single Spark Creation Power generates value for the whole party. Yo
 
 8. **Sensor Lock** — "When I paint a target with my ship's targeting array, I set up a 'Locked On' Spark on one enemy vessel."
    *Type: Spark. Shines in: Combat (vehicular). Genre: Space Opera.*
-   The computer tracks them. Every gunner on your ship can focus the Spark. First shot is free, then 1 Focus each.
+   The computer tracks them. Every gunner on your ship can focus the Spark. First shot is free, then 1 Focus token each.
 
 9. **Unnerving Presence** — "When I let the darkness inside me show, I set up a 'Something Is Wrong Here' Spark on myself."
    *Type: Spark. Shines in: Social / Combat. Genre: Horror.*
@@ -242,7 +242,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 1. **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
    *Type: Custom (Healing). Shines in: Combat / Exploration. Genre: Fantasy.*
-   The signature healing ability. Costs 1 Power, no roll required, clears one Hit. The most valuable single Power on the Heroic healing dial.
+   The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. The most valuable single Power on the Heroic healing dial.
 
 2. **Soothing Words** — "When I talk someone through their pain or fear, I can clear one Mental Hit on an ally."
    *Type: Custom (Healing). Shines in: Exploration / Social. Genre: Fantasy / Genre-neutral.*
@@ -267,7 +267,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 6. **Oath of Sacrifice** — "When I take a blow meant for an ally, I can redirect a Hit from them to myself."
    *Type: Custom (Defense). Shines in: Combat. Genre: Fantasy / Genre-neutral.*
-   The paladin's signature. An ally takes a Hit — you spend 1 Power and take it instead. Works on any Side: Physical blows, Mental burdens, Social fallout.
+   The paladin's signature. An ally takes a Hit — you spend 1 Power token and take it instead. Works on any Side: Physical blows, Mental burdens, Social fallout.
 
 7. **Ablative Plating** — "When my armor takes a critical impact, I can negate one Physical Hit but destroy one piece of equipment."
    *Type: Custom (Defense). Shines in: Combat. Genre: Space Opera / Cyberpunk.*
@@ -422,10 +422,10 @@ Powers don't exist in isolation. Two Powers used across consecutive turns, or a 
 
 **Vanish** (set up a "Hidden" Spark on yourself) + **Backstab** (+2 to Fight from hiding)
 
-Turn 1: Activate Vanish (1 Power). You're Hidden — a Spark on the table.
-Turn 2: Activate Backstab (1 Power). You attack from hiding with Fight +2. Focus the "Hidden" Spark for free (+1D6 before or +2 after).
+Turn 1: Activate Vanish (1 Power token). You're Hidden — a Spark on the table.
+Turn 2: Activate Backstab (1 Power token). You attack from hiding with Fight +2. Focus the "Hidden" Spark for free (+1D6 before or +2 after).
 
-Total: 2 Power spent. Result: Fight +2 from the Power, plus a free Spark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
+Total: 2 Power tokens spent. Result: Fight +2 from the Power, plus a free Spark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
 
 ### Combination 2: The Fortress (Spark Stacking)
 
@@ -437,8 +437,8 @@ The cleric Wards the fighter. The fighter activates Shield Wall and stands in fr
 
 **Hunter's Mark** (set up a "Marked Prey" Spark) + **Inspiring Ballad** (set up an "Inspired" Spark on all allies)
 
-Turn 1: The ranger marks the target (1 Power). Everyone attacking the target gets a free focus.
-Turn 2: The bard inspires the party (1 Power). Everyone gets a free "Inspired" focus too.
+Turn 1: The ranger marks the target (1 Power token). Everyone attacking the target gets a free focus.
+Turn 2: The bard inspires the party (1 Power token). Everyone gets a free "Inspired" focus too.
 
 Now every ally attacking the marked target can focus *two* Sparks — Marked Prey for free, then Inspired for free. The entire party's next round of attacks is dramatically amplified. Two Power from two characters, but the whole table benefits.
 
@@ -446,27 +446,27 @@ Now every ally attacking the marked target can focus *two* Sparks — Marked Pre
 
 **Arcane Bolt** (+2 to Arcane for attack) + Focus on "Graduate of the Silver Tower" (Facet, +1D6 before)
 
-One action: Activate Arcane Bolt (1 Power) for Arcane +2. Focus the "Silver Tower" Facet (1 Focus) for +1D6 before.
+One action: Activate Arcane Bolt (1 Power token) for Arcane +2. Focus the "Silver Tower" Facet (1 Focus token) for +1D6 before.
 
-Total roll: 3D6 + Arcane + 2. Cost: 1 Power + 1 Focus. This is the system's version of a "power attack" — spending from both economies simultaneously for maximum effect.
+Total roll: 3D6 + Arcane + 2. Cost: 1 Power token + 1 Focus token. This is the system's version of a "power attack" — spending from both economies simultaneously for maximum effect.
 
 ### Combination 5: The Intel Package (Information into Spark)
 
 **Psychic Read** (learn emotional state and intention) + **Cutting Words** (set up a "Flustered" Spark)
 
-Turn 1: Read the target's surface thoughts (1 Power). You learn what they care about and what they're afraid of.
-Turn 2: Use that knowledge to deliver a perfectly aimed insult (1 Power). Set up "Flustered." Your mockery lands *because* you knew exactly where to cut.
+Turn 1: Read the target's surface thoughts (1 Power token). You learn what they care about and what they're afraid of.
+Turn 2: Use that knowledge to deliver a perfectly aimed insult (1 Power token). Set up "Flustered." Your mockery lands *because* you knew exactly where to cut.
 
-Mechanically, two Power for a Spark. Fictionally, a devastatingly personal attack that the whole party can exploit.
+Mechanically, two Power tokens for a Spark. Fictionally, a devastatingly personal attack that the whole party can exploit.
 
 ### Combination 6: The Lifeline (Movement into Healing)
 
 **Blink Step** (teleport to any point you can see) + **Healing Touch** (clear one Hit on an ally)
 
-Turn 1: Teleport directly to the Downed ally behind enemy lines (1 Power).
-Turn 2: Clear one of their Hits (1 Power).
+Turn 1: Teleport directly to the Downed ally behind enemy lines (1 Power token).
+Turn 2: Clear one of their Hits (1 Power token).
 
-You bypassed the entire battlefield to reach someone who needed you. Two Power, one dramatic rescue. Excellent compel material for "I never leave anyone behind" Troubles.
+You bypassed the entire battlefield to reach someone who needed you. Two Power tokens, one dramatic rescue. Excellent compel material for "I never leave anyone behind" Troubles.
 
 ---
 
@@ -550,7 +550,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 
 ## 6. Advanced: Combined Powers (Milestone)
 
-At a **Major Milestone**, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power** to activate. This frees up a Power slot for something new at a future milestone.
+At a **Major Milestone**, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power tokens** to activate. This frees up a Power slot for something new at a future milestone.
 
 Why combine? Three reasons:
 
@@ -566,7 +566,7 @@ Why combine? Three reasons:
 
 **Combined Power:** "When I advance to defend an ally, I get +2 to Fight for defense and set up a 'Shaken' Spark on the nearest enemy."
 
-*Cost: 2 Power. One action.*
+*Cost: 2 Power tokens. One action.*
 
 Before combining, this required two turns: one to set up the Spark, one to activate the defense bonus. Now it's simultaneous — you step forward, roar, and plant yourself in front of your ally. The enemy is shaken and you're fortified, all in one moment. This is the veteran warrior's signature: the advance that changes the shape of the fight.
 
@@ -578,7 +578,7 @@ Before combining, this required two turns: one to set up the Spark, one to activ
 
 **Combined Power:** "When I unleash focused arcane destruction, I get +2 to Arcane and can harm all enemies in the area."
 
-*Cost: 2 Power. One action.*
+*Cost: 2 Power tokens. One action.*
 
 The wizard's area attack and precision bonus merge into a single devastating strike. The +2 applies to the area attack roll, making it more likely to land — and against Mobs, area effects already remove two Mooks. This combined Power is the battlefield-clearing spell every wizard dreams of.
 
@@ -590,7 +590,7 @@ The wizard's area attack and precision bonus merge into a single devastating str
 
 **Combined Power:** "When I melt into shadow and strike from the unseen angle, I set up a 'Hidden' Spark on myself and get +2 to Fight for an attack from hiding."
 
-*Cost: 2 Power. One action.*
+*Cost: 2 Power tokens. One action.*
 
 The rogue's signature combo — vanish and strike — compressed into a single fluid motion. No more spending two turns to set up the ambush. You disappear and attack in the same breath. The Hidden Spark is still on the table after the attack, meaning allies can focus it on subsequent turns if the rogue stays concealed.
 
@@ -602,7 +602,7 @@ The rogue's signature combo — vanish and strike — compressed into a single f
 
 **Combined Power:** "When I call down divine judgment while laying hands on the faithful, I get +2 to Faith for an attack and clear one Hit on an adjacent ally."
 
-*Cost: 2 Power. One action.*
+*Cost: 2 Power tokens. One action.*
 
 The war-priest's defining moment: wrath and mercy in the same gesture. Smite the enemy and heal the ally standing behind you. This is the Power that makes the war-priest archetype feel complete — they're both sword and salve, and now they don't have to choose.
 

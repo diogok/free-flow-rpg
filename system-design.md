@@ -75,9 +75,9 @@ The genre can adjust the crit rules to match the tone. Set during the World phas
 
 ### Failure and Focus
 
-When you fail a roll, you gain **1 Focus**. This is the system's way of rewarding risk. Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
+When you fail a roll, you gain **1 Focus token**. This is the system's way of rewarding risk. Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
 
-This applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus.
+This applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus token.
 
 ### Succeed at a Cost
 
@@ -167,7 +167,7 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 ### Focus
 
-When a tag is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the tag helps — a sentence is enough.
+When a tag is relevant to a roll, you can spend **1 Focus token** to focus it. You must describe how the tag helps — a sentence is enough.
 
 **Any tag in play is fair game** — your own Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. If it's active and relevant, you can focus it. An enemy's Hit ("Your 'Bleeding Leg' slows you down — I press the advantage"), a Scene tag ("The 'Narrow Catwalks' force single file — I block the path"), or an NPC's Facet ("Your 'Arrogance' blinds you to my approach") all work. NPCs with Focus can do the same to player tags.
 
@@ -177,9 +177,9 @@ The timing of your focus determines its effect:
 
 **Focus After** — See your result first, then spend. Add a flat **+2** to your total. Safe, tactical, precise. No change to crit chance. This is the clutch save — you know exactly what you're buying.
 
-You can focus multiple tags on the same roll, paying 1 Focus each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
+You can focus multiple tags on the same roll, paying 1 Focus token each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
 
-**Stacking examples** (all cost 1 Focus each):
+**Stacking examples** (all cost 1 Focus token each):
 - 1 focus before: 3D6 + Skill (mean +3.5)
 - 2 focuses before: 4D6 + Skill (mean +7.0)
 - 1 before + 1 after: 3D6 + Skill + 2 (mean +5.5)
@@ -195,7 +195,7 @@ Some genres want to close the gap between the two options. If the table sets the
 
 ### Declare
 
-When a tag suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
+When a tag suggests something should be true about the world, you can spend **1 Focus token** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let players shape the fiction beyond their character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
 
@@ -203,17 +203,17 @@ Declarations let players shape the fiction beyond their character's immediate ac
 
 The GM offers a complication tied to a tag. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
-If you **accept** the compel, something interesting and difficult happens, and you gain **1 Focus**. If you **refuse**, you spend **1 Focus** to push past the complication.
+If you **accept** the compel, something interesting and difficult happens, and you gain **1 Focus token**. If you **refuse**, you spend **1 Focus token** to push past the complication.
 
 Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
 Compels can target any tag in play: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
 
-**Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus) or refuses (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
+**Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus token) or refuses (spending 1 Focus token). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 ### Take a Risk
 
-A player can volunteer a complication tied to one of their tags and gain **1 Focus**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is a player-initiated compel: you offer the complication, the GM runs with it.
+A player can volunteer a complication tied to one of their tags and gain **1 Focus token**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is a player-initiated compel: you offer the complication, the GM runs with it.
 
 Take a Risk completes the Focus gain triangle: the GM can push complications at you (compel), the dice can (failure), and you can volunteer them yourself (risk). It gives quieter players who aren't getting compelled a way to self-feed, and it rewards players who actively make the fiction messier.
 
@@ -227,7 +227,7 @@ You can Set Up in two ways:
 - **With a Power** that creates Sparks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-Write the Spark down where everyone can see it — a shared notepad, index card, or whiteboard. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal. Anyone can focus it, ally or enemy.
+Write the Spark down where everyone can see it — a shared notepad, index card, or whiteboard. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus token as normal. Anyone can focus it, ally or enemy.
 
 Sparks disappear when the fiction no longer supports them.
 

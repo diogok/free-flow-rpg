@@ -8,7 +8,7 @@ Sparks are the second half of the game's tag philosophy. Facets define who you a
 
 - Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
 - Written down where everyone can see them — a shared notepad, index card, or whiteboard.
-- **When a Spark is created, place one Focus token on it.** This token is free to use — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal.
+- **When a Spark is created, place one Focus token on it.** This token is free to use — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus token as normal.
 - **Anyone can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
 - Sparks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Spark is gone.
 

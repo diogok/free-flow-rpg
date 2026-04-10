@@ -35,7 +35,7 @@ The difference: nothing stops that same character from taking one Arcane Power, 
 
 In D&D, spell slots are your daily budget. Cast a spell, spend a slot, long rest to get them back.
 
-In Three Fold Prism, magic runs on **Power** (Power). You start with 3 Power and 3 Powers. Each Power costs 1 Power. You recover 1 Power per scene (fiction permitting) and reset fully at session end.
+In Three Fold Prism, magic runs on **Power** (Power). You start with 3 Power and 3 Powers. Each Power costs 1 Power token. You recover 1 Power token per scene (fiction permitting) and reset fully at session end.
 
 The key difference: **Power recovers during play, not just during rest.** You don't have to ration your spells across a 6-encounter adventuring day. You have 3 shots, use them when they matter, and get them back steadily.
 
@@ -106,7 +106,7 @@ Growth is slower and more meaningful than D&D levels. A character who has taken 
 
 **"I should save my resources for the boss fight."** Power recovers per scene. Focus recovers from failures and compels. Spending resources is the game — the system rewards bold play and punishes hoarding. Use your Powers. Accept compels. Fail forward. You'll have what you need when it matters.
 
-**"The GM is trying to screw me with compels."** Compels are offers, not punishments. The GM says "your Trouble makes this situation interesting" and you get paid Focus for accepting. You can always refuse — it just costs 1 Focus. The best compels make the story better for everyone, including you.
+**"The GM is trying to screw me with compels."** Compels are offers, not punishments. The GM says "your Trouble makes this situation interesting" and you get paid a Focus token for accepting. You can always refuse — it just costs 1 Focus token. The best compels make the story better for everyone, including you.
 
 **"I should optimize my skill array for combat."** Three Fold Prism has three Sides of harm. If you dump Mental and Social skills, you're deeply vulnerable to two-thirds of the harm in the game. A fast-talking villain or a psychic monster will eat you alive. Spread your skills at least a little across all three Sides.
 

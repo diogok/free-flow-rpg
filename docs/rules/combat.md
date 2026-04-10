@@ -22,4 +22,4 @@ Helping is free (no Focus or Power cost), reliable (no roll to fail), and availa
 
 ### Set Up for the Team
 
-Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" Spark, your ally can focus it on their attack for free (first focus), then others can focus it for 1 Focus each. This is the tactical core of Three Fold Prism — creating opportunities for each other.
+Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" Spark, your ally can focus it on their attack for free (first focus), then others can focus it for 1 Focus token each. This is the tactical core of Three Fold Prism — creating opportunities for each other.
