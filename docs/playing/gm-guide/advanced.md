@@ -48,21 +48,18 @@ In practice, arcs usually take 3-6 sessions. Some are shorter (a tightly focused
 
 ### What Happens at a Milestone
 
-Each character gets four things:
+Each character gets three things:
 
 1. **Choose one: +1 starting Focus OR +1 starting Power.** This is the identity axis. Each choice tells you who the character is becoming.
 2. **Choose one: a new Power OR +1 to a Skill (max +5).** Breadth vs. depth.
 3. **Clear a Burden narratively.** The arc's resolution allows the wound to heal — if the fiction supports it.
-4. **Unlock 1 optional mod.** You decide which mods to offer. See below.
 
-### Which Mods to Offer
+### Optional Dials
 
-Mods are table-wide rules that add complexity. Don't dump them all on the table at once. Introduce them when the group is ready:
+Two optional dials can adjust the game's feel. Set these at session zero or introduce them at any point during a campaign.
 
-- **Succeed at a Cost**: Offer this after a few sessions, once everyone is comfortable with the base hit/miss system. It adds a decision layer to near-misses that enriches the fiction.
-- **Success Tiers**: Offer this for groups who want crunchier combat. It changes the math of every roll, so make sure the table wants that.
-- **Challenge Stacks**: Offer this when you have a heist, a chase, or a ritual that needs more structure than a single roll. It's a tool for specific scenes, not a permanent change.
-- **Safe Focus**: Offer this if your table consistently finds before-focusing too risky and never uses it. Safe Focus makes after-focusing (+3) more competitive with before-focusing (average +3.5), which shifts the game toward tactical certainty.
+- **Safe Focus**: If your table consistently finds before-focusing too risky, Safe Focus makes after-focusing (+3 instead of +2) more competitive with before-focusing (average +3.5). This shifts the game toward tactical certainty.
+- **Genre Resource Tracks**: For genres where different kinds of energy feel distinct, split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2 (total 6). Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
 
 ### The Focus vs. Power Growth Axis
 

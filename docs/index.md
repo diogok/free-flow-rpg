@@ -16,7 +16,7 @@ Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban 
 
     New to Three Fold Prism? Here's the fastest path to the table:
 
-    1. **[Session Zero](playing/session-zero.md)** — The complete read-aloud script. Print it and run a session cold in 30 minutes.
+    1. **[Session Zero](playing/session-zero.md)** — The complete read-aloud script. Print it and run a session cold.
     2. **[The Rules](rules/the-roll.md)** — Start with The Roll and read through the core system.
     3. **[GM Guide](playing/gm-guide/index.md)** — Practical advice for running the game well.
     4. **[High Fantasy Genre Kit](high-fantasy/index.md)** — A complete genre with skills, magic, sample characters, and world seeds.
@@ -48,5 +48,5 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 | [The Hollow Crown](high-fantasy/the-hollow-crown.md) | A one-shot adventure for High Fantasy |
 | [Glossary](reference/glossary.md) | Every game term, organized by concept |
 | [Power Catalog](reference/power-catalog.md) | Genre-agnostic Power reference |
-| [Lite](lite.md) | The whole game on one page |
+| [Lite](../drafts/lite.md) | The whole game on one page (draft) |
 | [Sheets & Printables](sheets.md) | Character sheets, reference cards, and print materials |

@@ -1,27 +1,13 @@
-# Optional Mods
+# Optional Dials
 
-Unlock one per Major Milestone. These apply table-wide. The GM chooses which to offer.
+These are optional genre-level adjustments. Unlike core rules, they're not needed for default play and can be introduced at session zero or at any point during a campaign.
 
-## Succeed at a Cost
-
-When you miss a roll by 1-2, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
-
-## Success Tiers
-
-Beat the difficulty by 3 or more for a **strong success** — extra information, extra damage, extra narrative advantage. Miss by 3 or more for a **hard failure** — things get worse than simple failure.
-
-## Challenge Stacks
-
-Multi-roll challenges represented as a small card deck. Stage cards are played into success or failure columns as rolls resolve. Great for chases, rituals, heists, or any extended challenge with escalating stakes.
-
-## Advanced Power Building
-
-Point-buy Powers using an Effect + Scope system (Personal / Reach / Wide). Replaces the simple template for groups that want crunchier mechanical differentiation.
+> **Note:** Succeed at a Cost, Success Tiers, and Challenge Stacks were optional mods in earlier versions but are now part of the core rules (see [The Roll](the-roll.md)). Advanced Power Building is a standalone framework (see [Powers](powers.md) and system-design.md Section 15).
 
 ## Genre Resource Tracks
 
-Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
+Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2 (total 6, vs. the default 3). Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
 
 ## Safe Focus
 
-Focus after grants +3 instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses.
+Focus After grants **+3** instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses (average +3.5).

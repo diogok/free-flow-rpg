@@ -16,7 +16,6 @@ When the table completes a significant story arc — the mystery is solved, the 
 - Choose one: **+1 starting Focus** OR **+1 starting Power** (max 9 for either).
 - Choose one: **new Power** OR **+1 to a skill** (max +5).
 - Clear a Burden narratively.
-- **Unlock 1 optional mod** (GM's discretion — see [Optional Mods](mods.md)).
 
 The Focus vs. Power choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high Power).
 

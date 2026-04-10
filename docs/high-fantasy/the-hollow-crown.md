@@ -8,8 +8,6 @@
 
 A dying village on the edge of the Thornwood has sent a desperate plea to anyone who will listen: the Blight is spreading faster than expected, their healer has vanished, and something is stirring in the ruins of the old watchtower on Cairn Hill. The heroes arrive to find that the Blight, the missing healer, and the watchtower are all connected to a single source — a fallen knight who found a fragment of the Hollow King's crown and is using it to drain the land's life force, believing she can use it to resurrect her dead liege. The heroes must navigate village politics, survive the Blight-corrupted wilds, and confront the fallen knight before the fragment fully awakens and calls the Hollow King himself to reclaim it.
 
-**Expected duration**: 3-4 hours (including a condensed session zero)
-
 **Tone**: Epic/Heroic
 
 **Healing dial**: Heroic (Slot 1-3 Hits clear at end of scene; Burdens clear between sessions; mid-scene healing works with Powers, Facets, or consumables)
@@ -130,7 +128,7 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 
 ## 4. The Scenario
 
-### Act 1 — The Dying Village (45-60 minutes)
+### Act 1 — The Dying Village
 
 #### Opening
 
@@ -190,7 +188,7 @@ The party sets out for Cairn Hill. It is a two-hour walk through increasingly Bl
 
 ---
 
-### Act 2 — The Blighted Wood (60-90 minutes)
+### Act 2 — The Blighted Wood
 
 #### Opening
 
@@ -246,7 +244,7 @@ This declaration sets up the moral dilemma in Act 3.
 
 ---
 
-### Act 3 — The Hollow Crown (60-90 minutes)
+### Act 3 — The Hollow Crown
 
 #### Opening
 

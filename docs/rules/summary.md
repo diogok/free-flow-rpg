@@ -28,7 +28,7 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 
 ## The Three Phases
 
-Session zero uses three Phases — **World**, **Character**, **Play** — and takes about 30 minutes. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept. After the Phases are complete, you're in the game.
+Session zero uses three Phases — **World**, **Character**, **Play**. Each Phase builds on the last. Cards are dealt one at a time — each card teaches one concept. After the Phases are complete, you're in the game.
 
 For the full session zero process, see the [Session Zero Script](../playing/session-zero.md) or the [Quick Reference](../playing/session-zero-quick.md).
 

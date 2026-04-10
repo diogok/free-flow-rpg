@@ -1,6 +1,6 @@
 # Three Fold Prism — Session Zero Quick Reference
 
-> Condensed checklist for GMs who know the process. ~30 minutes total.
+> Condensed checklist for GMs who know the process.
 
 ---
 
@@ -18,7 +18,7 @@
 
 ---
 
-## CATS (2 min)
+## CATS
 
 - **Concept**: Fiction-first RPG, rules learned through cards
 - **Aim**: Collaborative storytelling, dice-driven uncertainty
@@ -27,7 +27,7 @@
 
 ---
 
-## World Phase — The Table (5 min)
+## World Phase — The Table
 
 1. Place Reference cards (Welcome, The Roll, Facets) center table
 2. Place Move cards nearby — don't explain them yet
@@ -38,7 +38,7 @@
 
 ---
 
-## World Phase — The World (10 min)
+## World Phase — The World
 
 1. Spread Genre Suggestion cards — group picks one
 2. Fill Genre & Tone card:
@@ -53,7 +53,7 @@
 
 ---
 
-## Character Phase — The Characters (10 min)
+## Character Phase — The Characters
 
 Deal one card at a time. All players fill the same card, then read aloud, before next card.
 
@@ -75,7 +75,7 @@ Then deal **2 blank Free Facet cards** (F.8, F.9) into each player's Edge Fold.
 
 ---
 
-## Character Phase — The Powers (5 min)
+## Character Phase — The Powers
 
 ### Skills
 1. Place Skill Allocation Guide on table

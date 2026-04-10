@@ -1,7 +1,7 @@
 # Three Fold Prism — Session Zero Script (Full)
 
 > A complete, read-aloud GM script for running session zero.
-> Target duration: ~30 minutes. Print this and run a session cold.
+> Print this and run a session cold.
 
 ---
 
@@ -38,7 +38,7 @@ Clear the center of the table. You will place shared cards there throughout the 
 
 ---
 
-## CATS Framework: Safety and Consent (2 minutes, before the World phase)
+## CATS Framework: Safety and Consent
 
 Before you start the Phases, take two minutes for a brief safety and consent check. This is standard good practice and worth doing even with close friends.
 
@@ -64,7 +64,7 @@ Give everyone a moment to speak. If your group uses safety tools like the X-Card
 
 ---
 
-## World Phase — The Table (5 minutes)
+## World Phase — The Table
 
 **Goal**: Place the shared reference cards and teach the one rule players need to know right now.
 
@@ -82,7 +82,7 @@ Don't explain the Move cards yet. They're there for reference. Players will enco
 
 ### What to Say
 
-> "Welcome to Three Fold Prism. We're going to build a world, create characters, and start playing — all in about 30 minutes."
+> "Welcome to Three Fold Prism. We're going to build a world, create characters, and start playing."
 >
 > "Here's how this works. I'm going to deal you cards, one at a time. Each card teaches you one rule. By the time you've filled in all your cards, you'll know the system. You don't need to read a rulebook. You don't need to memorize anything. The cards will teach you as we go."
 
@@ -108,7 +108,7 @@ Place the **Facets** reference card (R.3) visibly but don't read it in full yet.
 
 ---
 
-## World Phase — The World (10 minutes)
+## World Phase — The World
 
 **Goal**: Pick a genre, name the nine skills, set the tone, set the healing dial, and create three World Facets.
 
@@ -186,7 +186,7 @@ Pick up W.4:
 
 ---
 
-## Character Phase — The Characters (10 minutes)
+## Character Phase — The Characters
 
 **Goal**: Deal Facet cards one at a time. Everyone fills in the same card before the next one is dealt. By the end, each player has seven written Facets and two blank Edge slots.
 
@@ -396,7 +396,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 ---
 
-## Character Phase — The Powers (5 minutes)
+## Character Phase — The Powers
 
 **Goal**: Assign skills, pick skill cards, write three Powers, take tokens.
 
@@ -583,15 +583,14 @@ You don't explain the remaining rules up front. You teach them as they become re
 
 ## Pacing Summary
 
-| Phase | Duration | What Happens |
-|-------|----------|--------------|
-| CATS | 2 min | Safety, consent, expectations |
-| World — The Table | 5 min | Place reference cards, read the core roll aloud |
-| World — The World | 10 min | Pick genre, name 9 skills, set tone/healing dial, create 3 World Facets |
-| Character — The Characters | 10 min | Deal 7 Facet cards one at a time, place 2 blank Edge slots |
-| Character — The Powers | 5 min | Assign skill array, pick skill cards, write 3 Powers, take tokens |
-| Play | Ongoing | Place Scene Facet, describe opening, "What do you do?" |
-| **Total setup** | **~30 min** | |
+| Phase | What Happens |
+|-------|--------------|
+| CATS | Safety, consent, expectations |
+| World — The Table | Place reference cards, read the core roll aloud |
+| World — The World | Pick genre, name 9 skills, set tone/healing dial, create 3 World tags |
+| Character — The Characters | Deal 7 Facet cards one at a time, place 2 blank Edge slots |
+| Character — The Powers | Assign skill array, pick skill cards, write 3 Powers, take tokens |
+| Play | Place Scene tag, describe opening, "What do you do?" |
 
 ---
 

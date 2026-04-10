@@ -385,6 +385,8 @@ The Optional Mods section was a holding pen for mechanics that hadn't found thei
 
 **Why dissolve Mods?** The "unlock at milestone" framing made core-quality mechanics feel optional. Succeed at a Cost and Success Tiers should be available from session one. Challenge Stacks are how you run heists and rituals — not a reward for leveling up.
 
+**Current state:** The only remaining optional elements are **Genre Resource Tracks** (split Power into named tracks) and **Safe Focus** (+3 after instead of +2). These are genre-level dials set at session zero, not milestone unlocks. Everything else is core.
+
 ### Added (v6.1): Safety Tool Cards
 
 CATS (Concept, Aim, Tone, Subject Matter), X Card, and Script Change are now part of the card set. CATS runs during the World Phase before genre selection. X Card and Script Change stay on the table all game. These follow the "cards teach rules" principle — the card tells you how to use it, no rulebook needed.
