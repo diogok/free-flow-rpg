@@ -8,6 +8,7 @@
 /* --- Page layout ------------------------------------------ */
 .slim-page {
   padding: 6mm 7mm;
+  margin: 20px auto;
   display: flex;
   flex-direction: column;
 }
