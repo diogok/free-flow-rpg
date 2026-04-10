@@ -8,10 +8,13 @@ The system has two play modes: **traditional** (character sheet + dice + tokens,
 
 ## Canonical Files (Read These First)
 
-- `system-design.md` — Full rules reference (card-neutral). All mechanics, moves, economy, harm, NPCs, milestones, mods.
-- `card-specs.md` — Card Edition designs, print specs, page manifests, tableau layouts.
+All canonical content lives in `docs/`, organized for mkdocs:
+
+- `docs/rules/` — Core rules, split by topic (moves, economy, harm, powers, skills, tags, sparks, combat, NPCs, growth, mods).
+- `docs/playing/` — Session zero scripts, GM guide, Card Edition, adventure mode, GM-less play.
 - `docs/playing/card-edition.md` — Card Edition player/GM guide.
-- `decision-log.md` — **Why** every design choice was made, including what was tried and rejected. Read this before suggesting changes.
+- `docs/reference/` — Glossary, power catalog, genre table.
+- `docs/high-fantasy/`, `docs/cyberpunk/`, `docs/modern-horror/` — Genre kits.
 
 ## v6 Vocabulary (Always Use These)
 
@@ -30,7 +33,7 @@ The system has two play modes: **traditional** (character sheet + dice + tokens,
 
 ## Design Rules
 
-1. **Rule of Threes.** Everything comes in threes. New additions must fit the 3×3 pattern. Check the Structural Threes Audit in the decisions log.
+1. **Rule of Threes.** Everything comes in threes. New additions must fit the 3×3 pattern.
 2. **Cards teach rules.** Every card is self-explanatory. No rulebook lookups during play.
 3. **Readability over density.** Minimum 8pt on cards. If it doesn't fit one card legibly, split into two.
 4. **Fiction first.** Tags are always true regardless of mechanics.
@@ -42,7 +45,7 @@ The system has two play modes: **traditional** (character sheet + dice + tokens,
 
 ## Before Changing Rules
 
-Read the decisions log. Many "obvious improvements" were already considered and rejected with documented reasoning. The log covers v1 through v6.
+Many "obvious improvements" were already considered and rejected. Check git history and existing docs before proposing changes.
 
 Specific things not to touch without careful consideration:
 - **Focus before/after asymmetry**: Before (+1D6, risky gamble) vs After (+2, safe save). Same cost. Deliberate design.
@@ -90,24 +93,5 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 
 ## Open Design Questions
 
-These are active areas for exploration (documented in the decisions log):
-
 - Skill array: alternatives to 3/2/2/1/1/1/0/0/0?
 - Vehicle/companion rules
-
-### Recently Resolved
-
-- Difficulty table: resolved to 6/9/12/15 (default 9)
-- Healing dial: collapsed to 3 levels (Heroic/Standard/Lethal)
-- Phases: collapsed to 3 named phases (World/Character/Play)
-- Focus stacking cap: resolved to 5D6 maximum (3 extra before-focus dice). After-focuses remain uncapped.
-
-## Content (`docs/`)
-
-All written content lives in `docs/`, organized for mkdocs:
-
-- `docs/rules/` — Core rules, split by topic
-- `docs/playing/` — Session zero scripts, GM guide
-- `docs/high-fantasy/` — Genre kit (skills, magic, powers, scenario)
-- `docs/reference/` — Glossary, power catalog, genre table
-- `docs/lite.md` — Lite ruleset
