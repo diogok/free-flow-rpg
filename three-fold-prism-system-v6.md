@@ -1,7 +1,7 @@
 # Three Fold Prism — System Reference v6
 
 > *2D6 · Card-Based · Fiction First*
-> *"Every character is a Prism. Every truth is a Facet."*
+> *"Every character is a Prism. Every truth is a tag."*
 
 ---
 
@@ -33,8 +33,8 @@ Walking across a room doesn't need a roll — it just happens. An impossible fea
 |--------|------|-------------|
 | 6 | Easy | Anyone with basic competence handles this, but things could go wrong |
 | **9** | **Standard** | **The default. Use this for most rolls.** |
-| 12 | Hard | Requires skill plus a focused Facet or Power on top |
-| 15 | Legendary | Everything has to go right — skill, Facets, Powers, and luck |
+| 12 | Hard | Requires skill plus a focused tag on top |
+| 15 | Legendary | Everything has to go right — skill, tags, and luck |
 
 When in doubt, the difficulty is **9**. Multiples of three — like everything else in the system.
 
@@ -119,18 +119,19 @@ Together, the Self Fold reads like the old Identity — "Stubborn Shield-Bearer 
 
 Characters begin with **7 Facets** at session zero (Self 3 + Bonds 3 + Trouble). The two Free Facet slots in the Edge Fold fill organically during play, growing the character to 9. This creates a natural arc — early sessions have fewer focus and compel targets, making Focus tighter and discoveries more exciting. By session three, you know who you are.
 
-### What Else Counts as a Facet
+### Tags
 
-Your character Facets are just the starting point. Many other things in the game are also Facets, which means they're always true and can be focused and compelled:
+A **tag** is anything in the game that can be focused and compelled. Tags are always true — if it's on the table, it's part of the fiction. Your character Facets are tags, but so are many other things:
 
-- **Hits** — When you take harm, the injury you write down ("Burned Arms," "Shaken Confidence") is a Facet immediately.
+- **Facets** — Your character identity (the 9 Facets in your three Folds).
+- **Hits** — When you take harm, the injury you write down ("Burned Arms," "Shaken Confidence") is a tag immediately.
 - **Burdens** — Lasting wounds that persist between sessions ("Broken Ribs," "Known Liar").
 - **Powers** — Your special abilities ("Modified Railgun Sunlance") can be compelled by the GM.
-- **Sparks** — Temporary tactical Facets created during play ("Pinned Down," "High Ground").
-- **World Facets** — Created during session zero ("The Blight Is Spreading").
-- **Scene Facets** — Set by the GM at the start of a scene ("Moonless Night," "Narrow Catwalks").
+- **Sparks** — Temporary tags created during play ("Pinned Down," "High Ground").
+- **World tags** — Created during session zero ("The Blight Is Spreading").
+- **Scene tags** — Set by the GM at the start of a scene ("Moonless Night," "Narrow Catwalks").
 
-**Skills are NOT Facets.** They provide numerical bonuses only and cannot be focused or compelled.
+**Skills are NOT tags.** They provide numerical bonuses only and cannot be focused or compelled.
 
 ---
 
@@ -148,13 +149,13 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 ### Focus
 
-When one of your Facets is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the Facet helps — a sentence is enough. The timing of your focus determines its effect:
+When a tag is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the tag helps — a sentence is enough. The timing of your focus determines its effect:
 
 **Focus Before** — Commit before the dice hit the table. Add **+1D6** to your roll (rolling 3D6 + Skill instead of 2D6 + Skill). Higher ceiling, lower floor, increased crit chance. A gamble. Average bonus: +3.5, but could be +1 or +6. This is the bold play — "I call on my Stubbornness" and then the dice clatter.
 
 **Focus After** — See your result first, then spend. Add a flat **+2** to your total. Safe, tactical, precise. No change to crit chance. This is the clutch save — you know exactly what you're buying.
 
-You can focus multiple Facets on the same roll, paying 1 Focus each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
+You can focus multiple tags on the same roll, paying 1 Focus each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
 
 **Stacking examples** (all cost 1 Focus each):
 - 1 focus before: 3D6 + Skill (mean +3.5)
@@ -168,29 +169,37 @@ The choice between gambling and certainty is the focus mechanic's tactical heart
 
 ### Declare
 
-When a Facet suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the Facet, it's now true. The GM can negotiate the details but should say yes when possible.
+When a tag suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let players shape the fiction beyond their character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
 
 ### Compel
 
-The GM offers a complication tied to one of your Facets. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
+The GM offers a complication tied to a tag. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
 If you **accept** the compel, something interesting and difficult happens, and you gain **1 Focus**. If you **refuse**, you spend **1 Focus** to push past the complication.
 
-Compels are the engine of the game. They generate story, fuel the Focus economy, and make Facets matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
+Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
-Compels can target any Facet: your Trouble, your Hits, your Powers, Scene Facets, World Facets, or Sparks on the table. The best sessions are the ones where compels flow naturally from the fiction.
+Compels can target any tag on the table: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
+
+### Take a Risk
+
+A player can volunteer a complication tied to one of their tags and gain **1 Focus**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is a player-initiated compel: you offer the complication, the GM runs with it.
+
+Take a Risk completes the Focus gain triangle: the GM can push complications at you (compel), the dice can (failure), and you can volunteer them yourself (risk). It gives quieter players who aren't getting compelled a way to self-feed, and it rewards players who actively make the fiction messier.
+
+The GM can veto a risk that doesn't actually make things harder. "I take a risk that there's a convenient rope here" isn't a risk — it's a declaration.
 
 ### Set Up
 
-You create a temporary Facet — a **Spark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Spark. "I hack the security feed" creates "Eyes Everywhere."
+You create a temporary tag — a **Spark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Spark. "I hack the security feed" creates "Eyes Everywhere."
 
 You can Set Up in two ways:
 - **With a Power** that creates Sparks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-The Spark goes on the table as a card or note, visible to everyone. The **first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus. Anyone at the table can focus it, ally or enemy.
+The Spark goes on the table as a card or note, visible to everyone. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal. Anyone at the table can focus it, ally or enemy.
 
 Sparks disappear when the fiction no longer supports them.
 
@@ -204,7 +213,7 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 You activate one of your Powers. This costs **1 Power**. The effect is whatever your Power card says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
-Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.
+Using a Power is a distinct move because it draws from a different resource pool. Your Focus fuels your narrative actions (focusing tags, declaring, refusing compels); your Power fuels your specialized abilities.
 
 ---
 
@@ -216,7 +225,7 @@ Three Fold Prism uses two currencies. **Focus** fuels narrative moves — invoki
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a compel (1 Focus) / Fail a roll (1 Focus) | Focus before (+1D6) or after (+2), 1 Focus / Declare (1 Focus) / Refuse a compel (1 Focus) |
+| 3 | 9 | Accept a compel (1 Focus) / Fail a roll (1 Focus) / Take a risk (1 Focus) | Focus before (+1D6) or after (+2), 1 Focus / Declare (1 Focus) / Refuse a compel (1 Focus) |
 
 Focus resets to your starting value at the end of each session. Permanent Focus increases come from major milestones.
 
@@ -234,7 +243,7 @@ At 3 Power with 3 Powers, you can fire each Power exactly once before recovery k
 
 ### Focus as a Substitute for Power
 
-Because every Power is also a Facet, you can spend **Focus in place of Power** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of Power and the moment demands your signature move, it's there.
+Because every Power is also a tag, you can spend **Focus in place of Power** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of Power and the moment demands your signature move, it's there.
 
 Power cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
 
@@ -252,7 +261,7 @@ Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This
 
 ## 5. Skills
 
-Skills are what your character has trained in. They provide a numerical bonus to rolls — simple, predictable, and separate from the narrative power of Facets.
+Skills are what your character has trained in. They provide a numerical bonus to rolls — simple, predictable, and separate from the narrative power of tags.
 
 Every character has **nine skills**, organized into three Sides of three. All nine are defined during the World phase when the table chooses a genre. There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
@@ -330,7 +339,7 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 **Swap a skill**: "When I sense magic, I use Arcane instead of Perception." This lets you apply your strongest skill in situations where a weaker one would normally apply. Good for specialists who want to lean into their expertise.
 
-**Set up a Spark** (automatic, no roll): "When I pin them down with suppressing fire, I set up a 'Pinned Down' Spark." The Spark is created without a roll. The first focus of it is free. This is the "support" Power — you create tactical opportunities for the whole team.
+**Set up a Spark** (automatic, no roll): "When I pin them down with suppressing fire, I set up a 'Pinned Down' Spark." The Spark is created without a roll and comes with one free Focus token. This is the "support" Power — you create tactical opportunities for the whole team.
 
 **Custom**: Anything that makes sense in the fiction. "When I touch a lock, I can open it without tools." "When I speak to animals, they understand me." Discuss with the GM. The template is flexible enough to cover almost any character concept.
 
@@ -338,9 +347,9 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 Characters start with **3 Powers**. Each is written on its own card. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
-### Powers Are Facets
+### Powers Are Tags
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a tag. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a tag (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a tag for +1D6 or +2 (1 Focus).
 
 ### Anyone Can Try
 
@@ -350,21 +359,21 @@ You don't need a Set Up Power to create a Spark. Any character can try — roll 
 
 ## 7. Sparks
 
-A **Spark** is a temporary Facet created during play. It represents something in the scene that didn't exist a moment ago — a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
+A **Spark** is a temporary tag created during play. It represents something in the scene that didn't exist a moment ago — a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
 
-Sparks are the second half of the game's design philosophy. Facets define who you are. Sparks define what you create in the moment. Together, they're the two tools every character has.
+Sparks are the second half of the game's design philosophy. Your Facets define who you are. Sparks define what you create in the moment. Together, they're the two kinds of tags every character has access to.
 
 ### How Sparks Work
 
 - Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
 - Placed on the table as a card or note. Everyone can see them.
-- **The first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus.
+- **When a Spark is created, place one Focus token on it.** This token is free to use — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal.
 - **Anyone at the table can focus a Spark** — not just the person who created it. Enemies can focus your Sparks against you, too.
 - Sparks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Spark is gone.
 
-### Scene Facets vs. Sparks
+### Scene Tags vs. Sparks
 
-The GM places **Scene Facets** at the start of a scene — things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These work like Sparks (focus, compel) but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting.
+The GM places **Scene tags** at the start of a scene — things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These are tags (focus, compel) but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting.
 
 ---
 
@@ -392,7 +401,7 @@ MENTAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
 SOCIAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
 ```
 
-When you take harm, fill the next open slot in the relevant Side. Write what happened — it's now a Facet immediately and can be focused and compelled.
+When you take harm, fill the next open slot in the relevant Side. Write what happened — it's now a tag immediately and can be focused and compelled.
 
 | Slot | Severity | What It Feels Like |
 |------|----------|--------------------|
@@ -426,7 +435,7 @@ If you already have a Burden in that Side, there is no choice. You're Down.
 
 Being Down in a Side means you lose access to that Side's capabilities, but you retain the other two. The experience is different for each Side, but the structure is the same.
 
-**Physical Down** — You can't move under your own power, can't fight, can't run, can't endure physical strain. But you're conscious (unless the fiction says otherwise). You can talk, observe, think, focus Facets, and accept compels. Allies need to protect or carry you.
+**Physical Down** — You can't move under your own power, can't fight, can't run, can't endure physical strain. But you're conscious (unless the fiction says otherwise). You can talk, observe, think, focus tags, and accept compels. Allies need to protect or carry you.
 
 **Mental Down** — You can't think clearly, can't use Mental skills, can't perceive threats, can't resist mental influence. But you can move and act physically. You can still talk, though what you say may not make much sense.
 
@@ -436,7 +445,7 @@ All three follow the same pattern: **lose one Side, keep the other two.** This c
 
 ### Burdens (Lasting Harm)
 
-A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are Facets — they're always true, they can be focused (before +1D6 or after +2), and the GM can compel them.
+A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused (before +1D6 or after +2), and the GM can compel them.
 
 Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The healing dial (below) determines exactly how hard they are to clear.
 
@@ -453,7 +462,7 @@ Like Hit cards, Burden cards are Side-specific with pre-printed examples to circ
 Hits happen in any scene, not just fights. The system doesn't distinguish between a sword wound in combat and a betrayal at a dinner party — both are harm, and both land on a Side.
 
 - **Poisoned** (Physical Hit, exploration): Ongoing. Might worsen. "If you don't find an antidote by tomorrow, take another Physical Hit."
-- **Deceived** (Mental Hit, social scene): "You believe the vizier is your ally." A Facet that can be focused against you.
+- **Deceived** (Mental Hit, social scene): "You believe the vizier is your ally." A tag that can be focused against you.
 - **Blackmailed** (Social Hit, between scenes): "The guild knows your secret." You carry this into every social encounter.
 - **Heartbroken** (Mental Hit, roleplay): A betrayal, a loss. No combat involved.
 - **Bankrupt** (Social Hit, story event): You lost everything. Your social standing crumbles.
@@ -516,7 +525,7 @@ Helping is free (no Focus or Power cost), reliable (no roll to fail), and availa
 
 ### Set Up for the Team
 
-Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" Spark, your ally can focus it on their attack for free (first focus), then others can focus it for 1 Focus each. This is the tactical core of Three Fold Prism — creating opportunities for each other.
+Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" Spark, your ally can take the free Focus token on their attack, then others can focus it for 1 Focus each. This is the tactical core of Three Fold Prism — creating opportunities for each other.
 
 ---
 
@@ -533,7 +542,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **2 actions per round** |
 
-NPCs spend Focus to focus and Power to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
+NPCs spend Focus to focus tags and Power to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
 
 ### Mobs
 
@@ -583,7 +592,7 @@ The GM places three shared reference cards on the table: the Welcome/GM Script c
 
 The GM reads the Core Roll card aloud. This is the first and most important rule: roll 2D6 + Skill to beat a number.
 
-Then the table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World Facets**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
+Then the table picks a genre (using Genre Suggestion cards or inventing their own), names **nine skills** (three per Side: Physical, Mental, Social), and sets the tone. Everyone collaboratively creates three **World tags**: a place everyone has heard of, a faction that matters, and a threat or mystery. These go on cards in the center of the table.
 
 The healing dial is also set during this Phase — the genre card suggests a default.
 
@@ -604,7 +613,7 @@ Take 3 Focus tokens and 3 Power tokens.
 
 ### Play
 
-The GM places a Scene Facet card in the center. Describes the opening. Asks: "What do you do?"
+The GM places a Scene tag card in the center. Describes the opening. Asks: "What do you do?"
 
 The first Hit happens → the GM hands out the appropriate Side Hit card and explains how harm works.
 
@@ -671,14 +680,15 @@ Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hi
 
 | Term | Definition |
 |------|-----------|
+| **Tag** | Anything that can be focused and compelled. The umbrella mechanical term. Facets, Powers, Hits, Burdens, Sparks, World tags, and Scene tags are all tags. Skills, tokens, and moves are not. |
 | **Prism** | The whole character, or the game itself |
-| **Facet** | A phrase that is always true (was Aspect) |
+| **Facet** | A character identity tag — a phrase that is always true about who you are (was Aspect) |
 | **Fold** | A group of three Facets: Self, Bonds, or Edge |
 | **Side** | A domain of action and harm: Physical, Mental, or Social |
-| **Spark** | A temporary tactical Facet created during play (was Advantage) |
+| **Spark** | A temporary tag created during play (was Advantage) |
 | **Focus** (noun) | Narrative currency for focusing, declaring, and refusing compels. Start 3, max 9. |
-| **Focus** (verb) | Channel a Facet into a roll. Before: +1D6. After: +2. Cost: 1 Focus. (was Invoke) |
+| **Focus** (verb) | Channel a tag into a roll. Before: +1D6. After: +2. Cost: 1 Focus. (was Invoke) |
 | **Power** (currency) | Currency for activating Powers. Start 3, max 9. |
-| **Hit** | Harm in a Side's track (Minor / Moderate / Severe) |
-| **Burden** | Lasting harm that persists between sessions |
+| **Hit** | Harm in a Side's track (Minor / Moderate / Severe). A tag once written. |
+| **Burden** | Lasting harm that persists between sessions. A tag once written. |
 | **The Choice** | Down or Burden — triggered by a 4th Hit in one Side |

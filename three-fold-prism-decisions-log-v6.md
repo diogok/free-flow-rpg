@@ -38,6 +38,24 @@ The system's structural identity is built on threes: three Folds, three Sides, t
 
 **Considered and discarded for Focus**: "Light" alone (ambiguous — is it a noun or verb?). "Focus" keeps the clarity of "point" while adding the metaphor.
 
+### Added (v6.1): Tag as umbrella mechanical term
+
+"Facet" was overloaded — it covered character identity, World Facets, Scene Facets, Sparks, Powers, and Hits/Burdens. When everything is a Facet, the word stops doing useful work. The prism metaphor is strong for character identity (you're a prism, each Facet shows an angle of who you are) but a burning building isn't a facet of *you*.
+
+**Tag** is the new umbrella term for anything that can be focused or compelled. It's an explicit mechanical label with no metaphorical baggage. Something is a tag only if the rules say it is.
+
+| Tags (can be focused / compelled) | Not tags (own mechanics) |
+|------------------------------------|--------------------------|
+| Facets (character identity) | Skills (numerical bonuses) |
+| Powers (abilities) | Focus / Power tokens (currency) |
+| Hits / Burdens (harm) | Moves (actions) |
+| Sparks (temporary) | Genre-specific resources |
+| World / Scene (setting / environment) | |
+
+"Facet" now means character identity only — the 9 Facets in 3 Folds. This restores the prism metaphor to its proper scope. The shared mechanic ("you can focus or compel any tag") is stated as a rule, not implied by a shared name.
+
+**Considered and discarded**: Keeping "Facet" as the umbrella and always prefixing (Character Facet, Scene Facet, etc.). Problem: players still heard "Facet" and thought "character." The prefix was a bandaid.
+
 ---
 
 ## Facet Structure: 7 → 9, Three Folds
@@ -118,6 +136,24 @@ Both currencies share the same structure. The symmetry is deliberate — it make
 
 ---
 
+## Take a Risk (Third Focus Gain Source)
+
+### Chosen (v6): Player volunteers a complication from a Facet, gains 1 Focus.
+
+The Focus economy previously had two gain sources (accept a compel, fail a roll) and three spend sources (focus, declare, refuse a compel). The asymmetry was deliberate in theory but created a practical gap: quiet players who weren't being compelled and weren't failing rolls ran dry with no recourse.
+
+Take a Risk is a player-initiated compel. You tie a complication to one of your Facets, the GM runs with it, you gain 1 Focus. "My Trouble says the authorities want me dead — I bet that guard recognizes me."
+
+**Why this works**: It completes a three-source triangle. The GM pushes complications (compel), the dice push them (failure), and now the player can volunteer them (risk). Three agents, three sources — fits the pattern.
+
+**Why not "Help gives Focus"**: Considered and rejected. Help already has a mechanical benefit (+1 to ally's roll). Adding Focus on top makes it too efficient — players would Help reflexively for the Focus, not because the fiction demands it.
+
+**Why not "Concede"**: Too situational. Conceding only matters in extended conflicts, and the Lite version barely distinguishes conflict from single rolls. Take a Risk works in any scene.
+
+**GM veto**: The GM can reject a risk that doesn't actually make things harder. It must create a real complication, not a convenient fact.
+
+---
+
 ## Milestones: Focus vs Power Growth Axis
 
 ### Chosen (v6): Choose +1 starting Focus OR +1 starting Power at each milestone
@@ -175,7 +211,7 @@ This replaces the old "+1 permanent AP" (which had no counterpart choice). Now c
 
 **Stacking**: Multiple focuses stack freely, mixing before and after. Two before = 4D6. One before + one after = 3D6 + 2. Two after = 2D6 + 4. Each before-focus increases crit chance, creating escalating volatility.
 
-**Sparks (Advantages)**: Focus identically to any other Facet. First focus free, then 1 Focus. The user chooses before or after.
+**Sparks (Advantages)**: Focus identically to any other Facet. Created with one free Focus token on them; after that token is taken, each focus costs 1 Focus. The user chooses before or after.
 
 **Previous system**: Flat +2 or full reroll, before or after. The reroll was removed — extra dice replace it with a more exciting mechanic that feeds the crit system.
 

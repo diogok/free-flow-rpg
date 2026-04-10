@@ -14,22 +14,23 @@ Three Fold Prism is a tabletop RPG system, currently at v6. This project contain
 
 | Use | Not |
 |-----|-----|
-| Facet | ~~Aspect~~ |
+| Tag (umbrella: anything that can be focused/compelled) | — |
+| Facet (character identity tag) | ~~Aspect~~ |
 | Fold (Self, Bonds, Edge) | — |
 | Side (Physical, Mental, Social) | ~~Pillar, Domain~~ |
-| Spark | ~~Advantage, Edge~~ |
+| Spark (temporary tag) | ~~Advantage, Edge~~ |
 | Focus (noun: currency) | ~~AP, EP, Fate Points~~ |
-| Focus (verb: channel a Facet) | ~~Invoke~~ |
+| Focus (verb: channel a tag) | ~~Invoke~~ |
 | Power (ability: "When I ___, I can ___"; currency for activating Powers) | ~~Stunt, PP, Power Points~~ |
-| Hit | ~~Condition~~ |
-| Burden | ~~Consequence~~ |
+| Hit (tag once written) | ~~Condition~~ |
+| Burden (tag once written) | ~~Consequence~~ |
 
 ## Design Rules
 
 1. **Rule of Threes.** Everything comes in threes. New additions must fit the 3×3 pattern. Check the Structural Threes Audit in the decisions log.
 2. **Cards teach rules.** Every card is self-explanatory. No rulebook lookups during play.
 3. **Readability over density.** Minimum 8pt on cards. If it doesn't fit one card legibly, split into two.
-4. **Fiction first.** Facets are always true regardless of mechanics.
+4. **Fiction first.** Tags are always true regardless of mechanics.
 5. **Two economies, never one.** Focus (narrative) and Power (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 6. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 7. **Visible state.** All game state is physically on the table.
@@ -44,7 +45,7 @@ Specific things not to touch without careful consideration:
 - **Focus before/after asymmetry**: Before (+1D6, risky gamble) vs After (+2, safe save). Same cost. Deliberate design.
 - **Crit scaling with extra dice**: Focusing increases both crit success and crit failure chance. This is intentional — pushing harder is volatile.
 - **Trouble required at session zero**: The GM needs at least one guaranteed compel hook per character from the start.
-- **Skills are NOT Facets**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
+- **Skills are NOT tags**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
 
 ## Printable Sheets (`sheets/`)
 

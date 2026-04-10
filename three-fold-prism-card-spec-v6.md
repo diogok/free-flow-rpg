@@ -42,10 +42,10 @@ Phases happen once, during session zero. After that, you're in the game.
 | ID | Title | Content |
 |----|-------|---------|
 | R.1 | Welcome | Phased dealing instructions. "Deal in order. Each card teaches one rule." |
-| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 6/9/12/15. Default 9. Tie to defender. 6+6 = critical success. 1+1 = critical failure. Failure = gain 1 Focus. |
-| R.3 | Facets | Facets are always true. Brief overview of the four Facet moves: Focus, Declare, Compel, Set Up. Directs to individual Move cards for details. |
+| R.2 | The Roll | 2D6 + Skill vs. difficulty. Table: 6/9/12/15. Default 9. Tie to defender. Any two 6s = critical success. Any two 1s = critical failure. Failure = gain 1 Focus. |
+| R.3 | Facets | Facets are always true. Brief overview of the five Facet moves: Focus, Declare, Compel, Set Up, Take a Risk. Directs to individual Move cards for details. |
 
-#### Move Cards (7 cards, center of table, stay out all game)
+#### Move Cards (8 cards, center of table, stay out all game)
 
 | ID | Title | Core Text |
 |----|-------|-----------|
@@ -56,6 +56,7 @@ Phases happen once, during session zero. After that, you're in the game.
 | M.5 | Set Up | Create a Spark. Power = auto. Skill roll = GM sets difficulty. First focus free, then 1 Focus. Anyone can focus. |
 | M.6 | Help | Spend your turn. Ally gets +1 on next roll. No roll. Max +3 from helpers. |
 | M.7 | Use a Power | Spend 1 Power. Effect as written on Power card. Focus can substitute for Power. |
+| M.8 | Take a Risk | Volunteer a complication on your Facet. Gain 1 Focus. GM can veto if it doesn't make things harder. |
 
 All move cards share a color: **Deep Teal (#1B6B6D)**.
 
@@ -173,7 +174,7 @@ Color: **Burnt Orange (#C4572A)**. Side label uses Side color (Physical = Orange
 
 | ID | Title | Content |
 |----|-------|---------|
-| PR.1 | Power Reference | Example effects: +2 to skill, swap skills, set up Spark (auto, first focus free), custom. |
+| PR.1 | Power Reference | Example effects: +2 to skill, swap skills, set up Spark (auto, comes with one free Focus token), custom. |
 
 ### Play Phase (dealt during play)
 
@@ -242,11 +243,11 @@ Mental and Social versions follow the same layout with Side-appropriate descript
 
 Three designs, one per Side. Dark red (#991B1B) heavy border.
 
-**Physical Burden**: Examples: Broken Arm · Chronic Pain · Scarred · Missing Eye · Poisoned Blood
+**Physical Burden**: Examples: Broken Arm · Chronic Pain · Scarred Face · Missing Eye · Poisoned Blood
 
 **Mental Burden**: Examples: Haunted · Paranoid · Flashbacks · Trust Issues · Phobia
 
-**Social Burden**: Examples: Known Liar · Exiled · Debt Owed · Enemy of the Crown · Disgraced
+**Social Burden**: Examples: Known Liar · Exiled · Debt Owed · Enemy of the Crown · Disgraced Name
 
 Each has a write-in line and the note: "Persists between sessions. Heals through fiction. This is a Facet."
 
@@ -277,12 +278,12 @@ Each has a write-in line and the note: "Persists between sessions. Heals through
 
 | Type | Cards | Content |
 |------|-------|---------|
-| NPC — Mook | 6 blanks | 1 Facet, +2 skill, 1 hit → Down, 0 Focus/Power |
-| NPC — Hitter | 4 blanks | 2 Facets, +4/+2 skills, 2 hits → Down, 1 Power, 1 Focus, 1 Power |
-| NPC — Tank | 2 blanks | 2 Facets, +4/+2 skills, 3 hits + Burden, 1 Power, 1 Focus, 1 Power |
-| NPC — Talker | 2 blanks | 3 Facets, +4/+3 skills, 2 hits → Down, 1 Power, 2 Focus, 1 Power |
-| NPC — Supporter | 2 blanks | 2 Facets, +3/+2 skills, 2 hits → Down, 1 Set Up Power, 1 Focus, 1 Power |
-| NPC — Boss | 2 blanks | 5 Facets, +5/4/3/2 skills, 3 hits + Burden, 2 Powers, 3 Focus, 2 Power. **2 actions/round.** |
+| NPC — Mook | 6 blanks | 1 Facet, +2 skill, 1 hit → Down. Focus 0, Power 0 |
+| NPC — Hitter | 4 blanks | 2 Facets, +4/+2 skills, 2 hits → Down, 1 Power. Focus 1, Power 1 |
+| NPC — Tank | 2 blanks | 2 Facets, +4/+2 skills, 3 hits + Burden, gets The Choice. Focus 1, Power 1 |
+| NPC — Talker | 2 blanks | 3 Facets, +4/+3 skills, 2 hits → Down, 1 Power. Focus 2, Power 1 |
+| NPC — Supporter | 2 blanks | 2 Facets, +3/+2 skills, 2 hits → Down, 1 Set Up Power. Focus 1, Power 1 |
+| NPC — Boss | 2 blanks | 5 Facets, +5/+4/+3/+2 skills, 3 hits + Burden, 2 Powers. Focus 3, Power 2. **2 actions/round.** |
 | Mob | 4 blanks | Facet, base +2, +1 per extra mook, mook track |
 | Genre Suggestion | 6 + 2 blank | Genre name, 3 skills per Side, tone, healing dial, sample Powers |
 | Scene Facet | 8 blanks | Writable. GM places at start of scene. |
@@ -342,7 +343,7 @@ Sans-serif: Libre Franklin (or Arial). Serif: Lora (or Georgia).
 | Page | Content | Cards |
 |------|---------|-------|
 | S1 | Reference cards (3) + World core (5) | 8 |
-| S2 | Move cards (7) + blank or summary (1) | 8 |
+| S2 | Move cards (8) | 8 |
 | S3 | Genre suggestion cards (8) | 8 |
 | S4 | GM Move cards (12) → 2 pages | 8 |
 | S5 | GM Move cards continued + Scene Facets | 8 |
