@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three Fold Prism — Character Sheets v6</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,300;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&display=swap');
+  :root {
+    --facet: #2B5EA7;
+    --facet-mid: #8EADE8;
+    --facet-light: #DFE8F5;
+    --phys: #C4572A; --phys-mid: #E8A88E;
+    --ment: #2B5EA7; --ment-mid: #8EADE8;
+    --soci: #2D7D4F; --soci-mid: #8EE8AD;
+    --teal: #1B6B6D;
+    --red: #DC2626; --darkred: #991B1B;
+    --text: #1a1a1a; --mid: #666; --light: #999; --faint: #ddd;
+    --paper: #fff;
+    --sans: 'DM Sans', sans-serif; --display: 'Fraunces', serif;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#2a2a2a; font-family:var(--sans); color:var(--text); }
+
+  .nav { position:sticky; top:0; z-index:100; background:#1a1a1a; border-bottom:1px solid #444; padding:12px 24px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  .nav-title { font-family:var(--display); font-size:14px; font-weight:700; color:#fff; letter-spacing:0.02em; margin-right:16px; }
+  .nav-btn { background:#333; color:#ccc; border:1px solid #555; border-radius:6px; padding:6px 14px; font-size:12px; font-family:var(--sans); font-weight:600; cursor:pointer; transition:all .15s; }
+  .nav-btn:hover { background:#444; color:#fff; }
+  .nav-btn.active { background:var(--teal); color:#fff; border-color:var(--teal); }
+  .nav-note { font-size:11px; color:#888; margin-left:auto; }
+
+  .layout-wrap { display:none; padding:32px; flex-direction:column; align-items:center; gap:20px; }
+  .layout-wrap.visible { display:flex; }
+  .layout-label { color:#aaa; font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; text-align:center; }
+
+  .page { background:var(--paper); position:relative; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,.4); }
+  .a5p { width:148mm; min-height:210mm; }
+  .a4p { width:210mm; min-height:297mm; }
+
+  .hdr { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:2.5mm; margin-bottom:3mm; border-bottom:.5mm solid var(--text); }
+  .hdr-logo { font-family:var(--display); font-size:9pt; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+  .hdr-right { font-size:6.5pt; font-weight:600; color:var(--light); text-transform:uppercase; letter-spacing:.06em; }
+
+  .sec { font-family:var(--display); font-size:11pt; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--teal); margin-bottom:1mm; }
+  .fold-label { font-family:var(--display); font-size:8pt; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--facet); margin-bottom:2mm; padding-bottom:1.5mm; border-bottom:.3mm solid var(--facet-mid); }
+  .hint { font-size:6.5pt; color:var(--mid); font-style:italic; margin-bottom:2.5mm; line-height:1.4; }
+
+  .f { margin-bottom:3.5mm; }
+  .f-label { font-size:6.5pt; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--facet); margin-bottom:.5mm; }
+  .f-sub { font-size:5.5pt; color:var(--light); font-style:italic; margin-bottom:.5mm; }
+  .f-line { border-bottom:.4mm solid var(--text); min-height:7mm; width:100%; }
+  .f-line.tall { min-height:10mm; }
+  .f-split { display:flex; gap:2mm; align-items:flex-end; }
+  .f-split-part { flex:1; }
+  .f-split-colon { font-size:10pt; font-weight:700; color:var(--faint); padding:0 1mm; flex-shrink:0; padding-bottom:1mm; }
+
+  /* Sides */
+  .side { border:.4mm solid var(--faint); border-radius:2.5mm; padding:2.5mm; flex:1; }
+  .side.phys { border-color:var(--phys-mid); }
+  .side.ment { border-color:var(--ment-mid); }
+  .side.soc  { border-color:var(--soci-mid); }
+  .side-title { font-family:var(--display); font-size:8pt; font-weight:800; text-transform:uppercase; letter-spacing:.06em; text-align:center; margin-bottom:2mm; padding-bottom:1.5mm; border-bottom:.4mm solid currentColor; }
+  .side.phys .side-title { color:var(--phys); border-color:var(--phys); }
+  .side.ment .side-title { color:var(--ment); border-color:var(--ment); }
+  .side.soc  .side-title { color:var(--soci); border-color:var(--soci); }
+
+  .sk-row { display:flex; align-items:center; gap:1.5mm; padding:1.5mm 0; border-bottom:.15mm solid #eee; }
+  .sk-row:last-child { border-bottom:none; }
+  .sk-circle { width:8mm; height:8mm; border:.5mm solid; border-radius:50%; flex-shrink:0; }
+  .sk-write { border-bottom:.3mm solid var(--text); min-width:14mm; min-height:5mm; flex:1; }
+
+  .hit-row { display:flex; align-items:center; gap:1.5mm; padding:1.5mm 0; border-bottom:.15mm solid #eee; }
+  .hit-row:last-child { border-bottom:none; }
+  .hit-check { width:4.5mm; height:4.5mm; border:.4mm solid; border-radius:.8mm; flex-shrink:0; }
+  .hit-check.phys { border-color:var(--phys); }
+  .hit-check.ment { border-color:var(--ment); }
+  .hit-check.soc  { border-color:var(--soci); }
+  .hit-num { font-size:5.5pt; font-weight:700; color:var(--light); width:3mm; flex-shrink:0; text-align:center; }
+  .hit-write { border-bottom:.25mm solid var(--faint); flex:1; min-height:4.5mm; }
+
+  .side-bottom { display:flex; align-items:center; gap:1.5mm; padding-top:1.5mm; margin-top:1mm; border-top:.15mm solid #eee; }
+  .choice-mark { width:4.5mm; height:4.5mm; border:.5mm solid var(--red); border-radius:.8mm; flex-shrink:0; }
+  .choice-text { font-size:5pt; font-weight:700; color:var(--red); text-transform:uppercase; flex-shrink:0; }
+  .burden-sep { font-size:6pt; color:var(--faint); flex-shrink:0; }
+  .burden-label { font-size:5pt; font-weight:700; color:var(--darkred); text-transform:uppercase; flex-shrink:0; }
+  .burden-line { border-bottom:.3mm solid var(--darkred); flex:1; min-height:4.5mm; }
+
+  .token-track { display:flex; align-items:center; gap:1.5mm; }
+  .td { width:7mm; height:7mm; border:.5mm dashed; border-radius:50%; flex-shrink:0; }
+  .td.lp { border-color:var(--teal); }
+  .td.pp { border-color:var(--phys); }
+
+  .pw-box { border:.3mm solid var(--faint); border-radius:2mm; padding:2.5mm; margin-bottom:2.5mm; }
+  .pw-box.ghost { border-style:dashed; opacity:.4; }
+  .pw-label { font-size:6pt; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--phys); margin-bottom:1mm; }
+  .pw-write { border-bottom:.3mm solid var(--text); min-height:6mm; margin:1mm 0; }
+  .pw-cost { font-size:5pt; color:var(--light); margin-top:.5mm; }
+
+  .rules { background:#FAFAF8; border:.2mm solid var(--faint); border-radius:2mm; padding:2.5mm; font-size:6.5pt; line-height:1.5; color:var(--mid); }
+  .rules b { color:var(--text); }
+  .rules-title { font-size:6pt; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--teal); margin-bottom:1mm; }
+
+  .ft { font-size:5pt; color:var(--light); text-align:center; padding-top:1.5mm; border-top:.15mm solid #eee; margin-top:auto; }
+
+  /* Move block */
+  .mv { display:flex; gap:2.5mm; padding:2mm 0; border-bottom:.15mm solid #eee; }
+  .mv:last-child { border-bottom:none; }
+  .mv-name { font-size:7.5pt; font-weight:800; min-width:18mm; flex-shrink:0; text-transform:uppercase; letter-spacing:.03em; }
+  .mv-body { font-size:7pt; color:var(--mid); line-height:1.5; flex:1; }
+  .mv-body b { color:var(--text); }
+  .mv-cost { font-size:6pt; font-weight:700; color:var(--teal); min-width:12mm; flex-shrink:0; text-align:right; align-self:flex-start; padding-top:.5mm; }
+
+  /* Turn box */
+  .turn-box { border:.4mm solid var(--teal); border-radius:3mm; padding:3mm; background:#F6FAFA; }
+  .turn-title { font-family:var(--display); font-size:9pt; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--teal); margin-bottom:2mm; text-align:center; }
+  .turn-step { display:flex; align-items:flex-start; gap:2mm; padding:1.5mm 0; }
+  .turn-num { width:5mm; height:5mm; border-radius:50%; background:var(--teal); color:#fff; font-size:6pt; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:.3mm; }
+  .turn-text { font-size:7pt; line-height:1.5; flex:1; }
+  .turn-text b { color:var(--text); }
+  .turn-or { font-size:6pt; color:var(--light); font-style:italic; text-align:center; padding:.5mm 0; }
+
+  /* Spark box */
+  .spark-box { border:.4mm solid var(--teal); border-radius:3mm; padding:3mm; background:#F6FAFA; }
+  .spark-title { font-family:var(--display); font-size:9pt; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--teal); margin-bottom:1.5mm; }
+  .spark-rule { display:flex; align-items:flex-start; gap:2mm; padding:.8mm 0; font-size:7pt; line-height:1.4; }
+  .spark-bullet { color:var(--teal); font-weight:800; font-size:8pt; flex-shrink:0; line-height:1.2; }
+  .spark-text { color:var(--mid); flex:1; }
+  .spark-text b { color:var(--text); }
+
+  /* Trifold */
+  .trifold { display:flex; width:297mm; min-height:210mm; box-shadow:0 4px 24px rgba(0,0,0,.4); }
+  .panel { width:99mm; min-height:210mm; background:var(--paper); display:flex; flex-direction:column; }
+  .panel-inner { padding:6mm 5.5mm; display:flex; flex-direction:column; flex:1; }
+  .fold-line-v { width:0; border-left:.3mm dashed #ccc; flex-shrink:0; }
+  .panel-footer { font-size:4.5pt; color:var(--light); text-align:center; padding-top:1.5mm; border-top:.15mm solid #eee; margin-top:auto; }
+
+  /* Ghost slot for blank Edge Facets */
+  .ghost-slot { border:.3mm dashed var(--facet-mid); border-radius:2mm; padding:2.5mm; opacity:.35; margin-bottom:3.5mm; min-height:10mm; display:flex; align-items:center; justify-content:center; }
+  .ghost-slot-text { font-size:6pt; font-weight:600; color:var(--facet); text-transform:uppercase; letter-spacing:.04em; }
+
+  @media print {
+    body { background:#fff; }
+    .nav { display:none; }
+    .layout-wrap { display:flex !important; padding:0; }
+    .layout-label { display:none; }
+    .page,.trifold { box-shadow:none; }
+    .page { page-break-after:always; }
+  }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <span class="nav-title">Three Fold Prism — Sheets v6</span>
+  <button class="nav-btn active" onclick="show('all')">All</button>
+  <button class="nav-btn" onclick="show('a5book')">A5 Booklet</button>
+  <button class="nav-btn" onclick="show('a4comp')">A4 Compact</button>
+  <button class="nav-btn" onclick="show('trifold')">Trifold</button>
+  <span class="nav-note">3 Folds · 9 Facets · LP/PP 3/9 · no downsides · 6 Powers</span>
+</div>
+
+
+<!-- ════════════════════════════════════
+     A5 BOOKLET
+     ════════════════════════════════════ -->
+<div class="layout-wrap visible" id="a5book">
+  <div class="layout-label">A5 Booklet — 4 Pages</div>
+
+  <!-- P1: FACETS -->
+  <div class="page a5p" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Facets</span></div>
+
+    <div class="f" style="margin-bottom:4mm;">
+      <div class="f-label" style="font-size:7.5pt;color:var(--ment);">Character Name</div>
+      <div class="f-line" style="border-width:.5mm;"></div>
+    </div>
+
+    <div class="sec">Facets</div>
+    <div class="hint">Always true. Invoke (1 LP → +2 or reroll) · Compel (accept → gain 1 LP). No pre-written downsides — GM compels from fiction.</div>
+
+    <!-- Self Fold -->
+    <div class="fold-label">Self Fold</div>
+    <div class="f"><div class="f-label">Trait</div><div class="f-sub">One word — personality, temperament, quality</div><div class="f-line tall"></div></div>
+    <div class="f"><div class="f-label">Role</div><div class="f-sub">What you do — vocation, calling, function</div><div class="f-line tall"></div></div>
+    <div class="f"><div class="f-label">Root</div><div class="f-sub">Where you're from, what shaped you</div><div class="f-line tall"></div></div>
+
+    <!-- Bonds Fold -->
+    <div class="fold-label" style="margin-top:2mm;">Bonds Fold</div>
+    <div class="f"><div class="f-label">World Bond</div><div class="f-split"><div class="f-split-part"><div class="f-line"></div><div class="f-sub">name / faction</div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line"></div><div class="f-sub">feeling</div></div></div></div>
+    <div class="f"><div class="f-label">Drive</div><div class="f-sub">What drives you right now? Can change between sessions.</div><div class="f-line"></div></div>
+    <div class="f"><div class="f-label">Party Bond</div><div class="f-sub">Dealt last — after everyone knows each other</div><div class="f-split"><div class="f-split-part"><div class="f-line"></div><div class="f-sub">character</div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line"></div><div class="f-sub">feeling</div></div></div></div>
+
+    <!-- Edge Fold -->
+    <div class="fold-label" style="margin-top:2mm;">Edge Fold</div>
+    <div class="f"><div class="f-label">Trouble</div><div class="f-sub">What keeps getting you into trouble? Required at session zero.</div><div class="f-line tall"></div></div>
+    <div class="ghost-slot"><span class="ghost-slot-text">Free Facet — fills during play</span></div>
+    <div class="ghost-slot"><span class="ghost-slot-text">Free Facet — fills during play</span></div>
+
+    <div style="flex:1;"></div>
+    <div class="ft">Three Fold Prism · Page 1 of 4</div>
+  </div>
+
+  <!-- P2: SKILLS & HEALTH -->
+  <div class="page a5p" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Skills &amp; Health</span></div>
+
+    <div class="sec">Skills</div>
+    <div class="hint">3 per Side. Array: 3/2/2/1/1/1/0/0/0 across all nine. Skills at +0 don't need a card.</div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;">
+      <div class="side phys">
+        <div class="side-title">Physical</div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+      </div>
+      <div class="side ment">
+        <div class="side-title">Mental</div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+      </div>
+      <div class="side soc">
+        <div class="side-title">Social</div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+        <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+      </div>
+    </div>
+
+    <div class="sec" style="margin-top:5mm;">Health</div>
+    <div class="hint">Hits are Facets — invoke and compel them. Check box, write what happened.</div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;flex:1;">
+      <div class="side phys" style="display:flex;flex-direction:column;">
+        <div class="side-title">Physical</div>
+        <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+        <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">Down</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+      </div>
+      <div class="side ment" style="display:flex;flex-direction:column;">
+        <div class="side-title">Mental</div>
+        <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+        <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">Down</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+      </div>
+      <div class="side soc" style="display:flex;flex-direction:column;">
+        <div class="side-title">Social</div>
+        <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+        <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+        <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">Down</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+      </div>
+    </div>
+
+    <div class="rules" style="margin-top:3mm;">
+      <div class="rules-title">Harm</div>
+      <b>Big hit</b> (margin 4+) = 2 hits at once. <b>The Choice:</b> go Down or take a Burden (cleared at milestone). <b>Phys Down</b> = out. <b>Ment/Soc Down</b> = impaired.
+    </div>
+    <div class="ft">Three Fold Prism · Page 2 of 4</div>
+  </div>
+
+  <!-- P3: POWERS + ECONOMY -->
+  <div class="page a5p" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Powers &amp; Economy</span></div>
+    <div class="sec">Powers</div>
+    <div class="hint">"When I ___, I can ___." · 1 PP each · Powers are Facets — they can be compelled.</div>
+
+    <div class="pw-box"><div class="pw-label">Power 1</div><div class="pw-write" style="min-height:7mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+    <div class="pw-box"><div class="pw-label">Power 2</div><div class="pw-write" style="min-height:7mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+    <div class="pw-box"><div class="pw-label">Power 3</div><div class="pw-write" style="min-height:7mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+    <div class="pw-box ghost"><div class="pw-label">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:5mm;"></div></div>
+    <div class="pw-box ghost"><div class="pw-label">Power 5 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:5mm;"></div></div>
+    <div class="pw-box ghost"><div class="pw-label">Power 6 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:5mm;"></div></div>
+
+    <div style="border-top:.2mm solid var(--faint);padding-top:3mm;margin-top:2mm;">
+      <div class="sec" style="font-size:9pt;">Economy</div>
+    </div>
+
+    <!-- LP -->
+    <div style="margin-bottom:3mm;">
+      <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+        <span style="font-size:7.5pt;font-weight:700;color:var(--teal);">Light Points (LP)</span>
+        <span style="font-size:6pt;color:var(--mid);">Default: 3 · Max: 9</span>
+      </div>
+      <div class="token-track" style="margin-bottom:1mm;">
+        <div class="td lp"></div><div class="td lp"></div><div class="td lp"></div>
+        <div class="td lp"></div><div class="td lp"></div><div class="td lp"></div>
+        <div class="td lp"></div><div class="td lp"></div><div class="td lp"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;padding:0 1mm;">
+        <span style="font-size:4.5pt;color:var(--light);">1</span><span style="font-size:4.5pt;color:var(--light);">2</span>
+        <span style="font-size:4.5pt;color:var(--teal);font-weight:700;">3</span>
+        <span style="font-size:4.5pt;color:var(--light);">4</span><span style="font-size:4.5pt;color:var(--light);">5</span><span style="font-size:4.5pt;color:var(--light);">6</span><span style="font-size:4.5pt;color:var(--light);">7</span><span style="font-size:4.5pt;color:var(--light);">8</span><span style="font-size:4.5pt;color:var(--light);">9</span>
+      </div>
+      <div style="font-size:6pt;color:var(--mid);line-height:1.5;margin-top:1mm;">
+        <b style="color:var(--teal);">Spend 1</b>: Invoke · Declare · Refuse compel · Sub for PP
+        · <b style="color:var(--soci);">Gain 1</b>: Accept compel · Fail a roll
+      </div>
+    </div>
+    <!-- PP -->
+    <div>
+      <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
+        <span style="font-size:7.5pt;font-weight:700;color:var(--phys);">Power Points (PP)</span>
+        <span style="font-size:6pt;color:var(--mid);">Default: 3 · Max: 9 · Recover 1/scene</span>
+      </div>
+      <div class="token-track" style="margin-bottom:1mm;">
+        <div class="td pp"></div><div class="td pp"></div><div class="td pp"></div>
+        <div class="td pp"></div><div class="td pp"></div><div class="td pp"></div>
+        <div class="td pp"></div><div class="td pp"></div><div class="td pp"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;padding:0 1mm;">
+        <span style="font-size:4.5pt;color:var(--light);">1</span><span style="font-size:4.5pt;color:var(--light);">2</span>
+        <span style="font-size:4.5pt;color:var(--phys);font-weight:700;">3</span>
+        <span style="font-size:4.5pt;color:var(--light);">4</span><span style="font-size:4.5pt;color:var(--light);">5</span><span style="font-size:4.5pt;color:var(--light);">6</span><span style="font-size:4.5pt;color:var(--light);">7</span><span style="font-size:4.5pt;color:var(--light);">8</span><span style="font-size:4.5pt;color:var(--light);">9</span>
+      </div>
+    </div>
+    <div style="flex:1;"></div>
+    <div class="ft">Three Fold Prism · Page 3 of 4</div>
+  </div>
+
+  <!-- P4: REFERENCE -->
+  <div class="page a5p" style="padding:5mm 6mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Reference</span></div>
+    <div class="sec" style="font-size:10pt;">The Roll</div>
+    <div style="font-size:7.5pt;margin-bottom:2mm;"><b>2D6 + Skill</b> vs. difficulty. Beat = success. Miss = failure. Tie = defender.</div>
+    <table style="width:100%;border-collapse:collapse;font-size:6.5pt;margin-bottom:2mm;">
+      <tr style="border-bottom:.3mm solid var(--text);"><th style="text-align:left;padding:1mm;font-size:5.5pt;text-transform:uppercase;color:var(--mid);">Target</th><th style="text-align:left;padding:1mm;font-size:5.5pt;text-transform:uppercase;color:var(--mid);">Difficulty</th></tr>
+      <tr style="border-bottom:.15mm solid #eee;"><td style="padding:1mm;font-weight:600;">4</td><td style="padding:1mm;">Trivial</td></tr>
+      <tr style="border-bottom:.15mm solid #eee;"><td style="padding:1mm;font-weight:600;">6</td><td style="padding:1mm;">Easy</td></tr>
+      <tr style="border-bottom:.15mm solid #eee;background:#f8f8f6;"><td style="padding:1mm;font-weight:800;">8</td><td style="padding:1mm;font-weight:600;">Standard (default)</td></tr>
+      <tr style="border-bottom:.15mm solid #eee;"><td style="padding:1mm;font-weight:600;">10</td><td style="padding:1mm;">Hard</td></tr>
+      <tr style="border-bottom:.15mm solid #eee;"><td style="padding:1mm;font-weight:600;">12</td><td style="padding:1mm;">Very Hard</td></tr>
+      <tr><td style="padding:1mm;font-weight:600;">14+</td><td style="padding:1mm;">Legendary</td></tr>
+    </table>
+    <div style="font-size:6.5pt;margin-bottom:3mm;line-height:1.5;"><b>6+6</b> = Critical Success. <b>1+1</b> = Critical Failure. <b>On failure</b> = gain 1 LP.</div>
+
+    <div class="sec" style="font-size:9pt;">Moves</div>
+    <div style="font-size:6.5pt;line-height:1.6;margin-bottom:2mm;">
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Overcome</span><span style="color:var(--mid);">Roll 2D6 + Skill vs. difficulty</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Invoke</span><span style="color:var(--mid);">1 LP → +2 or reroll. Facet must be relevant. Stack.</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Declare</span><span style="color:var(--mid);">1 LP → state a true fact from your Facet</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Compel</span><span style="color:var(--mid);">Accept = gain 1 LP. Refuse = spend 1 LP.</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Set Up</span><span style="color:var(--mid);">Create a Spark. Power = auto. Skill = roll. 1st invoke free.</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Help</span><span style="color:var(--mid);">Spend turn → ally +1 (max +3)</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;"><span style="font-weight:700;min-width:14mm;">Use Power</span><span style="color:var(--mid);">1 PP → effect on card. LP can sub for PP.</span></div>
+    </div>
+
+    <div style="border-top:.2mm solid var(--faint);padding-top:2mm;">
+      <div class="sec" style="font-size:9pt;">Growth</div>
+      <div style="font-size:6.5pt;line-height:1.6;color:var(--mid);">
+        <b style="color:var(--text);">End of session:</b> Reset LP/PP. Rewrite one Facet. Hits clear per dial.<br>
+        <b style="color:var(--text);">Milestone:</b> Choose +1 starting LP <i>or</i> +1 starting PP. New Power <i>or</i> +1 skill. Clear Burden.
+      </div>
+    </div>
+    <div style="flex:1;"></div>
+    <div class="rules">
+      <div class="rules-title">Healing</div>
+      <b>Not default.</b> Healing Power (1 PP, auto) · Facet + roll · consumable.<br>
+      Self-heal: +2 diff, complication. Cross-side: medic → Phys, friend → Ment, ally → Soc.<br>
+      <span style="font-size:5.5pt;"><b>Healing Dial</b> (circle): ○ <b>Heroic</b> all clear EoS · ○ <b>Standard</b> slot 3 lingers · ○ <b>Gritty</b> carry over · ○ <b>Lethal</b> treatment</span>
+    </div>
+    <div class="ft">Three Fold Prism · Page 4 of 4</div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════
+     A4 COMPACT
+     ════════════════════════════════════ -->
+<div class="layout-wrap" id="a4comp">
+  <div class="layout-label">A4 Portrait Compact — Front &amp; Back</div>
+
+  <!-- FRONT -->
+  <div class="page a4p" style="padding:7mm 8mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo" style="font-size:11pt;">Three Fold Prism</span><span class="hdr-right">Character Sheet — Front</span></div>
+    <div style="display:flex;gap:6mm;margin-bottom:5mm;">
+      <div style="flex:2;"><div class="f-label" style="font-size:8pt;color:var(--ment);">Character Name</div><div class="f-line" style="border-width:.5mm;"></div></div>
+      <div style="flex:1;"><div class="f-label" style="font-size:7pt;color:var(--mid);">Player</div><div class="f-line"></div></div>
+      <div style="flex:.6;"><div class="f-label" style="font-size:7pt;color:var(--mid);">Pronouns</div><div class="f-line"></div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1.1fr;gap:6mm;flex:1;">
+      <!-- LEFT: Facets + LP -->
+      <div>
+        <div class="sec" style="font-size:12pt;">Facets</div>
+        <div class="hint" style="font-size:7pt;">Always true. Invoke (1 LP → +2 or reroll) · Compel (accept = +1 LP). GM compels from fiction — no written downsides.</div>
+
+        <!-- Self Fold as box -->
+        <div style="background:#f8f8fc;border:.3mm solid var(--facet-mid);border-radius:3mm;padding:3mm;margin-bottom:3mm;">
+          <div style="font-family:var(--display);font-size:7pt;font-weight:600;color:var(--facet);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1.5mm;">Self — who you are</div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">Trait</div><div class="f-sub" style="font-size:6pt;">One word — personality, temperament, quality</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">Role</div><div class="f-sub" style="font-size:6pt;">What you do — vocation, calling, function</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+          <div class="f" style="margin-bottom:0;"><div class="f-label" style="font-size:7.5pt;">Root</div><div class="f-sub" style="font-size:6pt;">Where you're from, what shaped you</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+        </div>
+
+        <!-- Bonds Fold as box -->
+        <div style="background:#f8f8fc;border:.3mm solid var(--facet-mid);border-radius:3mm;padding:3mm;margin-bottom:3mm;">
+          <div style="font-family:var(--display);font-size:7pt;font-weight:600;color:var(--facet);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1.5mm;">Bonds — who you're connected to</div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">World Bond</div><div class="f-split"><div class="f-split-part"><div class="f-line"></div><div class="f-sub" style="font-size:5.5pt;">name / faction</div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line"></div><div class="f-sub" style="font-size:5.5pt;">feeling</div></div></div></div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">Drive</div><div class="f-sub" style="font-size:6pt;">What pushes you right now — can change between sessions</div><div class="f-line"></div></div>
+          <div class="f" style="margin-bottom:0;"><div class="f-label" style="font-size:7.5pt;">Party Bond</div><div class="f-split"><div class="f-split-part"><div class="f-line"></div><div class="f-sub" style="font-size:5.5pt;">character</div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line"></div><div class="f-sub" style="font-size:5.5pt;">feeling</div></div></div></div>
+        </div>
+
+        <!-- Edge Fold as box -->
+        <div style="background:#f8f8fc;border:.3mm solid var(--facet-mid);border-radius:3mm;padding:3mm;margin-bottom:3mm;">
+          <div style="font-family:var(--display);font-size:7pt;font-weight:600;color:var(--facet);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1.5mm;">Edge — what makes you dangerous</div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">Trouble</div><div class="f-sub" style="font-size:6pt;">What keeps getting you into trouble? Required at session zero.</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+          <div class="f" style="margin-bottom:3mm;"><div class="f-label" style="font-size:7.5pt;">Free Facet</div><div class="f-sub" style="font-size:6pt;">Fill during play — item, trait, catchphrase, reputation, secret</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+          <div class="f" style="margin-bottom:0;"><div class="f-label" style="font-size:7.5pt;">Free Facet</div><div class="f-sub" style="font-size:6pt;">Fill during play — anything that becomes true about you</div><div class="f-line tall" style="min-height:10mm;"></div></div>
+        </div>
+
+        <!-- LP track -->
+        <div style="margin-bottom:3mm;">
+          <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:2mm;">
+            <span style="font-size:8pt;font-weight:700;color:var(--teal);">Light Points (LP)</span>
+            <span style="font-size:6.5pt;color:var(--mid);">Default: 3 · Max: 9</span>
+          </div>
+          <div class="token-track" style="margin-bottom:.5mm;">
+            <div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div>
+            <div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div>
+            <div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div><div class="td lp" style="width:8mm;height:8mm;"></div>
+          </div>
+          <div style="display:flex;gap:1.5mm;">
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">1</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">2</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--teal);font-weight:700;">3</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">4</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">5</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">6</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">7</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">8</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">9</div>
+          </div>
+        </div>
+
+        <!-- Using Facets guide — below LP -->
+        <div class="rules">
+          <div class="rules-title">Using Facets</div>
+          Facets are <b>always true</b> — they shape how the world sees your character and how your character acts. They are the core of the narrative: everything you do flows through them.<br><br>
+          <b>Invoke</b> (1 LP): When a Facet is relevant to a roll, spend 1 LP to get +2 or a full reroll. You can invoke before or after seeing your result, and stack multiple Facets on one roll.<br>
+          <b>Declare</b> (1 LP): State a fact that follows from your Facet. If it's reasonable, it's true. "As a <i>Former City Guard</i>, I know the patrol schedule."<br>
+          <b>Compel</b> (±1 LP): The GM offers a complication tied to one of your Facets. Accept it and gain 1 LP. Refuse it and spend 1 LP. Compels are how the game feeds you Light — lean into trouble.<br>
+          <b>LP can substitute for PP</b> at 1:1. Costly, but your signature moves are always available.
+        </div>
+      </div>
+
+      <!-- RIGHT: Skills + Health + Healing -->
+      <div>
+        <div class="sec" style="font-size:12pt;">Skills</div>
+        <div class="hint" style="font-size:7pt;">3 per Side. Array: 3/2/2/1/1/1/0/0/0. Skills at +0 don't need a card.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;margin-bottom:4mm;">
+          <div class="side phys">
+            <div class="side-title" style="font-size:9pt;">Physical</div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+          </div>
+          <div class="side ment">
+            <div class="side-title" style="font-size:9pt;">Mental</div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+          </div>
+          <div class="side soc">
+            <div class="side-title" style="font-size:9pt;">Social</div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+            <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);width:9mm;height:9mm;"></div><div class="sk-write"></div></div>
+          </div>
+        </div>
+
+        <!-- How to Roll — between Skills and Health -->
+        <div class="rules" style="margin-bottom:4mm;">
+          <div class="rules-title">How to Roll</div>
+          When you attempt something uncertain, <b>roll 2D6</b> and add your most relevant <b>skill bonus</b>. If you have a Power that applies, you can spend 1 PP to activate it. The GM sets the difficulty — beat it to succeed, miss it to fail, tie goes to the defender.<br><br>
+          Before or after rolling, you can <b>invoke</b> any relevant Facet (1 LP each) for +2 or a full reroll. Stack as many as you can afford.<br><br>
+          <b>6+6</b> = Critical Success — something exceptional beyond what you hoped for.<br>
+          <b>1+1</b> = Critical Failure — things get dramatically, memorably worse.<br>
+          <b>On any failure</b>, gain <b style="color:var(--teal);">1 LP</b>. The worse things go, the more fuel you get.
+        </div>
+
+        <div class="sec" style="font-size:12pt;">Health</div>
+        <div class="hint" style="font-size:7pt;">Hits are Facets — invoke and compel them. Check box, write what happened.</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;">
+          <div class="side phys" style="display:flex;flex-direction:column;">
+            <div class="side-title" style="font-size:9pt;">Physical</div>
+            <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+            <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+              <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+              <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+              <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-line"></div></div>
+            </div>
+          </div>
+          <div class="side ment" style="display:flex;flex-direction:column;">
+            <div class="side-title" style="font-size:9pt;">Mental</div>
+            <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+            <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+              <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+              <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+              <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-line"></div></div>
+            </div>
+          </div>
+          <div class="side soc" style="display:flex;flex-direction:column;">
+            <div class="side-title" style="font-size:9pt;">Social</div>
+            <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+            <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+            <div style="border-top:.15mm solid #eee;padding-top:1.5mm;margin-top:1mm;">
+              <div style="display:flex;align-items:center;gap:1.5mm;"><div class="choice-mark"></div><div class="choice-text">Down</div></div>
+              <div style="font-size:5pt;color:var(--light);font-style:italic;text-align:center;padding:.5mm 0;">or</div>
+              <div style="display:flex;align-items:center;gap:1mm;"><div class="burden-label">Burden:</div><div class="burden-line"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Healing below Health -->
+        <div class="rules" style="margin-top:4mm;">
+          <div class="rules-title">Healing &amp; Recovery</div>
+          <b>Not a default action.</b> Requires: Healing Power (1 PP, auto) · Facet + roll · consumable.<br>
+          <b>Self-heal:</b> +2 difficulty, creates complication. <b>Cross-side:</b> medic → Phys · friend → Ment · ally → Soc.<br>
+          <b>Healing Dial</b> (circle): ○ Heroic · ○ Standard · ○ Gritty · ○ Lethal
+        </div>
+      </div>
+    </div>
+    <div class="ft" style="margin-top:3mm;">Three Fold Prism · Front</div>
+  </div>
+
+  <!-- BACK -->
+  <div class="page a4p" style="padding:7mm 8mm;display:flex;flex-direction:column;">
+    <div class="hdr"><span class="hdr-logo" style="font-size:11pt;">Three Fold Prism</span><span class="hdr-right">Character Sheet — Back</span></div>
+
+    <div style="display:grid;grid-template-columns:1.15fr 1fr;gap:6mm;margin-bottom:4mm;">
+      <!-- LEFT: Powers + PP -->
+      <div>
+        <div class="sec" style="font-size:12pt;">Powers</div>
+        <div class="hint" style="font-size:7pt;">"When I ___, I can ___." · 1 PP · Powers are Facets — can be compelled.</div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 1</div><div class="pw-write" style="min-height:9mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 2</div><div class="pw-write" style="min-height:9mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 3</div><div class="pw-write" style="min-height:9mm;"></div><div class="pw-cost">1 PP · Also a Facet</div></div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:7mm;"></div></div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 5 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:7mm;"></div></div>
+        <div class="pw-box" style="margin-bottom:3mm;"><div class="pw-label" style="font-size:7pt;">Power 6 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="pw-write" style="min-height:7mm;"></div></div>
+
+        <!-- PP in Powers column -->
+        <div style="margin-top:2mm;">
+          <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:2mm;">
+            <span style="font-size:8pt;font-weight:700;color:var(--phys);">Power Points (PP)</span>
+            <span style="font-size:6.5pt;color:var(--mid);">Default: 3 · Max: 9 · Recover 1/scene</span>
+          </div>
+          <div class="token-track" style="margin-bottom:1mm;">
+            <div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div>
+            <div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div>
+            <div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div><div class="td pp" style="width:8mm;height:8mm;"></div>
+          </div>
+          <div style="display:flex;gap:1.5mm;">
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">1</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">2</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--phys);font-weight:700;">3</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">4</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">5</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">6</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">7</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">8</div>
+            <div style="width:8mm;text-align:center;font-size:5pt;color:var(--light);">9</div>
+          </div>
+          <div style="font-size:7pt;color:var(--mid);line-height:1.6;margin-top:2mm;">
+            <b style="color:var(--phys);">Spend 1</b>: Activate a Power · <b style="color:var(--soci);">Recover</b>: 1 per scene · LP can sub for PP at 1:1
+          </div>
+        </div>
+
+        <div class="rules" style="margin-top:3mm;"><div class="rules-title">Power Examples</div>
+          <b>Boost</b>: "When I defend an ally, I get +2 to Arms." Straightforward combat advantage.<br>
+          <b>Swap</b>: "When I sense magic, I use Magic instead of Perception." Use your best skill in more situations.<br>
+          <b>Set Up Spark</b>: "When I suppress with fire, I set up 'Pinned Down'." Automatic success — first invoke is free for anyone.<br>
+          <b>Custom</b>: Anything that fits the template and the GM agrees to. Powers are meant to feel signature — your character's thing.
+        </div>
+      </div>
+
+      <!-- RIGHT: Moves + Growth -->
+      <div>
+        <div class="rules">
+          <div class="rules-title">Moves</div>
+          <b>Overcome</b> — Roll 2D6 + Skill vs. difficulty. Beat = success. Tie = defender.<br>
+          <b>Invoke</b> (1 LP) — Facet must be relevant. +2 or full reroll. Before or after rolling. Stack multiple.<br>
+          <b>Declare</b> (1 LP) — State a fact that follows from your Facet. If reasonable, it's true.<br>
+          <b>Compel</b> (±1 LP) — GM offers a complication from a Facet. Accept = gain 1 LP. Refuse = spend 1 LP.<br>
+          <b>Set Up</b> — Create a Spark. With a Power = automatic. With a skill = roll. First invoke is free.<br>
+          <b>Help</b> (your turn) — Give an ally +1 on their next roll. No roll needed. Max 3 helpers = +3.<br>
+          <b>Use Power</b> (1 PP) — Activate your Power card. Effect as written. LP can substitute for PP at 1:1.
+        </div>
+
+        <div class="rules" style="margin-top:3mm;">
+          <div class="rules-title">Growth</div>
+          <b>End of session:</b> Reset LP and PP to your starting values. You may rewrite one Facet to reflect how your character has changed. Hits clear according to your table's healing dial.<br><br>
+          <b>Milestone:</b> Choose <b>+1 starting LP</b> <i>or</i> <b>+1 starting PP</b> — this shapes your character's identity over time. Then choose: gain a <b>new Power</b> <i>or</i> <b>+1 to a skill</b> (max +5). Clear one Burden.
+        </div>
+
+        <div class="spark-box" style="margin-top:3mm;">
+          <div class="spark-title">Sparks</div>
+          <div style="font-size:6.5pt;color:var(--mid);font-style:italic;margin-bottom:2mm;">Temporary Facets you create during play. They sit on the table for everyone to see.</div>
+          <div class="spark-rule"><span class="spark-bullet">›</span><div class="spark-text"><b>Create one</b> by using a Set Up Power (automatic success) or by rolling a skill (GM sets difficulty).</div></div>
+          <div class="spark-rule"><span class="spark-bullet">›</span><div class="spark-text"><b>First invoke is free.</b> After that, 1 LP each — just like any other Facet.</div></div>
+          <div class="spark-rule"><span class="spark-bullet">›</span><div class="spark-text"><b>Anyone at the table</b> can invoke a Spark — allies and enemies alike.</div></div>
+          <div class="spark-rule"><span class="spark-bullet">›</span><div class="spark-text"><b>Disappears</b> when the fiction no longer supports it.</div></div>
+          <div style="font-size:6.5pt;color:var(--mid);margin-top:2.5mm;font-style:italic;">
+            "I kick sand in his eyes" → <b style="color:var(--text);">Blinded</b> · "I hack the feed" → <b style="color:var(--text);">Eyes Everywhere</b>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ft" style="margin-top:3mm;">Three Fold Prism · Back</div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════
+     TRIFOLD (front only — back unchanged from v4)
+     ════════════════════════════════════ -->
+<div class="layout-wrap" id="trifold">
+  <div class="layout-label">Trifold — A4 Landscape (front)</div>
+
+  <div class="trifold">
+    <!-- Left: Facets -->
+    <div class="panel"><div class="panel-inner">
+      <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Facets</span></div>
+      <div class="f" style="margin-bottom:4mm;"><div class="f-label" style="font-size:7.5pt;color:var(--ment);">Character Name</div><div class="f-line" style="border-width:.5mm;"></div></div>
+      <div style="display:flex;gap:3mm;margin-bottom:3mm;">
+        <div style="flex:1;"><div class="f-label" style="color:var(--mid);font-size:6pt;">Player</div><div class="f-line" style="min-height:5mm;"></div></div>
+        <div style="flex:1;"><div class="f-label" style="color:var(--mid);font-size:6pt;">Genre</div><div class="f-line" style="min-height:5mm;"></div></div>
+      </div>
+
+      <div class="fold-label" style="font-size:6.5pt;">Self</div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Trait</div><div class="f-line" style="min-height:8mm;"></div></div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Role</div><div class="f-line" style="min-height:8mm;"></div></div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Root</div><div class="f-line" style="min-height:8mm;"></div></div>
+
+      <div class="fold-label" style="font-size:6.5pt;margin-top:1mm;">Bonds</div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">World</div><div class="f-split"><div class="f-split-part"><div class="f-line" style="min-height:5mm;"></div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line" style="min-height:5mm;"></div></div></div></div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Drive</div><div class="f-line" style="min-height:5mm;"></div></div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Party</div><div class="f-split"><div class="f-split-part"><div class="f-line" style="min-height:5mm;"></div></div><div class="f-split-colon">:</div><div class="f-split-part"><div class="f-line" style="min-height:5mm;"></div></div></div></div>
+
+      <div class="fold-label" style="font-size:6.5pt;margin-top:1mm;">Edge</div>
+      <div class="f"><div class="f-label" style="font-size:6pt;">Trouble</div><div class="f-line" style="min-height:8mm;"></div></div>
+      <div class="ghost-slot" style="min-height:7mm;margin-bottom:2mm;"><span class="ghost-slot-text" style="font-size:5pt;">Free — fills in play</span></div>
+      <div class="ghost-slot" style="min-height:7mm;margin-bottom:0;"><span class="ghost-slot-text" style="font-size:5pt;">Free — fills in play</span></div>
+      <div class="panel-footer">Left · Facets</div>
+    </div></div>
+    <div class="fold-line-v"></div>
+
+    <!-- Center: Skills + Health + Your Turn -->
+    <div class="panel"><div class="panel-inner">
+      <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Skills &amp; Health</span></div>
+
+      <div class="sec" style="font-size:9pt;">Skills</div>
+      <div class="hint" style="text-align:center;">Array: 3/2/2/1/1/1/0/0/0</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;">
+        <div class="side phys">
+          <div class="side-title">Physical</div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--phys);"></div><div class="sk-write"></div></div>
+        </div>
+        <div class="side ment">
+          <div class="side-title">Mental</div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--ment);"></div><div class="sk-write"></div></div>
+        </div>
+        <div class="side soc">
+          <div class="side-title">Social</div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+          <div class="sk-row"><div class="sk-circle" style="border-color:var(--soci);"></div><div class="sk-write"></div></div>
+        </div>
+      </div>
+
+      <div class="sec" style="font-size:9pt;margin-top:3mm;">Health</div>
+      <div class="hint" style="text-align:center;">Hits are Facets · Check + write</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.5mm;flex:1;">
+        <div class="side phys" style="display:flex;flex-direction:column;">
+          <div class="side-title">Physical</div>
+          <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check phys"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+          <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">D</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+        </div>
+        <div class="side ment" style="display:flex;flex-direction:column;">
+          <div class="side-title">Mental</div>
+          <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check ment"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+          <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">D</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+        </div>
+        <div class="side soc" style="display:flex;flex-direction:column;">
+          <div class="side-title">Social</div>
+          <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">1</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">2</div><div class="hit-write"></div></div>
+          <div class="hit-row"><div class="hit-check soc"></div><div class="hit-num">3</div><div class="hit-write"></div></div>
+          <div class="side-bottom"><div class="choice-mark"></div><div class="choice-text">D</div><div class="burden-sep">|</div><div class="burden-label">B:</div><div class="burden-line"></div></div>
+        </div>
+      </div>
+
+      <div class="turn-box" style="margin-top:3mm;">
+        <div class="turn-title" style="font-size:8pt;">Your Turn</div>
+        <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">1</div><div class="turn-text" style="font-size:6.5pt;"><b>Describe</b> → GM names <b>skill</b> + <b>difficulty</b> (default 8).</div></div>
+        <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">2</div><div class="turn-text" style="font-size:6.5pt;"><b>Roll 2D6 + Skill.</b> Invoke Facets for +2/reroll (1 LP each).</div></div>
+        <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">3</div><div class="turn-text" style="font-size:6.5pt;"><b>Resolve.</b> Beat = success. Miss = fail (+1 LP). Doubles = crit.</div></div>
+        <div class="turn-or">— or —</div>
+        <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;background:var(--phys);">★</div><div class="turn-text" style="font-size:6.5pt;"><b>Power</b> (1 PP) · <b>Set Up</b> Spark · <b>Help</b> (+1, costs turn)</div></div>
+      </div>
+      <div class="panel-footer">Center — always visible when open</div>
+    </div></div>
+    <div class="fold-line-v"></div>
+
+    <!-- Right: Powers + Economy + Moves -->
+    <div class="panel"><div class="panel-inner">
+      <div class="hdr"><span class="hdr-logo">Three Fold Prism</span><span class="hdr-right">Powers &amp; Ref</span></div>
+      <div class="sec" style="font-size:9pt;">Powers</div>
+      <div class="hint">"When I ___, I can ___." · 1 PP · Also Facets</div>
+      <div class="pw-box" style="margin-bottom:2mm;"><div class="pw-label">P1</div><div class="pw-write" style="min-height:5mm;"></div></div>
+      <div class="pw-box" style="margin-bottom:2mm;"><div class="pw-label">P2</div><div class="pw-write" style="min-height:5mm;"></div></div>
+      <div class="pw-box" style="margin-bottom:2mm;"><div class="pw-label">P3</div><div class="pw-write" style="min-height:5mm;"></div></div>
+      <div class="pw-box ghost" style="margin-bottom:2mm;"><div class="pw-label">P4</div><div class="pw-write" style="min-height:4mm;"></div></div>
+      <div class="pw-box ghost" style="margin-bottom:2mm;"><div class="pw-label">P5</div><div class="pw-write" style="min-height:4mm;"></div></div>
+      <div class="pw-box ghost" style="margin-bottom:2mm;"><div class="pw-label">P6</div><div class="pw-write" style="min-height:4mm;"></div></div>
+
+      <div style="border-top:.2mm solid var(--faint);padding-top:2mm;margin-top:1mm;">
+        <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:1mm;">
+          <span style="font-size:7pt;font-weight:700;color:var(--teal);">LP</span>
+          <span style="font-size:5pt;color:var(--mid);">Default 3 · Max 9</span>
+        </div>
+        <div class="token-track" style="margin-bottom:.5mm;">
+          <div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div>
+          <div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div>
+          <div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div><div class="td lp" style="width:6mm;height:6mm;"></div>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:1mm;margin-top:2mm;">
+          <span style="font-size:7pt;font-weight:700;color:var(--phys);">PP</span>
+          <span style="font-size:5pt;color:var(--mid);">Default 3 · Max 9 · 1/scene</span>
+        </div>
+        <div class="token-track">
+          <div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div>
+          <div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div>
+          <div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div><div class="td pp" style="width:6mm;height:6mm;"></div>
+        </div>
+      </div>
+
+      <div style="border-top:.2mm solid var(--faint);padding-top:2mm;margin-top:2mm;">
+        <div style="font-size:6.5pt;line-height:1.6;">
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Invoke</span><span style="color:var(--mid);">1 LP → +2/reroll</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Declare</span><span style="color:var(--mid);">1 LP → true fact</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Compel</span><span style="color:var(--mid);">Accept +1 / Refuse −1 LP</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Set Up</span><span style="color:var(--mid);">Spark. 1st invoke free.</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Help</span><span style="color:var(--mid);">Turn → ally +1 (max +3)</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;"><span style="font-weight:700;min-width:12mm;">Power</span><span style="color:var(--mid);">1 PP. LP subs 1:1.</span></div>
+        </div>
+      </div>
+      <div class="panel-footer">Right · "cover" when folded</div>
+    </div></div>
+  </div>
+</div>
+
+
+<script>
+function show(id) {
+  document.querySelectorAll('.layout-wrap').forEach(el => el.classList.remove('visible'));
+  document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+  if (id === 'all') { document.querySelectorAll('.layout-wrap').forEach(el => el.classList.add('visible')); }
+  else { document.getElementById(id).classList.add('visible'); }
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>

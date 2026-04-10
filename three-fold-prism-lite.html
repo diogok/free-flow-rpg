@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three Fold Prism — Lite</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;0,800;1,400&family=Alegreya+SC:wght@400;700;800&display=swap');
+
+  :root {
+    --bg: #FEFCF8;
+    --text: #1A1814;
+    --mid: #5C564A;
+    --light: #9E9686;
+    --line: #D6CFBF;
+    --faint: #EDE8DC;
+    --accent: #1B6B6D;
+    --accent2: #2D7D4F;
+    --warm: #C4572A;
+    --red: #B91C1C;
+    --blue: #2B5EA7;
+    --green: #2D7D4F;
+    --teal: #1B6B6D;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  body {
+    font-family: 'Alegreya', Georgia, serif;
+    background: #E8E2D6;
+    color: var(--text);
+    line-height: 1.45;
+    display: flex;
+    justify-content: center;
+    padding: 8mm;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    max-height: 297mm;
+    background: var(--bg);
+    padding: 10mm 12mm 8mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+  }
+
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 4mm;
+    padding-bottom: 3mm;
+    border-bottom: 0.6mm solid var(--text);
+  }
+  .header h1 {
+    font-family: 'Alegreya SC', Georgia, serif;
+    font-size: 22pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--text);
+    margin-bottom: 1mm;
+  }
+  .header .tagline {
+    font-size: 9pt;
+    font-style: italic;
+    color: var(--mid);
+    letter-spacing: 0.03em;
+  }
+
+  /* Two column layout */
+  .columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5mm;
+    flex: 1;
+  }
+
+  .col {
+    display: flex;
+    flex-direction: column;
+    gap: 3mm;
+  }
+
+  /* Section blocks */
+  .section {
+    border: 0.3mm solid var(--line);
+    border-radius: 2mm;
+    padding: 3mm;
+    background: var(--bg);
+  }
+
+  .section-title {
+    font-family: 'Alegreya SC', Georgia, serif;
+    font-size: 10pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 1.5mm;
+    padding-bottom: 1mm;
+    display: flex;
+    align-items: center;
+    gap: 2mm;
+  }
+  .section-title .dot {
+    width: 3mm;
+    height: 3mm;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .section p, .section li {
+    font-size: 8pt;
+    line-height: 1.45;
+    color: var(--text);
+  }
+  .section p + p { margin-top: 1.5mm; }
+
+  /* Specific section colors */
+  .s-roll .section-title { color: var(--accent); }
+  .s-roll .dot { background: var(--accent); }
+  .s-roll { border-color: #B5D5D6; }
+
+  .s-facets .section-title { color: var(--blue); }
+  .s-facets .dot { background: var(--blue); }
+  .s-facets { border-color: #B3C8E0; }
+
+  .s-focus .section-title { color: var(--teal); }
+  .s-focus .dot { background: var(--teal); }
+  .s-focus { border-color: #B5D5D6; }
+
+  .s-light .section-title { color: var(--warm); }
+  .s-light .dot { background: var(--warm); }
+  .s-light { border-color: #E0C4B3; }
+
+  .s-harm .section-title { color: var(--red); }
+  .s-harm .dot { background: var(--red); }
+  .s-harm { border-color: #E0B3B3; }
+
+  .s-gm .section-title { color: var(--green); }
+  .s-gm .dot { background: var(--green); }
+  .s-gm { border-color: #B3D6BF; }
+
+  .s-play .section-title { color: var(--mid); }
+  .s-play .dot { background: var(--mid); }
+
+  /* Tables */
+  .stab {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.5pt;
+    margin: 1.5mm 0;
+  }
+  .stab th {
+    text-align: left;
+    font-weight: 700;
+    font-size: 6.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--mid);
+    padding: 0.8mm 1mm;
+    border-bottom: 0.3mm solid var(--line);
+  }
+  .stab td {
+    padding: 0.8mm 1mm;
+    border-bottom: 0.15mm solid var(--faint);
+    vertical-align: top;
+  }
+  .stab td:first-child { font-weight: 700; }
+  .stab .default td { background: #F0EDE4; }
+
+  /* Key terms */
+  b, strong { color: var(--text); }
+  .kw { font-weight: 700; }
+  .accent { color: var(--accent); font-weight: 700; }
+  .warm { color: var(--warm); font-weight: 700; }
+  .blue { color: var(--blue); font-weight: 700; }
+  .red { color: var(--red); font-weight: 700; }
+
+  /* Compact list */
+  .clist {
+    list-style: none;
+    padding: 0;
+    margin: 1mm 0;
+  }
+  .clist li {
+    padding: 0.5mm 0 0.5mm 3mm;
+    position: relative;
+    font-size: 8pt;
+  }
+  .clist li::before {
+    content: "·";
+    position: absolute;
+    left: 0;
+    font-weight: 800;
+    color: var(--light);
+  }
+
+  /* Fold box */
+  .fold-box {
+    background: var(--faint);
+    border-radius: 1.5mm;
+    padding: 2mm 2.5mm;
+    margin: 1mm 0;
+  }
+  .fold-name {
+    font-family: 'Alegreya SC', Georgia, serif;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 1mm;
+  }
+  .fold-items {
+    display: flex;
+    gap: 1.5mm;
+  }
+  .fold-item {
+    flex: 1;
+    background: var(--bg);
+    border: 0.2mm solid var(--line);
+    border-radius: 1mm;
+    padding: 1.5mm 2mm;
+    font-size: 7pt;
+    text-align: center;
+  }
+  .fold-item .fi-label {
+    font-weight: 700;
+    font-size: 7.5pt;
+    display: block;
+    margin-bottom: 0.5mm;
+  }
+  .fold-item .fi-hint {
+    font-style: italic;
+    color: var(--light);
+    font-size: 6pt;
+  }
+
+  /* Hit track */
+  .hit-track {
+    display: flex;
+    align-items: center;
+    gap: 1.5mm;
+    margin: 1.5mm 0;
+  }
+  .hit-slot {
+    width: 8mm;
+    height: 8mm;
+    border: 0.4mm solid var(--red);
+    border-radius: 1mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7pt;
+    font-weight: 700;
+    color: var(--red);
+  }
+  .hit-arrow {
+    font-size: 8pt;
+    color: var(--light);
+  }
+  .hit-down {
+    font-size: 7pt;
+    font-weight: 700;
+    color: var(--red);
+    padding: 1mm 2mm;
+    border: 0.4mm solid var(--red);
+    border-radius: 1mm;
+    background: #FEF2F2;
+  }
+
+  /* Invoke comparison */
+  .invoke-row {
+    display: flex;
+    gap: 2mm;
+    margin: 1.5mm 0;
+  }
+  .invoke-opt {
+    flex: 1;
+    background: var(--faint);
+    border-radius: 1.5mm;
+    padding: 2mm;
+    text-align: center;
+  }
+  .invoke-opt .io-label {
+    font-family: 'Alegreya SC', Georgia, serif;
+    font-size: 8pt;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 1mm;
+  }
+  .invoke-opt .io-effect {
+    font-size: 10pt;
+    font-weight: 800;
+    color: var(--accent);
+    display: block;
+  }
+  .invoke-opt .io-note {
+    font-size: 6.5pt;
+    color: var(--mid);
+    font-style: italic;
+  }
+
+  /* Focus track */
+  .fp-track {
+    display: flex;
+    align-items: center;
+    gap: 1mm;
+    margin: 1mm 0;
+  }
+  .fp-dot {
+    width: 6mm;
+    height: 6mm;
+    border-radius: 50%;
+    border: 0.4mm solid var(--warm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5.5pt;
+    font-weight: 700;
+    color: var(--warm);
+  }
+  .fp-dot.filled { background: #FDF0EB; }
+  .fp-dot.max { border-style: dashed; opacity: 0.5; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding-top: 2mm;
+    margin-top: auto;
+    border-top: 0.3mm solid var(--line);
+    font-size: 6pt;
+    color: var(--light);
+    letter-spacing: 0.03em;
+  }
+
+  /* Divider */
+  .divider {
+    height: 0.15mm;
+    background: var(--line);
+    margin: 1.5mm 0;
+  }
+
+  /* Example */
+  .example {
+    font-style: italic;
+    color: var(--mid);
+    font-size: 7pt;
+    margin: 0.5mm 0;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Three Fold Prism</h1>
+    <div class="tagline">Lite — The whole game on one page. 2D6 · Facets · Fiction First.</div>
+  </div>
+
+  <div class="columns">
+
+    <!-- LEFT COLUMN -->
+    <div class="col">
+
+      <!-- THE ROLL -->
+      <div class="section s-roll">
+        <div class="section-title"><span class="dot"></span> The Roll</div>
+        <p>When the outcome is uncertain and interesting, <strong>roll 2D6</strong> and compare to the difficulty. Beat it = success. Miss = failure. Tie = defender wins.</p>
+        <table class="stab">
+          <tr><th>Target</th><th>Difficulty</th></tr>
+          <tr><td>6</td><td>Easy — could go wrong</td></tr>
+          <tr class="default"><td><strong>9</strong></td><td><strong>Standard — the default</strong></td></tr>
+          <tr><td>12</td><td>Hard — need help or luck</td></tr>
+        </table>
+        <p>When in doubt, the difficulty is <strong>9</strong>.</p>
+        <p><strong>Any two 6s</strong> = Critical Success. Player narrates a bonus.<br>
+           <strong>Any two 1s</strong> = Critical Failure. GM escalates.</p>
+      </div>
+
+      <!-- FACETS -->
+      <div class="section s-facets">
+        <div class="section-title"><span class="dot"></span> Facets</div>
+        <p>A Facet is a short phrase that is <strong>always true</strong>. It grants narrative permission without rolling. You have <strong>six</strong>, in two Folds of three:</p>
+
+        <div class="fold-box">
+          <div class="fold-name" style="color:var(--blue);">Self — Who are you?</div>
+          <div class="fold-items">
+            <div class="fold-item"><span class="fi-label">Trait</span><span class="fi-hint">adjective</span></div>
+            <div class="fold-item"><span class="fi-label">Role</span><span class="fi-hint">vocation</span></div>
+            <div class="fold-item"><span class="fi-label">Root</span><span class="fi-hint">origin</span></div>
+          </div>
+        </div>
+
+        <div class="fold-box">
+          <div class="fold-name" style="color:var(--red);">Edge — What makes you dangerous?</div>
+          <div class="fold-items">
+            <div class="fold-item"><span class="fi-label">Trouble</span><span class="fi-hint">your flaw</span></div>
+            <div class="fold-item"><span class="fi-label">Power</span><span class="fi-hint">"When I…"</span></div>
+            <div class="fold-item"><span class="fi-label">Free</span><span class="fi-hint">anything</span></div>
+          </div>
+        </div>
+
+        <p class="example">Example: Stubborn · Shield-Bearer · of the Thornwall Marches · Never leaves anyone behind · Shield Wall: "When I defend an ally, I can hold the line" · My father's dented shield</p>
+      </div>
+
+      <!-- INVOKE -->
+      <div class="section s-focus">
+        <div class="section-title"><span class="dot"></span> Focus</div>
+        <p>Spend <strong>1 Focus</strong> to focus a relevant Facet. The timing determines the effect:</p>
+        <div class="invoke-row">
+          <div class="invoke-opt">
+            <span class="io-label">Before</span>
+            <span class="io-effect">+1D6</span>
+            <span class="io-note">Bold. Volatile. More crits.</span>
+          </div>
+          <div class="invoke-opt">
+            <span class="io-label">After</span>
+            <span class="io-effect">+2</span>
+            <span class="io-note">Safe. Tactical. The clutch save.</span>
+          </div>
+        </div>
+        <p>Stack multiple focuses, mix freely. Each before-focus adds another die and increases crit chance both ways.</p>
+        <p><strong>Sparks:</strong> Create a temporary Facet in the scene ("Pinned Down," "High Ground"). First focus is <strong>free</strong>. Then 1 Focus each. Anyone can focus it.</p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="col">
+
+      <!-- LIGHT POINTS -->
+      <div class="section s-light">
+        <div class="section-title"><span class="dot"></span> Focus</div>
+        <p>One currency for everything. <strong>Start 3. Max 9.</strong></p>
+        <div class="fp-track">
+          <span class="fp-dot filled">1</span>
+          <span class="fp-dot filled">2</span>
+          <span class="fp-dot filled">3</span>
+          <span class="fp-dot max">4</span>
+          <span class="fp-dot max">5</span>
+          <span class="fp-dot max">6</span>
+          <span class="fp-dot max">7</span>
+          <span class="fp-dot max">8</span>
+          <span class="fp-dot max">9</span>
+        </div>
+        <table class="stab">
+          <tr><th>Spend 1 Focus</th><th>Gain 1 Focus</th></tr>
+          <tr><td>Focus a Facet</td><td>Accept a compel</td></tr>
+          <tr><td>Declare a fact</td><td>Fail a roll</td></tr>
+          <tr><td>Refuse a compel</td><td></td></tr>
+        </table>
+        <p><strong>Declare:</strong> Spend 1 Focus, state a fact that follows from a Facet. If reasonable, it's true.</p>
+        <p><strong>Compel:</strong> GM offers a complication from a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus.</p>
+      </div>
+
+      <!-- HARM -->
+      <div class="section s-harm">
+        <div class="section-title"><span class="dot"></span> Harm</div>
+        <p>When you take harm, fill the next slot. Write what happened — <strong>it's now a Facet</strong> anyone can focus or compel.</p>
+        <div class="hit-track">
+          <div class="hit-slot">1</div>
+          <div class="hit-arrow">→</div>
+          <div class="hit-slot">2</div>
+          <div class="hit-arrow">→</div>
+          <div class="hit-slot">3</div>
+          <div class="hit-arrow">→</div>
+          <div class="hit-down">DOWN</div>
+        </div>
+        <p>Down = you can't act. Scene ends for you, or allies rescue you.</p>
+        <p>Hits clear at end of scene (or per genre). Each Hit is invokable — your "Burned Arms" can help <em>or</em> hinder.</p>
+      </div>
+
+      <!-- GM QUICK REFERENCE -->
+      <div class="section s-gm">
+        <div class="section-title"><span class="dot"></span> GM Guide</div>
+        <p><strong>Every scene:</strong> Name three obvious things. Place a Scene Facet ("Moonless Night," "Narrow Catwalks"). Ask: what's at stake?</p>
+        <p><strong>Compel often.</strong> Target Troubles, Hits, Powers. Compels are offers, not punishments. They generate story and fuel the Focus economy.</p>
+        <p><strong>When stuck:</strong> Exploit a weakness. Destroy scenery. Introduce urgency. Split the party. Reveal a secret. Let someone shine.</p>
+        <p><strong>Popcorn initiative.</strong> GM picks first. Each character picks who goes next.</p>
+      </div>
+
+      <!-- PLAY -->
+      <div class="section s-play">
+        <div class="section-title"><span class="dot"></span> Starting Play</div>
+        <p><strong>1.</strong> Pick a genre and tone together.</p>
+        <p><strong>2.</strong> Create 3 World Facets: a place, a faction, a threat.</p>
+        <p><strong>3.</strong> Each player writes 6 Facets (Self + Edge).</p>
+        <p><strong>4.</strong> Take 3 Focus. GM places a Scene Facet. Go.</p>
+        <p class="example">Session zero in 15 minutes. Rules learned during play.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    Three Fold Prism Lite · Every character is a Prism. Every truth is a Facet. · threefoldprism.games
+  </div>
+
+</div>
+</body>
+</html>

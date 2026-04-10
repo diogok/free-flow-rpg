@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspect &amp; Edge — Character Booklet</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+  :root{
+    --text:#1A1A1A;--mid:#555;--light:#999;--faint:#CCC;--line:#1A1A1A;
+    --accent:#C4572A;--accent2:#2B5EA7;--green:#2D7D4F;--magenta:#8B2D5E;
+    --red:#DC2626;--darkred:#991B1B;
+    --sans:'Libre Franklin',sans-serif;--serif:'Lora',serif;
+    /* A5: 148mm × 210mm */
+    --page-w:148mm;--page-h:210mm;--margin:8mm;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#E8E4E0;font-family:var(--sans);color:var(--text)}
+  
+  .page{
+    width:var(--page-w);height:var(--page-h);
+    background:#fff;padding:var(--margin);
+    margin:4mm auto;
+    display:flex;flex-direction:column;
+    box-shadow:0 1px 4px rgba(0,0,0,.1);
+    position:relative;overflow:hidden;
+  }
+  
+  /* Header bar */
+  .page-header{
+    display:flex;justify-content:space-between;align-items:baseline;
+    padding-bottom:2mm;margin-bottom:3mm;
+    border-bottom:.4mm solid var(--line);
+  }
+  .page-logo{font-size:8pt;font-weight:800;text-transform:uppercase;letter-spacing:.15em}
+  .page-num{font-size:7pt;font-weight:600;color:var(--light)}
+  .page-phase{font-size:6pt;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#fff;
+    padding:.5mm 2mm;border-radius:1mm;display:inline-block}
+  
+  /* Section title */
+  .section-title{
+    font-size:13pt;font-weight:800;text-transform:uppercase;letter-spacing:.08em;
+    color:var(--accent);margin-bottom:1mm;
+  }
+  .section-sub{font-size:7pt;color:var(--mid);font-style:italic;font-family:var(--serif);margin-bottom:3mm}
+  
+  /* Write fields */
+  .field{margin-bottom:3mm}
+  .field-label{font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin-bottom:.5mm}
+  .field-hint{font-size:6pt;color:var(--light);font-style:italic;margin-bottom:.5mm}
+  .field-line{border-bottom:.4mm solid var(--line);min-height:8mm;width:100%}
+  .field-line.short{width:60%}
+  .field-line.tall{min-height:10mm}
+  
+  /* Split fields */
+  .field-split{display:flex;gap:2mm;align-items:flex-end}
+  .field-split .field-part{flex:1}
+  .field-split .field-colon{font-size:10pt;font-weight:700;color:var(--faint);padding:0 1mm;flex-shrink:0;align-self:flex-end;padding-bottom:1mm}
+  
+  /* Skills */
+  .skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-bottom:2mm}
+  .skill-group{border:.3mm solid var(--faint);border-radius:2mm;padding:2.5mm}
+  .skill-group-title{font-size:6pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2);margin-bottom:1.5mm;text-align:center}
+  .skill-row{display:flex;align-items:center;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee}
+  .skill-row:last-child{border-bottom:none}
+  .skill-circle{width:10mm;height:10mm;border:.5mm solid var(--line);border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:12pt;font-weight:800}
+  .skill-info{flex:1}
+  .skill-name{font-size:7.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+  .skill-name-write{border-bottom:.3mm solid var(--line);min-width:22mm;display:inline-block;font-size:7.5pt;min-height:5mm}
+  .skill-domain{font-size:5.5pt;color:var(--light)}
+  .skill-array{font-size:6.5pt;font-weight:700;color:var(--accent2);text-align:center;margin-bottom:1mm}
+  
+  /* Stunt box */
+  .stunt-box{border:.3mm solid var(--faint);border-radius:2mm;padding:2.5mm;margin-bottom:2mm}
+  .stunt-box.ghost{border-style:dashed;opacity:.45}
+  .stunt-label{font-size:6pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:1mm}
+  .stunt-template{font-size:7pt;color:var(--mid)}
+  .stunt-template b{color:var(--text)}
+  .stunt-line{border-bottom:.3mm solid var(--line);min-height:6mm;margin:1mm 0}
+  .stunt-cost{font-size:5.5pt;color:var(--light);margin-top:.5mm}
+  
+  /* EP track */
+  .ep-track{display:flex;align-items:center;gap:2mm;margin:2mm 0}
+  .ep-dot{width:8mm;height:8mm;border:.5mm solid var(--accent);border-radius:50%;flex-shrink:0}
+  .ep-dot.filled{background:var(--accent)}
+  .ep-dot.ghost{border-style:dashed;border-color:var(--faint)}
+  .ep-label{font-size:6pt;font-weight:600;color:var(--light);margin-left:1mm}
+  
+  /* Hit tracks */
+  .domain-row{display:flex;align-items:center;gap:1.5mm;padding:2mm 0;border-bottom:.15mm solid #eee}
+  .domain-row:last-child{border-bottom:none}
+  .domain-label{font-size:7pt;font-weight:800;text-transform:uppercase;letter-spacing:.06em;width:12mm;flex-shrink:0}
+  .domain-label.body{color:var(--accent)}
+  .domain-label.mind{color:var(--accent2)}
+  .domain-label.social{color:var(--green)}
+  .hit-slot{border:.4mm solid var(--line);border-radius:1.5mm;flex:1;min-height:11mm;padding:1mm 1.5mm;display:flex;flex-direction:column}
+  .hit-slot-label{font-size:4.5pt;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--light)}
+  .hit-slot-line{border-bottom:.3mm solid var(--faint);flex:1;min-height:5mm}
+  .choice-box{width:14mm;flex-shrink:0;border:.5mm solid var(--red);border-radius:1.5mm;display:flex;align-items:center;justify-content:center;font-size:5pt;font-weight:700;color:var(--red);text-transform:uppercase;text-align:center;min-height:11mm;padding:1mm;line-height:1.2}
+  .burden-field{display:flex;align-items:center;gap:1mm;margin-top:.5mm;padding-left:12mm}
+  .burden-label{font-size:5pt;font-weight:700;color:var(--darkred);text-transform:uppercase;flex-shrink:0}
+  .burden-line{border-bottom:.3mm solid var(--darkred);flex:1;min-height:5mm}
+  
+  /* Rules box */
+  .rules-box{background:#FAFAF8;border:.2mm solid var(--faint);border-radius:2mm;padding:2.5mm;margin-top:auto;font-size:6.5pt;line-height:1.5;color:var(--mid)}
+  .rules-box b{color:var(--text)}
+  .rules-box .rules-title{font-size:6pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:1mm}
+  
+  /* Reference items */
+  .ref-row{display:flex;gap:3mm;margin-bottom:1.5mm;font-size:6.5pt;line-height:1.4}
+  .ref-label{font-weight:700;min-width:14mm;flex-shrink:0;color:var(--text)}
+  .ref-desc{color:var(--mid)}
+  
+  .ref-table{width:100%;border-collapse:collapse;font-size:6.5pt;margin:2mm 0}
+  .ref-table th{text-align:left;font-weight:700;padding:1mm;border-bottom:.3mm solid var(--line);font-size:5.5pt;text-transform:uppercase;letter-spacing:.04em;color:var(--mid)}
+  .ref-table td{padding:1mm;border-bottom:.15mm solid #eee;vertical-align:top}
+  .ref-table td:first-child{font-weight:600}
+  
+  /* Healing dial */
+  .dial-row{display:flex;gap:1.5mm;align-items:center;font-size:6pt;padding:1mm 0}
+  .dial-circle{width:4mm;height:4mm;border:.4mm solid var(--line);border-radius:50%;flex-shrink:0}
+  .dial-name{font-weight:700;min-width:14mm}
+  .dial-desc{color:var(--mid);flex:1}
+  
+  /* Footer */
+  .page-footer{font-size:5pt;color:var(--light);text-align:center;padding-top:1.5mm;margin-top:auto;border-top:.15mm solid #eee}
+  
+  /* Downside prompt */
+  .field-downside{display:flex;align-items:center;gap:1mm;margin-top:.5mm}
+  .downside-icon{font-size:6pt;color:var(--red);flex-shrink:0}
+  .downside-line{border-bottom:.3mm solid var(--red);flex:1;min-height:5mm;opacity:.5}
+  .downside-hint{font-size:5pt;color:var(--red);font-style:italic;opacity:.7}
+  
+  @media print{
+    body{background:#fff}
+    .page{box-shadow:none;margin:0;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @media screen{
+    body{padding:4mm}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== PAGE 1: WHO YOU ARE ===== -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-logo">Aspect &amp; Edge</span>
+    <span class="page-num"><span class="page-phase" style="background:var(--accent2)">Page 1</span> Who You Are</span>
+  </div>
+  
+  <div class="section-title">① Your Aspects</div>
+  <div class="section-sub">Fill each one in order. Read them aloud to the table. These are always true about your character.</div>
+  
+  <div class="field">
+    <div class="field-label">Identity</div>
+    <div class="field-hint">Adjective + Vocation + Origin. Example: "Stubborn Shield-Bearer of the Thornwall Marches"</div>
+    <div class="field-line tall"></div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside — how could this get you in trouble?</span></div>
+  </div>
+  
+  <div class="field">
+    <div class="field-label">Trouble</div>
+    <div class="field-hint">What keeps getting you into trouble? Example: "I never leave anyone behind, even when I should"</div>
+    <div class="field-line tall"></div>
+  </div>
+
+  <div class="field">
+    <div class="field-label">World Connection</div>
+    <div class="field-hint">Someone or something in the world, and how you feel about them.</div>
+    <div class="field-split">
+      <div class="field-part"><div class="field-line"></div><div class="field-hint">name or faction</div></div>
+      <div class="field-colon">:</div>
+      <div class="field-part"><div class="field-line"></div><div class="field-hint">feeling</div></div>
+    </div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+
+  <div class="field">
+    <div class="field-label">Party Connection</div>
+    <div class="field-hint">Another player's character. Fill this last, after everyone else has their Identity.</div>
+    <div class="field-split">
+      <div class="field-part"><div class="field-line"></div><div class="field-hint">character</div></div>
+      <div class="field-colon">:</div>
+      <div class="field-part"><div class="field-line"></div><div class="field-hint">feeling</div></div>
+    </div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+  
+  <div class="field">
+    <div class="field-label">Current Goal</div>
+    <div class="field-hint">What drives you right now? This can change between sessions.</div>
+    <div class="field-line"></div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+  
+  <div class="field">
+    <div class="field-label">Free Aspect</div>
+    <div class="field-hint">Anything — a signature item, a catchphrase, a trait, a reputation.</div>
+    <div class="field-line"></div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+  
+  <div class="field">
+    <div class="field-label">Free Aspect</div>
+    <div class="field-line"></div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+
+  <div class="rules-box">
+    <div class="rules-title">How Aspects Work</div>
+    <b>Aspects are always true.</b> They grant narrative permission without rolling.<br>
+    <b>Invoke</b>: Spend 1 EP → +2 to your roll or full reroll. Describe how the Aspect helps.<br>
+    <b>Declare</b>: Spend 1 EP → state a new true fact that follows from your Aspect.<br>
+    <b>Compel</b>: GM offers a complication using your <b>downside</b>. Accept = gain 1 EP. Refuse = spend 1 EP.<br>
+    <span style="font-size:5.5pt">Every Aspect except Trouble has a downside — the way it gets you into trouble. Trouble <i>is</i> the downside.</span>
+  </div>
+  
+  <div class="page-footer">Aspect &amp; Edge · Character Booklet · Page 1 of 4</div>
+</div>
+
+<!-- ===== PAGE 2: WHAT YOU CAN DO ===== -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-logo">Aspect &amp; Edge</span>
+    <span class="page-num"><span class="page-phase" style="background:var(--accent)">Page 2</span> What You Can Do</span>
+  </div>
+  
+  <div class="section-title">② Your Skills</div>
+  <div class="section-sub">Two groups, one array each. Write the number in the circle.</div>
+  
+  <div class="skill-grid">
+    <div class="skill-group">
+      <div class="skill-group-title">Core Skills</div>
+      <div class="skill-array">Assign 3 · 2 · 1</div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name">Body</div><div class="skill-domain">Strength, agility, endurance</div></div></div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name">Mind</div><div class="skill-domain">Knowledge, perception, logic</div></div></div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name">Social</div><div class="skill-domain">Persuasion, deception, empathy</div></div></div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Genre Skills</div>
+      <div class="skill-array">Assign 3 · 2 · 1</div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name-write"></div><div class="skill-domain">from your setting</div></div></div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name-write"></div><div class="skill-domain">from your setting</div></div></div>
+      <div class="skill-row"><div class="skill-circle"></div><div class="skill-info"><div class="skill-name-write"></div><div class="skill-domain">from your setting</div></div></div>
+    </div>
+  </div>
+  
+  <div class="section-title" style="margin-top:2mm">③ Your Stunts</div>
+  <div class="section-sub">Special abilities, spells, or gear. Write 2. Each costs 1 EP to activate.</div>
+  
+  <div class="stunt-box">
+    <div class="stunt-label">Stunt 1</div>
+    <div class="stunt-template">"When I <b>_______________</b>, I can <b>_______________</b>."</div>
+    <div class="stunt-line"></div>
+    <div class="stunt-cost">Cost: 1 EP · This is also an Aspect — it can be compelled!</div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+  
+  <div class="stunt-box">
+    <div class="stunt-label">Stunt 2</div>
+    <div class="stunt-template">"When I <b>_______________</b>, I can <b>_______________</b>."</div>
+    <div class="stunt-line"></div>
+    <div class="stunt-cost">Cost: 1 EP</div>
+    <div class="field-downside"><span class="downside-icon">↓</span><div class="downside-line"></div><span class="downside-hint">Downside</span></div>
+  </div>
+  
+  <div class="stunt-box ghost">
+    <div class="stunt-label">Stunt 3 <span style="font-weight:400;text-transform:none;letter-spacing:0">(gained at milestone)</span></div>
+    <div class="stunt-template">"When I <b>_______________</b>, I can <b>_______________</b>."</div>
+    <div class="stunt-line"></div>
+    <div class="stunt-cost">Cost: 1 EP</div>
+  </div>
+  
+  <div class="stunt-box ghost">
+    <div class="stunt-label">Stunt 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(gained at milestone)</span></div>
+    <div class="stunt-template">"When I <b>_______________</b>, I can <b>_______________</b>."</div>
+    <div class="stunt-line"></div>
+    <div class="stunt-cost">Cost: 1 EP</div>
+  </div>
+  
+  <div class="rules-box">
+    <div class="rules-title">Stunt Examples</div>
+    <b>+2 to a skill</b>: "When I defend an ally, I get +2 to Body."<br>
+    <b>Swap a skill</b>: "When I sense magic, I use Magic instead of Mind."<br>
+    <b>Set up an edge</b>: "When I pin them with fire, I set up a 'Pinned Down' edge." (Auto-success. First invoke of the edge is free.)<br>
+    <b>Custom</b>: Anything — discuss with GM.
+  </div>
+  
+  <div class="page-footer">Aspect &amp; Edge · Character Booklet · Page 2 of 4</div>
+</div>
+
+<!-- ===== PAGE 3: YOUR RESOURCES ===== -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-logo">Aspect &amp; Edge</span>
+    <span class="page-num"><span class="page-phase" style="background:var(--green)">Page 3</span> Your Resources</span>
+  </div>
+  
+  <div class="section-title">④ Edge Points</div>
+  <div class="section-sub">One currency for everything. Take 6 tokens now.</div>
+  
+  <div class="ep-track">
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot filled"></div>
+    <div class="ep-dot ghost"></div>
+    <div class="ep-dot ghost"></div>
+    <div class="ep-label">Start: 6 · Max: 8 · Dashed = earned through milestones</div>
+  </div>
+  
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin:3mm 0">
+    <div style="font-size:6.5pt;line-height:1.5">
+      <b style="color:var(--accent)">Spend 1 EP to:</b><br>
+      Invoke an Aspect (+2 or reroll)<br>
+      Declare a story detail<br>
+      Activate a stunt<br>
+      Refuse a compel
+    </div>
+    <div style="font-size:6.5pt;line-height:1.5">
+      <b style="color:var(--green)">Gain 1 EP by:</b><br>
+      Accepting a compel<br><br>
+      <b style="color:var(--mid)">End of session:</b><br>
+      Reset to starting value
+    </div>
+  </div>
+  
+  <div style="border-top:.2mm solid var(--faint);padding-top:3mm;margin-top:2mm">
+    <div class="section-title" style="font-size:10pt">Quick Reference</div>
+  </div>
+  
+  <div style="margin-top:2mm">
+    <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:1.5mm">The Roll</div>
+    <div style="font-size:7pt;margin-bottom:2mm"><b>2D6 + Skill</b> vs. difficulty. Beat = success. Miss = failure. Tie = defender. <b>Doubles = Critical.</b></div>
+    
+    <table class="ref-table">
+      <tr><th>Target</th><th>Difficulty</th><th>Guidance</th></tr>
+      <tr><td>4</td><td>Trivial</td><td>Only if failure matters</td></tr>
+      <tr><td>6</td><td>Easy</td><td>Anyone with +1 handles this</td></tr>
+      <tr><td><b>8</b></td><td><b>Average</b></td><td><b>Default for most rolls</b></td></tr>
+      <tr><td>10</td><td>Hard</td><td>Best skill needs a good roll</td></tr>
+      <tr><td>12</td><td>Very Hard</td><td>Needs stunt or invoke on top</td></tr>
+      <tr><td>14+</td><td>Legendary</td><td>Everything going right</td></tr>
+    </table>
+  </div>
+  
+  <div style="margin-top:3mm">
+    <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:1.5mm">On Your Turn</div>
+    <div class="ref-row"><span class="ref-label">Act</span><span class="ref-desc">Roll 2D6 + Skill vs. difficulty</span></div>
+    <div class="ref-row"><span class="ref-label">Stunt</span><span class="ref-desc">Pay 1 EP, get the effect on your card</span></div>
+    <div class="ref-row"><span class="ref-label">Set Up</span><span class="ref-desc">Stunt (auto) or roll a skill → create an edge on the table</span></div>
+    <div class="ref-row"><span class="ref-label">Help</span><span class="ref-desc">Give ally +1 on their next roll. No roll. Costs your turn. Max +3.</span></div>
+    <div class="ref-row"><span class="ref-label">Invoke</span><span class="ref-desc">Before or after rolling. 1 EP → +2 or reroll. Stack multiple.</span></div>
+  </div>
+  
+  <div style="margin-top:3mm">
+    <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:1.5mm">Milestones</div>
+    <div class="ref-row"><span class="ref-label">End of session</span><span class="ref-desc">Reset EP. Optionally rewrite one Aspect.</span></div>
+    <div class="ref-row"><span class="ref-label">Major (end of arc)</span><span class="ref-desc">+1 permanent EP. Choose: new stunt OR +1 skill (max +5).</span></div>
+  </div>
+  
+  <div class="page-footer">Aspect &amp; Edge · Character Booklet · Page 3 of 4</div>
+</div>
+
+<!-- ===== PAGE 4: WHEN YOU GET HURT ===== -->
+<div class="page">
+  <div class="page-header">
+    <span class="page-logo">Aspect &amp; Edge</span>
+    <span class="page-num"><span class="page-phase" style="background:var(--magenta)">Page 4</span> When You Get Hurt</span>
+  </div>
+  
+  <div class="section-title">⑤ Hits &amp; Burdens</div>
+  <div class="section-sub">The GM will explain this when it happens. All Hits and Burdens are Aspects — invoke and compel them.</div>
+  
+  <!-- Body track -->
+  <div class="domain-row">
+    <div class="domain-label body">Body</div>
+    <div class="hit-slot"><div class="hit-slot-label">1 · Minor</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">2 · Moderate</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">3 · Severe</div><div class="hit-slot-line"></div></div>
+    <div class="choice-box">The<br>Choice</div>
+  </div>
+  <div class="burden-field"><span class="burden-label">Burden:</span><div class="burden-line"></div></div>
+  
+  <!-- Mind track -->
+  <div class="domain-row" style="margin-top:2mm">
+    <div class="domain-label mind">Mind</div>
+    <div class="hit-slot"><div class="hit-slot-label">1 · Minor</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">2 · Moderate</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">3 · Severe</div><div class="hit-slot-line"></div></div>
+    <div class="choice-box">The<br>Choice</div>
+  </div>
+  <div class="burden-field"><span class="burden-label">Burden:</span><div class="burden-line"></div></div>
+  
+  <!-- Social track -->
+  <div class="domain-row" style="margin-top:2mm">
+    <div class="domain-label social">Social</div>
+    <div class="hit-slot"><div class="hit-slot-label">1 · Minor</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">2 · Moderate</div><div class="hit-slot-line"></div></div>
+    <div class="hit-slot"><div class="hit-slot-label">3 · Severe</div><div class="hit-slot-line"></div></div>
+    <div class="choice-box">The<br>Choice</div>
+  </div>
+  <div class="burden-field"><span class="burden-label">Burden:</span><div class="burden-line"></div></div>
+  
+  <!-- Rules boxes -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:4mm">
+    <div class="rules-box" style="margin-top:0">
+      <div class="rules-title">How Hits Work</div>
+      When you take harm, fill the next slot in that domain. Write what happened.<br><br>
+      <b>Slot 1</b>: minor — scratch, winded, rattled<br>
+      <b>Slot 2</b>: moderate — real wound, shaken<br>
+      <b>Slot 3</b>: severe — you're compromised<br><br>
+      <b>Big hit</b> (margin 4+) = 2 hits at once.
+    </div>
+    <div class="rules-box" style="margin-top:0">
+      <div class="rules-title" style="color:var(--red)">The Choice</div>
+      4th hit in a domain. Choose one:<br><br>
+      <b style="color:var(--red)">DOWN</b> — incapacitated in this domain.<br>
+      <b style="color:var(--darkred)">BURDEN</b> — lasting wound. Stay standing.<br><br>
+      Already have a Burden here? You're Down.<br><br>
+      <span style="font-size:5.5pt"><b>Body Down</b> = out of scene. <b>Mind/Social Down</b> = impaired but present.</span>
+    </div>
+  </div>
+  
+  <div class="rules-box" style="margin-top:2mm">
+    <div class="rules-title">Healing</div>
+    <b>You can't heal yourself.</b> You need an ally with a healing stunt (1 EP, auto), a relevant Aspect + roll, or a consumable (potion, medkit — used up, no cost).<br>
+    <b>Body</b> healed by Mind skills (medicine, herbalism). <b>Mind</b> healed by Social (comfort, encouragement). <b>Social</b> healed by Social (vouching, alliance).<br><br>
+    <div style="font-size:6pt;font-weight:700;color:var(--mid);text-transform:uppercase;letter-spacing:.04em;margin-bottom:1mm">Healing Dial (set by GM at session zero — circle one)</div>
+    <div class="dial-row"><div class="dial-circle"></div><span class="dial-name">Heroic</span><span class="dial-desc">All hits clear end of scene. Mid-scene healing OK.</span></div>
+    <div class="dial-row"><div class="dial-circle"></div><span class="dial-name">Standard</span><span class="dial-desc">Slot 3 lingers. Mid-scene: stunt or consumable only.</span></div>
+    <div class="dial-row"><div class="dial-circle"></div><span class="dial-name">Gritty</span><span class="dial-desc">Slot 2–3 carry over between scenes. No mid-scene healing.</span></div>
+    <div class="dial-row"><div class="dial-circle"></div><span class="dial-name">Lethal</span><span class="dial-desc">Only slot 1 auto-clears. Burdens may be permanent.</span></div>
+  </div>
+  
+  <div class="page-footer">Aspect &amp; Edge · Character Booklet · Page 4 of 4</div>
+</div>
+
+</body>
+</html>

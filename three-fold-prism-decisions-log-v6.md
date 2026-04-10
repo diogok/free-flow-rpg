@@ -1,0 +1,245 @@
+# Three Fold Prism — Design Decisions Log v6
+
+> Every significant design choice, what was discarded, and why. Reference when a question resurfaces.
+> This log covers changes from Flashpoint v5 → Three Fold Prism v6.
+
+---
+
+## Game Name
+
+### Chosen (v6): Three Fold Prism (codename)
+The system's structural identity is built on threes: three Folds, three Sides, three of everything. The name declares this upfront. "Prism" anchors the metaphor — a character refracts light through different Facets depending on the situation.
+
+**Previous names**: Aspect & Edge (v1–v4), Flashpoint (v5).
+
+---
+
+## Vocabulary Overhaul
+
+### Chosen (v6): Full rename to Prism metaphor
+
+| Old Term | New Term | Reasoning |
+|----------|----------|-----------|
+| Aspect | **Facet** | A prism has facets. Each shows a different angle of who you are. Completes the break from Fate terminology. |
+| Pillar | **Side** | Short, plain English, geometric. A prism has three sides. Skills sit on a Side, harm lands on a Side. |
+| — | **Fold** | A group of three Facets. New organizational layer: Self, Bonds, Edge. |
+| Advantage | **Spark** | Short, active, implies something temporary that can ignite bigger things. "Set up a Spark." |
+| Aspect Points (AP) | **Focus (Focus)** | You spend Light to make your Facets shine. Avoids "Facet Points (FP)" which echoes Fate Points. |
+| — | **Prism** | The whole character, or the game itself. Anchors the metaphor. |
+
+| Kept | Why |
+|------|-----|
+| Focus | Clear, strong, no better alternative found |
+| Compel | Clear, strong, no better alternative found |
+| Trouble | Plain English, does its job perfectly |
+| Power | Clear, distinct from Facet |
+| Power Points (PP) | Trying to force PP into the prism metaphor (Heat? Focus?) adds flavor at the cost of clarity |
+
+**Considered and discarded for Side**: Spectrum (precise metaphor but long), Band (good but less intuitive for harm), Lens (implies perspective, not harm), Ray (too abstract), Arc (collides with "story arc"), Face (too close to Facet).
+
+**Considered and discarded for Focus**: "Light" alone (ambiguous — is it a noun or verb?). "Focus" keeps the clarity of "point" while adding the metaphor.
+
+---
+
+## Facet Structure: 7 → 9, Three Folds
+
+### Chosen (v6): 9 Facets in 3 Folds of 3
+
+| Fold | Facets | Purpose |
+|------|--------|---------|
+| **Self** | Trait, Role, Root | Who you are — exploded from the old Identity |
+| **Bonds** | World Bond, Party Bond, Drive | Who you're connected to — relationships and motivation |
+| **Edge** | Trouble, Free, Free | What makes you dangerous — complications and wild cards |
+
+**Why explode Identity**: The old Identity ("Stubborn Shield-Bearer of the Thornwall Marches") was already three concepts compressed into one card — an adjective, a vocation, and an origin. Separating them into Trait/Role/Root makes each independently invokable and compellable. "Your Stubborn gets you in trouble" hits differently than "your Shield-Bearer training kicks in at the wrong moment," which hits differently than "someone from the Thornwall Marches recognizes you." Three compel hooks instead of one.
+
+**Why three Folds**: Mirrors the three Sides (Physical/Mental/Social). Self is internal, Bonds is relational, Edge is unpredictable. The structural parallel (3 Folds × 3 Facets = 9, 3 Sides × 3 Skills = 9) creates a system that teaches itself.
+
+**Why 9 instead of 6**: Six Facets (two Folds of three) was considered. It was faster but lost Trouble as a named slot, which was unacceptable — Trouble is the GM's most reliable compel target. Nine preserves Trouble, gives two Free slots for emergent play, and makes the 3×3 pattern complete.
+
+**Discarded structures**:
+- 6 Facets, two Folds (Self: Trait/Role/Root, Ties: World Bond/Party Bond, Drive) — clean but lost Trouble
+- 6 Facets with Trouble replacing a Bond — weakened the relationship economy
+- 7 Facets with one Free (old structure minus one) — didn't commit to threes
+
+---
+
+## Downsides: Removed
+
+### Chosen (v6): No downsides on Facets
+Previously every Facet except Trouble had a written downside — a short note about how it could get you into trouble.
+
+**Why removed**: Too much to write during session zero. Slowed character creation. Redundant with Trouble (which is pure downside) and with the GM's ability to compel any Facet by finding the angle in the moment. Good GMs already compel the negative implications of positive Facets without needing a pre-written prompt. Removing downsides cuts the per-Facet writing load in half.
+
+**What replaces them**: Nothing, mechanically. The GM compels any Facet based on fiction. Trouble exists specifically as guaranteed compel material. Powers are compellable. Hits and Burdens are compellable. The compel economy has plenty of fuel without downsides.
+
+---
+
+## Edge Fold: Emergent During Play
+
+### Chosen (v6): Trouble required at session zero, two Free slots fill during play
+
+Characters start with **7 Facets** (Self 3 + Bonds 3 + Trouble) and grow to 9 as the Edge Fold's Free slots fill organically.
+
+**Why emergent**: Speeds up session zero (from ~45 minutes to ~30). Creates a natural character arc — early sessions have fewer focus and compel targets, making Focus tighter and discoveries more exciting. When a player writes a Free Facet mid-session, it's a visible moment at the table. The empty card slots in the tableau are a physical reminder that there's more to discover about this character.
+
+**Why Trouble is required**: The GM needs at least one guaranteed compel hook per character from the start. Trouble is pre-built complication material that the player designed themselves. Without it, the GM's first-session compel economy is too thin.
+
+**Deal order at session zero**:
+Trait → Role → Root → World Bond → Drive → Trouble → Party Bond
+
+Party Bond still lands last (after everyone knows each other's characters). Trouble slots in just before, so by the time you're connecting to another character, you already know what makes you dangerous.
+
+---
+
+## Starting Powers: 2 → 3
+
+### Chosen (v6): 3 starting Powers
+Compensates for the lost downside writing (simpler character creation) and the tighter Focus economy. With PP at 3 and 3 Powers, each Power fires exactly once before recovery. Clean tension — you choose which Power matters right now, not whether to use Powers at all.
+
+**Previous**: 2 Powers (v5), reduced from 3 (v4) because unified EP made the economy too tight. With split Focus/PP economies (v5–v6), 3 Powers is sustainable again because Power activation doesn't compete with focuses.
+
+**Tableau impact**: 16 cards at session zero (7 Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers). The old v5 tableau was 15 (7 Aspects + 6 Skills + 2 Powers). One more card, same footprint.
+
+---
+
+## Economy: Symmetric 3/9
+
+### Chosen (v6): Focus start 3, max 9. PP start 3, max 9.
+
+Both currencies share the same structure. The symmetry is deliberate — it makes the milestone choice (increase Focus or PP) a genuine identity decision rather than an obvious default.
+
+**Why start at 3**: Focus at 3 with 9 Facets creates hunger. Players need compels and failures to fuel their narrative economy. This means the GM's compel engine fires constantly from session one. The economy self-corrects: cautious players stay dry, reckless players swim in Light.
+
+**Why max 9**: 3×3. The threes pattern holds. Nine Focus is generous enough to support a character deep into a campaign who has invested every milestone into narrative power.
+
+**Previous Focus values**: AP start 5 / max 7 (v5). EP start 6 / max 8 (v4). FP start 3–6 (v1–v3).
+
+**Previous PP values**: PP start 3 / max 5 (v5).
+
+---
+
+## Milestones: Focus vs PP Growth Axis
+
+### Chosen (v6): Choose +1 starting Focus OR +1 starting PP at each milestone
+
+This replaces the old "+1 permanent AP" (which had no counterpart choice). Now character growth has a direction. Over time, a character's Focus/PP split tells you who they've become mechanically:
+
+- **High Focus / Low PP** (e.g., Focus 7 / PP 3): Narrative powerhouse. Focuses and declares constantly. Uses Powers sparingly.
+- **Low Focus / High PP** (e.g., Focus 3 / PP 7): Specialist. Fires Powers every scene. Focuses only when critical.
+- **Balanced** (e.g., Focus 5 / PP 5): Versatile. Neither dominant, but never starved.
+
+**Full milestone choice**: Choose one (+1 Focus or +1 PP) AND choose one (new Power or +1 Skill). Clear a Burden. Unlock a mod.
+
+---
+
+## Structural Threes Audit
+
+### Elements now in threes:
+
+| Element | Structure |
+|---------|-----------|
+| Folds | 3 (Self, Bonds, Edge) |
+| Facets per Fold | 3 (3×3 = 9 total) |
+| Sides | 3 (Physical, Mental, Social) |
+| Skills per Side | 3 (3×3 = 9 total) |
+| Powers | 3 |
+| Focus | Start 3, max 9 (3×3) |
+| PP | Start 3, max 9 (3×3) |
+| Hits per Side | 3 slots (3×3 = 9 total) |
+| Burdens max | 3 (1 per Side) |
+| World Facets | 3 (Place, Faction, Threat) |
+| Help cap | +3 |
+
+### Not yet in threes (noted for future consideration):
+
+| Element | Current | Possible |
+|---------|---------|----------|
+| Difficulty table | 4/6/8/10/12/14+ | 6/9/12/15 (multiples of 3) |
+| Healing dial | 4 levels | 3 levels (drop one) |
+| Phases | 5 (0–4) | 3 phases |
+| Skill array | 3/2/2/1/1/1/0/0/0 | Open — could restructure |
+| Move cards | 7 | 6 or 9 |
+| NPC types | 6 | 3 tiers or 9 types |
+
+---
+
+## Focus Mechanic: Before (+1D6) / After (+2)
+
+### Chosen (v6): Dual-timing focus. Same cost (1 Focus), different effect based on timing.
+
+**Before rolling**: Add +1D6 to the roll. Roll 3D6 + Skill instead of 2D6 + Skill. Average bonus +3.5 but variable (could be +1 or +6). Increases crit chance both ways. The gamble — "I call on my Stubbornness" then dice clatter.
+
+**After rolling**: See result first. Add flat +2 to total. Safe, tactical, precise. No crit change. The clutch save — you know exactly what you're buying.
+
+**Why both timings**: Before is better on average (+3.5 vs +2) but after is better when you missed by exactly 1-2 and need the guarantee. The choice is situational, not obvious. Before rewards bold play. After rewards cautious play. Same resource cost means the decision is purely tactical.
+
+**Stacking**: Multiple focuses stack freely, mixing before and after. Two before = 4D6. One before + one after = 3D6 + 2. Two after = 2D6 + 4. Each before-focus increases crit chance, creating escalating volatility.
+
+**Sparks (Advantages)**: Focus identically to any other Facet. First focus free, then 1 Focus. The user chooses before or after.
+
+**Previous system**: Flat +2 or full reroll, before or after. The reroll was removed — extra dice replace it with a more exciting mechanic that feeds the crit system.
+
+**Discarded alternatives**:
+- Before only (add die): Clean but removed tactical safety net. Missing by 1 with no safe option feels bad.
+- After only (add die): Just buying 1-6 average 3.5. Safer and more tactical but less exciting.
+- After only (reroll everything with more dice): You might roll worse. Punishing.
+- +3 flat (either timing): Considered as mod. Now replaced by "Safe Focus" mod (+3 after instead of +2).
+
+---
+
+## Criticals: Pair-Based, Scales with Dice
+
+### Chosen (v6): Any two 6s = crit success. Any two 1s = crit failure. Both scale with extra dice.
+
+On base 2D6, crits are 2.8% each way (same as old system). When you focus before rolling and add dice, the chance of rolling any pair of 6s or 1s increases. This means invoking is inherently volatile — you're buying a higher ceiling AND a higher risk of catastrophe.
+
+| Dice | Crit Success | Crit Failure |
+|------|-------------|-------------|
+| 2D6 | 2.8% | 2.8% |
+| 3D6 | 7.4% | 7.4% |
+| 4D6 | 13.2% | 13.2% |
+| 5D6 | 19.6% | 19.6% |
+
+**Why symmetric by default**: High risk / high reward fits the system's personality. Spending Focus to push harder *should* be volatile. A crit fail on a focused roll is dramatic gold — you spent a resource, committed your Facet, and the universe punched you in the face. That's a story.
+
+### Crit Dial (Optional, set alongside healing dial)
+
+| Setting | Crit Success | Crit Failure | Feel |
+|---------|-------------|-------------|------|
+| **Heroic** | Any two 6s | All dice show 1 | Focusing is pure upside. Safe to push. |
+| **Standard** | Any two 6s | Any two 1s | Symmetric risk/reward. Default. |
+| **Gritty** | All dice show 6 | Any two 1s | Brilliance is rare, danger is constant. |
+
+**Why a dial**: Same philosophy as the healing dial — one mechanic, genre-adjustable lethality. Heroic games (high fantasy, superhero) want focuses to feel empowering. Gritty games (cyberpunk, horror) want every push to feel dangerous. The dial maps cleanly to existing genre settings.
+
+**Considered folding into healing dial**: Could unify — Heroic healing + Heroic crits, etc. One dial, multiple effects. Decided to keep as separate optional dial for now. Groups may want gritty healing with heroic crits or vice versa.
+
+---
+
+## Open Questions
+
+- **Difficulty table**: Multiples of 3 (6/9/12/15) would complete the threes pattern. With +1D6 focuses, the math may naturally push toward higher targets. Standard at 9 instead of 8 slightly changes the base math — needs testing.
+- **Healing dial**: Could drop to 3 levels (Heroic/Standard/Lethal or Heroic/Gritty/Lethal). Needs evaluation of whether Standard and Gritty are distinct enough to justify both.
+- **Phases**: Could collapse 5 phases into 3 (World / Character / Play). Cosmetic but cleaner.
+- **Skill array**: Current 3/2/2/1/1/1/0/0/0 works but isn't explicitly "threes." Could explore 3/3/1/1/1/0/0/0/0 or other patterns.
+- **Focus cap**: Currently unlimited stacking. May want to cap at 3 extra dice (5D6 max) to keep math manageable. Needs testing.
+- **Healing**: Still requires Power, Facet+roll, or consumable. May simplify for playtesting.
+- **Burden healing**: Fiction-only, paced by healing dial. May need more structure for longer campaigns.
+- **Vehicle/companion rules**: Not designed yet.
+- **Magic system expansion**: Effect + Scope groundwork exists. Needs genre kit.
+
+---
+
+## Version History
+
+| Version | Key Changes |
+|---------|-------------|
+| v1 | Initial: 5 skills, 2 genre, flat conditions, no initiative |
+| v2 | 3 genre skills, succeed at cost, criticals, popcorn, opposed, clocks |
+| v2.1 | 3+1 conditions, healing, NPCs, teamwork, mobs |
+| v2.2 | Skill array 3/2/1+3/2/1, resources linked to stunts, challenge stacks |
+| v3 | Consolidated. Succeed at cost → mod. Resources → flat 3/3/3. Aspects always true. Declare a detail. |
+| v4 | Unified EP. 2 stunts. Universal stunt template. Identity/Edge/Set Up vocabulary. Hits & Burdens (3 domains × 3 slots). Healing dial. Minor milestones removed. |
+| v5 | Renamed to Flashpoint. Split AP/PP economy. 9 skills (3 Pillars × 3). Genre-defined skills. Powers replace Stunts. Advantage replaces Edge. Failure = gain 1 AP. |
+| **v6** | **Renamed to Three Fold Prism. Full vocabulary overhaul (Facet/Side/Fold/Spark/Focus). Identity exploded into Trait/Role/Root. 9 Facets in 3 Folds. Downsides removed. Edge Fold emergent. 3 starting Powers. Focus/PP symmetric at 3/9. Milestone growth axis (Focus vs PP). Focus before (+1D6) / after (+2). Crit dial (Heroic/Standard/Gritty).** |
