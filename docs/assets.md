@@ -19,5 +19,5 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 [GM Reference](assets/reference/gm-reference-a4.html){target=_blank} · [PDF](assets/pdf/gm-reference-a4.pdf){target=_blank}
 :   Difficulty table, compel guide, NPC building (3 tiers), scene pacing, and session structure. Behind the screen.
 
-[Rules Intro — "The Prism"](assets/reference/rules-intro-a4.html){target=_blank} · [PDF](assets/pdf/rules-intro-a4.pdf){target=_blank}
+[Rules Intro](assets/reference/rules-intro-a4.html){target=_blank} · [PDF](assets/pdf/rules-intro-a4.pdf){target=_blank}
 :   Hand to a new player. Explains the whole game — what it is, how turns work, the economy, character anatomy, powers, and a quick reference.

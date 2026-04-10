@@ -151,15 +151,16 @@
         </div>
       </div>
 
-      <!-- Using Facets reference -->
+      <!-- Using Tags reference -->
       <div class="rules-box">
-        <div class="rules-box__title">Using Facets</div>
-        Facets are <b>always true</b>. They shape the narrative — what you can do, how the world reacts, and where trouble finds you. Spend Focus to make them shine. Accept compels to earn Focus back.<br><br>
+        <div class="rules-box__title">Using Tags</div>
+        Tags are <b>always true</b>. Facets, Hits, Burdens, Powers, Sparks, Scene tags — all can be focused and compelled. Spend Focus to make them shine. Accept compels to earn Focus back.<br><br>
         <b>Focus before rolling</b> (1 Focus): Add <b>+1D6</b> to your roll. Higher ceiling, but more volatile — extra dice increase crit chance both ways.<br>
         <b>Focus after rolling</b> (1 Focus): Add a flat <b>+2</b> to your total. Safe, tactical, precise.<br>
         Stack multiple focuses freely — mixing before and after.<br><br>
-        <b>Declare</b> (1 Focus): State a true fact that follows from your Facet.<br>
+        <b>Declare</b> (1 Focus): State a true fact that follows from a tag.<br>
         <b>Compel</b> (&plusmn;1 Focus): Accept a complication = gain 1 Focus. Refuse = spend 1 Focus.<br>
+        <b>Take a Risk</b> (+1 Focus): Volunteer a complication from your own tag.<br>
         Focus can substitute for Power at 1:1.
       </div>
     </div>
@@ -195,8 +196,8 @@
       <div class="rules-box" style="margin-bottom:4mm;">
         <div class="rules-box__title">How to Roll</div>
         When you attempt something uncertain, <b>roll 2D6</b> and add your most relevant <b>skill bonus</b>. If you have a Power that applies, spend 1 Power to activate it. The GM sets the difficulty — beat it to succeed, miss it to fail, tie goes to the defender.<br><br>
-        <b>Before rolling</b>, focus a relevant Facet (1 Focus) to add <b>+1D6</b> — roll 3D6 instead. Stack more for 4D6, up to 5D6 max. Bold and volatile.<br>
-        <b>After rolling</b>, focus a relevant Facet (1 Focus) to add a flat <b>+2</b>. Safe and precise. Mix both freely.<br><br>
+        <b>Before rolling</b>, focus a relevant tag (1 Focus) to add <b>+1D6</b> — roll 3D6 instead. Stack more for 4D6, up to 5D6 max. Bold and volatile.<br>
+        <b>After rolling</b>, focus a relevant tag (1 Focus) to add a flat <b>+2</b>. Safe and precise. Mix both freely.<br><br>
         <b>Any two 6s</b> = Critical Success — something exceptional beyond what you hoped for.<br>
         <b>Any two 1s</b> = Critical Failure — things get dramatically worse.<br>
         More dice = more crit chance both ways. Pushing harder is inherently volatile.<br>
@@ -247,7 +248,7 @@
       <!-- Health & Recovery reference -->
       <div class="rules-box" style="margin-top:4mm;">
         <div class="rules-box__title">Health &amp; Recovery</div>
-        When you take harm, <b>mark one hit on the matching Side</b> — physical attacks hit Physical, fear hits Mental, betrayal hits Social. Write what happened — each hit becomes a Facet that can be focused or compelled. <b>Big hit</b> (margin 4+) marks two slots at once.<br><br>
+        When you take harm, <b>mark one hit on the matching Side</b> — physical attacks hit Physical, fear hits Mental, betrayal hits Social. Write what happened — each hit becomes a tag that can be focused or compelled. <b>Big hit</b> (margin 4+) marks two slots at once.<br><br>
         When all three slots are full, <b>The Choice</b> comes: go <b>Down</b> (Physical = unconscious, Mental/Social = impaired) or take a <b>Burden</b> — a lasting scar that stays until cleared at a milestone. A limp, a broken trust, a rattled mind.<br><br>
         <b>Healing is not automatic.</b> Requires a Healing Power (1 Power), a relevant Facet + roll, or a consumable. Self-heal: +2 difficulty, creates complication. Cross-side: medic &rarr; Phys, friend &rarr; Ment, ally &rarr; Soc.<br>
         <b>Healing Dial</b> (circle): &#9675; Heroic · &#9675; Standard · &#9675; Lethal
@@ -272,22 +273,22 @@
     <!-- ========================= Left: Powers + Power + Items ========================= -->
     <div style="display:flex;flex-direction:column;">
       <div class="section-title section-title--large">Powers &amp; Gear</div>
-      <div class="hint" style="font-size:7pt;">"When I ___, I can ___." · 1 Power · Special gear works the same way. Powers are Facets — can be compelled.</div>
+      <div class="hint" style="font-size:7pt;">"When I ___, I can ___." · 1 Power · Special gear works the same way. Powers are tags — can be compelled.</div>
 
       <div class="power-box" style="margin-bottom:3mm;">
         <div class="power-label" style="font-size:7pt;">Power 1</div>
         <div class="power-input" style="min-height:9mm;"></div>
-        <div class="power-cost">1 Power · Also a Facet</div>
+        <div class="power-cost">1 Power · Also a tag</div>
       </div>
       <div class="power-box" style="margin-bottom:3mm;">
         <div class="power-label" style="font-size:7pt;">Power 2</div>
         <div class="power-input" style="min-height:9mm;"></div>
-        <div class="power-cost">1 Power · Also a Facet</div>
+        <div class="power-cost">1 Power · Also a tag</div>
       </div>
       <div class="power-box" style="margin-bottom:3mm;">
         <div class="power-label" style="font-size:7pt;">Power 3</div>
         <div class="power-input" style="min-height:9mm;"></div>
-        <div class="power-cost">1 Power · Also a Facet</div>
+        <div class="power-cost">1 Power · Also a tag</div>
       </div>
       <div class="power-box" style="margin-bottom:3mm;">
         <div class="power-label" style="font-size:7pt;">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div>
@@ -359,8 +360,9 @@
         <b>Overcome</b> — Roll 2D6 + Skill vs. difficulty. Beat = success. Tie = defender.<br>
         <b>Focus before</b> (1 Focus) — Add +1D6. Bold, volatile. Increases crit chance both ways.<br>
         <b>Focus after</b> (1 Focus) — Add flat +2. Safe, tactical. Stack and mix freely.<br>
-        <b>Declare</b> (1 Focus) — State a fact from your Facet. If reasonable, it's true.<br>
-        <b>Compel</b> (&plusmn;1 Focus) — GM offers complication from a Facet. Accept = +1. Refuse = &minus;1.<br>
+        <b>Declare</b> (1 Focus) — State a fact from a tag. If reasonable, it's true.<br>
+        <b>Compel</b> (&plusmn;1 Focus) — GM offers complication from a tag. Accept = +1. Refuse = &minus;1.<br>
+        <b>Take a Risk</b> (+1 Focus) — Volunteer a complication from your own tag.<br>
         <b>Set Up</b> — Create a Spark. With a Power = automatic. With a skill = roll. First focus is free.<br>
         <b>Help</b> (your turn) — Give an ally +1 on their next roll. No roll needed. Max 3 helpers = +3.<br>
         <b>Use Power</b> (1 Power) — Activate your Power card. Effect as written. Focus can substitute for Power at 1:1.
@@ -385,14 +387,14 @@
       <!-- Sparks -->
       <div class="spark-box" style="margin-top:3mm;">
         <div class="spark-title">Sparks</div>
-        <div style="font-size:6.5pt;color:var(--mid);font-style:italic;margin-bottom:2mm;">Temporary Facets you create during play. They sit on the table for everyone to see.</div>
+        <div style="font-size:6.5pt;color:var(--mid);font-style:italic;margin-bottom:2mm;">Temporary tags you create during play. They sit on the table for everyone to see.</div>
         <div class="spark-rule">
           <span class="spark-bullet">&rsaquo;</span>
           <div class="spark-text"><b>Create one</b> by using a Set Up Power (automatic) or by rolling a skill (GM sets difficulty).</div>
         </div>
         <div class="spark-rule">
           <span class="spark-bullet">&rsaquo;</span>
-          <div class="spark-text"><b>First focus is free.</b> After that, 1 Focus each — just like any other Facet.</div>
+          <div class="spark-text"><b>Place 1 Focus token — first focus free.</b> After that, 1 Focus each — just like any other tag.</div>
         </div>
         <div class="spark-rule">
           <span class="spark-bullet">&rsaquo;</span>

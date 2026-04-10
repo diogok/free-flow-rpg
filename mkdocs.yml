@@ -48,8 +48,8 @@ nav:
   - Home: index.md
   - Rules:
     - The Roll: rules/the-roll.md
-    - Facets: rules/facets.md
     - Tags: rules/tags.md
+    - Facets: rules/facets.md
     - Moves: rules/moves.md
     - Focus & Power: rules/economy.md
     - Skills: rules/skills.md

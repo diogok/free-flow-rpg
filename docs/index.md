@@ -21,30 +21,3 @@ Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban 
     1. **[Session Zero](playing/session-zero.md)** — The complete read-aloud script. Print it and run a session cold.
     2. **[The Rules](rules/the-roll.md)** — Start with The Roll and read through the core system.
     3. **[GM Guide](playing/gm-guide/index.md)** — Practical advice for running the game well.
-## The Rule of Threes
-
-Three is the system's signature number. Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hits per Side. Three Burdens maximum. Both currencies start at 3 and cap at 9 (3x3). This isn't decoration — the symmetry makes the system fast to learn, easy to remember, and structurally elegant.
-
-
-## Quick Links
-
-| Section | What You'll Find |
-|---------|-----------------|
-| [The Roll](rules/the-roll.md) | Dice mechanics, difficulty table, criticals |
-| [Facets](rules/facets.md) | The core building block of every character |
-| [Moves](rules/moves.md) | The seven things you can do at a turning point |
-| [Skills](rules/skills.md) | Nine skills, three Sides, genre-defined |
-| [Powers](rules/powers.md) | Special abilities — "When I ___, I can ___" |
-| [Harm & Healing](rules/harm.md) | Three Sides of harm, Hit tracks, The Choice |
-| [Combat](rules/combat.md) | Popcorn initiative, teamwork, tactical play |
-| [NPCs](rules/npcs.md) | Six NPC types, from Mooks to Bosses |
-| [Character Growth](rules/growth.md) | Milestones and the Focus vs. Power growth axis |
-| [Session Zero](playing/session-zero.md) | Full read-aloud GM script |
-| [GM Guide](playing/gm-guide/index.md) | Running scenes, compels, and NPCs |
-| [High Fantasy](high-fantasy/index.md) | Complete genre kit with magic and sample characters |
-| [The Hollow Crown](high-fantasy/the-hollow-crown.md) | A one-shot adventure for High Fantasy |
-| [Glossary](reference/glossary.md) | Every game term, organized by concept |
-| [Power Catalog](reference/power-catalog.md) | Genre-agnostic Power reference |
-| [Lite](../drafts/lite.md) | The whole game on one page (draft) |
-| [Card Edition](playing/card-edition.md) | The same game, played entirely with cards |
-| [Sheets & Printables](assets.md) | Character sheets, reference cards, and print materials |
