@@ -24,7 +24,7 @@ At 3 Power with 3 Powers, you can fire each Power exactly once before recovery k
 
 ## Focus as a Substitute for Power
 
-Because every Power is also a Facet, you can spend **Focus in place of Power** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of Power and the moment demands your signature move, it's there.
+Because every Power is also a tag, you can spend **Focus in place of Power** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of Power and the moment demands your signature move, it's there.
 
 Power cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
 

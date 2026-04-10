@@ -22,7 +22,7 @@ MENTAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
 SOCIAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
 ```
 
-When you take harm, fill the next open slot in the relevant Side. Write what happened — it's now a Facet immediately and can be focused and compelled.
+When you take harm, fill the next open slot in the relevant Side. Write what happened — it's now a tag immediately and can be focused and compelled.
 
 | Slot | Severity | What It Feels Like |
 |------|----------|--------------------|
@@ -56,7 +56,7 @@ If you already have a Burden in that Side, there is no choice. You're Down.
 
 Being Down in a Side means you lose access to that Side's capabilities, but you retain the other two. The experience is different for each Side, but the structure is the same.
 
-**Physical Down** — You can't move under your own power, can't fight, can't run, can't endure physical strain. But you're conscious (unless the fiction says otherwise). You can talk, observe, think, focus Facets, and accept compels. Allies need to protect or carry you.
+**Physical Down** — You can't move under your own power, can't fight, can't run, can't endure physical strain. But you're conscious (unless the fiction says otherwise). You can talk, observe, think, focus tags, and accept compels. Allies need to protect or carry you.
 
 **Mental Down** — You can't think clearly, can't use Mental skills, can't perceive threats, can't resist mental influence. But you can move and act physically. You can still talk, though what you say may not make much sense.
 
@@ -66,7 +66,7 @@ All three follow the same pattern: **lose one Side, keep the other two.** This c
 
 ## Burdens (Lasting Harm)
 
-A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are Facets — they're always true, they can be focused (before +1D6 or after +2), and the GM can compel them.
+A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused (before +1D6 or after +2), and the GM can compel them.
 
 Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The healing dial (below) determines exactly how hard they are to clear.
 
@@ -83,7 +83,7 @@ Burdens are written on the character sheet in the relevant Side's Burden slot. U
 Hits happen in any scene, not just fights. The system doesn't distinguish between a sword wound in combat and a betrayal at a dinner party — both are harm, and both land on a Side.
 
 - **Poisoned** (Physical Hit, exploration): Ongoing. Might worsen. "If you don't find an antidote by tomorrow, take another Physical Hit."
-- **Deceived** (Mental Hit, social scene): "You believe the vizier is your ally." A Facet that can be focused against you.
+- **Deceived** (Mental Hit, social scene): "You believe the vizier is your ally." A tag that can be focused against you.
 - **Blackmailed** (Social Hit, between scenes): "The guild knows your secret." You carry this into every social encounter.
 - **Heartbroken** (Mental Hit, roleplay): A betrayal, a loss. No combat involved.
 - **Bankrupt** (Social Hit, story event): You lost everything. Your social standing crumbles.

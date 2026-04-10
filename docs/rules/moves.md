@@ -20,7 +20,7 @@ The timing of your focus determines its effect:
 
 **Focus After** — See your result first, then spend. Add a flat **+2** to your total. Safe, tactical, precise. No change to crit chance. This is the clutch save — you know exactly what you're buying.
 
-You can focus multiple Facets on the same roll, paying 1 Focus each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
+You can focus multiple tags on the same roll, paying 1 Focus each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
 
 **Stacking examples** (all cost 1 Focus each):
 
@@ -35,32 +35,40 @@ The choice between gambling and certainty is the focus mechanic's tactical heart
 
 ## Declare
 
-When a Facet suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the Facet, it's now true. The GM can negotiate the details but should say yes when possible.
+When a tag suggests something should be true about the world, you can spend **1 Focus** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let players shape the fiction beyond their character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
 
 ## Compel
 
-The GM offers a complication tied to one of your Facets. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
+The GM offers a complication tied to a tag. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
 If you **accept** the compel, something interesting and difficult happens, and you gain **1 Focus**. If you **refuse**, you spend **1 Focus** to push past the complication.
 
-Compels are the engine of the game. They generate story, fuel the Focus economy, and make Facets matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
+Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
-Compels can target any tag in play: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
+Compels can target any tag in play: your Trouble, your Hits, your Burdens, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
 
-**Players can suggest compels on NPC tags too.** "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." The GM decides whether to run it.
+**Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus) or refuses (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
+
+## Take a Risk
+
+A player can volunteer a complication tied to one of their tags and gain **1 Focus**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is a player-initiated compel: you offer the complication, the GM runs with it.
+
+Take a Risk completes the Focus gain triangle: the GM can push complications at you (compel), the dice can (failure), and you can volunteer them yourself (risk). It gives quieter players who aren't getting compelled a way to self-feed, and it rewards players who actively make the fiction messier.
+
+The GM can veto a risk that doesn't actually make things harder. "I take a risk that there's a convenient rope here" isn't a risk — it's a declaration.
 
 ## Set Up
 
-You create a temporary Facet — a **Spark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Spark. "I hack the security feed" creates "Eyes Everywhere."
+You create a temporary tag — a **Spark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Spark. "I hack the security feed" creates "Eyes Everywhere."
 
 You can Set Up in two ways:
 
 - **With a Power** that creates Sparks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-Write the Spark down where everyone can see it. The **first focus of a Spark is free** — no Focus cost. After that, each focus costs 1 Focus. Anyone can focus it, ally or enemy.
+Write the Spark down where everyone can see it. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus as normal. Anyone can focus it, ally or enemy.
 
 Sparks disappear when the fiction no longer supports them.
 
@@ -74,4 +82,4 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 You activate one of your Powers. This costs **1 Power**. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
-Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.
+Using a Power is a distinct move because it draws from a different resource pool. Your Focus fuels your narrative actions (focusing tags, declaring, refusing compels); your Power fuels your specialized abilities.

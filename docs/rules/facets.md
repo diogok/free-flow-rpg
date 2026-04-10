@@ -6,7 +6,7 @@ If your Facet says "Retractable mono-blades in both forearms," you are always ar
 
 Facets are the heart of Three Fold Prism. They define who your character is, what they can do, and what gets them into trouble. 
 
-These also the things the GM uses to create complications, and the things other players can leverage in the fiction.
+These are also the things the GM uses to create complications, and the things other players can leverage in the fiction.
 
 ## Your Nine Character Facets
 

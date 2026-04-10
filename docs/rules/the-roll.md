@@ -12,8 +12,8 @@ Walking across a room doesn't need a roll — it just happens. An impossible fea
 |--------|------|-------------|
 | 6 | Easy | Anyone with basic competence handles this, but things could go wrong |
 | **9** | **Standard** | **The default. Use this for most rolls.** |
-| 12 | Hard | Requires skill plus a focused Facet or Power on top |
-| 15 | Legendary | Everything has to go right — skill, Facets, Powers, and luck |
+| 12 | Hard | Requires skill plus a focused tag on top |
+| 15 | Legendary | Everything has to go right — skill, tags, and luck |
 
 When in doubt, the difficulty is **9**. Multiples of three — like everything else in the system.
 
@@ -49,3 +49,19 @@ When you fail a roll, you gain **1 Focus**. This is the system's way of rewardin
 Attempting hard things with real consequences feeds your narrative economy — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
 
 This applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus.
+
+## Succeed at a Cost
+
+When you miss a roll by **1–2**, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
+
+This isn't a consolation prize — it's a dramatic choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+
+The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
+
+## Success Tiers
+
+Beat the difficulty by **3 or more** for a **strong success** — extra information, extra damage, a narrative advantage the character didn't expect. The player narrates the bonus.
+
+Miss the difficulty by **3 or more** for a **hard failure** — things get worse than simple failure. The GM escalates: a new complication, an enemy gains ground, the situation worsens in a way that demands a response.
+
+These tiers layer naturally over the base roll. Most rolls land in the standard range. Tiers reward investment (focusing, helping) and raise the stakes on bad rolls.

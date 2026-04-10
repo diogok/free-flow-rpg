@@ -49,6 +49,7 @@ nav:
   - Rules:
     - The Roll: rules/the-roll.md
     - Facets: rules/facets.md
+    - Tags: rules/tags.md
     - Moves: rules/moves.md
     - Focus & Power: rules/economy.md
     - Skills: rules/skills.md
@@ -100,7 +101,7 @@ nav:
     - Card Edition: playing/card-edition.md
     - GM-Less Play: playing/gmless.md
     - Adventure Card Game: playing/adventure-mode.md
-  - Reference:
+  - References:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
     - Genres: reference/genre-table.md

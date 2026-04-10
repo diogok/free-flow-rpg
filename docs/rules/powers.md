@@ -20,9 +20,9 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 Characters start with **3 Powers**, each written on the character sheet. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
-## Powers Are Facets
+## Powers Are Tags
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a tag. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a tag (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a tag for +1D6 or +2 (1 Focus).
 
 ## Anyone Can Try
 

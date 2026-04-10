@@ -257,7 +257,7 @@ Three Fold Prism uses two currencies. **Focus** fuels narrative moves — invoki
 
 Focus resets to your starting value at the end of each session. Permanent Focus increases come from major milestones.
 
-Focus is tight at session start — deliberately so. With 9 Facets but only 3 Focus, players are hungry for compels. This means the GM's compel engine fires constantly, which means Facets matter from the first scene. The economy self-corrects: a cautious player who never fails and refuses compels stays dry. A reckless player who accepts complications and pushes past their limits is swimming in Light.
+Focus is tight at session start — deliberately so. With 9 Facets but only 3 Focus, players are hungry for compels. This means the GM's compel engine fires constantly, which means Facets matter from the first scene. The economy self-corrects: a cautious player who never fails and refuses compels stays dry. A reckless player who accepts complications and pushes past their limits is swimming in Focus.
 
 ### Power (Currency)
 
