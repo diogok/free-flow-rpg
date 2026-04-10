@@ -165,7 +165,11 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 ### Focus
 
-When a tag is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the tag helps — a sentence is enough. The timing of your focus determines its effect:
+When a tag is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the tag helps — a sentence is enough.
+
+**Any tag on the table is fair game** — your own Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. If it's visible and relevant, you can focus it. An enemy's Hit ("Your 'Bleeding Leg' slows you down — I press the advantage"), a Scene tag ("The 'Narrow Catwalks' force single file — I block the path"), or an NPC's Facet ("Your 'Arrogance' blinds you to my approach") all work. NPCs with Focus can do the same to player tags.
+
+The timing of your focus determines its effect:
 
 **Focus Before** — Commit before the dice hit the table. Add **+1D6** to your roll (rolling 3D6 + Skill instead of 2D6 + Skill). Higher ceiling, lower floor, increased crit chance. A gamble. Average bonus: +3.5, but could be +1 or +6. This is the bold play — "I call on my Stubbornness" and then the dice clatter.
 
@@ -202,6 +206,8 @@ If you **accept** the compel, something interesting and difficult happens, and y
 Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
 Compels can target any tag on the table: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
+
+**Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus) or refuses (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 ### Take a Risk
 
@@ -742,6 +748,20 @@ How wide the Power reaches:
 | **Area** | All enemies or allies in a zone, or a wide environmental effect | Storm of Elements, Inspiring Ballad |
 
 Area-scope Powers are narratively powerful. Balance them with narrow triggers or fictional requirements (outdoors only, requires natural terrain, needs time to prepare).
+
+### Cost Modifiers
+
+Most Powers cost 1 Power and nothing else. A **Costly** Power adds an additional price — a Hit, a compel opportunity, or a fictional consequence — on top of the Power token. Costly is a modifier on any effect type, not a separate category.
+
+| Modifier | Additional Cost | Example |
+|----------|----------------|---------|
+| **Hit** | Take a Hit when you activate | "When I invoke a name of power, I get +2 to Occult — but I take a Mental Hit." |
+| **Compel risk** | The GM may immediately compel the Power | "When I perform a protective ritual, I set up a 'Warded Circle' Spark — but the GM may compel this Power immediately." |
+| **Depletion** | The Power's source is consumed or exhausted | "When I burn my last reserves, I clear all Hits on one Side — but this Power can't be used again until the next milestone." |
+
+Costly Powers should be more impactful than standard ones. A Spark that costs a Hit should be more narratively potent than a free Spark. The additional cost earns additional weight.
+
+**Genre calibration:** Costly is rare in Heroic games (heroes shouldn't bleed for basic abilities) and common in Lethal games (every advantage has a price). Horror and survival genres lean heavily on Costly Powers.
 
 ### Building a Power
 

@@ -12,7 +12,9 @@ If the fiction supports it, you just do the thing. You don't roll to walk throug
 
 ## Focus
 
-When one of your Facets is relevant to a roll, you can spend **1 Focus** to focus it. You must describe how the Facet helps — a sentence is enough. The timing of your focus determines its effect:
+When a tag is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how the tag helps — a sentence is enough. **Any tag on the table works** — your Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. NPCs with Focus tokens can focus player tags the same way.
+
+The timing of your focus determines its effect:
 
 **Focus Before** — Commit before the dice hit the table. Add **+1D6** to your roll (rolling 3D6 + Skill instead of 2D6 + Skill). Higher ceiling, lower floor, increased crit chance. A gamble. Average bonus: +3.5, but could be +1 or +6. This is the bold play — "I call on my Stubbornness" and then the dice clatter.
 
@@ -45,7 +47,9 @@ If you **accept** the compel, something interesting and difficult happens, and y
 
 Compels are the engine of the game. They generate story, fuel the Focus economy, and make Facets matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
 
-Compels can target any Facet: your Trouble, your Hits, your Powers, Scene Facets, World Facets, or Sparks on the table. The best sessions are the ones where compels flow naturally from the fiction.
+Compels can target any tag: your Trouble, your Hits, your Powers, Scene tags, World tags, or Sparks on the table. The best sessions are the ones where compels flow naturally from the fiction.
+
+**Players can suggest compels on NPC tags too.** "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." The GM decides whether to run it.
 
 ## Set Up
 

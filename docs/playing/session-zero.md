@@ -364,6 +364,7 @@ This is often the most fun card. Players laugh, point at each other, negotiate. 
 - Party Bonds create instant PC-to-PC dynamics. The first scene of play will feel richer because of them.
 - If two players bond to each other, that's great — a mutual connection is twice as useful.
 - If one player character has no bonds pointing at them, gently suggest someone redirect. Everyone should be connected.
+- **Connections form a web, not a list.** The strongest tables have bonds that reference each other's Traits and Troubles: "Marcus : He reminds me of someone I failed" uses the other character's identity as raw material. If three players form a triangle (A→B, B→C, C→A), every scene has at least one bond in play. Encourage players to look at what's already been written and build their bond from it.
 
 ### The Blank Slots
 

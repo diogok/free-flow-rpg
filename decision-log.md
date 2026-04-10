@@ -391,6 +391,14 @@ The Optional Mods section was a holding pen for mechanics that hadn't found thei
 
 CATS (Concept, Aim, Tone, Subject Matter), X Card, and Script Change are now part of the card set. CATS runs during the World Phase before genre selection. X Card and Script Change stay on the table all game. These follow the "cards teach rules" principle — the card tells you how to use it, no rulebook needed.
 
+### Added (v6.1): Costly Power Modifier
+
+Genre kits (particularly Modern Horror) surfaced a recurring pattern: Powers whose additional cost is a Hit, a compel opportunity, or a fictional consequence — on top of the standard Power token. "When I invoke a name of power, I get +2 to Occult — but I take a Mental Hit." The additional price earns additional fictional weight. Codified in Advanced Power Building (Section 15) as a Cost Modifier applicable to any effect type. Rare in Heroic games, common in Lethal.
+
+### Added (v6.1): Focus and Compel Any Tag on the Table
+
+The Focus move and Compel were clarified to be explicit: **any tag visible on the table** can be focused by anyone (player or NPC) and any tag can be the target of a suggested compel (from GM or player). This was always implied ("a tag" not "your tag") and already explicit for Sparks, but needed to be stated clearly for Facets, Hits, Scene/World tags, and NPC tags. Players can focus an enemy's Hit against them, an NPC's Facet against them, or suggest compels on NPC tags for the GM to adjudicate.
+
 ### Tabled Ideas (Not Rejected, Just Waiting)
 
 **Edge Deck** — 36 cards matching 2D6 probability distribution. Every 2D6 combination represented. 6 critical results (doubles). Draw instead of rolling. Would enable fully card-based play with no dice. Tabled until the core card system is proven.
