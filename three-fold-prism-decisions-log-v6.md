@@ -231,6 +231,64 @@ On base 2D6, crits are 2.8% each way (same as old system). When you focus before
 
 ---
 
+## Foundational Decisions (Settled v1–v4)
+
+> These choices were made early and haven't been revisited since. They're documented here so the reasoning isn't lost.
+
+### Core Mechanic: 2D6 + Skill
+
+Bell curve where bonuses matter, familiar, fast. Static difficulty as default, opposed rolls when both sides are active.
+
+**Discarded**: d20 (too swingy — a +1 bonus barely registers), dice pools (too many components to track), Fate dice (niche dice nobody owns, limited range).
+
+### Card System: Poker Size (63.5 × 88mm)
+
+Universal sleeves available everywhere. 8 cards per US Letter page in landscape. Familiar size for handling. Cards serve triple duty: teach rules, track state, create shared space.
+
+**Discarded**: Tarot (too big for a tableau of 16+ cards), Bridge (too narrow for readable text), Index cards (not sleevable, inconsistent sizing, hard to shuffle).
+
+### Initiative: Popcorn
+
+No roll, no tracking, creates tactical choices. GM picks who goes first based on fiction. After your turn, you pick who goes next. Last actor picks who starts the next round.
+
+**Discarded**: Roll for initiative (adds a roll that doesn't create story), fixed order (static, no tactical decisions), simultaneous (complex resolution), pure fiction/no structure (too loose for combat).
+
+### Resolution: Simple Beat/Miss/Critical
+
+One check per roll. Beat = success, miss = failure, doubles = critical. Simplest possible resolution with built-in drama.
+
+**Moved to mods** (not removed, just not default):
+- Succeed at a Cost (miss by 1–2): Good rule but adds a second decision per roll. Better for experienced groups.
+- Success Tiers (beat/miss by 3+): Adds a third check. Crunchier feel.
+
+**Discarded**: Margin-based damage, hit/miss/crit/fumble on separate ranges.
+
+### Naming: "Hits" and "Burdens"
+
+"Conditions" and "Consequences" (from Fate) are too similar — both start with "con," both are harm states. Hit vs. Burden is impossible to confuse. One syllable each. A Hit fades, a Burden stays.
+
+### Economy Evolution
+
+The path from Fate Points to the current Focus/PP split:
+
+| Version | Economy | Problem |
+|---------|---------|---------|
+| v1 | Fate Points (3 start, 6 max) + undefined resources | Two separate undefined systems |
+| v2 | FP + 3 resource tracks at 6 each | Too generous, no scarcity — 21 total points |
+| v2.2 | FP + resources linked to stunts (3 per stunt) | Elegant but added a calculation step per stunt |
+| v3 | FP + flat 3/3/3 resources | Simpler but still two economies to track |
+| v4 | Unified EP (start 6, max 8) | Maximum tension — one pool, every spend competes. But stunts and invokes drew from the same well, making stunts feel expensive |
+| v5 | Split AP (start 5, max 7) / PP (start 3, max 5) | Narrative and mechanical spending stop competing. But asymmetric values (5/7 vs 3/5) felt arbitrary |
+| **v6** | **Focus (3/9) / PP (3/9)** | **Symmetric. Clean threes. Milestone choice between them is a genuine identity decision.** |
+
+### Tabled Ideas (Not Rejected, Just Waiting)
+
+**Edge Deck** — 36 cards matching 2D6 probability distribution. Every 2D6 combination represented. 6 critical results (doubles). Draw instead of rolling. Would enable fully card-based play with no dice. Tabled until the core card system is proven.
+
+**Lite Version** — Stop after Phase 2. Facets only, no Skills or Powers. Roll 2D6 flat; relevant Facet = +2, Focus a Facet = +2 more. Viable as a separate introductory game or convention one-shot format. Build after the full system is solid.
+
+---
+
 ## Version History
 
 | Version | Key Changes |
