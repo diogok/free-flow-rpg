@@ -50,6 +50,7 @@
 .slim-page .facet-label       { font-size: 7pt; }
 .slim-page .facet-subtitle    { font-size: 5.5pt; }
 
+.slim-page .fold-box          { background: none; }
 .slim-page .facet-input       { min-height: 6mm; }
 .slim-page .facet-input--tall { min-height: 8mm; }
 
@@ -79,10 +80,13 @@
 .side--social   .skill-circle { border-color: var(--soci); }
 
 /* --- Power overrides -------------------------------------- */
-.slim-page .power-label { font-size: 6.5pt; }
+.slim-page .power-box   { border-color: #C49A2A; }
+.slim-page .power-label { font-size: 6.5pt; color: #C49A2A; }
 .slim-page .power-input { min-height: 15.5mm; }
 .slim-page .power-box   { margin-bottom: 2mm; }
 .slim-page .power-box:last-of-type { margin-bottom: 3mm; }
+.slim-page .token-dot--power       { border-color: #C49A2A; }
+.slim-page .token-number--highlight-power { color: #C49A2A; }
 
 /* --- Token track header ----------------------------------- */
 .token-header {
@@ -98,7 +102,7 @@
 }
 
 .token-title--focus { color: var(--teal); }
-.token-title--power { color: var(--phys); margin-top: 1.5mm; }
+.token-title--power { color: #C49A2A; margin-top: 1.5mm; }
 
 .token-meta {
   font-size: 6pt;
