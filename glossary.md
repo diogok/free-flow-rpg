@@ -33,7 +33,7 @@
 | **Compel** | GM offers a complication tied to a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus. The engine of the game — generates story and fuels the economy. |
 | **Set Up** | Create a Spark (temporary Facet). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Help** | Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
-| **Use a Power** | Activate a Power. Cost: 1 PP. Effect as written on the Power card. |
+| **Use a Power** | Activate a Power. Cost: 1 Power. Effect as written on the Power card. |
 
 ---
 
@@ -42,8 +42,7 @@
 | Term | Definition |
 |------|-----------|
 | **Focus** (noun) | Narrative currency. Spent to focus Facets, declare facts, and refuse compels. Gained from accepted compels and failed rolls. Start 3, max 9. Resets to starting value each session. |
-| **Power Points (PP)** | Currency for activating Powers. Recover 1 per scene (fiction permitting). Start 3, max 9. Resets each session. |
-| **Focus substitution** | Focus can substitute for PP at 1:1 (dig deeper to fuel a Power). PP cannot substitute for Focus. |
+| **Focus substitution** | Focus can substitute for Power at 1:1 (dig deeper to fuel a Power). Power cannot substitute for Focus. |
 
 ---
 
@@ -67,7 +66,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Power** | A special ability, spell, technique, or gear effect. Template: "When I ___, I can ___." Cost: 1 PP. Characters start with 3. Powers are also Facets — they can be focused and compelled. |
+| **Power** | Both an ability and a currency. As an ability: a special technique, spell, or gear effect. Template: "When I ___, I can ___." As a currency: spent to activate Powers. Start 3, max 9. Recover 1 per scene (fiction permitting). Resets each session. Focus can substitute for Power at 1:1. Powers are also Facets — they can be focused and compelled. |
 | **Power effects** | Common types: +2 to a skill (conditional), swap a skill for another, set up a Spark (auto, no roll), custom. |
 
 ---
@@ -113,7 +112,7 @@
 |------|-----------|
 | **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, references, World Facets), **Character** (Facets dealt one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
-| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 starting PP. Choose new Power or +1 Skill. Clear a Burden. Unlock a mod. |
+| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 starting Power. Choose new Power or +1 Skill. Clear a Burden. Unlock a mod. |
 
 ---
 
@@ -139,5 +138,5 @@
 | **Success Tiers** | Beat by 3+: strong success. Miss by 3+: hard failure. |
 | **Challenge Stack** | Multi-roll challenge as a small card deck. |
 | **Advanced Power Building** | Point-buy Effect + Scope system. |
-| **Genre Resource Tracks** | Split PP into named tracks (Mana/Stamina/Gold). |
+| **Genre Resource Tracks** | Split Power into named tracks (Mana/Stamina/Gold). |
 | **Safe Focus** | Focus after grants +3 instead of +2. |

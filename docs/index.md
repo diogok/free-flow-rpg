@@ -8,7 +8,7 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power Points** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
 
@@ -41,7 +41,7 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 | [Harm & Healing](rules/harm.md) | Three Sides of harm, Hit tracks, The Choice |
 | [Combat](rules/combat.md) | Popcorn initiative, teamwork, tactical play |
 | [NPCs](rules/npcs.md) | Six NPC types, from Mooks to Bosses |
-| [Character Growth](rules/growth.md) | Milestones and the Focus vs. PP growth axis |
+| [Character Growth](rules/growth.md) | Milestones and the Focus vs. Power growth axis |
 | [Session Zero](playing/session-zero.md) | Full read-aloud GM script |
 | [GM Guide](playing/gm-guide.md) | Running scenes, compels, and NPCs |
 | [High Fantasy](high-fantasy/genre-kit.md) | Complete genre kit with magic and sample characters |

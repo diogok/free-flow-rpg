@@ -70,7 +70,7 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
 3. **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself."
 
-**Focus**: 3 | **PP**: 3
+**Focus**: 3 | **Power**: 3
 
 ---
 
@@ -97,7 +97,7 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 2. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
 3. **Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things."
 
-**Focus**: 3 | **PP**: 3
+**Focus**: 3 | **Power**: 3
 
 ---
 
@@ -124,7 +124,7 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 2. **Beast Tongue** — "When I speak to an animal, I use Nature instead of Charm to communicate and persuade it."
 3. **Warden's Sense** — "When I read the land for signs of corruption or danger, I set up a 'The Forest Warns Me' Spark."
 
-**Focus**: 3 | **PP**: 3
+**Focus**: 3 | **Power**: 3
 
 ---
 
@@ -295,7 +295,7 @@ If negotiation fails or the party chooses force, Ser Vael fights. She is a Boss 
 
 Whether Vael is talked down, subdued, or somewhere in between, the fragment must be dealt with. Removing it requires either Vael's willing cooperation (from Path A) or magical/divine intervention (from Path B).
 
-- **Magic roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 PP for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make The Choice feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
+- **Magic roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 Power for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make The Choice feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
 - **Faith roll** (difficulty 12) to sanctify the fragment and neutralize it without destroying it. Safer for Vael but leaves the fragment intact and the Order will demand custody. Good for a character with Faith and a World Bond to the Order.
 - **Nature roll** (difficulty 12) to channel the Thornwood's power through the fragment, reversing the Blight. Caelen's path — the forest reclaims what was stolen. Dramatically satisfying but requires the forest's cooperation (focus the Thornwood World Facet).
 
@@ -335,7 +335,7 @@ The GM should not force The Choice, but should not pull punches either. If it ha
 | **Facet** | Blight-Corrupted Predator |
 | **Skill** | Arms +2 |
 | **Hits** | 1 then Down |
-| **PP** | 0 |
+| **Power** | 0 |
 | **Focus** | 0 |
 | **Powers** | None |
 
@@ -353,7 +353,7 @@ The GM should not force The Choice, but should not pull punches either. If it ha
 | **Facets** | Apex of the Corrupted Pack; Eyes That Glow Like Dying Embers |
 | **Skills** | Arms +4, Athletics +2 |
 | **Hits** | 2 then Down |
-| **PP** | 1 |
+| **Power** | 1 |
 | **Focus** | 1 |
 | **Powers** | **Corrupting Bite** — "When I bite a living creature, the target defends with Magic or Faith instead of Arms." |
 
@@ -371,7 +371,7 @@ The GM should not force The Choice, but should not pull punches either. If it ha
 | **Facets** | Practical Leader Holding Things Together; The Village Is My Responsibility; I Won't Show Weakness |
 | **Skills** | Command +4, Charm +3 |
 | **Hits** | 2 then Down |
-| **PP** | 1 |
+| **Power** | 1 |
 | **Focus** | 2 |
 | **Powers** | **Rally the Village** — "When I call on Thornhaven's people to act, I set up a 'The Village Stands Together' Spark." |
 
@@ -395,7 +395,7 @@ If the party restores him, he can provide useful information about Ser Vael and 
 | **Facets** | Grief-Forged Resolve; Fallen Knight of a Dead Kingdom; My King Deserved Better; The Crown Speaks With His Voice (Trouble); Shattered Armor Still Holds |
 | **Skills** | Arms +5, Athletics +4, Command +3, Magic +2 |
 | **Hits** | 3 + Burden |
-| **PP** | 2 |
+| **Power** | 2 |
 | **Focus** | 3 |
 | **Powers** | **Crown's Wrath** — "When I channel the fragment's power, I get +2 to Magic for an attack that deals Mental harm." |
 | | **Undying Loyalty** — "When I take a Hit, I set up a 'She Won't Fall' Spark on myself." |
@@ -448,7 +448,7 @@ A quick reference for the GM. For each common Facet type, here are compels speci
 
 - **Shield-Bearer**: "You are built to stand in front of danger. Vael's blade comes down — not at you, but at Mirael behind you. Your instinct is to step in. But stepping in means taking the hit yourself, and you're already carrying two Hits." (Accept: 1 Focus, take the hit for Mirael.)
 - **Arcanist**: "You see the magical structure of the crown fragment's ward. You could try to unravel it now, but doing so means reaching out with your senses — and the fragment reaches back." (Accept: 1 Focus, take a Mental Hit.)
-- **Storm Druid**: "The dying forest calls to you. The trees are begging for help. You could channel your power into them right now — heal a small patch, slow the Blight for a moment. But it costs PP you might need later." (Accept: 1 Focus, spend 1 PP for a moment of forest healing.)
+- **Storm Druid**: "The dying forest calls to you. The trees are begging for help. You could channel your power into them right now — heal a small patch, slow the Blight for a moment. But it costs Power you might need later." (Accept: 1 Focus, spend 1 Power for a moment of forest healing.)
 
 ### Root
 
@@ -495,7 +495,7 @@ A quick reference for the GM. For each common Facet type, here are compels speci
 
 **They kill Ser Vael without trying to talk**: This is valid. The fragment must still be dealt with. Vael's death is tragic but not a failure state — the scenario works either way. Let the death have weight. Edric mourns. The party has to live with it.
 
-**They try to negotiate with the Blight-wolves**: Beast Tongue might work on the regular wolves buried under the Blight's corruption. Nature roll, difficulty 12. Success does not turn the wolves into allies — it breaks the fragment's hold on them, and they flee. This skips the combat but costs PP and Focus.
+**They try to negotiate with the Blight-wolves**: Beast Tongue might work on the regular wolves buried under the Blight's corruption. Nature roll, difficulty 12. Success does not turn the wolves into allies — it breaks the fragment's hold on them, and they flee. This skips the combat but costs Power and Focus.
 
 ### Scaling Difficulty
 
@@ -539,5 +539,5 @@ This scenario is designed to exercise every major Three Fold Prism v6 mechanic. 
 | **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via Heroic dial, Wynn's satchel consumable |
 | **The Choice** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
 | **Focus before/after asymmetry** | Wolf fight and Vael fight both present rolls where the choice between +1D6 and +2 matters |
-| **PP economy** | 3 PP, 3 Powers, per-scene recovery — players should feel the tension of choosing which Power to fire |
+| **Power economy** | 3 Power, 3 Powers, per-scene recovery — players should feel the tension of choosing which Power to fire |
 | **Focus economy** | Starts at 3, compels refill it, failed rolls refill it — the cycle should be visible by mid-Act 2 |

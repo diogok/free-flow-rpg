@@ -96,7 +96,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **Healing an ally** requires one of three things:
 
-**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 PP. Automatic success. This is the healer role — a deliberate character build choice.
+**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 Power. Automatic success. This is the healer role — a deliberate character build choice.
 
 **A justified Facet + roll**: If your Role or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus to focus the Facet, roll the relevant skill vs. difficulty. Success clears one Hit.
 

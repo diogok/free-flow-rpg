@@ -19,7 +19,7 @@
   <button class="nav__btn" onclick="show('a5book')">A5 Booklet</button>
   <button class="nav__btn" onclick="show('a4comp')">A4 Compact</button>
   <button class="nav__btn" onclick="show('trifold')">Trifold</button>
-  <span class="nav__note">3 Folds · 9 Facets · Focus/PP 3/9 · no downsides · 6 Powers</span>
+  <span class="nav__note">3 Folds · 9 Facets · Focus/Power 3/9 · no downsides · 6 Powers</span>
 </div>
 
 
@@ -153,11 +153,11 @@
       <span class="header__right">Powers &amp; Economy</span>
     </div>
     <div class="section-title">Powers</div>
-    <div class="hint">"When I ___, I can ___." · 1 PP each · Powers are Facets — they can be compelled.</div>
+    <div class="hint">"When I ___, I can ___." · 1 Power each · Powers are Facets — they can be compelled.</div>
 
-    <div class="power-box"><div class="power-label">Power 1</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
-    <div class="power-box"><div class="power-label">Power 2</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
-    <div class="power-box"><div class="power-label">Power 3</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
+    <div class="power-box"><div class="power-label">Power 1</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
+    <div class="power-box"><div class="power-label">Power 2</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
+    <div class="power-box"><div class="power-label">Power 3</div><div class="power-input" style="min-height:7mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
     <div class="power-box power-box--ghost"><div class="power-label">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:5mm;"></div></div>
     <div class="power-box power-box--ghost"><div class="power-label">Power 5 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:5mm;"></div></div>
     <div class="power-box power-box--ghost"><div class="power-label">Power 6 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:5mm;"></div></div>
@@ -183,15 +183,15 @@
         <span style="font-size:4.5pt;color:var(--light);">4</span><span style="font-size:4.5pt;color:var(--light);">5</span><span style="font-size:4.5pt;color:var(--light);">6</span><span style="font-size:4.5pt;color:var(--light);">7</span><span style="font-size:4.5pt;color:var(--light);">8</span><span style="font-size:4.5pt;color:var(--light);">9</span>
       </div>
       <div style="font-size:6pt;color:var(--mid);line-height:1.5;margin-top:1mm;">
-        <b style="color:var(--teal);">Spend 1</b>: Focus · Declare · Refuse compel · Sub for PP
+        <b style="color:var(--teal);">Spend 1</b>: Focus · Declare · Refuse compel · Sub for Power
         · <b style="color:var(--soci);">Gain 1</b>: Accept compel · Fail a roll
       </div>
     </div>
 
-    <!-- PP -->
+    <!-- Power -->
     <div>
       <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm;">
-        <span style="font-size:7.5pt;font-weight:700;color:var(--phys);">Power Points (PP)</span>
+        <span style="font-size:7.5pt;font-weight:700;color:var(--phys);">Power</span>
         <span style="font-size:6pt;color:var(--mid);">Default: 3 · Max: 9 · Recover 1/scene</span>
       </div>
       <div class="token-track" style="margin-bottom:1mm;">
@@ -234,20 +234,20 @@
       <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Compel</span><span style="color:var(--mid);">Accept = gain 1 Focus. Refuse = spend 1 Focus.</span></div>
       <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Set Up</span><span style="color:var(--mid);">Create a Spark. Power = auto. Skill = roll. 1st focus free.</span></div>
       <div style="display:flex;gap:2mm;padding:1.5mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:14mm;">Help</span><span style="color:var(--mid);">Spend turn &rarr; ally +1 (max +3)</span></div>
-      <div style="display:flex;gap:2mm;padding:1.5mm 0;"><span style="font-weight:700;min-width:14mm;">Use Power</span><span style="color:var(--mid);">1 PP &rarr; effect on card. Focus can sub for PP.</span></div>
+      <div style="display:flex;gap:2mm;padding:1.5mm 0;"><span style="font-weight:700;min-width:14mm;">Use Power</span><span style="color:var(--mid);">1 Power &rarr; effect on card. Focus can sub for Power.</span></div>
     </div>
 
     <div style="border-top:.2mm solid var(--faint);padding-top:2mm;">
       <div class="section-title section-title--small">Growth</div>
       <div style="font-size:6.5pt;line-height:1.6;color:var(--mid);">
-        <b style="color:var(--text);">End of session:</b> Reset Focus/PP. Rewrite one Facet. Hits clear per dial.<br>
-        <b style="color:var(--text);">Milestone:</b> Choose +1 starting Focus <i>or</i> +1 starting PP. New Power <i>or</i> +1 skill. Clear Burden.
+        <b style="color:var(--text);">End of session:</b> Reset Focus/Power. Rewrite one Facet. Hits clear per dial.<br>
+        <b style="color:var(--text);">Milestone:</b> Choose +1 starting Focus <i>or</i> +1 starting Power. New Power <i>or</i> +1 skill. Clear Burden.
       </div>
     </div>
     <div style="flex:1;"></div>
     <div class="rules-box">
       <div class="rules-box__title">Healing</div>
-      <b>Not default.</b> Healing Power (1 PP, auto) · Facet + roll · consumable.<br>
+      <b>Not default.</b> Healing Power (1 Power, auto) · Facet + roll · consumable.<br>
       Self-heal: +2 diff, complication. Cross-side: medic &rarr; Phys, friend &rarr; Ment, ally &rarr; Soc.<br>
       <span style="font-size:5.5pt;"><b>Healing Dial</b> (circle): &#9675; <b>Heroic</b> all clear EoS · &#9675; <b>Standard</b> slot 3 lingers · &#9675; <b>Lethal</b> treatment</span>
     </div>
@@ -311,7 +311,7 @@
           <b>Focus after</b> (1 Focus): Add a flat <b>+2</b> to your total. Safe, tactical, precise. Stack and mix freely.<br>
           <b>Declare</b> (1 Focus): State a fact that follows from your Facet. If it's reasonable, it's true. "As a <i>Former City Guard</i>, I know the patrol schedule."<br>
           <b>Compel</b> (&plusmn;1 Focus): The GM offers a complication tied to one of your Facets. Accept it and gain 1 Focus. Refuse it and spend 1 Focus. Compels are how the game feeds you Focus — lean into trouble.<br>
-          <b>Focus can substitute for PP</b> at 1:1. Costly, but your signature moves are always available.
+          <b>Focus can substitute for Power</b> at 1:1. Costly, but your signature moves are always available.
         </div>
       </div>
 
@@ -327,7 +327,7 @@
 
         <div class="rules-box" style="margin-bottom:4mm;">
           <div class="rules-box__title">How to Roll</div>
-          When you attempt something uncertain, <b>roll 2D6</b> and add your most relevant <b>skill bonus</b>. If you have a Power that applies, you can spend 1 PP to activate it. The GM sets the difficulty — beat it to succeed, miss it to fail, tie goes to the defender.<br><br>
+          When you attempt something uncertain, <b>roll 2D6</b> and add your most relevant <b>skill bonus</b>. If you have a Power that applies, you can spend 1 Power to activate it. The GM sets the difficulty — beat it to succeed, miss it to fail, tie goes to the defender.<br><br>
           <b>Focus before</b> (1 Focus): add <b>+1D6</b>. Bold, volatile. <b>Focus after</b> (1 Focus): add flat <b>+2</b>. Safe. Stack and mix freely.<br><br>
           <b>6+6</b> = Critical Success — something exceptional beyond what you hoped for.<br>
           <b>1+1</b> = Critical Failure — things get dramatically, memorably worse.<br>
@@ -344,7 +344,7 @@
 
         <div class="rules-box" style="margin-top:4mm;">
           <div class="rules-box__title">Healing &amp; Recovery</div>
-          <b>Not a default action.</b> Requires: Healing Power (1 PP, auto) · Facet + roll · consumable.<br>
+          <b>Not a default action.</b> Requires: Healing Power (1 Power, auto) · Facet + roll · consumable.<br>
           <b>Self-heal:</b> +2 difficulty, creates complication. <b>Cross-side:</b> medic &rarr; Phys · friend &rarr; Ment · ally &rarr; Soc.<br>
           <b>Healing Dial</b> (circle): &#9675; Heroic · &#9675; Standard · &#9675; Lethal
         </div>
@@ -361,21 +361,21 @@
     </div>
 
     <div style="display:grid;grid-template-columns:1.15fr 1fr;gap:6mm;margin-bottom:4mm;">
-      <!-- Left: Powers + PP -->
+      <!-- Left: Powers + Power -->
       <div>
         <div class="section-title section-title--large">Powers</div>
-        <div class="hint" style="font-size:7pt;">"When I ___, I can ___." · 1 PP · Powers are Facets — can be compelled.</div>
-        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 1</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
-        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 2</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
-        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 3</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 PP · Also a Facet</div></div>
+        <div class="hint" style="font-size:7pt;">"When I ___, I can ___." · 1 Power · Powers are Facets — can be compelled.</div>
+        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 1</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
+        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 2</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
+        <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 3</div><div class="power-input" style="min-height:9mm;"></div><div class="power-cost">1 Power · Also a Facet</div></div>
         <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 4 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:7mm;"></div></div>
         <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 5 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:7mm;"></div></div>
         <div class="power-box" style="margin-bottom:3mm;"><div class="power-label" style="font-size:7pt;">Power 6 <span style="font-weight:400;text-transform:none;letter-spacing:0">(milestone)</span></div><div class="power-input" style="min-height:7mm;"></div></div>
 
-        <!-- PP track -->
+        <!-- Power track -->
         <div style="margin-top:2mm;">
           <div style="display:flex;align-items:baseline;gap:2mm;margin-bottom:2mm;">
-            <span style="font-size:8pt;font-weight:700;color:var(--phys);">Power Points (PP)</span>
+            <span style="font-size:8pt;font-weight:700;color:var(--phys);">Power</span>
             <span style="font-size:6.5pt;color:var(--mid);">Default: 3 · Max: 9 · Recover 1/scene</span>
           </div>
           <div class="token-track" style="margin-bottom:1mm;">
@@ -389,7 +389,7 @@
             <div class="token-number token-number--large">7</div><div class="token-number token-number--large">8</div><div class="token-number token-number--large">9</div>
           </div>
           <div style="font-size:7pt;color:var(--mid);line-height:1.6;margin-top:2mm;">
-            <b style="color:var(--phys);">Spend 1</b>: Activate a Power · <b style="color:var(--soci);">Recover</b>: 1 per scene · Focus can sub for PP at 1:1
+            <b style="color:var(--phys);">Spend 1</b>: Activate a Power · <b style="color:var(--soci);">Recover</b>: 1 per scene · Focus can sub for Power at 1:1
           </div>
         </div>
 
@@ -413,13 +413,13 @@
           <b>Compel</b> (&plusmn;1 Focus) — GM offers a complication from a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus.<br>
           <b>Set Up</b> — Create a Spark. With a Power = automatic. With a skill = roll. First focus is free.<br>
           <b>Help</b> (your turn) — Give an ally +1 on their next roll. No roll needed. Max 3 helpers = +3.<br>
-          <b>Use Power</b> (1 PP) — Activate your Power card. Effect as written. Focus can substitute for PP at 1:1.
+          <b>Use Power</b> (1 Power) — Activate your Power card. Effect as written. Focus can substitute for Power at 1:1.
         </div>
 
         <div class="rules-box" style="margin-top:3mm;">
           <div class="rules-box__title">Growth</div>
-          <b>End of session:</b> Reset Focus and PP to your starting values. You may rewrite one Facet to reflect how your character has changed. Hits clear according to your table's healing dial.<br><br>
-          <b>Milestone:</b> Choose <b>+1 starting Focus</b> <i>or</i> <b>+1 starting PP</b> — this shapes your character's identity over time. Then choose: gain a <b>new Power</b> <i>or</i> <b>+1 to a skill</b> (max +5). Clear one Burden.
+          <b>End of session:</b> Reset Focus and Power to your starting values. You may rewrite one Facet to reflect how your character has changed. Hits clear according to your table's healing dial.<br><br>
+          <b>Milestone:</b> Choose <b>+1 starting Focus</b> <i>or</i> <b>+1 starting Power</b> — this shapes your character's identity over time. Then choose: gain a <b>new Power</b> <i>or</i> <b>+1 to a skill</b> (max +5). Clear one Burden.
         </div>
 
         <div class="spark-box" style="margin-top:3mm;">
@@ -501,7 +501,7 @@
         <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">2</div><div class="turn-text" style="font-size:6.5pt;"><b>Roll 2D6 + Skill.</b> Focus Facets: before +1D6, after +2 (1 Focus each).</div></div>
         <div class="turn-step"><div class="turn-num" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">3</div><div class="turn-text" style="font-size:6.5pt;"><b>Resolve.</b> Beat = success. Miss = fail (+1 Focus). Doubles = crit.</div></div>
         <div class="turn-or">— or —</div>
-        <div class="turn-step"><div class="turn-num turn-num--alt" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">&#9733;</div><div class="turn-text" style="font-size:6.5pt;"><b>Power</b> (1 PP) · <b>Set Up</b> Spark · <b>Help</b> (+1, costs turn)</div></div>
+        <div class="turn-step"><div class="turn-num turn-num--alt" style="width:4.5mm;height:4.5mm;font-size:5.5pt;">&#9733;</div><div class="turn-text" style="font-size:6.5pt;"><b>Power</b> (1 Power) · <b>Set Up</b> Spark · <b>Help</b> (+1, costs turn)</div></div>
       </div>
       <div class="panel__footer">Center — always visible when open</div>
     </div></div>
@@ -511,7 +511,7 @@
     <div class="panel"><div class="panel__inner">
       <div class="header"><span class="header__logo">Three Fold Prism</span><span class="header__right">Powers &amp; Ref</span></div>
       <div class="section-title section-title--small">Powers</div>
-      <div class="hint">"When I ___, I can ___." · 1 PP · Also Facets</div>
+      <div class="hint">"When I ___, I can ___." · 1 Power · Also Facets</div>
       <div class="power-box power-box--compact" style="margin-bottom:2mm;"><div class="power-label">P1</div><div class="power-input" style="min-height:5mm;"></div></div>
       <div class="power-box power-box--compact" style="margin-bottom:2mm;"><div class="power-label">P2</div><div class="power-input" style="min-height:5mm;"></div></div>
       <div class="power-box power-box--compact" style="margin-bottom:2mm;"><div class="power-label">P3</div><div class="power-input" style="min-height:5mm;"></div></div>
@@ -530,7 +530,7 @@
           <div class="token-dot token-dot--small token-dot--focus"></div><div class="token-dot token-dot--small token-dot--focus"></div><div class="token-dot token-dot--small token-dot--focus"></div>
         </div>
         <div style="display:flex;align-items:baseline;gap:1.5mm;margin-bottom:1mm;margin-top:2mm;">
-          <span style="font-size:7pt;font-weight:700;color:var(--phys);">PP</span>
+          <span style="font-size:7pt;font-weight:700;color:var(--phys);">Power</span>
           <span style="font-size:5pt;color:var(--mid);">Default 3 · Max 9 · 1/scene</span>
         </div>
         <div class="token-track">
@@ -547,7 +547,7 @@
           <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Compel</span><span style="color:var(--mid);">Accept +1 / Refuse &minus;1 Focus</span></div>
           <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Set Up</span><span style="color:var(--mid);">Spark. 1st focus free.</span></div>
           <div style="display:flex;gap:1.5mm;padding:.8mm 0;border-bottom:.15mm solid #eee;"><span style="font-weight:700;min-width:12mm;">Help</span><span style="color:var(--mid);">Turn &rarr; ally +1 (max +3)</span></div>
-          <div style="display:flex;gap:1.5mm;padding:.8mm 0;"><span style="font-weight:700;min-width:12mm;">Power</span><span style="color:var(--mid);">1 PP. Focus subs 1:1.</span></div>
+          <div style="display:flex;gap:1.5mm;padding:.8mm 0;"><span style="font-weight:700;min-width:12mm;">Power</span><span style="color:var(--mid);">1 Power. Focus subs 1:1.</span></div>
         </div>
       </div>
       <div class="panel__footer">Right · "cover" when folded</div>

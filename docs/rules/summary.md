@@ -4,7 +4,7 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power Points** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
 
@@ -20,7 +20,7 @@ Three is the system's signature number. Three Folds of three Facets. Three Sides
 | Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | -- | 6 cards (skills at +0 don't get a card) |
 | Powers | 3 | -- | 3 cards |
 | Focus | 3 | 9 | Tokens |
-| Power Points (PP) | 3 | 9 | Tokens (different from Focus) |
+| Power | 3 | 9 | Tokens (different from Focus) |
 | Hits | 3 slots x 3 Sides (Physical / Mental / Social) | -- | Side-specific Hit cards |
 | Burdens | 0 | 1 per Side (3 total) | Side-specific Burden cards |
 
@@ -40,9 +40,9 @@ For the full session zero process, see the [Session Zero Script](../playing/sess
 | **Focus** | 1 Focus | Before: +1D6. After: +2. |
 | **Declare** | 1 Focus | State a fact that follows from a Facet |
 | **Compel** | -- | Accept: gain 1 Focus. Refuse: spend 1 Focus. |
-| **Set Up** | -- (or 1 PP) | Create a Spark. With a Power: automatic. With a roll: GM sets difficulty. |
+| **Set Up** | -- (or 1 Power) | Create a Spark. With a Power: automatic. With a roll: GM sets difficulty. |
 | **Help** | -- | Give an ally +1 on their next roll (cap +3) |
-| **Use a Power** | 1 PP | Activate a Power as written |
+| **Use a Power** | 1 Power | Activate a Power as written |
 
 ## Quick Reference: Difficulty
 
@@ -64,7 +64,7 @@ For the full session zero process, see the [Session Zero Script](../playing/sess
 | **Spark** | A temporary tactical Facet created during play |
 | **Focus** (noun) | Narrative currency for focusing, declaring, and refusing compels. Start 3, max 9. |
 | **Focus** (verb) | Channel a Facet into a roll. Before: +1D6. After: +2. Cost: 1 Focus. |
-| **Power Point (PP)** | Currency for activating Powers |
+| **Power Point (Power)** | Currency for activating Powers |
 | **Hit** | Harm in a Side's track (Minor / Moderate / Severe) |
 | **Burden** | Lasting harm that persists between sessions |
 | **The Choice** | Down or Burden, triggered by a 4th Hit in one Side |

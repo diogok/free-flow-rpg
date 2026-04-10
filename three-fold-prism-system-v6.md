@@ -9,7 +9,7 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. When those truths collide with the fiction, when a stubborn shield-bearer refuses to retreat or a paranoid hacker's instincts kick in, that's a **flashpoint** — the moment where who you are shapes what happens next.
 
-The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power Points** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
+The system runs on **2D6 + Skill** rolls, a card-based character that teaches itself as you build it, and a dual currency of **Focus** (for narrative moves) and **Power** (for special abilities). Characters are built in minutes, the rules are learned during play, and the whole game fits in a deck of cards.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts.
 
@@ -202,15 +202,15 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ### Use a Power
 
-You activate one of your Powers. This costs **1 PP** (Power Point). The effect is whatever your Power card says — "+2 to Arms when defending an ally," "set up a Pinned Down Spark," "swap Magic for Perception when sensing enchantments."
+You activate one of your Powers. This costs **1 Power**. The effect is whatever your Power card says — "+2 to Arms when defending an ally," "set up a Pinned Down Spark," "swap Magic for Perception when sensing enchantments."
 
-Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your PP fuels your specialized abilities.
+Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.
 
 ---
 
-## 4. Focus (Focus) and Power Points (PP)
+## 4. Focus and Power
 
-Three Fold Prism uses two currencies. **Focus** fuel narrative moves — invoking, declaring, and refusing compels. **Power Points** fuel your Powers — specialized abilities, spells, techniques, and gear effects. Both start at 3 and cap at 9.
+Three Fold Prism uses two currencies. **Focus** fuels narrative moves — invoking, declaring, and refusing compels. **Power** fuels your Powers — specialized abilities, spells, techniques, and gear effects. Both start at 3 and cap at 9.
 
 ### Focus (Focus)
 
@@ -222,29 +222,29 @@ Focus resets to your starting value at the end of each session. Permanent Focus 
 
 Focus is tight at session start — deliberately so. With 9 Facets but only 3 Focus, players are hungry for compels. This means the GM's compel engine fires constantly, which means Facets matter from the first scene. The economy self-corrects: a cautious player who never fails and refuses compels stays dry. A reckless player who accepts complications and pushes past their limits is swimming in Light.
 
-### Power Points (PP)
+### Power (Currency)
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Recover 1 per scene (fiction permitting) / Rest or resupply | Activate a Power (1 PP) |
+| 3 | 9 | Recover 1 per scene (fiction permitting) / Rest or resupply | Activate a Power (1 Power) |
 
-PP recovers more readily than Focus because Powers are meant to be used. A warrior should be able to use Shield Wall more than once per session. The per-scene recovery ensures characters can use their signature abilities regularly without trivializing the economy.
+Power recovers more readily than Focus because Powers are meant to be used. A warrior should be able to use Shield Wall more than once per session. The per-scene recovery ensures characters can use their signature abilities regularly without trivializing the economy.
 
-At 3 PP with 3 Powers, you can fire each Power exactly once before recovery kicks in. This creates clean tension — you choose *which* Power matters right now, not whether to use Powers at all.
+At 3 Power with 3 Powers, you can fire each Power exactly once before recovery kicks in. This creates clean tension — you choose *which* Power matters right now, not whether to use Powers at all.
 
-### Focus as a Substitute for PP
+### Focus as a Substitute for Power
 
-Because every Power is also a Facet, you can spend **Focus in place of PP** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of PP and the moment demands your signature move, it's there.
+Because every Power is also a Facet, you can spend **Focus in place of Power** at a 1:1 rate. This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability. It's never the efficient choice, but when you're out of Power and the moment demands your signature move, it's there.
 
-PP cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
+Power cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
 
 ### Symmetry
 
-Both currencies share the same structure: start 3, max 9. At milestones, you choose which to increase — this becomes the axis of character growth. A character with Focus 7 / PP 3 is a narrative powerhouse, invoking and declaring constantly. A character with Focus 3 / PP 7 is a specialist, firing Powers every scene. The split tells you who the character has become.
+Both currencies share the same structure: start 3, max 9. At milestones, you choose which to increase — this becomes the axis of character growth. A character with Focus 7 / Power 3 is a narrative powerhouse, invoking and declaring constantly. A character with Focus 3 / Power 7 is a specialist, firing Powers every scene. The split tells you who the character has become.
 
 ### Physical Play
 
-Use different tokens for each currency — coins for Focus, colored beads for PP, or whatever's handy. The important thing is that the economy is visible on the table. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
+Use different tokens for each currency — coins for Focus, colored beads for Power, or whatever's handy. The important thing is that the economy is visible on the table. When a player is running low on Focus, everyone knows it. When they accept a compel and gain one back, everyone sees it.
 
 Spent Focus goes to the GM's pool. Compels return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the table and the GM.
 
@@ -318,7 +318,7 @@ Skills can inflict harm on any Side depending on the fiction. A fireball (Magic)
 
 ## 6. Powers
 
-Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 PP** to activate and follows a simple template:
+Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 Power** to activate and follows a simple template:
 
 > **"When I ___, I can ___."**
 
@@ -336,11 +336,11 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ### Starting Powers
 
-Characters start with **3 Powers**. Each is written on its own card. With PP starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
+Characters start with **3 Powers**. Each is written on its own card. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
 ### Powers Are Facets
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending PP). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 PP), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
 
 ### Anyone Can Try
 
@@ -466,7 +466,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **Healing an ally** requires one of three things:
 
-**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 PP. Automatic success. This is the healer role — a deliberate character build choice.
+**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 Power. Automatic success. This is the healer role — a deliberate character build choice.
 
 **A justified Facet + roll**: If your Role or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus to focus the Facet, roll the relevant skill vs. difficulty. Success clears one Hit.
 
@@ -512,7 +512,7 @@ This creates tactical decisions. Do you hand the initiative to your ally so they
 
 Spend your turn to give an ally **+1 on their next roll**. No roll needed from you. Up to three characters can Help the same ally, for a maximum bonus of **+3**.
 
-Helping is free (no Focus or PP cost), reliable (no roll to fail), and available to everyone. It's the simplest form of teamwork, and it's powerful — three helpers turn a standard roll into a near-guaranteed success.
+Helping is free (no Focus or Power cost), reliable (no roll to fail), and available to everyone. It's the simplest form of teamwork, and it's powerful — three helpers turn a standard roll into a near-guaranteed success.
 
 ### Set Up for the Team
 
@@ -524,7 +524,7 @@ Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" 
 
 NPCs come in six types, scaled by complexity and threat level.
 
-| Type | Facets | Skills | Hits | PP | Focus | Notes |
+| Type | Facets | Skills | Hits | Power | Focus | Notes |
 |------|--------|--------|------|-----|-----|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
@@ -533,7 +533,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **2 actions per round** |
 
-NPCs spend Focus to focus and PP to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
+NPCs spend Focus to focus and Power to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
 
 ### Mobs
 
@@ -548,7 +548,7 @@ Each Hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob sh
 ### End of Session
 
 - Reset Focus to your starting value.
-- Reset PP to your starting value.
+- Reset Power to your starting value.
 - Optionally rewrite one Facet.
 - Hits clear per the healing dial.
 - Heal a Burden if the fiction supports it.
@@ -558,16 +558,16 @@ Each Hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob sh
 
 When the table completes a significant story arc — the mystery is solved, the quest is finished, the threat is defeated — each character gains a Major Milestone:
 
-- Choose one: **+1 starting Focus** OR **+1 starting PP** (max 9 for either).
+- Choose one: **+1 starting Focus** OR **+1 starting Power** (max 9 for either).
 - Choose one: **new Power** OR **+1 to a skill** (max +5).
 - Clear a Burden narratively.
 - **Unlock 1 optional mod** (GM's discretion — see Mods below).
 
-The Focus vs. PP choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high PP).
+The Focus vs. Power choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high Power).
 
 ### Advanced Powers
 
-At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 PP** to activate. This frees up a Power slot for something new.
+At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power** to activate. This frees up a Power slot for something new.
 
 ---
 
@@ -600,7 +600,7 @@ Seven Facets are written. Two blank Edge Fold cards sit in the tableau as visibl
 
 Then players assign skills: distribute the array **3/2/2/1/1/1/0/0/0** across their nine skills. Each player picks up the appropriate skill cards (one per skill at the assigned rating). Then each player writes 3 Powers on blank Power cards.
 
-Take 3 Focus tokens and 3 PP tokens.
+Take 3 Focus tokens and 3 Power tokens.
 
 ### Play
 
@@ -626,7 +626,7 @@ Unlock one per Major Milestone. These apply table-wide. The GM chooses which to 
 
 **Advanced Power Building.** Point-buy Powers using an Effect + Scope system (Personal / Reach / Wide). Replaces the simple template for groups that want crunchier mechanical differentiation.
 
-**Genre Resource Tracks.** Split PP into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
+**Genre Resource Tracks.** Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
 
 **Safe Focus.** Focus after grants +3 instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses.
 
@@ -655,7 +655,7 @@ Unlock one per Major Milestone. These apply table-wide. The GM chooses which to 
 | Skills | 9 (3 per Side), array 3/2/2/1/1/1/0/0/0 | — | 6 cards (skills at +0 don't get a card) |
 | Powers | 3 | — | 3 cards |
 | Focus (Focus) | 3 | 9 | Tokens |
-| Power Points (PP) | 3 | 9 | Tokens (different from Focus) |
+| Power (currency) | 3 | 9 | Tokens (different from Focus) |
 | Hits | 3 slots × 3 Sides (Physical / Mental / Social) | — | Side-specific Hit cards |
 | Burdens | 0 | 1 per Side (3 total) | Side-specific Burden cards |
 
@@ -678,7 +678,7 @@ Three Folds of three Facets. Three Sides of three Skills. Three Powers. Three Hi
 | **Spark** | A temporary tactical Facet created during play (was Advantage) |
 | **Focus** (noun) | Narrative currency for focusing, declaring, and refusing compels. Start 3, max 9. |
 | **Focus** (verb) | Channel a Facet into a roll. Before: +1D6. After: +2. Cost: 1 Focus. (was Invoke) |
-| **Power Point (PP)** | Currency for activating Powers |
+| **Power** (currency) | Currency for activating Powers. Start 3, max 9. |
 | **Hit** | Harm in a Side's track (Minor / Moderate / Severe) |
 | **Burden** | Lasting harm that persists between sessions |
 | **The Choice** | Down or Burden — triggered by a 4th Hit in one Side |

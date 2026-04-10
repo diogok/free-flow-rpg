@@ -29,7 +29,7 @@ Cards in Three Fold Prism serve three purposes: **teach rules** (read the card, 
 
 Phases happen once, during session zero. After that, you're in the game.
 
-**Starting character tableau**: 16 cards (7 written Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers) + Focus/PP tokens. Skills at +0 (Untrained) don't get a card — three gaps in your tableau show your weaknesses at a glance. Two blank Edge Fold cards sit visibly as slots to fill during play.
+**Starting character tableau**: 16 cards (7 written Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers) + Focus/Power tokens. Skills at +0 (Untrained) don't get a card — three gaps in your tableau show your weaknesses at a glance. Two blank Edge Fold cards sit visibly as slots to fill during play.
 
 ---
 
@@ -55,7 +55,7 @@ Phases happen once, during session zero. After that, you're in the game.
 | M.4 | Compel | GM offers complication on a Facet. Accept = gain 1 Focus. Refuse = spend 1 Focus. |
 | M.5 | Set Up | Create a Spark. Power = auto. Skill roll = GM sets difficulty. First focus free, then 1 Focus. Anyone can focus. |
 | M.6 | Help | Spend your turn. Ally gets +1 on next roll. No roll. Max +3 from helpers. |
-| M.7 | Use a Power | Spend 1 PP. Effect as written on Power card. Focus can substitute for PP. |
+| M.7 | Use a Power | Spend 1 Power. Effect as written on Power card. Focus can substitute for Power. |
 
 All move cards share a color: **Deep Teal (#1B6B6D)**.
 
@@ -165,7 +165,7 @@ Color: **Burnt Orange (#C4572A)**. Side label uses Side color (Physical = Orange
 │  ________________________________   │
 │                                     │
 ├─────────────────────────────────────┤
-│  COST: 1 PP  ·  THIS IS A FACET    │  Bottom strip
+│  COST: 1 Power  ·  THIS IS A FACET  │  Bottom strip
 └─────────────────────────────────────┘
 ```
 
@@ -277,12 +277,12 @@ Each has a write-in line and the note: "Persists between sessions. Heals through
 
 | Type | Cards | Content |
 |------|-------|---------|
-| NPC — Mook | 6 blanks | 1 Facet, +2 skill, 1 hit → Down, 0 Focus/PP |
-| NPC — Hitter | 4 blanks | 2 Facets, +4/+2 skills, 2 hits → Down, 1 Power, 1 Focus, 1 PP |
-| NPC — Tank | 2 blanks | 2 Facets, +4/+2 skills, 3 hits + Burden, 1 Power, 1 Focus, 1 PP |
-| NPC — Talker | 2 blanks | 3 Facets, +4/+3 skills, 2 hits → Down, 1 Power, 2 Focus, 1 PP |
-| NPC — Supporter | 2 blanks | 2 Facets, +3/+2 skills, 2 hits → Down, 1 Set Up Power, 1 Focus, 1 PP |
-| NPC — Boss | 2 blanks | 5 Facets, +5/4/3/2 skills, 3 hits + Burden, 2 Powers, 3 Focus, 2 PP. **2 actions/round.** |
+| NPC — Mook | 6 blanks | 1 Facet, +2 skill, 1 hit → Down, 0 Focus/Power |
+| NPC — Hitter | 4 blanks | 2 Facets, +4/+2 skills, 2 hits → Down, 1 Power, 1 Focus, 1 Power |
+| NPC — Tank | 2 blanks | 2 Facets, +4/+2 skills, 3 hits + Burden, 1 Power, 1 Focus, 1 Power |
+| NPC — Talker | 2 blanks | 3 Facets, +4/+3 skills, 2 hits → Down, 1 Power, 2 Focus, 1 Power |
+| NPC — Supporter | 2 blanks | 2 Facets, +3/+2 skills, 2 hits → Down, 1 Set Up Power, 1 Focus, 1 Power |
+| NPC — Boss | 2 blanks | 5 Facets, +5/4/3/2 skills, 3 hits + Burden, 2 Powers, 3 Focus, 2 Power. **2 actions/round.** |
 | Mob | 4 blanks | Facet, base +2, +1 per extra mook, mook track |
 | Genre Suggestion | 6 + 2 blank | Genre name, 3 skills per Side, tone, healing dial, sample Powers |
 | Scene Facet | 8 blanks | Writable. GM places at start of scene. |
@@ -379,7 +379,7 @@ Sans-serif: Libre Franklin (or Arial). Serif: Lora (or Georgia).
 | C2 | The Choice: Social ×4 + Physical Burden ×4 | 8 |
 | C3 | Mental Burden ×4 + Social Burden ×4 | 8 |
 | T1 | Focus token cards (32 per page) | 32 |
-| T2 | PP token cards (32 per page) | 32 |
+| T2 | Power token cards (32 per page) | 32 |
 
 ### Total Page Count
 
@@ -449,7 +449,7 @@ If content exceeds 4–5 lines at 9pt, **split into two cards** rather than shri
 │  [Power 1]        [Power 2]       [Power 3]              │
 └──────────────────────────────────────────────────────────┘
 
-Focus: ○○○ (3 tokens)    PP: ○○○ (3 tokens)
+Focus: ○○○ (3 tokens)    Power: ○○○ (3 tokens)
 ```
 
 ### Mid-Campaign (growing toward 18+ cards)
@@ -467,5 +467,5 @@ Edge Fold fills in. Hits and Burdens accumulate. Sparks appear and disappear.
 │ 6 cards + 3 gaps     │  │ Hits (Side-coded)     │
 └───────────────────────┘  │ Burdens (if any)      │
                            └───────────────────────┘
-Focus: ○○○○○○ (6)    PP: ○○○ (3)
+Focus: ○○○○○○ (6)    Power: ○○○ (3)
 ```

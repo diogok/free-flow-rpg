@@ -24,7 +24,7 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 ### Tokens
 
 - [ ] **Focus tokens** — coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
-- [ ] **PP tokens** — a visually distinct second type. Same quantities
+- [ ] **Power tokens** — a visually distinct second type. Same quantities
 
 ### Other Materials
 
@@ -442,7 +442,7 @@ Place the **Power Reference** card (PR.1) on the table. Deal three blank **Power
 >
 > "'When I ___, I can ___.'"
 >
-> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 PP to use."
+> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Power to use."
 
 Read examples from the Power Reference card:
 
@@ -474,13 +474,13 @@ Powers take the longest of any card in this Phase. Players want to get these rig
 
 ### What to Say
 
-> "Take 3 Focus tokens and 3 PP tokens. Keep them visible in front of you."
+> "Take 3 Focus tokens and 3 Power tokens. Keep them visible in front of you."
 >
 > "Focus is your narrative fuel. You spend it to Focus your Facets — to push a roll higher, to declare a fact about the world, or to refuse a complication. You earn it by accepting compels and by failing rolls."
 >
-> "PP — Power Points — fuel your Powers. You spend 1 PP to activate a Power. You recover 1 PP at the start of each scene."
+> "Power — Power — fuel your Powers. You spend 1 Power to activate a Power. You recover 1 Power at the start of each scene."
 >
-> "They're separate currencies on purpose. Focus is about who you are. PP is about what you can do."
+> "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
 
 ### Tableau Check
 
@@ -493,7 +493,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  (3 gaps for +0 skills)
 POWERS:      [Power 1]     [Power 2]     [Power 3]
 
-Focus: ooo (3 tokens)    PP: ooo (3 tokens)
+Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 ```
 
 16 cards total (7 Facets + 2 blank Edge slots + 6 Skill cards + 3 Powers) plus tokens. This is a complete starting character.
@@ -549,7 +549,7 @@ You don't explain the remaining rules up front. You teach them as they become re
 > "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Place a Spark card on the table. "The first time anyone Focuses this Spark, it's free. After that, it costs 1 Focus like any other. And anyone can Focus it — your allies or your enemies."
 
 **The first Power use**: A player activates a Power.
-> "Spend 1 PP. Your Power fires. Read the effect — that's what happens."
+> "Spend 1 Power. Your Power fires. Read the effect — that's what happens."
 
 ### Tips for the First Scene
 
@@ -565,7 +565,7 @@ You don't explain the remaining rules up front. You teach them as they become re
 > Yes. Each costs 1 Focus. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
 
 **"Can I focus my Power?"**
-> Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own PP cost and effect. They stack.
+> Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
 > Accept a compel: +1 Focus. Fail a roll: +1 Focus. You reset to your starting amount at the end of the session.

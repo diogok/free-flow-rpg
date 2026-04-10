@@ -2,7 +2,7 @@
 
 NPCs come in six types, scaled by complexity and threat level.
 
-| Type | Facets | Skills | Hits | PP | Focus | Notes |
+| Type | Facets | Skills | Hits | Power | Focus | Notes |
 |------|--------|--------|------|-----|-----|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
@@ -11,7 +11,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **2 actions per round** |
 
-NPCs spend Focus to focus and PP to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
+NPCs spend Focus to focus and Power to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
 
 ## Mobs
 

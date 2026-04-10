@@ -17,7 +17,7 @@ The core system is designed and documented. Near-term: consolidate, validate gen
 - **9 Facets** in **3 Folds** (Self, Bonds, Edge) — always-true phrases that define who you are
 - **9 Skills** across **3 Sides** (Physical, Mental, Social) — defined by genre at session zero
 - **3 Powers** — "When I ___, I can ___"
-- Two currencies: **Focus** (narrative) and **PP** (powers), both start 3 / max 9
+- Two currencies: **Focus** (narrative) and **Power** (powers), both start 3 / max 9
 - **Card-based** — poker-sized cards teach the rules as they're dealt
 - Session zero: ~30 minutes
 
@@ -73,7 +73,7 @@ Three Fold Prism grew out of years of playing Fate (and other systems), accumula
 |---------|------|-----------|
 | v1–v3 | Aspect & Edge | Initial design — iterating on skills, conditions, economy |
 | v4 | Aspect & Edge | Major consolidation — unified economy, Hits & Burdens, Healing Dial |
-| v5 | Flashpoint | Split AP/PP economy, genre-defined skills, Powers replace Stunts |
+| v5 | Flashpoint | Split AP/Power economy, genre-defined skills, Powers replace Stunts |
 | **v6** | **Three Fold Prism** | Full vocabulary overhaul, 3×3×3 structure, Focus before/after, Crit Dial |
 
 ## Design Principles

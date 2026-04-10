@@ -53,11 +53,11 @@ Any character can have Powers from any tradition. A ranger might have one Nature
 
 ### How Magic Works in Three Fold Prism
 
-There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 PP to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 PP can cast three spells before needing to recover. At higher levels, a wizard with PP 7 can cast seven times per recovery cycle.
+There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 Power to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
 
-Bigger effects come from stacking: activating a Power (1 PP) then focusing a relevant Facet on the same roll (1 Focus) for +1D6 or +2. A wizard who activates Arcane Bolt (1 PP, +2 to Magic for attack) and then focuses "Graduate of the Silver Tower" (1 Focus, +1D6 before) is rolling 3D6 + Magic + 2 — a serious strike.
+Bigger effects come from stacking: activating a Power (1 Power) then focusing a relevant Facet on the same roll (1 Focus) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Power, +2 to Magic for attack) and then focuses "Graduate of the Silver Tower" (1 Focus, +1D6 before) is rolling 3D6 + Magic + 2 — a serious strike.
 
-Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks (the optional mod) or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending PP and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
+Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks (the optional mod) or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending Power and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
 
 ---
 
@@ -82,7 +82,7 @@ Arcane magic is the most flexible tradition. It covers direct damage, protection
 *Type: Skill swap. Use: Exploration. Detecting invisible creatures, sensing wards, finding hidden doors sealed by enchantment, reading the residue of old spells. The wizard's investigation tool.*
 
 **Counterspell** — "When I unravel another caster's magic, I get +2 to Magic to resist or dispel."
-*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 PP to oppose with Magic +2. Also used to break enchantments, dispel wards, and undo magical traps.*
+*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 Power to oppose with Magic +2. Also used to break enchantments, dispel wards, and undo magical traps.*
 
 **Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Magic instead of Athletics."
 *Type: Skill swap. Use: Combat/Exploration. Move things at a distance. Yank a weapon from an enemy's hand, catch a falling ally, hurl a boulder, hold a door shut. All the physical feats, but from across the room and using your best skill.*
@@ -107,7 +107,7 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 #### Sample Faith Powers
 
 **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
-*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 PP, no roll required, clears one Hit. This is the most valuable single Power in the Heroic healing dial — it keeps the party in the fight without waiting for end of scene.*
+*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Power, no roll required, clears one Hit. This is the most valuable single Power in the Heroic healing dial — it keeps the party in the fight without waiting for end of scene.*
 
 **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Spark on an ally."
 *Type: Spark creation. Use: Combat. A divine shield that the target or anyone nearby can focus. First focus is free. Particularly effective when protecting a fragile ally — the wizard behind a Blessed Aegis is much harder to drop.*
@@ -128,10 +128,10 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 *Type: Skill swap. Use: Social/Exploration. Divine truth-sense. Cuts through mundane lies and magical deception alike. Rolls Faith instead of Perception, letting a devoted cleric be the party's lie detector even without sharp natural senses.*
 
 **Oath of Sacrifice** — "When I take a blow meant for an ally, I can redirect a Hit from them to myself."
-*Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 PP and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
+*Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 Power and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
 
 **Revive the Fallen** — "When I pray over a Downed ally, I can bring them back with one Hit cleared."
-*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 PP) but worth every point.*
+*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Power) but worth every point.*
 
 ---
 
@@ -310,13 +310,13 @@ The difference: nothing stops that same character from taking one Magic Power, o
 
 In D&D, spell slots are your daily budget. Cast a spell, spend a slot, long rest to get them back.
 
-In Three Fold Prism, magic runs on **PP** (Power Points). You start with 3 PP and 3 Powers. Each Power costs 1 PP. You recover 1 PP per scene (fiction permitting) and reset fully at session end.
+In Three Fold Prism, magic runs on **Power** (Power). You start with 3 Power and 3 Powers. Each Power costs 1 Power. You recover 1 Power per scene (fiction permitting) and reset fully at session end.
 
-The key difference: **PP recovers during play, not just during rest.** You don't have to ration your spells across a 6-encounter adventuring day. You have 3 shots, use them when they matter, and get them back steadily.
+The key difference: **Power recovers during play, not just during rest.** You don't have to ration your spells across a 6-encounter adventuring day. You have 3 shots, use them when they matter, and get them back steadily.
 
-For bigger magical moments, you can spend **Focus** as a substitute for PP (1:1). Focus is harder to recover — you earn it from failed rolls and accepted compels — so spending it on Powers is a deliberate sacrifice. But when the moment demands your fourth spell and you're out of PP, Focus is the emergency reserve.
+For bigger magical moments, you can spend **Focus** as a substitute for Power (1:1). Focus is harder to recover — you earn it from failed rolls and accepted compels — so spending it on Powers is a deliberate sacrifice. But when the moment demands your fourth spell and you're out of Power, Focus is the emergency reserve.
 
-**The milestone axis** matters for casters: a wizard who invests every milestone into +1 PP will eventually have PP 7 or 8, casting seven or eight spells per recovery cycle. That's a character who chose to become a spell-heavy powerhouse. The wizard who invested in Focus instead has fewer casts but shapes the narrative more — declaring facts about magic, focusing Facets on every roll, and refusing compels with ease.
+**The milestone axis** matters for casters: a wizard who invests every milestone into +1 Power will eventually have Power 7 or 8, casting seven or eight spells per recovery cycle. That's a character who chose to become a spell-heavy powerhouse. The wizard who invested in Focus instead has fewer casts but shapes the narrative more — declaring facts about magic, focusing Facets on every roll, and refusing compels with ease.
 
 ### Hit Points Are Gone. Here's What Replaced Them.
 
@@ -342,7 +342,7 @@ There's no Strength score. Instead, a character's physical capability is defined
 
 D&D levels give you a package of improvements at fixed intervals. Three Fold Prism uses **Major Milestones** at the end of story arcs. Each milestone gives you:
 
-- **+1 starting Focus OR +1 starting PP** — the growth axis. Do you become more narratively powerful or more mechanically capable?
+- **+1 starting Focus OR +1 starting Power** — the growth axis. Do you become more narratively powerful or more mechanically capable?
 - **New Power OR +1 to a Skill** — expand your toolkit or deepen your expertise.
 - **Clear a Burden** narratively.
 - **Unlock 1 optional mod** (table-wide).
@@ -367,9 +367,9 @@ Growth is slower and more meaningful than D&D levels. A character who has taken 
 
 **"I'm useless outside combat because I'm a fighter."** Your Facets work everywhere. "Veteran of the Border Wars" is just as useful negotiating with a general as it is on the battlefield. Focus it for +1D6 or +2 on a Command roll. Your character's identity matters in every scene, not just fights.
 
-**"I need to track my spells carefully."** You have 3 Powers. You know what they do. You recover PP every scene. The tracking is trivial compared to D&D spellcasting.
+**"I need to track my spells carefully."** You have 3 Powers. You know what they do. You recover Power every scene. The tracking is trivial compared to D&D spellcasting.
 
-**"I should save my resources for the boss fight."** PP recovers per scene. Focus recovers from failures and compels. Spending resources is the game — the system rewards bold play and punishes hoarding. Use your Powers. Accept compels. Fail forward. You'll have what you need when it matters.
+**"I should save my resources for the boss fight."** Power recovers per scene. Focus recovers from failures and compels. Spending resources is the game — the system rewards bold play and punishes hoarding. Use your Powers. Accept compels. Fail forward. You'll have what you need when it matters.
 
 **"The GM is trying to screw me with compels."** Compels are offers, not punishments. The GM says "your Trouble makes this situation interesting" and you get paid Focus for accepting. You can always refuse — it just costs 1 Focus. The best compels make the story better for everyone, including you.
 
@@ -588,7 +588,7 @@ The interplay with the other two sample characters is deliberate. Aldric protect
 3. **Character Phase — The Powers**
    - Distribute skill array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
    - Write 3 Powers (use examples in this kit or invent your own)
-   - Take 3 Focus tokens and 3 PP tokens
+   - Take 3 Focus tokens and 3 Power tokens
 
 4. **Play Phase**
    - GM places a Scene Facet, describes the opening, asks: "What do you do?"

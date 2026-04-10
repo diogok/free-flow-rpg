@@ -32,8 +32,7 @@ The system's structural identity is built on threes: three Folds, three Sides, t
 | Focus | Clear, strong, no better alternative found |
 | Compel | Clear, strong, no better alternative found |
 | Trouble | Plain English, does its job perfectly |
-| Power | Clear, distinct from Facet |
-| Power Points (PP) | Trying to force PP into the prism metaphor (Heat? Focus?) adds flavor at the cost of clarity |
+| Power (ability + currency) | Clear, distinct from Facet. "Power" now covers both the ability and the currency — like Focus, the word does double duty |
 
 **Considered and discarded for Side**: Spectrum (precise metaphor but long), Band (good but less intuitive for harm), Lens (implies perspective, not harm), Ray (too abstract), Arc (collides with "story arc"), Face (too close to Facet).
 
@@ -95,9 +94,9 @@ Party Bond still lands last (after everyone knows each other's characters). Trou
 ## Starting Powers: 2 → 3
 
 ### Chosen (v6): 3 starting Powers
-Compensates for the lost downside writing (simpler character creation) and the tighter Focus economy. With PP at 3 and 3 Powers, each Power fires exactly once before recovery. Clean tension — you choose which Power matters right now, not whether to use Powers at all.
+Compensates for the lost downside writing (simpler character creation) and the tighter Focus economy. With Power at 3 and 3 Powers, each Power fires exactly once before recovery. Clean tension — you choose which Power matters right now, not whether to use Powers at all.
 
-**Previous**: 2 Powers (v5), reduced from 3 (v4) because unified EP made the economy too tight. With split Focus/PP economies (v5–v6), 3 Powers is sustainable again because Power activation doesn't compete with focuses.
+**Previous**: 2 Powers (v5), reduced from 3 (v4) because unified EP made the economy too tight. With split Focus/Power economies (v5–v6), 3 Powers is sustainable again because Power activation doesn't compete with focuses.
 
 **Tableau impact**: 16 cards at session zero (7 Facets + 2 empty Edge slots + 6 Skill cards + 3 Powers). The old v5 tableau was 15 (7 Aspects + 6 Skills + 2 Powers). One more card, same footprint.
 
@@ -105,9 +104,9 @@ Compensates for the lost downside writing (simpler character creation) and the t
 
 ## Economy: Symmetric 3/9
 
-### Chosen (v6): Focus start 3, max 9. PP start 3, max 9.
+### Chosen (v6): Focus start 3, max 9. Power start 3, max 9.
 
-Both currencies share the same structure. The symmetry is deliberate — it makes the milestone choice (increase Focus or PP) a genuine identity decision rather than an obvious default.
+Both currencies share the same structure. The symmetry is deliberate — it makes the milestone choice (increase Focus or Power) a genuine identity decision rather than an obvious default.
 
 **Why start at 3**: Focus at 3 with 9 Facets creates hunger. Players need compels and failures to fuel their narrative economy. This means the GM's compel engine fires constantly from session one. The economy self-corrects: cautious players stay dry, reckless players swim in Light.
 
@@ -115,21 +114,21 @@ Both currencies share the same structure. The symmetry is deliberate — it make
 
 **Previous Focus values**: AP start 5 / max 7 (v5). EP start 6 / max 8 (v4). FP start 3–6 (v1–v3).
 
-**Previous PP values**: PP start 3 / max 5 (v5).
+**Previous Power values**: Power start 3 / max 5 (v5).
 
 ---
 
-## Milestones: Focus vs PP Growth Axis
+## Milestones: Focus vs Power Growth Axis
 
-### Chosen (v6): Choose +1 starting Focus OR +1 starting PP at each milestone
+### Chosen (v6): Choose +1 starting Focus OR +1 starting Power at each milestone
 
-This replaces the old "+1 permanent AP" (which had no counterpart choice). Now character growth has a direction. Over time, a character's Focus/PP split tells you who they've become mechanically:
+This replaces the old "+1 permanent AP" (which had no counterpart choice). Now character growth has a direction. Over time, a character's Focus/Power split tells you who they've become mechanically:
 
-- **High Focus / Low PP** (e.g., Focus 7 / PP 3): Narrative powerhouse. Focuses and declares constantly. Uses Powers sparingly.
-- **Low Focus / High PP** (e.g., Focus 3 / PP 7): Specialist. Fires Powers every scene. Focuses only when critical.
-- **Balanced** (e.g., Focus 5 / PP 5): Versatile. Neither dominant, but never starved.
+- **High Focus / Low Power** (e.g., Focus 7 / Power 3): Narrative powerhouse. Focuses and declares constantly. Uses Powers sparingly.
+- **Low Focus / High Power** (e.g., Focus 3 / Power 7): Specialist. Fires Powers every scene. Focuses only when critical.
+- **Balanced** (e.g., Focus 5 / Power 5): Versatile. Neither dominant, but never starved.
 
-**Full milestone choice**: Choose one (+1 Focus or +1 PP) AND choose one (new Power or +1 Skill). Clear a Burden. Unlock a mod.
+**Full milestone choice**: Choose one (+1 Focus or +1 Power) AND choose one (new Power or +1 Skill). Clear a Burden. Unlock a mod.
 
 ---
 
@@ -145,7 +144,7 @@ This replaces the old "+1 permanent AP" (which had no counterpart choice). Now c
 | Skills per Side | 3 (3×3 = 9 total) |
 | Powers | 3 |
 | Focus | Start 3, max 9 (3×3) |
-| PP | Start 3, max 9 (3×3) |
+| Power | Start 3, max 9 (3×3) |
 | Hits per Side | 3 slots (3×3 = 9 total) |
 | Burdens max | 3 (1 per Side) |
 | World Facets | 3 (Place, Faction, Threat) |
@@ -320,7 +319,7 @@ One check per roll. Beat = success, miss = failure, doubles = critical. Simplest
 
 ### Economy Evolution
 
-The path from Fate Points to the current Focus/PP split:
+The path from Fate Points to the current Focus/Power split:
 
 | Version | Economy | Problem |
 |---------|---------|---------|
@@ -329,8 +328,8 @@ The path from Fate Points to the current Focus/PP split:
 | v2.2 | FP + resources linked to stunts (3 per stunt) | Elegant but added a calculation step per stunt |
 | v3 | FP + flat 3/3/3 resources | Simpler but still two economies to track |
 | v4 | Unified EP (start 6, max 8) | Maximum tension — one pool, every spend competes. But stunts and invokes drew from the same well, making stunts feel expensive |
-| v5 | Split AP (start 5, max 7) / PP (start 3, max 5) | Narrative and mechanical spending stop competing. But asymmetric values (5/7 vs 3/5) felt arbitrary |
-| **v6** | **Focus (3/9) / PP (3/9)** | **Symmetric. Clean threes. Milestone choice between them is a genuine identity decision.** |
+| v5 | Split AP (start 5, max 7) / Power (start 3, max 5) | Narrative and mechanical spending stop competing. But asymmetric values (5/7 vs 3/5) felt arbitrary |
+| **v6** | **Focus (3/9) / Power (3/9)** | **Symmetric. Clean threes. Milestone choice between them is a genuine identity decision.** |
 
 ### Tabled Ideas (Not Rejected, Just Waiting)
 
@@ -350,5 +349,5 @@ The path from Fate Points to the current Focus/PP split:
 | v2.2 | Skill array 3/2/1+3/2/1, resources linked to stunts, challenge stacks |
 | v3 | Consolidated. Succeed at cost → mod. Resources → flat 3/3/3. Aspects always true. Declare a detail. |
 | v4 | Unified EP. 2 stunts. Universal stunt template. Identity/Edge/Set Up vocabulary. Hits & Burdens (3 domains × 3 slots). Healing dial. Minor milestones removed. |
-| v5 | Renamed to Flashpoint. Split AP/PP economy. 9 skills (3 Pillars × 3). Genre-defined skills. Powers replace Stunts. Advantage replaces Edge. Failure = gain 1 AP. |
-| **v6** | **Renamed to Three Fold Prism. Full vocabulary overhaul (Facet/Side/Fold/Spark/Focus). Identity exploded into Trait/Role/Root. 9 Facets in 3 Folds. Downsides removed. Edge Fold emergent. 3 starting Powers. Focus/PP symmetric at 3/9. Milestone growth axis (Focus vs PP). Focus before (+1D6) / after (+2). Crit dial (Heroic/Standard/Gritty).** |
+| v5 | Renamed to Flashpoint. Split AP/Power economy. 9 skills (3 Pillars × 3). Genre-defined skills. Powers replace Stunts. Advantage replaces Edge. Failure = gain 1 AP. |
+| **v6** | **Renamed to Three Fold Prism. Full vocabulary overhaul (Facet/Side/Fold/Spark/Focus). Identity exploded into Trait/Role/Root. 9 Facets in 3 Folds. Downsides removed. Edge Fold emergent. 3 starting Powers. Focus/Power symmetric at 3/9. Milestone growth axis (Focus vs Power). Focus before (+1D6) / after (+2). Crit dial (Heroic/Standard/Gritty).** |

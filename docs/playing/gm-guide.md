@@ -165,22 +165,22 @@ Watch the Focus tokens on the table.
 
 Three Fold Prism gives you six NPC templates. Here's when to use each.
 
-**Mook** (1 Facet, +2, 1 Hit, 0 PP/Focus)
+**Mook** (1 Facet, +2, 1 Hit, 0 Power/Focus)
 The disposable threat. Guards, grunts, wildlife, minor obstacles. A Mook goes down in one Hit. They exist to be swept aside, to demonstrate the PCs' competence, and to create volume in a fight. Never use a single Mook — they're meant for Mobs. A lone Mook is just a speed bump.
 
-**Hitter** (2 Facets, +4/+2, 2 Hits, 1 PP, 1 Focus)
+**Hitter** (2 Facets, +4/+2, 2 Hits, 1 Power, 1 Focus)
 The dangerous individual. An assassin, a skilled duelist, a pack alpha. A Hitter can't take much punishment, but that +4 skill and 1 Power mean they hit hard. Use Hitters as the "mini-boss" in a scene — the one enemy that demands respect. Two or three Hitters alongside a Mob of Mooks is a classic fight structure.
 
-**Tank** (2 Facets, +4/+2, 3 Hits + Burden, 1 PP, 1 Focus)
+**Tank** (2 Facets, +4/+2, 3 Hits + Burden, 1 Power, 1 Focus)
 The wall. A heavily armored knight, a cybernetic enforcer, a creature that just won't die. Tanks get The Choice, which means they can take a Burden and keep fighting. Use Tanks when you want a fight that lasts — when the players need to wear something down. A Tank holding a chokepoint while Mooks flank is a great tactical scenario.
 
-**Talker** (3 Facets, +4/+3, 2 Hits, 1 PP, 2 Focus)
+**Talker** (3 Facets, +4/+3, 2 Hits, 1 Power, 2 Focus)
 The social threat. A politician, a cult leader, a con artist, an information broker. Talkers have 3 Facets and 2 Focus, which means they're focusing almost every roll in a social encounter. They're not physically tough — 2 Hits and they're Down — but in their element, they're formidable. Use Talkers for investigation scenes, negotiations, and any situation where words are weapons. A Talker is often more dangerous than a Hitter because they attack the Social Side, where most PCs are weakest.
 
-**Supporter** (2 Facets, +3/+2, 2 Hits, 1 PP, 1 Focus)
+**Supporter** (2 Facets, +3/+2, 2 Hits, 1 Power, 1 Focus)
 The force multiplier. A battlefield medic, a hacker providing overwatch, a bard buffing allies. Supporters have a Set Up Power, which means they create Sparks for their side. A Supporter behind a Mob of Mooks is nasty — the Supporter creates a Spark ("Coordinated Assault"), and the Mooks focus it for free. Use Supporters to make otherwise simple encounters unpredictable.
 
-**Boss** (5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 PP, 3 Focus)
+**Boss** (5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Power, 3 Focus)
 The climax. A Boss gets **2 actions per round**, 5 Facets, and 3 Focus. That's enough to focus on almost every roll and compel player Facets in return. Bosses should feel overwhelming. They should force the players to coordinate, spend resources, and make hard choices.
 
 ### Building NPCs Quickly
@@ -394,19 +394,19 @@ When in doubt, say yes and adjust later. Powers can be rewritten between session
 
 Powers create two kinds of impact, and the distinction matters.
 
-**Narrative permission**: The Power's existence means the character can do something others can't, even without spending PP. A character with a "When I speak to animals, they understand me" Power can always attempt to communicate with animals. The Power grants the permission; the PP buys the guaranteed success.
+**Narrative permission**: The Power's existence means the character can do something others can't, even without spending Power. A character with a "When I speak to animals, they understand me" Power can always attempt to communicate with animals. The Power grants the permission; the Power buys the guaranteed success.
 
-**Mechanical effect**: The +2, the skill swap, the automatic Spark — these are what the PP buys. Without spending PP, the Power still grants narrative permission (you can try to speak to animals with a normal roll), but the mechanical bonus requires activation.
+**Mechanical effect**: The +2, the skill swap, the automatic Spark — these are what the Power buys. Without spending Power, the Power still grants narrative permission (you can try to speak to animals with a normal roll), but the mechanical bonus requires activation.
 
-This distinction matters because players sometimes ask "Can I do the thing my Power does, but without spending PP?" The answer is usually yes, but they roll normally without the bonus. The Power makes it automatic or enhanced. The Facet makes it possible.
+This distinction matters because players sometimes ask "Can I do the thing my Power does, but without spending Power?" The answer is usually yes, but they roll normally without the bonus. The Power makes it automatic or enhanced. The Facet makes it possible.
 
-### Focus-for-PP Substitution
+### Focus-for-Power Substitution
 
-Every Power is a Facet, and Focus can substitute for PP at a 1:1 rate. This means a player can always fire a Power, even when out of PP, by spending Focus instead.
+Every Power is a Facet, and Focus can substitute for Power at a 1:1 rate. This means a player can always fire a Power, even when out of Power, by spending Focus instead.
 
-This substitution should feel dramatic, not routine. When a player spends Focus to fuel a Power, narrate it as digging deeper, pushing past their limits, drawing on willpower instead of training. "You're out of PP. Your Shield Wall should be spent. But you grit your teeth, plant your feet, and the wall holds — pure stubbornness." That's Focus (narrative willpower) replacing PP (mechanical ability).
+This substitution should feel dramatic, not routine. When a player spends Focus to fuel a Power, narrate it as digging deeper, pushing past their limits, drawing on willpower instead of training. "You're out of Power. Your Shield Wall should be spent. But you grit your teeth, plant your feet, and the wall holds — pure stubbornness." That's Focus (narrative willpower) replacing Power (mechanical ability).
 
-If a player is routinely substituting Focus for PP, they might want to invest their next Milestone into +1 starting PP rather than +1 starting Focus.
+If a player is routinely substituting Focus for Power, they might want to invest their next Milestone into +1 starting Power rather than +1 starting Focus.
 
 ---
 
@@ -420,7 +420,7 @@ An arc is complete when a major question is answered, a major threat is resolved
 
 In practice, arcs usually take 3-6 sessions. Some are shorter (a tightly focused one-shot arc), some are longer (a campaign-spanning mystery). You'll know when an arc ends because the table exhales. There's a sense of resolution before the next question opens up.
 
-**Don't award Milestones too frequently.** If every session ends with a Milestone, growth is too fast — characters outpace the challenges you can throw at them, and the choice between Focus and PP stops feeling meaningful because they'll eventually max both.
+**Don't award Milestones too frequently.** If every session ends with a Milestone, growth is too fast — characters outpace the challenges you can throw at them, and the choice between Focus and Power stops feeling meaningful because they'll eventually max both.
 
 **Don't award Milestones too rarely.** If players go 8+ sessions without growth, the game feels static. Characters should evolve at the pace of the story, not the pace of a treadmill.
 
@@ -428,7 +428,7 @@ In practice, arcs usually take 3-6 sessions. Some are shorter (a tightly focused
 
 Each character gets four things:
 
-1. **Choose one: +1 starting Focus OR +1 starting PP.** This is the identity axis. Each choice tells you who the character is becoming.
+1. **Choose one: +1 starting Focus OR +1 starting Power.** This is the identity axis. Each choice tells you who the character is becoming.
 2. **Choose one: a new Power OR +1 to a Skill (max +5).** Breadth vs. depth.
 3. **Clear a Burden narratively.** The arc's resolution allows the wound to heal — if the fiction supports it.
 4. **Unlock 1 optional mod.** You decide which mods to offer. See below.
@@ -442,13 +442,13 @@ Mods are table-wide rules that add complexity. Don't dump them all on the table 
 - **Challenge Stacks**: Offer this when you have a heist, a chase, or a ritual that needs more structure than a single roll. It's a tool for specific scenes, not a permanent change.
 - **Safe Focus**: Offer this if your table consistently finds before-focusing too risky and never uses it. Safe Focus makes after-focusing (+3) more competitive with before-focusing (average +3.5), which shifts the game toward tactical certainty.
 
-### The Focus vs. PP Growth Axis
+### The Focus vs. Power Growth Axis
 
-Over several Milestones, each character's Focus/PP split tells a story:
+Over several Milestones, each character's Focus/Power split tells a story:
 
-- **Focus 7 / PP 3**: This character is a narrative powerhouse. They focus constantly, declare facts, refuse compels at will. They use Powers sparingly — one per scene at most. They shape the world through who they are.
-- **Focus 3 / PP 7**: This character is a specialist. They fire Powers every scene, often multiple times. They focus only in critical moments. They define themselves by what they can do.
-- **Focus 5 / PP 5**: This character is versatile. Never starved for either resource, but never dominant in either mode. Adaptable.
+- **Focus 7 / Power 3**: This character is a narrative powerhouse. They focus constantly, declare facts, refuse compels at will. They use Powers sparingly — one per scene at most. They shape the world through who they are.
+- **Focus 3 / Power 7**: This character is a specialist. They fire Powers every scene, often multiple times. They focus only in critical moments. They define themselves by what they can do.
+- **Focus 5 / Power 5**: This character is versatile. Never starved for either resource, but never dominant in either mode. Adaptable.
 
 Point this out to players. "You've taken Focus twice in a row. You're becoming more of a narrative character — your Facets are going to dominate your play. Is that the direction you want?" Help them make the choice intentionally.
 
@@ -482,7 +482,7 @@ These aren't part of the Three Fold Prism rules — they're table tools that wor
 Some groups don't have the same players every session. Three Fold Prism supports this by design:
 
 - Characters are self-contained on cards. A player who misses a session takes their cards home.
-- Session-end resets (Focus and PP return to starting values) mean no one is disadvantaged by missing a session.
+- Session-end resets (Focus and Power return to starting values) mean no one is disadvantaged by missing a session.
 - World Facets and Scene Facets are shared knowledge — a returning player can look at the table and know where the story is.
 - Facet rewriting between sessions lets a player update their character to reflect what happened while they were away.
 
@@ -550,7 +550,7 @@ Use this at the start and end of each session.
 
 ### Start of Session
 
-- [ ] Review each PC's tableau: Facets, Hits, Burdens, Focus, PP
+- [ ] Review each PC's tableau: Facets, Hits, Burdens, Focus, Power
 - [ ] Note which Facets you want to target for compels this session
 - [ ] Prepare 1-2 Scene Facets for your opening scene
 - [ ] Check the healing dial — which Hits carried over?
@@ -559,7 +559,7 @@ Use this at the start and end of each session.
 ### End of Session
 
 - [ ] Reset Focus to starting values
-- [ ] Reset PP to starting values
+- [ ] Reset Power to starting values
 - [ ] Apply healing dial to remaining Hits
 - [ ] Allow one Facet rewrite per character
 - [ ] Allow Edge Fold slots to be filled if something emerged

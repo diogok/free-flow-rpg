@@ -13,7 +13,7 @@
 - [ ] Skill cards sorted by Side and rating (+1/+2/+3)
 - [ ] Skill Allocation Guide (1) + Power Reference (1)
 - [ ] Focus tokens (9/player + 15–20 GM pool)
-- [ ] PP tokens (9/player)
+- [ ] Power tokens (9/player)
 - [ ] Pencils, scratch paper
 
 ---
@@ -96,7 +96,7 @@ Then deal **2 blank Free Facet cards** (F.8, F.9) into each player's Edge Fold.
 
 ### Tokens
 - 3 Focus tokens per player
-- 3 PP tokens per player
+- 3 Power tokens per player
 
 ---
 
@@ -109,7 +109,7 @@ EDGE:    [Trouble]     [___blank___] [___blank___]
 SKILLS:  [+3] [+2] [+2] [+1] [+1] [+1]  (3 gaps)
 POWERS:  [Power 1]     [Power 2]     [Power 3]
 
-Focus: ooo    PP: ooo
+Focus: ooo    Power: ooo
 ```
 
 ---

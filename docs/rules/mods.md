@@ -20,7 +20,7 @@ Point-buy Powers using an Effect + Scope system (Personal / Reach / Wide). Repla
 
 ## Genre Resource Tracks
 
-Split PP into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
+Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2. Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
 
 ## Safe Focus
 

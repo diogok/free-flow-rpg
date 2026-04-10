@@ -18,7 +18,7 @@ This creates tactical decisions. Do you hand the initiative to your ally so they
 
 Spend your turn to give an ally **+1 on their next roll**. No roll needed from you. Up to three characters can Help the same ally, for a maximum bonus of **+3**.
 
-Helping is free (no Focus or PP cost), reliable (no roll to fail), and available to everyone. It's the simplest form of teamwork, and it's powerful — three helpers turn a standard roll into a near-guaranteed success.
+Helping is free (no Focus or Power cost), reliable (no roll to fail), and available to everyone. It's the simplest form of teamwork, and it's powerful — three helpers turn a standard roll into a near-guaranteed success.
 
 ### Set Up for the Team
 

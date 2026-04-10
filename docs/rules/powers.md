@@ -1,6 +1,6 @@
 # Powers
 
-Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 PP** to activate and follows a simple template:
+Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 Power** to activate and follows a simple template:
 
 > **"When I ___, I can ___."**
 
@@ -18,11 +18,11 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ## Starting Powers
 
-Characters start with **3 Powers**. Each is written on its own card. With PP starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
+Characters start with **3 Powers**. Each is written on its own card. With Power starting at 3, you can fire each Power exactly once before per-scene recovery kicks in — choose which matters most right now.
 
 ## Powers Are Facets
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending PP). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 PP), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
 
 ## Anyone Can Try
 

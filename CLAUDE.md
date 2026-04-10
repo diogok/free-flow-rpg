@@ -20,8 +20,7 @@ Three Fold Prism is a tabletop RPG system, currently at v6. This project contain
 | Spark | ~~Advantage, Edge~~ |
 | Focus (noun: currency) | ~~AP, EP, Fate Points~~ |
 | Focus (verb: channel a Facet) | ~~Invoke~~ |
-| Power ("When I ___, I can ___") | ~~Stunt~~ |
-| PP (Power Points) | — |
+| Power (ability: "When I ___, I can ___"; currency for activating Powers) | ~~Stunt, PP, Power Points~~ |
 | Hit | ~~Condition~~ |
 | Burden | ~~Consequence~~ |
 
@@ -31,7 +30,7 @@ Three Fold Prism is a tabletop RPG system, currently at v6. This project contain
 2. **Cards teach rules.** Every card is self-explanatory. No rulebook lookups during play.
 3. **Readability over density.** Minimum 8pt on cards. If it doesn't fit one card legibly, split into two.
 4. **Fiction first.** Facets are always true regardless of mechanics.
-5. **Two economies, never one.** Focus (narrative) and PP (powers) are deliberately separate. The split is a core design pillar — don't merge them.
+5. **Two economies, never one.** Focus (narrative) and Power (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 6. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 7. **Visible state.** All game state is physically on the table.
 8. **~30 minute session zero.** Don't add complexity to character creation.
