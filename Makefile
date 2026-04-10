@@ -1,4 +1,4 @@
-.PHONY: serve build clean setup
+.PHONY: serve build clean setup pdfs
 
 # Link printable HTML sheets into docs for serving
 setup:
@@ -14,3 +14,10 @@ build: setup
 
 clean:
 	rm -rf site docs/sheets
+
+# Generate PDF versions of printable sheets
+pdfs:
+	uv run generate_pdfs.py
+
+static:
+	python3 -m http.server  8001
