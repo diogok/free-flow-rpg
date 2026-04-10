@@ -1,7 +1,8 @@
-# Three Fold Prism — Session Zero Script (Full)
+# Session Zero
 
 > A complete, read-aloud GM script for running session zero.
-> Print this and run a session cold.
+>
+> This is an example on how to run your session zero, feel free to do your own way.
 
 ---
 
@@ -17,8 +18,6 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 - [ ] **Pencils** — one per player
 - [ ] **Scratch paper or index cards** — for World tags, Scene tags, and Sparks during play
 - [ ] **This script** — or your own notes from it
-
-> **Card Edition?** If you're running the [Card Edition](card-edition.md), see that guide for the full card preparation checklist and dealing sequence. The process below works with just character sheets and tokens.
 
 ---
 
@@ -87,22 +86,26 @@ Then briefly introduce Facets:
 
 Present the genre options to the table. You can list them verbally, write them on the board, or use the genre table from the rules.
 
-### What to Say
+#### What to Say
 
-> "Each of these cards is a genre — a kind of story we could tell. High Fantasy, Cyberpunk, Space Opera, Urban Horror, and more. Pick one up, read it, pass it around. We're going to choose one together."
+> "Let's pick the kind of story we could tell. High Fantasy, Cyberpunk, Space Opera, Urban Horror, or other."
 >
-> "The genre sets three things: the nine skills your characters can have, the tone of the story, and how dangerous the world is. If none of these feel right, we can mix and match or make up our own."
+> "The genre sets three things: the nine skills your characters can have, the tone of the story, and how dangerous the world is."
 
-### What to Wait For
+#### What to Wait For
 
-Give the group 2–3 minutes to browse, discuss, and settle on a genre. Common patterns:
+Give the group 2–3 minutes to browse, discuss, and settle on a genre. 
+
+Common patterns:
+
 - One player is immediately excited about a genre. Others rally around it.
 - Two genres appeal equally. Suggest blending ("Cyberpunk with magic? That's just a different flavor of the same skills — let's pick skills from both").
 - Nobody commits. Ask: "What kind of character do you want to play? Let's find the genre that fits."
 
-### What to Do
+#### What to Do
 
 Once a genre is chosen, note the following where everyone can see them:
+
 - The genre name
 - The nine skills (three Physical, three Mental, three Social)
 - The tone
@@ -110,9 +113,9 @@ Once a genre is chosen, note the following where everyone can see them:
 
 Read the skills aloud as you write them.
 
-> "Our Physical skills are ___, ___, and ___. Mental: ___, ___, ___. Social: ___, ___, ___. Nine skills total. Every roll you make will use one of these."
+> "Our Physical skills are \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_. Nine skills total. Every roll you make will use one of these."
 
-### Tips
+#### Tips
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is three per Side, nine total.
 - The healing dial matters. Explain it briefly: "Heroic means you bounce back fast. Lethal means injuries stick around. This shapes how dangerous the game feels."
@@ -122,13 +125,13 @@ Read the skills aloud as you write them.
 
 Prepare three index cards, sticky notes, or a shared space to write the World tags.
 
-### What to Say
+#### What to Say
 
 > "Now we're going to build three facts about this world — things everyone knows. These are World Facets. Like character Facets, they're always true, and they'll come up during play. We're going to fill these in together."
 
 > "First: **A Place Everyone Knows.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest — somewhere that matters. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of. What comes to mind?"
 
-### What to Wait For
+#### What to Wait For
 
 Let the table riff. Someone will throw out an idea. Others will build on it. Write down what the group agrees on. Don't overthink it — the first good idea is usually the right one.
 
@@ -138,7 +141,7 @@ Same process. Let the table talk, then capture the answer.
 
 > "Last: **A Threat or Mystery.** What's the biggest danger or unanswered question in this world right now? Something everyone is worried about, scared of, or trying to solve."
 
-### Tips
+#### Tips
 
 - World Facets don't need to be perfect. They're seeds, not blueprints. You'll develop them during play.
 - If a player is quiet, ask them directly: "What do you think? What would make this world feel real?"
@@ -163,11 +166,11 @@ This is the heart of session zero. The order is deliberate: each Facet builds on
 
 > "I'm going to walk you through your Facets one at a time. I'll tell you what each one is, you'll write it on your character sheet, then read it aloud to the table. Everyone shares before we move on. This is how we learn about each other's characters."
 
-### Card 1: Trait (Self Fold)
+### Self: Trait
 
 Have each player find the **Trait** line on their character sheet (Self Fold).
 
-### What to Say
+#### What to Say
 
 > "Your Trait is one word that defines your personality — an adjective. If someone had to describe you in a single breath, what word would they reach for?"
 >
@@ -175,7 +178,7 @@ Have each player find the **Trait** line on their character sheet (Self Fold).
 >
 > "Don't overthink it. Pick the first word that excites you. You can always refine between sessions."
 
-### What to Wait For
+#### What to Wait For
 
 Give players 30–60 seconds. Some will know immediately. Others will deliberate. If someone is stuck:
 
@@ -185,17 +188,17 @@ Once everyone has written, go around the table:
 
 > "Read your Trait aloud. Just the word."
 
-### Tips
+#### Tips
 
 - Traits with a built-in downside are the most fun to play. "Stubborn" is both a strength and a weakness. "Perfect" is neither.
 - If someone picks a purely positive word like "Brave" or "Kind," don't correct them — the GM can compel bravery into recklessness and kindness into vulnerability.
 - Celebrate each Trait briefly. "Oh, Paranoid — I can already see the compels." This sets the tone that compels are fun, not punishment.
 
-### Card 2: Role (Self Fold)
+### Self: Role
 
 Move to the **Role** line on the character sheet (Self Fold).
 
-### What to Say
+#### What to Say
 
 > "Your Role is what you do — your vocation, calling, or function. Not a class or a category, but something specific to your character."
 >
@@ -203,22 +206,22 @@ Move to the **Role** line on the character sheet (Self Fold).
 >
 > "Your Role says something about your competence. If your Role is Hacker, nobody questions whether you know your way around a network."
 
-### What to Wait For
+#### What to Wait For
 
 Same rhythm. Write, then share aloud. Together with the Trait, characters start to take shape:
 
 > "So we have a Paranoid Hacker and a Stubborn Shield-Bearer. Already interesting."
 
-### Tips
+#### Tips
 
 - Roles should feel specific. "Warrior" works but "Shield-Bearer" or "Blade Dancer" tells a better story.
 - If two players pick similar Roles, that's fine — or even great. Two healers who disagree on methods is a story.
 
-### Card 3: Root (Self Fold)
+### Self: Root
 
 Move to the **Root** line (Self Fold).
 
-### What to Say
+#### What to Say
 
 > "Your Root is where you come from or what shaped you. It grounds you in the world we just built."
 >
@@ -226,22 +229,22 @@ Move to the **Root** line (Self Fold).
 >
 > "Look at the World Facets on the table. Your Root can connect to them — or deliberately contrast with them. Maybe you're from the Place Everyone Knows. Maybe you're from somewhere nobody's heard of."
 
-### What to Wait For
+#### What to Wait For
 
 Sharing Roots often sparks conversation. Players start connecting their backstories. Encourage it, but keep it brief — the cards will do more work soon.
 
-### Tips
+#### Tips
 
 - The Self Fold now reads as a single identity: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
   > "Notice how your three Self Fold Facets read together like a title. But each one is separate — each one can be focused independently, and the GM can compel each one separately."
 - This is a good moment to briefly reinforce what Facets do:
   > "Remember: Facets are always true. If your Root says you're from the Thornwall Marches, that's a fact — people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
 
-### Card 4: World Bond (Bonds Fold)
+### Bonds: World
 
 Move to the **World Bond** line (Bonds Fold).
 
-### What to Say
+#### What to Say
 
 > "Now we're moving to the Bonds Fold — your connections. Your World Bond ties you to someone or something in the world. Look at the World Facets we created: the place, the faction, the threat. Pick one, or pick something else that exists in this world."
 >
@@ -249,21 +252,21 @@ Move to the **World Bond** line (Bonds Fold).
 >
 > "Examples: 'The Iron Covenant : Grudging Respect.' 'The Burned Library : Guilt.' 'Commander Voss : Fear.'"
 
-### What to Wait For
+#### What to Wait For
 
 This card takes a bit longer. Players are making a choice about how their character fits into the setting. Give them a minute.
 
-### Tips
+#### Tips
 
 - Encourage connections to the World Facets the group just created. If someone writes a World Bond to the Faction That Matters, that faction is immediately more real.
 - The "feeling" half is the important part for play. It's what the GM compels. "The Iron Covenant" is a fact. "Grudging Respect" is a story hook.
 - If a player creates a new NPC or faction for their World Bond, write it down. You just got free world-building.
 
-### Card 5: Drive (Bonds Fold)
+### Bonds: Drive
 
 Move to the **Drive** line (Bonds Fold).
 
-### What to Say
+#### What to Say
 
 > "Your Drive is what motivates you right now. Not your life's purpose — your current goal. What's pushing you forward today?"
 >
@@ -271,44 +274,21 @@ Move to the **Drive** line (Bonds Fold).
 >
 > "Drives can change between sessions. What matters is what your character wants right now, at the start of this story."
 
-### What to Wait For
+#### What to Wait For
 
 Drives often align with or respond to the World Facets. If the Threat is "The Blight Is Spreading," someone's Drive might be to stop it.
 
-### Tips
+#### Tips
 
 - Drives give you plot threads. Write them down in your notes. Each Drive is a potential adventure hook.
 - If a Drive is too vague ("Be a hero"), nudge toward specificity: "A hero how? What does that look like? What's the first step?"
 - If a Drive is too narrow ("Buy a new sword"), it might resolve in one scene. Suggest something with more legs.
 
-### Card 6: Trouble (Edge Fold)
-
-Move to the **Trouble** line (Edge Fold).
-
-### What to Say
-
-> "Now for the Edge Fold. Your Trouble is what keeps getting you into problems. It's the thing about you that makes life harder — and the game more interesting."
->
-> "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
->
-> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will compel it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or refuse it and spend 1 Focus token. Either way, your Trouble makes the game better."
-
-### What to Wait For
-
-Some players write Trouble easily — they already know their character's flaw. Others hesitate because they don't want a "weakness." Reassure them:
-
-> "Trouble isn't a penalty. It's a feature. The more your Trouble fires, the more Focus you earn, and the more powerful your character becomes in the moments that matter. The best Troubles come up constantly."
-
-### Tips
-
-- Good Troubles have a clear trigger. "I have a dark past" is hard to compel. "I can't walk away from someone in need" fires every session.
-- Trouble is the only Edge Fold Facet required at session zero. Emphasize this — the other two slots are intentionally blank.
-
-### Card 7: Party Bond (Bonds Fold — LAST)
+### Bonds: Party
 
 This comes last for a reason. Now move to the **Party Bond** line (Bonds Fold).
 
-### What to Say
+#### What to Say
 
 > "Last one for now. Your Party Bond connects you to another player's character. Look around the table. You've heard everyone's Trait, Role, Root, and Trouble. You know who these people are."
 >
@@ -318,30 +298,53 @@ This comes last for a reason. Now move to the **Party Bond** line (Bonds Fold).
 >
 > "The feeling doesn't have to be positive. Tension is interesting. Debt is interesting. Admiration, jealousy, protectiveness, unease — all interesting."
 
-### What to Wait For
+#### What to Wait For
 
 This is often the most fun card. Players laugh, point at each other, negotiate. Give it time. If someone can't decide, suggest:
 
 > "Who at this table does your character have the strongest reaction to? Write that."
 
-### Tips
+#### Tips
 
 - Party Bonds create instant PC-to-PC dynamics. The first scene of play will feel richer because of them.
 - If two players bond to each other, that's great — a mutual connection is twice as useful.
 - If one player character has no bonds pointing at them, gently suggest someone redirect. Everyone should be connected.
 - **Connections form a web, not a list.** The strongest tables have bonds that reference each other's Traits and Troubles: "Marcus : He reminds me of someone I failed" uses the other character's identity as raw material. If three players form a triangle (A→B, B→C, C→A), every scene has at least one bond in play. Encourage players to look at what's already been written and build their bond from it.
 
+### Edge: Trouble
+
+Move to the **Trouble** line (Edge Fold).
+
+#### What to Say
+
+> "Now for the Edge Fold. Your Trouble is what keeps getting you into problems. It's the thing about you that makes life harder — and the game more interesting."
+>
+> "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
+>
+> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will compel it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or refuse it and spend 1 Focus token. Either way, your Trouble makes the game better."
+
+#### What to Wait For
+
+Some players write Trouble easily — they already know their character's flaw. Others hesitate because they don't want a "weakness." Reassure them:
+
+> "Trouble isn't a penalty. It's a feature. The more your Trouble fires, the more Focus you earn, and the more powerful your character becomes in the moments that matter. The best Troubles come up constantly."
+
+#### Tips
+
+- Good Troubles have a clear trigger. "I have a dark past" is hard to compel. "I can't walk away from someone in need" fires every session.
+- Trouble is the only Edge Fold Facet required at session zero. Emphasize this — the other two slots are intentionally blank.
+
 ### The Blank Slots
 
 Point out the two **Free Facet** lines on the character sheet (Edge Fold).
 
-### What to Say
+#### What to Say
 
 > "These last two spots in your Edge Fold stay blank for now. These are your Free Facet slots. During play, when you discover something about your character — a signature item, a catchphrase, a secret, a reputation — you write it here and it's immediately a Facet."
 >
 > "Don't worry about your character being 'incomplete.' Seven Facets is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
 
-### Tips
+#### Tips
 
 - Some players will want to fill these immediately. Gently redirect: "Save them. The best Free Facets are the ones you discover in play."
 
@@ -367,7 +370,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 ### Step 1: Assign Skills
 
-### What to Say
+#### What to Say
 
 > "You have nine skills — the ones we named when we picked our genre. Now you decide how good your character is at each one."
 >
@@ -375,19 +378,19 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 >
 > "Your +3 is what you're best at — what people come to you for. Your zeros are where you genuinely struggle. A scholar with Combat 0, Stealth 0, and Endurance 0 is in real trouble when the fighting starts. Those gaps matter — they're what make teamwork essential."
 
-### What to Wait For
+#### What to Wait For
 
 Give players a minute or two. This is usually fast — most players know what their character is good at.
 
-### What to Do
+#### What to Do
 
 Once a player has assigned their numbers, have them write each skill and its rating on their character sheet.
 
-### What to Say About the Zeros
+#### What to Say About the Zeros
 
 > "Skills rated +0 are still skills — you just don't have any training. Those gaps show your weaknesses at a glance. When you look at your sheet, you can immediately see what you can and can't do."
 
-### Tips
+#### Tips
 
 - Players sometimes want to put all their high skills in one Side. That's a valid character choice, but warn them: "If all your high skills are Physical, you'll struggle in Mental and Social situations. That can be fun if you lean into it."
 - The +0 gaps are important for table dynamics. If nobody has high Social skills, social encounters will require creative Facet use and teamwork. That's a feature, not a problem.
@@ -397,7 +400,7 @@ Once a player has assigned their numbers, have them write each skill and its rat
 
 Have each player find the Powers section on their character sheet.
 
-### What to Say
+#### What to Say
 
 > "Powers are your special abilities — the things only your character can do. Each Power follows one template:"
 >
@@ -417,13 +420,13 @@ Give some example effects:
 >
 > "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character. Discuss it with me."
 
-### What to Wait For
+#### What to Wait For
 
 Powers take the longest of any step in this Phase. Players want to get these right. Give them 2–3 minutes.
 
 > "You have three Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
 
-### Tips
+#### Tips
 
 - The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
 - Powers are also Facets. Mention this:
@@ -433,7 +436,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 
 ### Step 3: Take Tokens
 
-### What to Say
+#### What to Say
 
 > "Take 3 Focus tokens and 3 Power tokens. Keep them visible in front of you."
 >
@@ -443,7 +446,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 >
 > "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
 
-### Character Sheet Check
+#### Character Sheet Check
 
 Each player's character sheet should now be complete:
 

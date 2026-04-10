@@ -60,9 +60,9 @@ nav:
     - NPCs: rules/npcs.md
     - Character Growth: rules/growth.md
     - Optional Mods: rules/mods.md
-  - Playing:
+  - Gameplay:
     - Session Zero: playing/session-zero.md
-    - First Session Guide: playing/first-session.md
+    - Session One: playing/first-session.md
     - Quick Reference: playing/session-zero-quick.md
     - GM Guide:
       - Running the Game: playing/gm-guide/index.md

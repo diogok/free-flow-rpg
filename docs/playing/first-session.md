@@ -1,97 +1,18 @@
 # First Session Guide
 
 > How to teach Three Fold Prism as you play it.
-> Session zero builds the world and characters. This guide covers what happens next.
-
----
-
-## Philosophy: Learn by Playing
-
-Three Fold Prism is designed so players never need to read a rulebook. The fiction triggers mechanics, and rules are introduced at the moment they become relevant. But that only works if the GM controls **when** each rule appears.
-
-Three principles:
-
-1. **Distribute teaching.** The GM is not the sole teacher. Each player reads and explains one rule during session zero. Reading a rule aloud to others is the fastest way to internalize it.
-2. **Fiction triggers rules.** Don't explain Focus before anyone has rolled. Don't explain Compels before one fires. Introduce each mechanic at the moment it becomes real.
-3. **Build confidence first.** The first roll should succeed. The first failure should feel rewarding. The first Compel should feel like story, not punishment. Sequence your scenes to make the system feel good before it feels complex.
-
----
-
-## Round-the-Table Teaching (Session Zero)
-
-Instead of the GM explaining every rule, break session zero into teaching moments and rotate them around the table. Each player becomes the "expert" on the rule they read.
-
-### The Rotation
-
-Go around the table. Each person reads one block, explains it in their own words, then the group moves on.
-
-| # | Who | What They Explain |
-|---|-----|-------------------|
-| 1 | GM | **How This Works** — "I'll walk you through the rules one at a time. No rulebook needed." Then run the CATS safety check. |
-| 2 | Player A | **The Roll** — "2D6 + Skill vs. target. Default 9. Fail and you gain 1 Focus." |
-| 3 | Player B | **Facets** — "Short phrases that are always true. No roll, no cost. You're about to create seven." |
-| 4 | Player C | **The World** — "Before characters, we build the world. Genre, nine skills, three truths." Then the GM leads world-building. |
-| 5 | Player D | **Skills** — "Nine skills, array 3/2/2/1/1/1/0/0/0. Gaps show your weaknesses." Everyone assigns skills. |
-| 6 | Next player | **Powers** — "'When I ___, I can ___.' Trigger and effect. Powers are also Facets." Everyone writes Powers. |
-| 7 | Next player | **Two Currencies** — "Focus: narrative fuel. Power: ability fuel. Separate on purpose." Everyone takes tokens. |
-
-In the [Card Edition](card-edition.md), there are dedicated Guide Cards (SZ.1–SZ.7) that the GM passes to each player to read aloud.
-
-### Tips for Readers
-
-- **You don't need to understand it deeply.** You just need to read it clearly. The text above is the script.
-- **Add your own words.** After reading, restate it: "So basically, if I roll and fail, I get a Focus token? Cool."
-- **Ask questions.** If the reader is confused, that's valuable — it tells the GM what to clarify. Better now than mid-scene.
-
----
-
-## What to Teach When
-
-Not all rules belong in session zero. Three tiers of progressive disclosure:
-
-### Tier 1 — Teach at the Table (Session Zero)
-
-These are the concepts players need before play starts. Covered by the round-the-table rotation above.
-
-- The Roll (2D6 + Skill vs. difficulty)
-- What Facets are (always true)
-- The seven starting Facets and what each means
-- Skills and the array
-- Powers and the template
-- Focus and Power tokens (what they are, not every way to spend them)
-
-### Tier 2 — Teach on First Use (First Session)
-
-The GM introduces these when the fiction calls for them. **Don't explain them in advance.** Wait for the moment, then teach.
-
-| Rule | When to Introduce | What to Say |
-|------|-------------------|-------------|
-| **Overcome** | First uncertain action | "Roll 2D6 + your relevant Skill. Beat 9." |
-| **Focus Before/After** | First time a Facet is clearly relevant to a roll | "Your Facet applies here. Spend 1 Focus — before the roll for +1D6, after for +2." |
-| **Failure = Focus** | First failed roll | "You fail — but you gain 1 Focus. That failure just fueled your next big moment." |
-| **Compel** | First time a Trouble (or any Facet) creates a natural complication | "Your Trouble says ___. Here's what happens. Accept = +1 Focus. Refuse = spend 1 Focus." |
-| **Hits** | First time someone takes harm | "Write what happened on your sheet. This is a tag now — always true, can be focused and compelled." |
-| **Help** | First time a player wants to assist | "That's Help. Spend your turn, they get +1. No roll. Max +3 from helpers." |
-| **Use a Power** | First time a player wants to activate a Power | "Spend 1 Power. Read your effect — that's what happens." |
-
-### Tier 3 — Teach When It Happens
-
-These may not come up in the first session. Don't introduce them until they're needed. The rules will come up naturally when the moment arrives.
-
-- **Sparks / Set Up** — When someone tries to create an advantage
-- **Declare** — When a Facet clearly implies a fact about the world
-- **Take a Risk** — When a player volunteers a complication unprompted
-- **The Choice / Down / Burdens** — When a character takes their 4th Hit in a Side
-- **Criticals** — When someone rolls two 6s or two 1s
-- **Success at a Cost** — When someone misses by 1–2
-- **Challenge Stacks** — When a multi-stage challenge fits the fiction
-- **Healing** — When someone needs to recover
+> Session zero builds the world and characters. 
+> This guide covers is a suggestion on what happens next.
 
 ---
 
 ## First Session Blueprint
 
-Five scene types, designed to surface Tier 2 rules in order. This is not a railroad — it's a checklist of situations to engineer. The fiction wraps around them. You don't need all five in the first session, but aim for at least the first four.
+Five scene types, designed to surface rules in order. 
+
+This is not a railroad — it's a checklist of situations to engineer. 
+
+The fiction wraps around them. You don't need all five in the first session, but aim for at least the first four.
 
 ### Scene 1: The Easy Win
 
@@ -175,8 +96,6 @@ Track which rules you've introduced during the first session. Don't force all of
 □ Set Up / Spark  — Someone created a temporary advantage (optional session 1)
 □ Use a Power     — Someone activated a Power (optional session 1)
 ```
-
-In the [Card Edition](card-edition.md), this checklist is a physical card (FS.0) that stays on the table.
 
 ---
 
