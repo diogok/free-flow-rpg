@@ -597,6 +597,8 @@ You don't explain the remaining rules up front. You teach them as they become re
 
 ## Final Notes for the GM
 
+**Use the [First Session Guide](first-session.md).** It covers round-the-table teaching during session zero, which rules to hold back until play, and a scene-by-scene blueprint for introducing mechanics through fiction. Read it before your first game.
+
 **Trust the cards.** The entire system is designed so the cards teach the rules. You don't need to front-load explanations. Deal the card, read the prompt, let the player fill it in. By the end, they know the system — they just don't realize they learned it.
 
 **The blanks are a feature.** Two blank Edge Fold slots and three gaps where +0 skills would be. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, six skill cards, and three Powers is a full starting character. The blanks are room to grow.
