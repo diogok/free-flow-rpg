@@ -301,7 +301,7 @@ The healing dial isn't just a rule — it defines the feel of your campaign. Cho
 
 ### When to Inflict Physical vs. Mental vs. Social Harm
 
-The Side tells you where the harm lands. The skill that caused it is often irrelevant — a fireball (Magic, a Mental skill) deals Physical harm because it burns you, not because Magic is a Mental skill.
+The Side tells you where the harm lands. The skill that caused it is often irrelevant — a fireball (Arcane, a Mental skill) deals Physical harm because it burns you, not because Arcane is a Mental skill.
 
 **Physical harm**: Injury, exhaustion, poison, environmental damage. Use when the body is being hurt.
 
@@ -315,7 +315,7 @@ The Side tells you where the harm lands. The skill that caused it is often irrel
 
 When a character fails a roll by 4 or more, they take two Hits at once — filling two slots on the relevant Side's track. This is a Big Hit.
 
-Use Big Hits when the fiction supports devastating consequences. A warrior failing an Arms roll against a Boss by 4 isn't just hit — they're thrown across the room and land badly. A diplomat failing a Charm roll by 4 doesn't just fail to persuade — they publicly insult the monarch by accident.
+Use Big Hits when the fiction supports devastating consequences. A warrior failing a Fight roll against a Boss by 4 isn't just hit — they're thrown across the room and land badly. A diplomat failing a Charm roll by 4 doesn't just fail to persuade — they publicly insult the monarch by accident.
 
 Big Hits are dramatic moments. Narrate them accordingly. Don't just say "you take two Physical Hits." Say "the creature's tail whips around and catches you across the chest. You slam into the wall. When you look down, you're bleeding from two places."
 
@@ -374,11 +374,11 @@ Use NPC focusing of player-created Sparks when:
 
 **Social**: "All Eyes on the Newcomer," "The Music Is Too Loud to Whisper," "Tension in the Air," "The Clock Is Ticking"
 
-**Supernatural**: "The Veil Is Thin Here," "Magic Crackles in the Air," "Something Watches from the Shadows," "The Walls Are Breathing"
+**Supernatural**: "The Veil Is Thin Here," "Arcane Crackles in the Air," "Something Watches from the Shadows," "The Walls Are Breathing"
 
 ---
 
-## 8. Running Powers and Magic
+## 8. Running Powers and Arcane
 
 ### Adjudicating Custom Powers
 

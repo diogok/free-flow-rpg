@@ -21,7 +21,7 @@
 
 ### Physical Side
 
-**Arms** — Fighting with weapons and shields. Swinging a sword, blocking with a shield, drawing a bow, throwing an axe, disarming an opponent. Roll Arms to attack in melee or at range, to defend against physical attacks, or to judge the quality of a weapon. The warrior's bread and butter.
+**Fight** — Fighting with weapons and shields. Swinging a sword, blocking with a shield, drawing a bow, throwing an axe, disarming an opponent. Roll Fight to attack in melee or at range, to defend against physical attacks, or to judge the quality of a weapon. The warrior's bread and butter.
 
 **Athletics** — Raw physical capability. Climbing castle walls, leaping chasms, swimming rivers, running down a fleeing thief, breaking free of chains. Roll Athletics when the challenge is your body against the world — strength, speed, endurance, and agility that has nothing to do with a weapon in your hand.
 
@@ -33,7 +33,7 @@
 
 **Perception** — Awareness and sensory acuity. Spotting the glint of a blade in the shadows, hearing the scrape of a hidden door, noticing the poison in the wine, reading a room for threats, catching a lie in someone's expression. Roll Perception when the question is whether you notice something before it's too late.
 
-**Magic** — Understanding and wielding arcane forces. Casting spells, identifying enchantments, sensing magical auras, deciphering spell formulae, resisting magical effects, manipulating raw arcane energy. Roll Magic for anything involving learned, studied, or innate arcane power. This is the wizard's primary skill.
+**Arcane** — Understanding and wielding arcane forces. Casting spells, identifying enchantments, sensing magical auras, deciphering spell formulae, resisting magical effects, manipulating raw arcane energy. Roll Arcane for anything involving learned, studied, or innate arcane power. This is the wizard's primary skill.
 
 ### Social Side
 
@@ -49,48 +49,48 @@
 
 High fantasy runs on three traditions of magic. Each is tied to a different Skill, which means each lives on a different Side — arcane magic is Mental, faith is Social, nature magic is Physical. This matters because harm from resisting or losing control of magic routes to that Side's Hit track, and different characters will have different strengths when interacting with each tradition.
 
-Any character can have Powers from any tradition. A ranger might have one Nature Power and one Arms Power. A war-priest might mix Faith and Command. The traditions are flavor and fiction — they tell you which skill applies and what the magic looks like in the world — not locked classes.
+Any character can have Powers from any tradition. A ranger might have one Nature Power and one Fight Power. A war-priest might mix Faith and Command. The traditions are flavor and fiction — they tell you which skill applies and what the magic looks like in the world — not locked classes.
 
 ### How Magic Works in Three Fold Prism
 
 There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 Power to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
 
-Bigger effects come from stacking: activating a Power (1 Power) then focusing a relevant Facet on the same roll (1 Focus) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Power, +2 to Magic for attack) and then focuses "Graduate of the Silver Tower" (1 Focus, +1D6 before) is rolling 3D6 + Magic + 2 — a serious strike.
+Bigger effects come from stacking: activating a Power (1 Power) then focusing a relevant Facet on the same roll (1 Focus) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Power, +2 to Arcane for attack) and then focuses "Graduate of the Silver Tower" (1 Focus, +1D6 before) is rolling 3D6 + Arcane + 2 — a serious strike.
 
 Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks (the optional mod) or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending Power and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
 
 ---
 
-### Arcane Magic (Magic Skill — Mental Side)
+### Arcane Magic (Arcane Skill — Mental Side)
 
-Arcane magic is learned. It comes from study, innate talent honed through practice, or pacts with entities that grant forbidden knowledge. Wizards study in towers. Sorcerers channel raw power through their bloodline. Enchanters weave subtle threads of influence. All roll Magic.
+Arcane magic is learned. It comes from study, innate talent honed through practice, or pacts with entities that grant forbidden knowledge. Wizards study in towers. Sorcerers channel raw power through their bloodline. Enchanters weave subtle threads of influence. All roll Arcane.
 
 Arcane magic is the most flexible tradition. It covers direct damage, protection, deception, information gathering, and reality manipulation. That flexibility is its strength — and its danger. Arcane Powers that fail or crit-fail tend to produce spectacular, unpredictable side effects. The GM should lean into this when compelling a caster's Facets or narrating critical failures.
 
 #### Sample Arcane Powers
 
-**Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Magic for the attack."
+**Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack."
 *Type: Skill bonus. Use: Combat. The classic damage spell — fire, lightning, force, whatever matches the caster's style. Reliable, efficient, and what you reach for when talking has failed.*
 
 **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
 *Type: Spark creation. Use: Combat/Exploration. The magical shield. Anyone can focus the Spark — the warded character gets the first focus free, turning a hit into a near-miss. Disappears when the ward shatters in the fiction.*
 
-**Veil of Illusion** — "When I weave an illusion, I use Magic instead of Charm to deceive."
-*Type: Skill swap. Use: Social/Exploration. Lets a wizard use their best skill where they'd normally be weak. Creating a false face, an illusory wall, phantom sounds — all of it rolls Magic instead of Charm. The deception is magical, not social.*
+**Veil of Illusion** — "When I weave an illusion, I use Arcane instead of Charm to deceive."
+*Type: Skill swap. Use: Social/Exploration. Lets a wizard use their best skill where they'd normally be weak. Creating a false face, an illusory wall, phantom sounds — all of it rolls Arcane instead of Charm. The deception is magical, not social.*
 
-**Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things."
+**Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things."
 *Type: Skill swap. Use: Exploration. Detecting invisible creatures, sensing wards, finding hidden doors sealed by enchantment, reading the residue of old spells. The wizard's investigation tool.*
 
-**Counterspell** — "When I unravel another caster's magic, I get +2 to Magic to resist or dispel."
-*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 Power to oppose with Magic +2. Also used to break enchantments, dispel wards, and undo magical traps.*
+**Counterspell** — "When I unravel another caster's magic, I get +2 to Arcane to resist or dispel."
+*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 Power to oppose with Arcane +2. Also used to break enchantments, dispel wards, and undo magical traps.*
 
-**Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Magic instead of Athletics."
+**Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Arcane instead of Athletics."
 *Type: Skill swap. Use: Combat/Exploration. Move things at a distance. Yank a weapon from an enemy's hand, catch a falling ally, hurl a boulder, hold a door shut. All the physical feats, but from across the room and using your best skill.*
 
 **Lorekeeper's Recall** — "When I consult my arcane memory, I set up a 'The Texts Mentioned This' Spark."
 *Type: Spark creation. Use: Exploration/Social. The wizard remembers a relevant passage, ancient map, or historical precedent. Creates a Spark that anyone in the party can focus — the first use is free, representing the shared knowledge.*
 
-**Circle of Binding** — "When I inscribe a binding circle, I get +2 to Magic to contain or banish a creature."
+**Circle of Binding** — "When I inscribe a binding circle, I get +2 to Arcane to contain or banish a creature."
 *Type: Skill bonus. Use: Combat/Exploration. Trapping demons, holding summoned creatures, sealing rifts. Requires fictional setup — you need time and materials to draw the circle, which means this Power rewards planning over improvisation.*
 
 **Storm of Elements** — "When I unleash raw elemental destruction, I can harm all enemies in the area."
@@ -174,20 +174,20 @@ Nature magic is the most situational tradition. In the wilderness, a druid is un
 Nothing stops a character from taking Powers across traditions. A ranger might carry:
 
 - **Beast Tongue** (Nature) — speaks to animals
-- **Hunter's Mark** — "When I mark a quarry, I set up a 'Marked Prey' Spark on one enemy." (Nature-flavored, but works with Arms too)
+- **Hunter's Mark** — "When I mark a quarry, I set up a 'Marked Prey' Spark on one enemy." (Nature-flavored, but works with Fight too)
 - **Woodland Stride** — "When I move through natural terrain, I use Nature instead of Athletics." (Nature)
 
 A war-priest might carry:
 
 - **Divine Judgment** (Faith) — sacred wrath
-- **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms." (martial)
+- **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight." (martial)
 - **Healing Touch** (Faith) — heals the wounded
 
 A spellblade might carry:
 
-- **Arcane Bolt** (Magic) — ranged attack
-- **Flame-Wreathed Blade** — "When I channel arcane energy through my weapon, I get +2 to Arms for the attack." (Arcane-martial hybrid)
-- **Ward of Shielding** (Magic) — magical defense
+- **Arcane Bolt** (Arcane) — ranged attack
+- **Flame-Wreathed Blade** — "When I channel arcane energy through my weapon, I get +2 to Fight for the attack." (Arcane-martial hybrid)
+- **Ward of Shielding** (Arcane) — magical defense
 
 The three traditions aren't walls — they're flavors. Mix them freely.
 
@@ -197,7 +197,7 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 
 ### Fighter / Warrior
 
-**Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms."
+**Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
 *Type: Skill bonus. Use: Combat. The defender's core. Plant yourself between danger and your friends. The +2 stacks with Facet focuses, making a dedicated defender very hard to get past.*
 
 **Cleaving Strike** — "When I attack with overwhelming force, I can deal harm to two adjacent enemies with one roll."
@@ -209,7 +209,7 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself."
 *Type: Custom effect. Use: Combat. Self-healing, but only Physical. The fighter digs deep — bandages the wound mid-fight, shrugs off the blow, keeps going. Note: self-healing in the system is normally harder, but this Power bypasses that because it's a Power, not a Facet-and-roll.*
 
-**Unyielding Stance** — "When I hold my ground against a charge or push, I use Arms instead of Athletics to resist."
+**Unyielding Stance** — "When I hold my ground against a charge or push, I use Fight instead of Athletics to resist."
 *Type: Skill swap. Use: Combat. You don't budge. A dragon's wing buffet, a giant's slam, a cavalry charge — you plant your feet and hold with martial skill instead of raw strength.*
 
 **Weapon Mastery** — "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Spark."
@@ -217,7 +217,7 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 
 ### Rogue / Thief
 
-**Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Arms."
+**Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Fight."
 *Type: Skill bonus. Use: Combat. The ambush strike. Requires fictional positioning — you need to be hidden, flanking, or otherwise where they don't expect you. The +2 represents lethal precision, not brute force.*
 
 **Lockpick** — "When I work on a lock or mechanical trap, I use Perception instead of Lore to bypass it."
@@ -240,16 +240,16 @@ The three traditions aren't walls — they're flavors. Mix them freely.
 **Hunter's Mark** — "When I mark a quarry, I set up a 'Marked Prey' Spark on one enemy."
 *Type: Spark creation. Use: Combat/Exploration. You study your target — their gait, their habits, their weaknesses. The Spark stays as long as you can see them. Anyone attacking the marked target can focus it.*
 
-**Deadeye** — "When I take careful aim at a distant target, I get +2 to Arms for the ranged attack."
+**Deadeye** — "When I take careful aim at a distant target, I get +2 to Fight for the ranged attack."
 *Type: Skill bonus. Use: Combat. The sniper's shot. Requires a ranged weapon and a moment to aim — if you're in melee, you need to disengage first. The +2 makes rangers terrifying at range.*
 
 **Pathfinder** — "When I navigate through wilderness, I use Nature instead of Perception to find the way."
 *Type: Skill swap. Use: Exploration. You don't search for the path — you read the land. Animal trails, water flow, sun position, wind patterns. Rolls Nature instead of Perception, making a skilled ranger nearly impossible to lose in the wild.*
 
 **Beast Companion** — "When my animal companion acts on my behalf, I use Nature instead of the relevant skill."
-*Type: Skill swap. Use: Combat/Exploration/Social. Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Arms), your horse carries you through danger (Nature instead of Athletics). The companion is a Facet as well — the GM can compel it.*
+*Type: Skill swap. Use: Combat/Exploration/Social. Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Fight), your horse carries you through danger (Nature instead of Athletics). The companion is a Facet as well — the GM can compel it.*
 
-**Ambush** — "When I attack from a prepared position in natural terrain, I get +2 to Arms."
+**Ambush** — "When I attack from a prepared position in natural terrain, I get +2 to Fight."
 *Type: Skill bonus. Use: Combat. Like Backstab, but for the wilderness. You chose the ground, set the trap, waited for the moment. Requires being in natural terrain and having fictional setup — you planned this.*
 
 **Herbalist** — "When I forage for medicinal plants, I can clear one Hit on an ally using natural remedies."
@@ -285,26 +285,26 @@ This section is for players coming from D&D (any edition, but especially 5e). Th
 
 D&D gives you a class and that class gives you a package of abilities. Three Fold Prism gives you Facets, Skills, and Powers, and you build whatever you want.
 
-There's no "Fighter class" — there's a character whose Facets say warrior things ("Veteran of the Border Wars," "Shield-Bearer," "I Never Back Down"), whose skills lean Physical (Arms 3, Athletics 2, Nature 1), and whose Powers do fighter things (Shield Wall, Cleaving Strike, Battle Cry).
+There's no "Fighter class" — there's a character whose Facets say warrior things ("Veteran of the Border Wars," "Shield-Bearer," "I Never Back Down"), whose skills lean Physical (Fight 3, Athletics 2, Nature 1), and whose Powers do fighter things (Shield Wall, Cleaving Strike, Battle Cry).
 
-The difference: nothing stops that same character from taking one Magic Power, or having a Faith of 2 because they grew up in a temple. In D&D, that would require multiclassing. Here, it's just character creation.
+The difference: nothing stops that same character from taking one Arcane Power, or having a Faith of 2 because they grew up in a temple. In D&D, that would require multiclassing. Here, it's just character creation.
 
 **How to build the feel of your favorite class:**
 
 | D&D Class | Facets Lean Toward | Key Skills | Power Flavor |
 |-----------|-------------------|------------|-------------|
-| Fighter | Martial identity, military origin, combat drive | Arms 3, Athletics 2 | Weapon skills, defensive stances, battle tactics |
-| Wizard | Scholarly identity, arcane origin, knowledge drive | Magic 3, Lore 2 | Arcane offense, utility, divination |
+| Fighter | Martial identity, military origin, combat drive | Fight 3, Athletics 2 | Weapon skills, defensive stances, battle tactics |
+| Wizard | Scholarly identity, arcane origin, knowledge drive | Arcane 3, Lore 2 | Arcane offense, utility, divination |
 | Cleric | Devoted identity, religious order bond, oath drive | Faith 3, Command 2 | Healing, protection, divine wrath |
-| Rogue | Cunning identity, underworld bond, freedom drive | Perception 2, Charm 2, Arms 2 | Stealth, precision, social manipulation |
-| Ranger | Wilderness identity, frontier origin, hunt drive | Nature 3, Arms 2 | Tracking, animal allies, skirmish tactics |
-| Paladin | Oath-bound identity, order bond, justice drive | Arms 2, Faith 2 | Mix of martial and divine Powers |
-| Druid | Nature-bonded identity, wild origin, balance drive | Nature 3, Magic 2 | Shapeshifting, elemental, healing |
+| Rogue | Cunning identity, underworld bond, freedom drive | Perception 2, Charm 2, Fight 2 | Stealth, precision, social manipulation |
+| Ranger | Wilderness identity, frontier origin, hunt drive | Nature 3, Fight 2 | Tracking, animal allies, skirmish tactics |
+| Paladin | Oath-bound identity, order bond, justice drive | Fight 2, Faith 2 | Mix of martial and divine Powers |
+| Druid | Nature-bonded identity, wild origin, balance drive | Nature 3, Arcane 2 | Shapeshifting, elemental, healing |
 | Bard | Performer identity, traveler origin, story drive | Charm 3, Lore 2 | Inspiration, social control, lore |
-| Barbarian | Primal identity, tribal origin, fury drive | Arms 2, Athletics 3 | Rage-like Powers, toughness, intimidation |
-| Warlock | Pact-bound identity, patron bond, power drive | Magic 3, Charm 2 | Focused offense, patron-themed abilities |
+| Barbarian | Primal identity, tribal origin, fury drive | Fight 2, Athletics 3 | Rage-like Powers, toughness, intimidation |
+| Warlock | Pact-bound identity, patron bond, power drive | Arcane 3, Charm 2 | Focused offense, patron-themed abilities |
 | Monk | Disciplined identity, monastery origin, enlightenment drive | Athletics 3, Perception 2 | Unarmed skill bonuses, awareness, movement |
-| Sorcerer | Innate power identity, bloodline root, control drive | Magic 3, Perception 2 | Raw arcane force, metamagic-like flexibility |
+| Sorcerer | Innate power identity, bloodline root, control drive | Arcane 3, Perception 2 | Raw arcane force, metamagic-like flexibility |
 
 ### Spell Slots Are Gone. Here's What Replaced Them.
 
@@ -334,9 +334,9 @@ D&D has six ability scores that define your raw capabilities. In Three Fold Pris
 
 **Facets** handle the "who you are" part. Your Trait ("Stubborn"), Role ("Shield-Bearer"), and Root ("Of the Thornwall Marches") together establish your identity, competencies, and narrative permissions. A character with the Facet "Strongest in the Regiment" is narratively strong — they can lift heavy things, intimidate with their physicality, and the GM should respect that even without a roll.
 
-**Skills** handle the "how well you do things" part. Arms +3 means you're an expert fighter. Athletics +1 means you have basic physical capability but nothing exceptional. The numbers are smaller (0 to 5 instead of 1 to 20) but they matter more — on 2D6, every +1 is significant.
+**Skills** handle the "how well you do things" part. Fight +3 means you're an expert fighter. Athletics +1 means you have basic physical capability but nothing exceptional. The numbers are smaller (0 to 5 instead of 1 to 20) but they matter more — on 2D6, every +1 is significant.
 
-There's no Strength score. Instead, a character's physical capability is defined by their Physical skills (Arms, Athletics, Nature) and their physical Facets. "Strongest in the Regiment" + Athletics 3 is more evocative and more useful than "Strength 18."
+There's no Strength score. Instead, a character's physical capability is defined by their Physical skills (Fight, Athletics, Nature) and their physical Facets. "Strongest in the Regiment" + Athletics 3 is more evocative and more useful than "Strength 18."
 
 ### Levels Are Gone. Here's What Replaced Them.
 
@@ -425,7 +425,7 @@ Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Troubl
 
 ### Aldric, the Shield-Bearer
 
-*A fighter-type. Arms-focused, defensive, loyal to a fault.*
+*A fighter-type. Fight-focused, defensive, loyal to a fault.*
 
 #### Facets
 
@@ -445,25 +445,25 @@ Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Troubl
 
 | Side | Skill | Rating |
 |------|-------|--------|
-| **Physical** | Arms | +3 (Expert) |
+| **Physical** | Fight | +3 (Expert) |
 | | Athletics | +2 (Practiced) |
 | | Nature | +0 (Untrained) |
 | **Mental** | Lore | +1 (Novice) |
 | | Perception | +2 (Practiced) |
-| | Magic | +0 (Untrained) |
+| | Arcane | +0 (Untrained) |
 | **Social** | Charm | +0 (Untrained) |
 | | Command | +1 (Novice) |
 | | Faith | +1 (Novice) |
 
 #### Powers
 
-1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms."
+1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
 2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
 3. **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself."
 
 #### Playing Aldric
 
-Aldric is a wall. With Arms +3 and Shield Wall (+2), he's rolling 2D6+5 when defending allies — nearly unhittable at standard difficulty. His weaknesses are real: Magic 0, Nature 0, and Charm 0 mean he's helpless against spells, lost in the wilderness, and terrible at talking his way out of anything. That's by design — he needs his party.
+Aldric is a wall. With Fight +3 and Shield Wall (+2), he's rolling 2D6+5 when defending allies — nearly unhittable at standard difficulty. His weaknesses are real: Arcane 0, Nature 0, and Charm 0 mean he's helpless against spells, lost in the wilderness, and terrible at talking his way out of anything. That's by design — he needs his party.
 
 His Trouble ("I never leave anyone behind") is guaranteed to get him into danger. The GM should compel it regularly, especially when retreat is the smart option. Aldric will go back into the burning building. He'll hold the bridge while others flee. He'll carry the wounded through enemy fire. He earns Focus doing it.
 
@@ -473,7 +473,7 @@ Focus his Facets aggressively. "Stubborn" works on almost any roll where willpow
 
 ### Mirael, the Silver Tower Graduate
 
-*A wizard-type. Magic-focused, knowledgeable, socially awkward.*
+*A wizard-type. Arcane-focused, knowledgeable, socially awkward.*
 
 #### Facets
 
@@ -493,25 +493,25 @@ Focus his Facets aggressively. "Stubborn" works on almost any roll where willpow
 
 | Side | Skill | Rating |
 |------|-------|--------|
-| **Physical** | Arms | +0 (Untrained) |
+| **Physical** | Fight | +0 (Untrained) |
 | | Athletics | +1 (Novice) |
 | | Nature | +0 (Untrained) |
 | **Mental** | Lore | +2 (Practiced) |
 | | Perception | +1 (Novice) |
-| | Magic | +3 (Expert) |
+| | Arcane | +3 (Expert) |
 | **Social** | Charm | +1 (Novice) |
 | | Command | +0 (Untrained) |
 | | Faith | +2 (Practiced) |
 
 #### Powers
 
-1. **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Magic for the attack."
+1. **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack."
 2. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
-3. **Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things."
+3. **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things."
 
 #### Playing Mirael
 
-Mirael is a cannon and a sensor. Arcane Bolt gives her Magic +5 on attacks — Expert +3 plus the Power's +2. Focus a Facet on top of that and she's rolling 3D6+5 or 2D6+7. She hits hard but she's fragile: Arms 0, Athletics 1, Nature 0 means any physical confrontation she can't solve with magic is a serious problem.
+Mirael is a cannon and a sensor. Arcane Bolt gives her Arcane +5 on attacks — Expert +3 plus the Power's +2. Focus a Facet on top of that and she's rolling 3D6+5 or 2D6+7. She hits hard but she's fragile: Fight 0, Athletics 1, Nature 0 means any physical confrontation she can't solve with magic is a serious problem.
 
 Her unexpected strength is Faith +2. Maybe she studied comparative theology at the Tower, or maybe her curiosity extends to the divine. This gives her a meaningful Social skill and lets her interact with religious NPCs, identify divine artifacts, and contribute to scenes where magic alone isn't enough.
 
@@ -543,12 +543,12 @@ Ward of Shielding is her team contribution. She doesn't just blast — she prote
 
 | Side | Skill | Rating |
 |------|-------|--------|
-| **Physical** | Arms | +1 (Novice) |
+| **Physical** | Fight | +1 (Novice) |
 | | Athletics | +2 (Practiced) |
 | | Nature | +3 (Expert) |
 | **Mental** | Lore | +1 (Novice) |
 | | Perception | +2 (Practiced) |
-| | Magic | +1 (Novice) |
+| | Arcane | +1 (Novice) |
 | **Social** | Charm | +0 (Untrained) |
 | | Command | +0 (Untrained) |
 | | Faith | +0 (Untrained) |
@@ -578,7 +578,7 @@ The interplay with the other two sample characters is deliberate. Aldric protect
    - Tone: Epic, Heroic
    - Healing Dial: Heroic
    - Crit Dial: Heroic
-   - Skills: Arms, Athletics, Nature / Lore, Perception, Magic / Charm, Command, Faith
+   - Skills: Fight, Athletics, Nature / Lore, Perception, Arcane / Charm, Command, Faith
    - Create 3 World Facets: one Place, one Faction, one Threat
 
 2. **Character Phase — The Characters**

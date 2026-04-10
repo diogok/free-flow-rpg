@@ -420,7 +420,7 @@ Give players a minute or two. This is usually fast — most players know what th
 
 Once a player has assigned their numbers, hand them the matching **Skill cards** — one card per skill at the assigned rating.
 
-> "Find the card for each skill at its rating. If you put Arms at Expert +3, take the Physical Skill card that says Expert +3, and write 'Arms' on it."
+> "Find the card for each skill at its rating. If you put Fight at Expert +3, take the Physical Skill card that says Expert +3, and write 'Fight' on it."
 
 ### What to Say About the Zeros
 
@@ -448,9 +448,9 @@ Read examples from the Power Reference card:
 
 > "Here are some example effects:"
 >
-> "**+2 to a skill**: 'When I defend an ally next to me, I get +2 to Arms.' A conditional bonus."
+> "**+2 to a skill**: 'When I defend an ally next to me, I get +2 to Fight.' A conditional bonus."
 >
-> "**Swap a skill**: 'When I sense magic, I use Magic instead of Perception.' Apply your strong skill where a weak one normally goes."
+> "**Swap a skill**: 'When I sense magic, I use Arcane instead of Perception.' Apply your strong skill where a weak one normally goes."
 >
 > "**Set up a Spark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Spark.' No roll needed — the Spark just happens. First focus is free for anyone."
 >
@@ -467,7 +467,7 @@ Powers take the longest of any card in this Phase. Players want to get these rig
 - The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
 - Powers are also Facets. Mention this:
   > "Your Powers are Facets, which means two things. One, the GM can compel them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus for +1D6 or +2, on top of the Power's own effect."
-- If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Arms +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
+- If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
 ### Step 3: Take Tokens

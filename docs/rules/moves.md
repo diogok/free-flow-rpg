@@ -68,6 +68,6 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ## Use a Power
 
-You activate one of your Powers. This costs **1 Power** (Power Point). The effect is whatever your Power card says — "+2 to Arms when defending an ally," "set up a Pinned Down Spark," "swap Magic for Perception when sensing enchantments."
+You activate one of your Powers. This costs **1 Power** (Power Point). The effect is whatever your Power card says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
 Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.

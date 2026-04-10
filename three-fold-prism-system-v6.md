@@ -202,7 +202,7 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ### Use a Power
 
-You activate one of your Powers. This costs **1 Power**. The effect is whatever your Power card says — "+2 to Arms when defending an ally," "set up a Pinned Down Spark," "swap Magic for Perception when sensing enchantments."
+You activate one of your Powers. This costs **1 Power**. The effect is whatever your Power card says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
 
 Using a Power is a distinct move because it draws from a different resource pool than Facet moves. Your Focus fuels your narrative actions; your Power fuels your specialized abilities.
 
@@ -262,13 +262,13 @@ The three Sides — **Physical**, **Mental**, and **Social** — organize your s
 
 The Side tells you what kind of fiction the skill lives in and what kind of harm it routes to. The skill tells you *how* your character does it — the specific training, technique, or experience they bring.
 
-Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be an Arms Expert who fights with a blade, while the other is a Nature Expert who tracks, traps, and survives in the wild. The Side is shared, but the skills create distinct identities.
+Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be a Fight Expert who fights with a blade, while the other is a Nature Expert who tracks, traps, and survives in the wild. The Side is shared, but the skills create distinct identities.
 
 ### Example Skill Sets by Genre
 
 | Genre | Physical | Mental | Social |
 |-------|----------|--------|--------|
-| High Fantasy | Arms, Athletics, Nature | Lore, Perception, Magic | Charm, Command, Faith |
+| High Fantasy | Fight, Athletics, Nature | Lore, Perception, Arcane | Charm, Command, Faith |
 | Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence |
 | Space Opera | Combat, Piloting, EVA | Tech, Science, Xeno | Diplomacy, Smuggling, Leadership |
 | Urban Horror | Fight, Stealth, Endurance | Occult, Investigation, Medicine | Manipulation, Empathy, Contacts |
@@ -281,9 +281,9 @@ These are suggestions, not prescriptions. The table can mix, rename, or invent s
 
 ### Which Skill Do I Roll?
 
-When you act, you roll the skill that best matches what you're doing. Most of the time this is obvious — swinging a sword is Arms, picking a lock is Stealth or Tech, persuading a guard is Charm or Deception.
+When you act, you roll the skill that best matches what you're doing. Most of the time this is obvious — swinging a sword is Fight, picking a lock is Stealth or Tech, persuading a guard is Charm or Deception.
 
-When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a boulder isn't exactly Arms or Athletics, but Athletics is closer — roll that." This keeps the game moving without needing a generic fallback stat. If the action is genuinely outside everything your character has trained in, you roll at +0 (Untrained) — but this should be rare, because nine skills cover a lot of ground.
+When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a boulder isn't exactly Fight or Athletics, but Athletics is closer — roll that." This keeps the game moving without needing a generic fallback stat. If the action is genuinely outside everything your character has trained in, you roll at +0 (Untrained) — but this should be rare, because nine skills cover a lot of ground.
 
 ### Skill Ratings
 
@@ -298,7 +298,7 @@ Skills are rated from +0 to +5. Each rating has a name that doubles as a narrati
 | +4 | Master | Exceptional and renowned. A lifetime of dedication. |
 | +5 | Legendary | The best alive. Stories are told about you. |
 
-Each skill level has its own card. When you start with Arms at +3 (Expert), you hold a card that says "Arms — Expert +3." At a milestone, you might trade it for "Arms — Master +4." The card explains itself — no lookup tables needed.
+Each skill level has its own card. When you start with Fight at +3 (Expert), you hold a card that says "Fight — Expert +3." At a milestone, you might trade it for "Fight — Master +4." The card explains itself — no lookup tables needed.
 
 ### Skill Array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
 
@@ -312,7 +312,7 @@ Maximum starting rating: **+3 (Expert)**. Growth cap: **+5 (Legendary)**.
 
 ### Harm and Skills
 
-Skills can inflict harm on any Side depending on the fiction. A fireball (Magic) deals Physical harm. A mind-control spell (Magic) deals Mental harm. A curse of shame (Magic) deals Social harm. The skill is the method; the Side is where the harm lands. The GM decides based on what makes sense in the story.
+Skills can inflict harm on any Side depending on the fiction. A fireball (Arcane) deals Physical harm. A mind-control spell (Arcane) deals Mental harm. A curse of shame (Arcane) deals Social harm. The skill is the method; the Side is where the harm lands. The GM decides based on what makes sense in the story.
 
 ---
 
@@ -326,9 +326,9 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ### Example Effects
 
-**+2 to a skill**: "When I defend an ally adjacent to me, I get +2 to Arms." This is the simplest Power — a conditional bonus that stacks with your existing skill. Narrow trigger, reliable payoff.
+**+2 to a skill**: "When I defend an ally adjacent to me, I get +2 to Fight." This is the simplest Power — a conditional bonus that stacks with your existing skill. Narrow trigger, reliable payoff.
 
-**Swap a skill**: "When I sense magic, I use Magic instead of Perception." This lets you apply your strongest skill in situations where a weaker one would normally apply. Good for specialists who want to lean into their expertise.
+**Swap a skill**: "When I sense magic, I use Arcane instead of Perception." This lets you apply your strongest skill in situations where a weaker one would normally apply. Good for specialists who want to lean into their expertise.
 
 **Set up a Spark** (automatic, no roll): "When I pin them down with suppressing fire, I set up a 'Pinned Down' Spark." The Spark is created without a roll. The first focus of it is free. This is the "support" Power — you create tactical opportunities for the whole team.
 
@@ -340,7 +340,7 @@ Characters start with **3 Powers**. Each is written on its own card. With Power 
 
 ### Powers Are Facets
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
 
 ### Anyone Can Try
 
@@ -636,7 +636,7 @@ Unlock one per Major Milestone. These apply table-wide. The GM chooses which to 
 
 | Genre | Physical | Mental | Social | Tone | Healing Dial |
 |-------|----------|--------|--------|------|-------------|
-| High Fantasy | Arms, Athletics, Nature | Lore, Perception, Magic | Charm, Command, Faith | Epic, Heroic | Heroic |
+| High Fantasy | Fight, Athletics, Nature | Lore, Perception, Arcane | Charm, Command, Faith | Epic, Heroic | Heroic |
 | Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence | Gritty, Noir | Standard |
 | Space Opera | Combat, Piloting, EVA | Tech, Science, Xeno | Diplomacy, Smuggling, Leadership | Pulpy, Adventurous | Standard |
 | School of Magic | Mischief, Athletics, Brawl | Spellcraft, Lore, Perception | Charm, Deception, Reputation | Whimsical, Darkening | Heroic |

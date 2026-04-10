@@ -107,7 +107,7 @@ Color: **Deep Blue (#2B5EA7)**.
 
 #### Skill Cards (9 per player — one card per skill at its assigned rating)
 
-Skills are individual cards. Each card shows **one skill at one rating**. All skills are genre-defined (three per Side). When a player assigns Arms = Expert (+3), they take the "Arms — Expert +3" card. At a milestone, they trade it for "Arms — Master +4."
+Skills are individual cards. Each card shows **one skill at one rating**. All skills are genre-defined (three per Side). When a player assigns Fight = Expert (+3), they take the "Fight — Expert +3" card. At a milestone, they trade it for "Fight — Master +4."
 
 Since all nine skills are defined during the World phase, **all skill cards are writable** — the player writes the skill name on the card. The Side is pre-printed.
 

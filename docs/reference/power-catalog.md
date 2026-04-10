@@ -41,19 +41,19 @@ The +2 is significant on a 2D6 curve. Combined with a Facet focus (+1D6 before o
 
 **Examples:**
 
-1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms."
+1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
    *Type: Skill Bonus. Shines in: Combat. Genre: Fantasy.*
    The classic frontline defender. Plant yourself between danger and your friends and become very hard to get past.
 
-2. **Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Arms."
+2. **Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Fight."
    *Type: Skill Bonus. Shines in: Combat. Genre: Fantasy / Genre-neutral.*
    Requires fictional positioning — you need to be hidden, flanking, or striking where they don't expect you. Precision, not brute force.
 
-3. **Counterspell** — "When I unravel another caster's magic, I get +2 to Magic to resist or dispel."
+3. **Counterspell** — "When I unravel another caster's magic, I get +2 to Arcane to resist or dispel."
    *Type: Skill Bonus. Shines in: Combat / Exploration. Genre: Fantasy.*
-   The reactive counter. Spend 1 Power to oppose with Magic +2 when hostile magic targets you or your allies. Also useful for breaking enchantments and magical traps.
+   The reactive counter. Spend 1 Power to oppose with Arcane +2 when hostile magic targets you or your allies. Also useful for breaking enchantments and magical traps.
 
-4. **Deadeye** — "When I take careful aim at a distant target, I get +2 to Arms for the ranged attack."
+4. **Deadeye** — "When I take careful aim at a distant target, I get +2 to Fight for the ranged attack."
    *Type: Skill Bonus. Shines in: Combat. Genre: Fantasy / Near-future.*
    Requires a ranged weapon and a moment to aim. If you're in melee, you need to disengage first.
 
@@ -103,27 +103,27 @@ The +2 is significant on a 2D6 curve. Combined with a Facet focus (+1D6 before o
 
 **Pattern:** "When I [specific situation], I use [Strong Skill] instead of [Weak Skill]."
 
-**When to use:** Lets specialists apply their expertise in unexpected ways. A wizard uses Magic instead of Perception to detect hidden things. A hacker uses Netrunning instead of Stealth to move undetected in a digital space. A diplomat uses Charm instead of Command to hold a room's attention through charisma rather than authority.
+**When to use:** Lets specialists apply their expertise in unexpected ways. A wizard uses Arcane instead of Perception to detect hidden things. A hacker uses Netrunning instead of Stealth to move undetected in a digital space. A diplomat uses Charm instead of Command to hold a room's attention through charisma rather than authority.
 
 Skill Swaps are the most flexible Power type. They don't add a bonus — they replace a skill entirely, meaning a character with a +3 in their strong skill and a +0 in the swapped skill gains an effective +3 boost. The higher your strong skill, the more powerful the swap.
 
 **Examples:**
 
-1. **Veil of Illusion** — "When I weave an illusion, I use Magic instead of Charm to deceive."
+1. **Veil of Illusion** — "When I weave an illusion, I use Arcane instead of Charm to deceive."
    *Type: Skill Swap. Shines in: Social / Exploration. Genre: Fantasy.*
-   Lets a wizard use their best skill where they'd normally be weak. False faces, phantom sounds, illusory walls — all roll Magic instead of Charm.
+   Lets a wizard use their best skill where they'd normally be weak. False faces, phantom sounds, illusory walls — all roll Arcane instead of Charm.
 
-2. **Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things."
+2. **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things."
    *Type: Skill Swap. Shines in: Exploration. Genre: Fantasy.*
    Invisible creatures, hidden wards, enchanted doors, lingering spell residue. The wizard's investigation tool.
 
-3. **Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Magic instead of Athletics."
+3. **Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Arcane instead of Athletics."
    *Type: Skill Swap. Shines in: Combat / Exploration. Genre: Fantasy.*
    Move things at a distance. Yank a weapon, catch a falling ally, hold a door shut — all the physical feats, but from across the room.
 
 4. **Beast Companion** — "When my animal companion acts on my behalf, I use Nature instead of the relevant skill."
    *Type: Skill Swap. Shines in: Combat / Exploration / Social. Genre: Fantasy.*
-   Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Arms), your horse carries you through danger (Nature instead of Athletics).
+   Your hawk scouts (Nature instead of Perception), your wolf fights (Nature instead of Fight), your horse carries you through danger (Nature instead of Athletics).
 
 5. **Neural Interface** — "When I jack directly into a machine, I use Netrunning instead of Tech to operate or repair it."
    *Type: Skill Swap. Shines in: Exploration. Genre: Cyberpunk.*
@@ -379,7 +379,7 @@ A Power should be something your character is *known for*. When someone describe
 
 If a Power is so generic that it could belong to anyone, it needs more character. Compare:
 
-- Generic: "When I attack, I get +2 to Arms."
+- Generic: "When I attack, I get +2 to Fight."
 - Signature: "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Spark."
 
 The second one tells you something about the character: they're methodical, they watch for patterns, they create opportunities. The first just says "I fight good."
@@ -410,7 +410,7 @@ Alternatively, lean into your archetype but keep variety:
 - A frontline warrior might take Shield Wall (combat defense), Battle Cry (combat/social via Spark), and Second Wind (combat self-healing)
 - This character has three combat Powers, but they do *different things* — defend, debuff, heal
 
-The worst starting set is three Powers that all do the same thing in the same situation. Three "+2 to Arms" Powers in slightly different combat triggers isn't three choices — it's one choice with extra steps.
+The worst starting set is three Powers that all do the same thing in the same situation. Three "+2 to Fight" Powers in slightly different combat triggers isn't three choices — it's one choice with extra steps.
 
 ---
 
@@ -420,18 +420,18 @@ Powers don't exist in isolation. Two Powers used across consecutive turns, or a 
 
 ### Combination 1: The Ambush Combo (Spark into Skill Bonus)
 
-**Vanish** (set up a "Hidden" Spark on yourself) + **Backstab** (+2 to Arms from hiding)
+**Vanish** (set up a "Hidden" Spark on yourself) + **Backstab** (+2 to Fight from hiding)
 
 Turn 1: Activate Vanish (1 Power). You're Hidden — a Spark on the table.
-Turn 2: Activate Backstab (1 Power). You attack from hiding with Arms +2. Focus the "Hidden" Spark for free (+1D6 before or +2 after).
+Turn 2: Activate Backstab (1 Power). You attack from hiding with Fight +2. Focus the "Hidden" Spark for free (+1D6 before or +2 after).
 
-Total: 2 Power spent. Result: Arms +2 from the Power, plus a free Spark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
+Total: 2 Power spent. Result: Fight +2 from the Power, plus a free Spark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
 
 ### Combination 2: The Fortress (Spark Stacking)
 
-**Ward of Shielding** (set up a "Warded" Spark on an ally) + **Shield Wall** (+2 to Arms when defending an ally)
+**Ward of Shielding** (set up a "Warded" Spark on an ally) + **Shield Wall** (+2 to Fight when defending an ally)
 
-The cleric Wards the fighter. The fighter activates Shield Wall and stands in front of the cleric. Now the fighter has Arms +2 for defense, and the Warded Spark is on the cleric — so if anything gets past the fighter, the cleric has a free focus. Two Powers, two characters, layered defense.
+The cleric Wards the fighter. The fighter activates Shield Wall and stands in front of the cleric. Now the fighter has Fight +2 for defense, and the Warded Spark is on the cleric — so if anything gets past the fighter, the cleric has a free focus. Two Powers, two characters, layered defense.
 
 ### Combination 3: The Coordinator (Support Cascade)
 
@@ -444,11 +444,11 @@ Now every ally attacking the marked target can focus *two* Sparks — Marked Pre
 
 ### Combination 4: Power + Facet Stacking
 
-**Arcane Bolt** (+2 to Magic for attack) + Focus on "Graduate of the Silver Tower" (Facet, +1D6 before)
+**Arcane Bolt** (+2 to Arcane for attack) + Focus on "Graduate of the Silver Tower" (Facet, +1D6 before)
 
-One action: Activate Arcane Bolt (1 Power) for Magic +2. Focus the "Silver Tower" Facet (1 Focus) for +1D6 before.
+One action: Activate Arcane Bolt (1 Power) for Arcane +2. Focus the "Silver Tower" Facet (1 Focus) for +1D6 before.
 
-Total roll: 3D6 + Magic + 2. Cost: 1 Power + 1 Focus. This is the system's version of a "power attack" — spending from both economies simultaneously for maximum effect.
+Total roll: 3D6 + Arcane + 2. Cost: 1 Power + 1 Focus. This is the system's version of a "power attack" — spending from both economies simultaneously for maximum effect.
 
 ### Combination 5: The Intel Package (Information into Spark)
 
@@ -480,7 +480,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 
 | Power | Type | Shines In |
 |-------|------|-----------|
-| **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms." | Skill Bonus | Combat |
+| **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight." | Skill Bonus | Combat |
 | **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy." | Spark | Combat / Social |
 | **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself." | Custom (Healing) | Combat |
 
@@ -504,7 +504,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 
 | Power | Type | Shines In |
 |-------|------|-----------|
-| **Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Arms." | Skill Bonus | Combat |
+| **Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Fight." | Skill Bonus | Combat |
 | **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Spark on myself." | Spark | Combat / Exploration / Social |
 | **Lockpick** — "When I touch a mechanical lock, I can open it without tools or a roll." | Custom (Narrative) | Exploration |
 
@@ -512,15 +512,15 @@ Quick reference tables showing suggested starting Powers for common character ar
 
 ---
 
-### Caster / Magic Types
+### Caster / Arcane Types
 
 | Power | Type | Shines In |
 |-------|------|-----------|
-| **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Magic for the attack." | Skill Bonus | Combat |
-| **Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things." | Skill Swap | Exploration |
+| **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack." | Skill Bonus | Combat |
+| **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things." | Skill Swap | Exploration |
 | **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally." | Spark | Combat / Exploration |
 
-*Playstyle: The versatile arcanist. You attack with Arcane Bolt, detect with Arcane Sight, and protect with Ward. Your Magic skill does triple duty — offense, perception, and defense — making you effective in any situation where the arcane is relevant. The Warded Spark makes you a team player even in a support role.*
+*Playstyle: The versatile arcanist. You attack with Arcane Bolt, detect with Arcane Sight, and protect with Ward. Your Arcane skill does triple duty — offense, perception, and defense — making you effective in any situation where the arcane is relevant. The Warded Spark makes you a team player even in a support role.*
 
 ---
 
@@ -562,9 +562,9 @@ Why combine? Three reasons:
 
 ### Example 1: Shielded Advance
 
-**Combined from:** Shield Wall (+2 to Arms when defending an ally) + Battle Cry (set up a "Shaken" Spark on one enemy)
+**Combined from:** Shield Wall (+2 to Fight when defending an ally) + Battle Cry (set up a "Shaken" Spark on one enemy)
 
-**Combined Power:** "When I advance to defend an ally, I get +2 to Arms for defense and set up a 'Shaken' Spark on the nearest enemy."
+**Combined Power:** "When I advance to defend an ally, I get +2 to Fight for defense and set up a 'Shaken' Spark on the nearest enemy."
 
 *Cost: 2 Power. One action.*
 
@@ -574,9 +574,9 @@ Before combining, this required two turns: one to set up the Spark, one to activ
 
 ### Example 2: Arcane Barrage
 
-**Combined from:** Arcane Bolt (+2 to Magic for attack) + Storm of Elements (harm all enemies in the area)
+**Combined from:** Arcane Bolt (+2 to Arcane for attack) + Storm of Elements (harm all enemies in the area)
 
-**Combined Power:** "When I unleash focused arcane destruction, I get +2 to Magic and can harm all enemies in the area."
+**Combined Power:** "When I unleash focused arcane destruction, I get +2 to Arcane and can harm all enemies in the area."
 
 *Cost: 2 Power. One action.*
 
@@ -586,9 +586,9 @@ The wizard's area attack and precision bonus merge into a single devastating str
 
 ### Example 3: Shadow Strike
 
-**Combined from:** Vanish (set up a "Hidden" Spark on self) + Backstab (+2 to Arms from hiding)
+**Combined from:** Vanish (set up a "Hidden" Spark on self) + Backstab (+2 to Fight from hiding)
 
-**Combined Power:** "When I melt into shadow and strike from the unseen angle, I set up a 'Hidden' Spark on myself and get +2 to Arms for an attack from hiding."
+**Combined Power:** "When I melt into shadow and strike from the unseen angle, I set up a 'Hidden' Spark on myself and get +2 to Fight for an attack from hiding."
 
 *Cost: 2 Power. One action.*
 

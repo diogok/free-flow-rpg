@@ -8,9 +8,9 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ## Example Effects
 
-**+2 to a skill**: "When I defend an ally adjacent to me, I get +2 to Arms." This is the simplest Power — a conditional bonus that stacks with your existing skill. Narrow trigger, reliable payoff.
+**+2 to a skill**: "When I defend an ally adjacent to me, I get +2 to Fight." This is the simplest Power — a conditional bonus that stacks with your existing skill. Narrow trigger, reliable payoff.
 
-**Swap a skill**: "When I sense magic, I use Magic instead of Perception." This lets you apply your strongest skill in situations where a weaker one would normally apply. Good for specialists who want to lean into their expertise.
+**Swap a skill**: "When I sense magic, I use Arcane instead of Perception." This lets you apply your strongest skill in situations where a weaker one would normally apply. Good for specialists who want to lean into their expertise.
 
 **Set up a Spark** (automatic, no roll): "When I pin them down with suppressing fire, I set up a 'Pinned Down' Spark." The Spark is created without a roll. The first focus of it is free. This is the "support" Power — you create tactical opportunities for the whole team.
 
@@ -22,7 +22,7 @@ Characters start with **3 Powers**. Each is written on its own card. With Power 
 
 ## Powers Are Facets
 
-Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Arms (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
+Every Power is also a Facet. That means the GM can compel it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. That's a compel on your Power." It also means you can focus your Power as a Facet (spending Focus) for +1D6 before or +2 after, separately from activating it (spending Power). The two costs are separate and can stack: activate Shield Wall for +2 to Fight (1 Power), then focus it as a Facet for +1D6 or +2 (1 Focus).
 
 ## Anyone Can Try
 

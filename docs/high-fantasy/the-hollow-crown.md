@@ -16,7 +16,7 @@ A dying village on the edge of the Thornwood has sent a desperate plea to anyone
 
 **Crit dial**: Heroic (crit failure requires all dice to show 1)
 
-**Skill set**: Arms / Athletics / Nature | Lore / Perception / Magic | Charm / Command / Faith
+**Skill set**: Fight / Athletics / Nature | Lore / Perception / Arcane | Charm / Command / Faith
 
 ---
 
@@ -63,10 +63,10 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 | | Free | *(fills during play)* |
 | | Free | *(fills during play)* |
 
-**Skills**: Arms +3, Athletics +2, Nature +0 | Lore +1, Perception +2, Magic +0 | Charm +0, Command +1, Faith +1
+**Skills**: Fight +3, Athletics +2, Nature +0 | Lore +1, Perception +2, Arcane +0 | Charm +0, Command +1, Faith +1
 
 **Powers**:
-1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Arms."
+1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
 2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
 3. **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself."
 
@@ -90,12 +90,12 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 | | Free | *(fills during play)* |
 | | Free | *(fills during play)* |
 
-**Skills**: Arms +0, Athletics +1, Nature +0 | Lore +2, Perception +1, Magic +3 | Charm +1, Command +0, Faith +2
+**Skills**: Fight +0, Athletics +1, Nature +0 | Lore +2, Perception +1, Arcane +3 | Charm +1, Command +0, Faith +2
 
 **Powers**:
-1. **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Magic for the attack."
+1. **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack."
 2. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
-3. **Arcane Sight** — "When I open my senses to magical currents, I use Magic instead of Perception to detect hidden things."
+3. **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things."
 
 **Focus**: 3 | **Power**: 3
 
@@ -117,7 +117,7 @@ These three characters are adapted from the High Fantasy genre kit's sample char
 | | Free | *(fills during play)* |
 | | Free | *(fills during play)* |
 
-**Skills**: Arms +1, Athletics +2, Nature +3 | Lore +1, Perception +2, Magic +1 | Charm +0, Command +0, Faith +0
+**Skills**: Fight +1, Athletics +2, Nature +3 | Lore +1, Perception +2, Arcane +1 | Charm +0, Command +0, Faith +0
 
 **Powers**:
 1. **Stormcaller** — "When I call down the fury of the sky, I get +2 to Nature for a ranged attack."
@@ -168,7 +168,7 @@ The party talks to Tam, Old Perin, and other villagers. This is a free-form inve
 
 - **Declare**: A player with a relevant Facet (Role, Root, or World Bond) spends 1 Focus to declare a fact. Examples: "My Role is Arcanist — I've read about shrines like the one Perin describes. They were designed to contain dangerous relics." Or: "Of the Thornwall Marches — I know the military history of this region. That watchtower was part of the border defense, and its garrison disappeared overnight twenty years ago."
 - **Perception rolls** (Overcome) to notice details: the Blight's pattern radiates from the northeast (toward Cairn Hill), the crows circle in a pattern that suggests something magnetic is pulling them, the village well water has a faint arcane shimmer.
-- **Lore or Magic rolls** (Overcome) to identify the Blight's nature: it is not natural decay. It is life force being drained — pulled somewhere. The pattern is consistent with necromantic siphoning. Difficulty 9, or 6 if the player has already declared or discovered something relevant.
+- **Lore or Arcane rolls** (Overcome) to identify the Blight's nature: it is not natural decay. It is life force being drained — pulled somewhere. The pattern is consistent with necromantic siphoning. Difficulty 9, or 6 if the player has already declared or discovered something relevant.
 
 **Scene 3: The Acolyte's Trail**
 
@@ -216,7 +216,7 @@ Halfway to Cairn Hill, the party is attacked by a pack of Blight-wolves — fore
 - **Scene Facet compel**: The GM compels the "Dead Silence — No Warning" Scene Facet. "The forest should have warned you — birds, rustling, something. But there's nothing. The wolves were on you before you heard a thing. Caelen, your Warden's Sense should have caught this. You're rattled — the Blight is blocking your connection to the forest." If Caelen accepts, they take 1 Focus but also a Mental Hit (Slot 1: "Rattled — Disconnected from the Forest"). This is **cross-Side harm** — the Social/Natural bond being severed manifests as Mental damage.
 - **Healing**: After the fight (or during, if someone takes 2+ Hits), a character with a healing Power should have a chance to use it. If no one has one, place a "Healer's Herbs" consumable on the trail — Wynn dropped her satchel here, and it contains enough for one use.
 
-**The Blight-Alpha** should deal enough harm to put pressure on at least one character. It has 2 Hits and +4 Arms, and its Power (Corrupting Bite) forces a **Mental** defense roll — a physical attack that deals Mental harm. This is the cross-Side harm the scenario requires.
+**The Blight-Alpha** should deal enough harm to put pressure on at least one character. It has 2 Hits and +4 Fight, and its Power (Corrupting Bite) forces a **Mental** defense roll — a physical attack that deals Mental harm. This is the cross-Side harm the scenario requires.
 
 #### Scene 5: Brother Edric (Social/Mental Encounter)
 
@@ -239,7 +239,7 @@ The last stretch of forest is heavily Blighted. The trees here are dead — leaf
 *Mechanics to exercise*:
 
 - **Warden's Sense (Caelen)**: If Caelen uses this Power, they create a "The Forest Warns Me" Spark. The Spark reveals that the Blight is concentrated in a ring around the tower — a boundary. Crossing it will expose the party to the crown's influence. Anyone who crosses takes a passive Mental pressure: not a Hit, but a Scene Facet that the GM can compel ("The Crown Whispers").
-- **Perception or Magic rolls**: The party can scan for traps or magical defenses. Difficulty 9. Success reveals a ward on the tower's entrance — a crude alarm that will alert Ser Vael. Mirael can attempt a Counterspell-style action (Magic vs. difficulty 12) to disable it quietly, or the party can just walk through it and lose the element of surprise.
+- **Perception or Arcane rolls**: The party can scan for traps or magical defenses. Difficulty 9. Success reveals a ward on the tower's entrance — a crude alarm that will alert Ser Vael. Mirael can attempt a Counterspell-style action (Arcane vs. difficulty 12) to disable it quietly, or the party can just walk through it and lose the element of surprise.
 - **Declare opportunity**: A character with Lore or a scholarly Facet can spend 1 Focus to declare: "I've read about the Hollow King's crown. It was shattered into three fragments after his fall. Each fragment has a will of its own — it bonds to the wearer and feeds on their grief. The only way to break the bond is to give the wearer something stronger to hold on to — or destroy the fragment, which might destroy the wearer with it."
 
 This declaration sets up the moral dilemma in Act 3.
@@ -285,7 +285,7 @@ The party tries to convince Ser Vael to remove the crown fragment willingly. Thi
 
 If negotiation fails or the party chooses force, Ser Vael fights. She is a Boss (see Section 5 for full stat block).
 
-- **Two actions per round**: Vael attacks with her sword (Arms) and the fragment pulses with necromantic energy (Magic). Her sword deals Physical harm. The fragment deals **Mental harm** — visions of death, waves of despair, the weight of grief weaponized.
+- **Two actions per round**: Vael attacks with her sword (Fight) and the fragment pulses with necromantic energy (Arcane). Her sword deals Physical harm. The fragment deals **Mental harm** — visions of death, waves of despair, the weight of grief weaponized.
 - **Multiple Sides in play**: Physical harm from her blade, Mental harm from the crown, and Social harm if she turns her rhetoric against the party ("You call yourselves heroes? You would kill a grieving woman to save a few trees?").
 - **Boss Focus economy**: Vael has 3 Focus and 5 Facets. She should focus aggressively — "My King Deserved Better" on attack rolls, "Grief-Forged Resolve" on defense. The players should feel the pressure of a Boss who hits hard and resists everything.
 - **Spark warfare**: The "Crown's Whisper" Scene Facet is in play. Vael can focus it. The party should counter with their own Sparks — Battle Cry's "Shaken," Ward of Shielding's "Warded," anything they set up.
@@ -295,7 +295,7 @@ If negotiation fails or the party chooses force, Ser Vael fights. She is a Boss 
 
 Whether Vael is talked down, subdued, or somewhere in between, the fragment must be dealt with. Removing it requires either Vael's willing cooperation (from Path A) or magical/divine intervention (from Path B).
 
-- **Magic roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 Power for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make The Choice feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
+- **Arcane roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 Power for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make The Choice feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
 - **Faith roll** (difficulty 12) to sanctify the fragment and neutralize it without destroying it. Safer for Vael but leaves the fragment intact and the Order will demand custody. Good for a character with Faith and a World Bond to the Order.
 - **Nature roll** (difficulty 12) to channel the Thornwood's power through the fragment, reversing the Blight. Caelen's path — the forest reclaims what was stolen. Dramatically satisfying but requires the forest's cooperation (focus the Thornwood World Facet).
 
@@ -304,7 +304,7 @@ Whether Vael is talked down, subdued, or somewhere in between, the fragment must
 At least one character should realistically face The Choice during Act 3. The GM can engineer this through:
 
 - **Accumulated Hits**: If a character took 2 Hits in the wolf fight and hasn't healed them (or healed only one), they enter Act 3 with 1-2 Hits already. Two more in the Boss fight triggers The Choice.
-- **Cross-Side pressure**: The crown fragment deals Mental harm even to characters who are physically fine. A character with good Physical defense but weak Mental defense (like Aldric with Magic +0 and no Mental Facets to focus) is particularly vulnerable.
+- **Cross-Side pressure**: The crown fragment deals Mental harm even to characters who are physically fine. A character with good Physical defense but weak Mental defense (like Aldric with Arcane +0 and no Mental Facets to focus) is particularly vulnerable.
 - **Big Hits**: If a character fails a roll against Vael by 4+, they take two Hits at once. On a character who already has one Hit, that is the third slot — one more and it is The Choice.
 
 The GM should not force The Choice, but should not pull punches either. If it happens, play it. It is the most dramatic moment in the system.
@@ -333,7 +333,7 @@ The GM should not force The Choice, but should not pull punches either. If it ha
 |---|---|
 | **Type** | Mook (group into Mob) |
 | **Facet** | Blight-Corrupted Predator |
-| **Skill** | Arms +2 |
+| **Skill** | Fight +2 |
 | **Hits** | 1 then Down |
 | **Power** | 0 |
 | **Focus** | 0 |
@@ -351,13 +351,13 @@ The GM should not force The Choice, but should not pull punches either. If it ha
 |---|---|
 | **Type** | Hitter |
 | **Facets** | Apex of the Corrupted Pack; Eyes That Glow Like Dying Embers |
-| **Skills** | Arms +4, Athletics +2 |
+| **Skills** | Fight +4, Athletics +2 |
 | **Hits** | 2 then Down |
 | **Power** | 1 |
 | **Focus** | 1 |
-| **Powers** | **Corrupting Bite** — "When I bite a living creature, the target defends with Magic or Faith instead of Arms." |
+| **Powers** | **Corrupting Bite** — "When I bite a living creature, the target defends with Arcane or Faith instead of Fight." |
 
-**Personality**: The Alpha is smarter than the pack — it circles, flanks, and targets the weakest. It saves its Corrupting Bite for someone without Magic or Faith. If the Mob is destroyed, the Alpha fights with desperate ferocity. If the Alpha is destroyed first, the Mob scatters (remove two Mooks automatically).
+**Personality**: The Alpha is smarter than the pack — it circles, flanks, and targets the weakest. It saves its Corrupting Bite for someone without Arcane or Faith. If the Mob is destroyed, the Alpha fights with desperate ferocity. If the Alpha is destroyed first, the Mob scatters (remove two Mooks automatically).
 
 **Cross-Side harm note**: Corrupting Bite forces a Mental-Side defense. The bite is physical, but the corruption it carries is a psychic assault. Failing the defense means taking a **Mental Hit** — "Visions of Decay" or "The Blight Touched My Mind." This is a Physical attack that routes Mental harm.
 
@@ -393,14 +393,14 @@ If the party restores him, he can provide useful information about Ser Vael and 
 |---|---|
 | **Type** | Boss |
 | **Facets** | Grief-Forged Resolve; Fallen Knight of a Dead Kingdom; My King Deserved Better; The Crown Speaks With His Voice (Trouble); Shattered Armor Still Holds |
-| **Skills** | Arms +5, Athletics +4, Command +3, Magic +2 |
+| **Skills** | Fight +5, Athletics +4, Command +3, Arcane +2 |
 | **Hits** | 3 + Burden |
 | **Power** | 2 |
 | **Focus** | 3 |
-| **Powers** | **Crown's Wrath** — "When I channel the fragment's power, I get +2 to Magic for an attack that deals Mental harm." |
+| **Powers** | **Crown's Wrath** — "When I channel the fragment's power, I get +2 to Arcane for an attack that deals Mental harm." |
 | | **Undying Loyalty** — "When I take a Hit, I set up a 'She Won't Fall' Spark on myself." |
 
-**Two actions per round**: Vael attacks physically (Arms +5) and channels the fragment (Magic +2, +2 from Crown's Wrath = +4) in the same round. She alternates between the two or doubles up when desperate.
+**Two actions per round**: Vael attacks physically (Fight +5) and channels the fragment (Arcane +2, +2 from Crown's Wrath = +4) in the same round. She alternates between the two or doubles up when desperate.
 
 **Focus strategy**: Vael focuses aggressively. "Grief-Forged Resolve" on defense rolls. "My King Deserved Better" on Crown's Wrath attacks. "Fallen Knight of a Dead Kingdom" when the party tries to appeal to her honor — she turns it around, using her fallen kingdom as fuel for righteous fury.
 
@@ -491,7 +491,7 @@ A quick reference for the GM. For each common Facet type, here are compels speci
 
 **They try to attack Reeve Marta or the villagers**: Marta is a Talker. She can defend herself socially (Command +4), and the villagers rally to her. This is a Social combat, not Physical — the party risks Social Hits ("These People Will Never Trust You") that will complicate Act 3.
 
-**They try to use the crown fragment themselves**: The fragment bonds to anyone who touches it. It immediately begins draining them — take 1 Mental Hit per round until it is removed. Removing it requires a Magic or Faith roll, difficulty 12. This is a legitimate path, but it is dangerous.
+**They try to use the crown fragment themselves**: The fragment bonds to anyone who touches it. It immediately begins draining them — take 1 Mental Hit per round until it is removed. Removing it requires a Arcane or Faith roll, difficulty 12. This is a legitimate path, but it is dangerous.
 
 **They kill Ser Vael without trying to talk**: This is valid. The fragment must still be dealt with. Vael's death is tragic but not a failure state — the scenario works either way. Let the death have weight. Edric mourns. The party has to live with it.
 
@@ -530,12 +530,12 @@ This scenario is designed to exercise every major Three Fold Prism v6 mechanic. 
 | **Hitter** | Blight-Alpha |
 | **Talker** | Reeve Marta |
 | **Boss** | Ser Vael (2 actions/round, 5 Facets, 3 Focus) |
-| **Physical harm** | Wolf fight (Arms attacks), Vael's sword |
+| **Physical harm** | Wolf fight (Fight attacks), Vael's sword |
 | **Mental harm** | Corrupting Bite, Crown's Wrath, crown fragment's passive influence |
 | **Social harm** | Vael's rhetoric ("You would kill a grieving woman?"), potential village backlash |
 | **Sparks (player-created)** | Battle Cry, Ward of Shielding, Warden's Sense, any improvised Set Up |
 | **Sparks (Scene Facets)** | Every location has 2-3 pre-built Scene Facets |
-| **Cross-Side harm** | Corrupting Bite (Physical attack, Mental harm), Crown's Wrath (Magic attack, Mental harm), Vael's rhetoric (Social Side, Social harm against physically-focused characters) |
+| **Cross-Side harm** | Corrupting Bite (Physical attack, Mental harm), Crown's Wrath (Arcane attack, Mental harm), Vael's rhetoric (Social Side, Social harm against physically-focused characters) |
 | **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via Heroic dial, Wynn's satchel consumable |
 | **The Choice** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
 | **Focus before/after asymmetry** | Wolf fight and Vael fight both present rolls where the choice between +1D6 and +2 matters |

@@ -4,7 +4,7 @@ Use this table during the World phase of session zero to pick a genre, or as ins
 
 | Genre | Physical | Mental | Social | Tone | Healing Dial |
 |-------|----------|--------|--------|------|-------------|
-| High Fantasy | Arms, Athletics, Nature | Lore, Perception, Magic | Charm, Command, Faith | Epic, Heroic | Heroic |
+| High Fantasy | Fight, Athletics, Nature | Lore, Perception, Arcane | Charm, Command, Faith | Epic, Heroic | Heroic |
 | Cyberpunk | Chrome, Reflex, Stealth | Netrunning, Analysis, Medicine | Streetwise, Deception, Influence | Gritty, Noir | Standard |
 | Space Opera | Combat, Piloting, EVA | Tech, Science, Xeno | Diplomacy, Smuggling, Leadership | Pulpy, Adventurous | Standard |
 | School of Magic | Mischief, Athletics, Brawl | Spellcraft, Lore, Perception | Charm, Deception, Reputation | Whimsical, Darkening | Heroic |
@@ -35,4 +35,4 @@ If none of the suggestions fit, build your own:
 4. **Set the tone.** One or two words that capture how the world feels.
 5. **Set the healing dial.** Heroic for power fantasy. Standard for balanced play. Lethal for horror and survival.
 
-The skills you choose define the world. A game with "Netrunning" feels different from a game with "Magic," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.
+The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.
