@@ -14,6 +14,10 @@ PDF_DIR = Path(__file__).parent / "pdfs"
 # (html_filename, landscape)
 SHEETS = [
     ("character-sheet-slim.html", False),
+    ("player-reference-a4.html", False),
+    ("gm-reference-a4.html", False),
+    ("rules-intro-a4.html", False),
+    ("rules-chargen-a4.html", False),
 ]
 
 

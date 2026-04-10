@@ -15,14 +15,26 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 [Player Reference](sheets/player-reference.html){target=_blank}
 :   All seven Moves, Focus timing, Sparks, Health & Healing, Dials, and economy tips. Lives next to your character sheet.
 
+[Player Reference — A4](sheets/player-reference-a4.html){target=_blank}
+:   Single-page A4 version. Same content, compact layout.
+
 [GM Reference](sheets/gm-reference.html){target=_blank}
 :   Difficulty table, compel guide, NPC building (3 tiers), scene pacing, and session structure. Behind the screen.
+
+[GM Reference — A4](sheets/gm-reference-a4.html){target=_blank}
+:   Single-page A4 version. Same content, compact layout.
 
 [Rules Intro — "The Prism"](sheets/rules-intro.html){target=_blank}
 :   Hand to a new player. Explains the whole game in 6 panels — what it is, how turns work, the economy, character anatomy, powers, and a quick reference.
 
+[Rules Intro — A4](sheets/rules-intro-a4.html){target=_blank}
+:   Single-page A4 version. Hand to a new player.
+
 [Character Creation Guide](sheets/rules-chargen.html){target=_blank}
 :   Step-by-step trifold walking through all 11 steps of session zero, from Trait to final checklist.
+
+[Character Creation — A4](sheets/rules-chargen-a4.html){target=_blank}
+:   Single-page A4 version with checklist.
 
 ## Genre & Lite
 
