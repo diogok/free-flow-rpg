@@ -6,7 +6,7 @@ Three Fold Prism uses two currencies. **Focus tokens** fuels narrative moves —
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a compel <br/ > Fail a roll <br/ > Take a risk | Focus for bonus on a roll<br/ > Declare a story details <br/ > Refuse a compel |
+| 3 | 9 | Compel (accept) <br/ > Fail Forward <br/ > Take a Risk | Focus for bonus on a roll<br/ > Declare a story detail <br/ > Refuse a compel |
 
 Focus tokens resets to your starting value at the end of each session. Permanent Focus tokens increases come from major milestones.
 

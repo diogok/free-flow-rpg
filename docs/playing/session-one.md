@@ -145,7 +145,7 @@ Track which rules you've introduced during the first session. Don't force all of
 
 ```
 □ Overcome        — Someone rolled and succeeded
-□ Failure = Focus — Someone failed and gained Focus
+□ Fail Forward    — Someone failed and gained Focus
 □ Focus           — Someone spent Focus before or after a roll
 □ Compel          — Someone accepted or refused a Compel
 □ Hit             — Someone took harm and wrote a Hit on their sheet
@@ -165,7 +165,7 @@ Track which rules you've introduced during the first session. Don't force all of
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Accept a compel: +1 Focus token. Fail a roll: +1 Focus token. Take a risk: +1 Focus token. You reset to your starting amount at the end of the session.
+> Three ways — the Embrace moves. **Compel** (accept the GM's offer): +1 Focus. **Take a Risk** (volunteer a complication on your own tag): +1 Focus. **Fail Forward** (miss a roll): +1 Focus. You reset to your starting amount at the end of the session.
 
 **"What are the blank Edge slots for?"**
 > When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.

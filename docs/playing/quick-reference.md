@@ -83,7 +83,7 @@ Activating a Power costs **1 Power token**. Powers ARE tags — they can be focu
 - **Miss by 1–2** → GM may offer **success-at-a-cost** (accept a complication or take the clean fail)
 - **Miss by 3+** → hard failure (GM escalates)
 - **Miss by 4+** → **Big Hit** — 2 Hits at once to one Side if harm is on the line
-- **Fail any roll** → gain 1 Focus token
+- **Fail any roll** → **Fail Forward**, gain 1 Focus token
 
 **Opposed rolls**: both sides roll 2D6 + Skill; higher total wins; ties to defender.
 
@@ -99,9 +99,9 @@ More dice = more chances for pairs. Focusing increases **both** crit success and
 
 ### Focus Tokens
 
-| Start | Max | Gain | Spend |
+| Start | Max | Gain (Embrace) | Spend (Push) |
 |:---:|:---:|---|---|
-| 3 | 9 | Fail a roll <br /> Accept a compel <br /> Take a Risk | Focus<br /> Declare<br /> Refuse a compel |
+| 3 | 9 | Fail Forward<br /> Compel (accept)<br /> Take a Risk | Focus<br /> Declare<br /> Refuse a compel |
 
 **Focus Before** the roll → **+1D6** (roll 3D6+Skill — gamble: bigger ceiling, more crit risk).
 
@@ -121,18 +121,15 @@ Same cost, same token. Both asymmetric by design.
 |:---:|:---:|---|---|
 | 3 | 9 | Recover 1 per scene (fiction permitting) <br /> Rest or resupply | 1 per Power activation |
 
-### Moves
+### Moves — 3×3 Grid
 
-| Move | What It Does | Cost |
-|------|--------------|------|
-| **Overcome** | The basic uncertain action — roll 2D6 + Skill vs. difficulty | — |
-| **Focus** | Channel a tag into a roll (before: +1D6, after: +2) | 1 Focus |
-| **Declare** | Make a fact true from a tag ("I've been here before — there's a back door") | 1 Focus |
-| **Compel** | GM (or player) offers a complication on a tag | accept: **+1 Focus** · refuse: **−1 Focus** |
-| **Take a Risk** | Volunteer a complication on your own tag | **+1 Focus** |
-| **Set Up** | Create a Spark. Power = auto; skill roll = anyone can try vs. GM difficulty | — |
-| **Help** | Spend your turn → +1 to an ally's next roll. Stacks to **+3** (three helpers) | — |
-| **Use a Power** | Activate a Power — effect is whatever the Power says | 1 Power |
+Nine moves arranged by what they do to your resources. **Embrace** feeds Focus, **Push** spends it, **Act** is where the fiction lives.
+
+| **Embrace** *(+1 Focus)* | **Act** *(no cost)* | **Push** *(spend)* |
+|---|---|---|
+| **Compel** — GM offers a complication on a tag. Accept → **+1 Focus**. Refuse → **−1 Focus**. | **Overcome** — roll 2D6 + Skill vs. difficulty. | **Focus** *(1 Focus)* — channel a tag. Before: +1D6. After: +2. |
+| **Take a Risk** — volunteer a complication on your own tag → **+1 Focus**. | **Set Up** — create a Spark. Power = auto; skill = roll. First focus free. | **Declare** *(1 Focus)* — make a fact true from a tag. |
+| **Fail Forward** — miss an Overcome roll → **+1 Focus**. | **Help** — spend your turn → +1 to an ally's next roll. Max **+3**. | **Use a Power** *(1 Power)* — effect is whatever the Power says. |
 
 ### Tags
 

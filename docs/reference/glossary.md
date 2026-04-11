@@ -35,14 +35,16 @@
 
 | Term | Definition |
 |------|-----------|
-| **Overcome** | The basic roll. 2D6 + Skill vs. difficulty. Covers attacking, defending, investigating, sneaking, persuading — anything with uncertain outcome. |
-| **Focus** (verb) | Channel a relevant tag into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble — higher average but volatile). **After rolling**: add flat +2 (safe — you see the result first). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
-| **Declare** | Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. "My Role is Hacker — I've been to this subnet before, there's a back door." |
-| **Compel** | GM offers a complication tied to a tag. Accept = gain a Focus token. Refuse = spend a Focus token. The engine of the game — generates story and fuels the economy. |
-| **Take a Risk** | Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated compel. GM can veto if it doesn't make things harder. |
-| **Set Up** | Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
-| **Help** | Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
-| **Use a Power** | Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
+| **Moves** | The nine player verbs, arranged in a 3×3 grid: three **Embrace** moves gain Focus (Compel, Take a Risk, Fail Forward), three **Act** moves resolve fiction (Overcome, Set Up, Help), three **Push** moves spend resources (Focus, Declare, Use a Power). |
+| **Overcome** | *Act.* The basic roll. 2D6 + Skill vs. difficulty. Covers attacking, defending, investigating, sneaking, persuading — anything with uncertain outcome. |
+| **Set Up** | *Act.* Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
+| **Help** | *Act.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
+| **Compel** | *Embrace.* GM offers a complication tied to a tag. Accept = gain a Focus token. Refuse = spend a Focus token. The engine of the game — generates story and fuels the economy. |
+| **Take a Risk** | *Embrace.* Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated compel. GM can veto if it doesn't make things harder. |
+| **Fail Forward** | *Embrace.* When you miss an Overcome roll, gain a Focus token. The dice-initiated leg of the Embrace triangle — Compel is GM-pushed, Take a Risk is player-volunteered, Fail Forward is dice-delivered. |
+| **Focus** (verb) | *Push.* Channel a relevant tag into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble — higher average but volatile). **After rolling**: add flat +2 (safe — you see the result first). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
+| **Declare** | *Push.* Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. "My Role is Hacker — I've been to this subnet before, there's a back door." |
+| **Use a Power** | *Push.* Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
 
 ---
 

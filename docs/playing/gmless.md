@@ -2,7 +2,7 @@
 
 > *Same Prism, no Game Master. The deck pushes, the table responds.*
 
-Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all seven player moves work exactly as written. What changes is where compels come from and who narrates consequences.
+Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all nine player moves work exactly as written. What changes is where compels come from and who narrates consequences.
 
 The GM-less variant supports **2–5 players** for group play. A solo appendix with oracle tables is included at the end.
 
@@ -24,35 +24,35 @@ Take a Risk already lets players self-compel. The Pressure Deck adds *external* 
 
 ---
 
-## Tiered Moves
+## The 3×3 Move Grid
 
-The seven player moves naturally sort into three tiers. This framing isn't new rules — it names the economy pattern that already exists so players can see the self-regulating loop.
+The nine player moves form a 3×3 grid — three **Embrace** moves, three **Act** moves, three **Push** moves. This is the core structure from [moves.md](../rules/moves.md); GM-less mode uses it identically. The grid names the economy pattern so players can see the self-regulating loop at a glance.
 
-### Embrace (gain resources — accept trouble)
+### Embrace (gain Focus — accept trouble)
 
-You accept a complication and gain something for it.
+You accept a complication and gain 1 Focus for it.
 
-- **Accept a compel** (from the Pressure Deck or a Ritual Phrase) → +1 Focus
-- **Take a Risk** (self-compel tied to one of your tags) → +1 Focus
-- **Fail a roll** → +1 Focus
+- **Compel** — Accept a compel (from the Pressure Deck or a Ritual Phrase) → +1 Focus
+- **Take a Risk** — volunteer a complication from one of your own tags → +1 Focus
+- **Fail Forward** — miss a roll → +1 Focus
 
 Embrace moves are the engine. Without a GM pushing compels, the Pressure Deck and Ritual Phrases create opportunities to Embrace. Players who avoid trouble run dry. Players who lean into it have Focus to burn.
 
-### Act (no cost — do things)
+### Act (no cost — resolve fiction)
 
-The core of play. These moves are free.
+The core of play. These moves don't cost a token.
 
 - **Overcome** — Roll 2D6 + Skill vs. difficulty.
 - **Set Up** — Create a Spark (temporary tag).
-- **Declare** — Spend 1 Focus to make something true. (Costs Focus, but it's a narrative action, not a resource gamble.)
 - **Help** — Give an ally +1 on their next roll.
 
 ### Push (spend resources — gain advantage)
 
-You spend to get an edge.
+You spend Focus or Power for an edge.
 
-- **Focus a tag** → -1 Focus (+1D6 before or +2 after)
-- **Activate a Power** → -1 Power
+- **Focus** — Spend 1 Focus to channel a tag (+1D6 before or +2 after)
+- **Declare** — Spend 1 Focus to make something true about the world from a tag
+- **Use a Power** — Spend 1 Power to activate a Power
 
 The loop: Embrace feeds Focus. Push spends it. Act is where the fiction lives. Players self-regulate — the hungrier you are for Focus, the more compels you'll accept, which means more story.
 
@@ -295,7 +295,7 @@ Everything not mentioned above works identically to GM mode:
 
 - The roll (2D6 + Skill vs. difficulty)
 - Focus and Power economies (start 3, cap 9)
-- All seven player moves
+- All nine player moves (the 3×3 Embrace / Act / Push grid)
 - Tags, Facets, Sparks, Hits, Burdens
 - Harm, healing, The Choice, being Down
 - Milestones and character growth
