@@ -1,4 +1,4 @@
-# Adventure Mode — Cooperative Card Game
+# Adventure Card Game
 
 > *Same Prism, no GM, structured adventure. The scenario deck drives the story.*
 

@@ -1,4 +1,4 @@
-# First Session Guide
+# Session One
 
 > How to teach Three Fold Prism as you play it.
 > Session zero builds the world and characters; this guide picks up at "What do you do?" and carries the teaching through the rest of play.

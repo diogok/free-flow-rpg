@@ -1,4 +1,4 @@
-# Genre Reference
+# Genres
 
 Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills, tone, and dials. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
 

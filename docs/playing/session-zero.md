@@ -480,13 +480,13 @@ Seven Facets, nine skills, three Powers, plus tokens. This is a complete startin
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
 | Character — The Powers | Assign skill array, write 3 Powers, take tokens |
 
-When the table is ready to play, continue with the **[First Session Guide](first-session.md)** — it picks up at the opening scene and carries teaching through the rest of play.
+When the table is ready to play, continue with **[Session One](session-one.md)** — it picks up at the opening scene and carries teaching through the rest of play.
 
 ---
 
 ## Final Notes for the GM
 
-**Read the [First Session Guide](first-session.md) before your first game.** It picks up where session zero ends — launching the opening scene, a scene-by-scene blueprint for teaching the remaining rules through play, and read-aloud scripts for the first time each rule surfaces.
+**Read [Session One](session-one.md) before your first game.** It picks up where session zero ends — launching the opening scene, a scene-by-scene blueprint for teaching the remaining rules through play, and read-aloud scripts for the first time each rule surfaces.
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 

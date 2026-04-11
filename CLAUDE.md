@@ -10,7 +10,7 @@ The system has two play modes: **traditional** (character sheet + dice + tokens,
 
 All canonical content lives in `docs/`, organized for mkdocs:
 
-- `docs/rules/` — Core rules, split by topic (moves, economy, harm, powers, skills, tags, sparks, combat, NPCs, growth, mods).
+- `docs/rules/` — Core rules, split by topic (moves, tokens, harm, powers, skills, tags, sparks, combat, NPCs, growth, mods).
 - `docs/playing/` — Session zero scripts, GM guide, Card Edition, adventure mode, GM-less play.
 - `docs/playing/card-edition.md` — Card Edition player/GM guide.
 - `docs/reference/` — Glossary, power catalog, genre table.

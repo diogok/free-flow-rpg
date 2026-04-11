@@ -51,7 +51,7 @@ nav:
     - Tags: rules/tags.md
     - Facets: rules/facets.md
     - Moves: rules/moves.md
-    - Tokens: rules/economy.md
+    - Tokens: rules/tokens.md
     - Skills: rules/skills.md
     - Powers: rules/powers.md
     - Sparks: rules/sparks.md
@@ -62,7 +62,7 @@ nav:
     - Optional Mods: rules/mods.md
   - Gameplay:
     - Session Zero: playing/session-zero.md
-    - Session One: playing/first-session.md
+    - Session One: playing/session-one.md
     - Quick Reference: playing/session-zero-quick.md
     - GM Guide:
       - Running the Game: playing/gm-guide/index.md
@@ -100,9 +100,9 @@ nav:
   - Extras:
     - Card Edition: playing/card-edition.md
     - GM-Less Play: playing/gmless.md
-    - Adventure Card Game: playing/adventure-mode.md
+    - Adventure Card Game: playing/acg.md
   - References:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
-    - Genres: reference/genre-table.md
+    - Genres: reference/genres.md
   - Assets: assets.md
