@@ -158,9 +158,9 @@ Same process. Let the table talk, then capture the answer.
 
 **Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Edge slots.
 
-This is the heart of session zero. The order is deliberate: each Facet builds on the last, and the Party Bond comes last because players need to know each other's characters first.
+This is the heart of session zero. The order is deliberate: each Facet builds on the last, and the Party Bond comes at the end of the Bonds Fold — after everyone has shared Trait, Role, Root, World Bond, and Drive — so players have enough to connect to before the Edge Fold's Trouble.
 
-**Order**: Trait, Role, Root, World Bond, Drive, Trouble, Party Bond.
+**Order**: Trait, Role, Root, World Bond, Drive, Party Bond, Trouble. This walks down the character sheet Fold-by-Fold (Self → Bonds → Edge).
 
 ### Ground Rules
 
@@ -286,13 +286,13 @@ Drives often align with or respond to the World Facets. If the Threat is "The Bl
 
 ### Bonds: Party
 
-This comes last for a reason. Now move to the **Party Bond** line (Bonds Fold).
+This closes out the Bonds Fold. Now move to the **Party Bond** line.
 
 #### What to Say
 
-> "Last one for now. Your Party Bond connects you to another player's character. Look around the table. You've heard everyone's Trait, Role, Root, and Trouble. You know who these people are."
+> "Your Party Bond connects you to another player's character. Look around the table. You've heard everyone's Trait, Role, Root, World Bond, and Drive. You know who these people are — now pick one and tell us how your character feels about them."
 >
-> "Pick another player's character. Write their name and how you feel about them."
+> "Write their name and one feeling. Two parts."
 >
 > "Examples: 'Sable : I owe her my life and that terrifies me.' 'Marcus : He reminds me of someone I failed.' 'Kira : She's the only person I trust, and I don't know why.'"
 >
@@ -313,11 +313,11 @@ This is often the most fun card. Players laugh, point at each other, negotiate. 
 
 ### Edge: Trouble
 
-Move to the **Trouble** line (Edge Fold).
+Move to the **Trouble** line (Edge Fold). This is the last Facet of session zero — the other two Edge slots stay blank for play.
 
 #### What to Say
 
-> "Now for the Edge Fold. Your Trouble is what keeps getting you into problems. It's the thing about you that makes life harder — and the game more interesting."
+> "Now for the Edge Fold. Your Trouble is what keeps getting you into problems. It's the thing about you that makes life harder — and the game more interesting. It's also the last thing you'll write today — the other two Edge slots you'll fill during play."
 >
 > "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
 >
@@ -418,6 +418,8 @@ Give some example effects:
 >
 > "**Set up a Spark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Spark.' No roll needed — the Spark just happens. First focus is free for anyone."
 >
+> "**Gear with a trick**: 'When I strike with my flaming sword, I can deal an extra Physical Hit as fire.' A magic weapon, a warded shield, a featherfall cloak — if a piece of your gear *does* something special on demand, it lives here and costs 1 Power token to fire."
+>
 > "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character. Discuss it with me."
 
 #### What to Wait For
@@ -432,6 +434,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 - Powers are also Facets. Mention this:
   > "Your Powers are Facets, which means two things. One, the GM can compel them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
 - If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
+- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Role and skills — don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play — focusable and compellable, but no activated effect. Only gear with an activated special effect — a flaming sword, a warding shield, a featherfall cloak — goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
 ### Step 3: Take Tokens
@@ -496,6 +499,6 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Bond of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
 
-**The Party Bond is last for a reason.** Players need to hear each other's Traits, Roles, and Troubles before they can form meaningful connections. If you introduce the Party Bond too early, you get generic bonds. Done last, you get specificity: "Marcus : He reminds me of someone I failed."
+**The Party Bond closes out the Bonds Fold.** By the time players write it, they've heard everyone's Trait, Role, Root, World Bond, and Drive — enough raw material to form a specific connection rather than a generic one. ("Marcus : He reminds me of someone I failed.") Then Trouble lands in the Edge Fold and the sheet is done.
 
 **Have fun.** Session zero is collaborative creation. The table is building something together. If people are laughing, arguing about the world, and getting excited about their characters, you're doing it right. The rules will come. The story will come. Start with the people.

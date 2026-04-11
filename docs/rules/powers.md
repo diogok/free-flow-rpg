@@ -1,6 +1,6 @@
 # Powers
 
-Powers are special abilities, spells, equipment effects, or techniques that set your character apart. Each one costs **1 Power token** to activate and follows a simple template:
+Powers are special abilities, spells, gear effects, or techniques that set your character apart. Each one costs **1 Power token** to activate and follows a simple template:
 
 > **"When I \_\_\_, I can \_\_\_."**
 
@@ -15,6 +15,26 @@ That's it. The trigger describes the situation. The effect describes what happen
 **Set up a Spark** (automatic, no roll): "When I pin them down with suppressing fire, I set up a 'Pinned Down' Spark." The Spark is created without a roll. The first focus of it is free. This is the "support" Power — you create tactical opportunities for the whole team.
 
 **Custom**: Anything that makes sense in the fiction. "When I touch a lock, I can open it without tools." "When I speak to animals, they understand me." Discuss with the GM. The template is flexible enough to cover almost any character concept.
+
+## Gear as Powers
+
+A Power isn't always an innate ability — it can just as easily be a **piece of gear with a special effect.** A flaming sword, a warding shield, a cloak that breaks a fall — all fit the same template:
+
+> **"When I strike with my flaming sword, I can deal an extra Physical Hit as fire."**
+>
+> **"When I brace behind the Wardstone Shield, I can reroll a failed defense."**
+>
+> **"When I leap from a height in my Featherfall Cloak, I can glide to safety."**
+
+The Power token represents the gear's charge, attunement, or dramatic availability — not literal "mana." Narrate it however fits the fiction: the sword flares, the shield hums, the cloak catches the wind.
+
+Not every piece of gear belongs here, though. Three Fold Prism handles gear in three places:
+
+- **Mundane gear** is part of your fiction. A fighter has a sword; a hacker has a deck; a medic has a kit. Your Role covers them; your skills handle rolls with them. Nothing to write down.
+- **Signature gear** that's part of who you are is a **Facet**, not a Power. *"My father's dented shield is the only thing I own."* Always true, focusable as a tag, compellable — but no activated effect.
+- **Gear with an activated special effect** is a **Power.** It follows the template, costs 1 Power token to fire, and is itself a tag (so it can be focused and compelled on top of its effect).
+
+Rule of thumb: if the gear just *is*, it's a Facet. If it *does* something on demand, it's a Power. If it's just the tool anyone in your Role would carry, it's fiction — leave it off the sheet.
 
 ## Starting Powers
 
