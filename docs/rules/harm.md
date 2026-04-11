@@ -106,20 +106,12 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **Cross-Side healing**: You heal with a different skill than the one that hurt you. A medic (Mental skill) heals Physical Hits. A comforting friend (Social skill) heals Mental Hits. A public ally vouching for you (Social skill) heals Social Hits. This means characters need each other — a lone wolf can fight, but they can't recover.
 
-## Tone Dial
+## Harm and the Tone Dial
 
-The genre determines the campaign's **Tone Dial** — a single setting that controls two things at once: how sticky harm is, and how volatile focusing is. Both move together. A Heroic tone is forgiving on both axes; a Hardcore tone punishes on both. Set during the World phase when you choose your setting, and noted where everyone can reference it during play.
+How quickly Hits and Burdens clear depends on the table's [Tone Dial](tone-dial.md) setting, chosen at session zero:
 
-| Setting | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing | Crits |
-|---------|------------|------------|------------|---------|-------------------|-------|
-| **Heroic** | Clear end of scene | Clear end of scene | Clear end of scene | Between sessions | Yes — Power, Facet, or consumable | Crit fail only on all 1s |
-| **Standard** | Clear end of scene | Clear end of scene | Lingers, needs treatment | 1-2 sessions + fiction | Limited — Power or consumable only | Symmetric — any two 1s / any two 6s |
-| **Hardcore** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No | Crit success only on all 6s |
+- Under **Heroic** tone, all Hits clear at end of scene and Burdens clear between sessions. Mid-scene healing is available through Powers, Facets, and consumables.
+- Under **Standard** tone, Slots 1–2 clear at end of scene but Slot 3 Hits linger and need treatment. Burdens take 1–2 sessions plus fiction to clear. Mid-scene healing is limited to Powers or consumables.
+- Under **Hardcore** tone, only Minor Hits clear on their own. Slots 2–3 require treatment. Burdens may be permanent. No mid-scene healing.
 
-**Heroic** (high fantasy, superhero, school of magic): Heroes bounce back. Healers are common and effective. Burdens clear between arcs. Focusing is pure upside — catastrophe fades as you push harder. Damage is dramatic in the moment but doesn't accumulate across the session.
-
-**Standard** (space opera, cyberpunk, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions. Focusing is symmetric — extra dice increase both crit success and crit failure chance. The default for a reason.
-
-**Hardcore** (modern horror, post-apocalyptic, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure. Brilliance is rare — crit success requires all dice to show 6, so focusing before a roll is a desperate act.
-
-The crit effects of the Tone Dial are detailed under [Crit Effects by Tone Dial](the-roll.md#crit-effects-by-tone-dial) in The Roll.
+See [The Tone Dial](tone-dial.md) for the full table, the design rationale, and guidance on changing the setting mid-campaign.

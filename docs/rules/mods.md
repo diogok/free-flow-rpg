@@ -1,6 +1,6 @@
 # Optional Mods
 
-These are optional binary toggles — on/off tweaks to specific mechanics. Unlike the [Tone Dial](harm.md#tone-dial) (which every genre sets at session zero), these are not needed for default play and can be introduced at session zero or at any point during a campaign.
+These are optional binary toggles — on/off tweaks to specific mechanics. Unlike the [Tone Dial](tone-dial.md) (which every genre sets at session zero), these are not needed for default play and can be introduced at session zero or at any point during a campaign.
 
 ## Safe Focus
 

@@ -32,15 +32,7 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
-### Crit Effects by Tone Dial
-
-The [Tone Dial](harm.md#tone-dial) set during session zero adjusts crit rules alongside healing. Each setting changes how the dice behave:
-
-| Setting | Crit Success | Crit Failure | Feel |
-|---------|-------------|-------------|------|
-| **Heroic** | Any two 6s | All 1s | Focusing is pure upside. <br />Catastrophe fades as you push harder. |
-| **Standard** | Any two 6s | Any two 1s | Symmetric. High risk, high reward. The default. |
-| **Hardcore** | All 6s | Any two 1s | Brilliance is rare. Danger lurks everywhere. |
+The rules above assume Standard tone. The table's [Tone Dial](tone-dial.md) setting can shift the crit thresholds: **Heroic** raises the bar for crit failure (all 1s required, so focusing stays safe), while **Hardcore** raises the bar for crit success (all 6s required, so pushing hard is genuinely dangerous). See [The Tone Dial](tone-dial.md) for the full table.
 
 ## Failure and Focus
 
