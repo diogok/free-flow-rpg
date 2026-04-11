@@ -47,7 +47,7 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Rules:
-    - The Roll: rules/the-roll.md
+    - Rolls: rules/the-roll.md
     - Tags: rules/tags.md
     - Facets: rules/facets.md
     - Moves: rules/moves.md
@@ -58,8 +58,8 @@ nav:
     - Harm: rules/harm.md
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
-    - Character Growth: rules/growth.md
-    - Optional Mods: rules/mods.md
+    - Growth: rules/growth.md
+    - Optionals: rules/mods.md
   - Gameplay:
     - Session Zero: playing/session-zero.md
     - Session One: playing/session-one.md
