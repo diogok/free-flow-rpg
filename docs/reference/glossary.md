@@ -101,8 +101,8 @@
 | **Big Hit** | Failing a roll by 4+ means taking two Hits in the same Side at once. |
 | **The Choice** | Triggered by a 4th Hit in one Side. Choose: **Down** (lose that Side's capabilities) or **Burden** (lasting wound, stay standing). If you already have a Burden in that Side — no choice, you're Down. |
 | **Down** | Loss of one Side's capabilities. Physical Down: can't move/fight/endure. Mental Down: can't think/perceive/resist. Social Down: nobody listens. You keep the other two Sides. |
-| **Burden** | Lasting harm that persists between sessions. One per Side max (3 total). A tag — can be focused and compelled. Clears through fiction, paced by the healing dial. |
-| **Healing Dial** | Genre-set lethality. Three levels: **Heroic** (all Hits clear end of scene), **Standard** (Slot 3 lingers), **Lethal** (most Hits require treatment). |
+| **Burden** | Lasting harm that persists between sessions. One per Side max (3 total). A tag — can be focused and compelled. Clears through fiction, paced by the Tone Dial. |
+| **Tone Dial** | Genre-set campaign setting. Controls both healing and crits together. Three settings: **Heroic** (Hits clear end of scene; focusing is pure upside), **Standard** (Slot 3 lingers; symmetric crits), **Hardcore** (most Hits require treatment; crit success needs all 6s). |
 
 ---
 
@@ -112,9 +112,8 @@
 |------|-----------|
 | **Difficulty** | Target number to beat. Default: 9 (Standard). Scale: 6 (Easy) / 9 (Standard) / 12 (Hard) / 15 (Legendary). |
 | **Opposed Roll** | Both sides roll 2D6 + Skill. Higher wins. Ties to defender. Used when both sides are actively engaged. |
-| **Critical Success** | Any two 6s among dice rolled. Something exceptional beyond simple success. |
-| **Critical Failure** | Any two 1s among dice rolled. Something dramatically wrong beyond simple failure. |
-| **Crit Dial** | Optional genre setting. **Heroic**: crit fail only on all 1s. **Standard**: symmetric (any two). **Hardcore**: crit success only on all 6s. |
+| **Critical Success** | Any two 6s among dice rolled (on Standard Tone). Something exceptional beyond simple success. |
+| **Critical Failure** | Any two 1s among dice rolled (on Standard Tone). Something dramatically wrong beyond simple failure. |
 | **Succeed at a Cost** | When you miss by 1–2, the GM can offer success with a complication. |
 | **Strong Success** | Beat difficulty by 3+. Extra narrative advantage. |
 | **Hard Failure** | Miss difficulty by 3+. Things get worse than simple failure. |
@@ -146,9 +145,9 @@
 
 ---
 
-## Optional Dials
+## Optional Mods
 
 | Term | Definition |
 |------|-----------|
-| **Genre Resource Tracks** | Split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2. Specific Powers draw from specific tracks. |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
+| **Genre Resource Tracks** | Split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2. Specific Powers draw from specific tracks. |

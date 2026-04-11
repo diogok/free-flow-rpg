@@ -242,7 +242,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 1. **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
    *Type: Custom (Healing). Shines in: Combat / Exploration. Genre: Fantasy.*
-   The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. The most valuable single Power on the Heroic healing dial.
+   The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. The most valuable single Power under the Heroic Tone Dial.
 
 2. **Soothing Words** — "When I talk someone through their pain or fear, I can clear one Mental Hit on an ally."
    *Type: Custom (Healing). Shines in: Exploration / Social. Genre: Fantasy / Genre-neutral.*

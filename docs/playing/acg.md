@@ -350,13 +350,13 @@ Harm works as in core TFP:
 
 ### Healing
 
-Set the healing dial at the start of the adventure arc:
+Set the Tone Dial at the start of the adventure arc:
 
-| Dial | Hit clearing | Burden clearing | Feel |
+| Tone | Hit clearing | Burden clearing | Feel |
 |------|-------------|----------------|------|
 | **Heroic** | Hits clear when a location is Sealed | Burdens clear between scenarios | Forgiving. Explore boldly. |
 | **Standard** | Hits clear between scenarios | Burdens clear between arcs | Challenging. Hits accumulate within a scenario. |
-| **Lethal** | Hits clear between scenarios if you rest (skip a milestone pick) | Burdens require a Discovery to clear | Punishing. Every Hit matters. |
+| **Hardcore** | Hits clear between scenarios if you rest (skip a milestone pick) | Burdens require a Discovery to clear | Punishing. Every Hit matters. |
 
 ---
 

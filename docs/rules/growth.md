@@ -5,7 +5,7 @@
 - Reset Focus tokens to your starting value.
 - Reset Power tokens to your starting value.
 - Optionally rewrite one Facet.
-- Hits clear per the healing dial.
+- Hits clear per the Tone Dial.
 - Heal a Burden if the fiction supports it.
 - Fill an empty Edge Fold slot if something emerged during play.
 

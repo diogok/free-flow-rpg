@@ -12,8 +12,7 @@
 Filled during the [World phase](session-zero.md#world-phase--the-world). Write everything where everyone can see it.
 
 - **Genre** — name and tone
-- **Healing Dial** — Heroic · Standard · Hardcore *(set how sticky harm is)*
-- **Crit Dial** — Heroic · Standard · Hardcore *(set how volatile pushing is)*
+- **Tone Dial** — Heroic · Standard · Hardcore *(one setting, controls both healing stickiness and crit volatility)*
 - **9 Skills** — 3 Physical · 3 Mental · 3 Social
 - **3 World tags**:
     - A Place Everyone Knows
@@ -87,9 +86,9 @@ Activating a Power costs **1 Power token**. Powers ARE tags — they can be focu
 
 **Opposed rolls**: both sides roll 2D6 + Skill; higher total wins; ties to defender.
 
-### Criticals (by Crit Dial)
+### Criticals (by Tone Dial)
 
-| Dial | Crit Success | Crit Failure |
+| Tone | Crit Success | Crit Failure |
 |------|--------------|--------------|
 | Heroic | Any two 6s | All 1s |
 | **Standard** | **Any two 6s** | **Any two 1s** |
@@ -160,9 +159,9 @@ SOCIAL:    [ 1: Minor ] [ 2: Moderate ] [ 3: Severe ] → [ THE CHOICE ]
     - **BURDEN** — take a lasting wound in that Side. Max one Burden per Side. Persists between sessions.
 - Already Burdened in that Side? → no choice, you're **Down**.
 
-### Healing Dial
+### Healing (by Tone Dial)
 
-| Dial | Slot 1 | Slot 2 | Slot 3 | Burdens | Mid-Scene Healing |
+| Tone | Slot 1 | Slot 2 | Slot 3 | Burdens | Mid-Scene Healing |
 |------|--------|--------|--------|---------|-------------------|
 | Heroic | End of scene | End of scene | End of scene | Between sessions | Yes — Power, Facet, or consumable |
 | **Standard** | End of scene | End of scene | Needs treatment | 1–2 sessions + fiction | Limited — Power or consumable only |

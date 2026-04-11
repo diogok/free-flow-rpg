@@ -174,7 +174,7 @@ Track which rules you've introduced during the first session. Don't force all of
 > You can't Focus Facets, Declare facts, or refuse compels. You'll want to accept the next compel that comes your way to refill.
 
 **"How does healing work?"**
-> Check the healing dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
+> Check the Tone Dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
 
 ---
 

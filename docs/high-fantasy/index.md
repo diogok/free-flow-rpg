@@ -11,9 +11,7 @@
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward. Death is possible but never random — when a hero falls, it means something.
 
-**Healing Dial**: Heroic. Heroes bounce back between scenes. Slot 1-3 Hits clear at end of scene. Burdens clear between sessions. Mid-scene healing works with Powers, Facets, or consumables. This genre is about what you do, not how long you spend recovering.
-
-**Crit Dial**: Heroic. Focusing is pure upside — crit failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Standard is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
+**Tone Dial**: Heroic. Heroes bounce back between scenes — Slot 1–3 Hits clear at end of scene, Burdens clear between sessions, and mid-scene healing works with Powers, Facets, or consumables. Focusing is pure upside — crit failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Standard is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
 
 ---
 
@@ -46,8 +44,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 1. **World Phase**
    - Genre: High Fantasy
    - Tone: Epic, Heroic
-   - Healing Dial: Heroic
-   - Crit Dial: Heroic
+   - Tone Dial: Heroic
    - Skills: Fight, Athletics, Nature / Lore, Perception, Arcane / Charm, Command, Faith
    - Create 3 World Facets: one Place, one Faction, one Threat
 

@@ -68,7 +68,7 @@ All three follow the same pattern: **lose one Side, keep the other two.** This c
 
 A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused, and the GM can compel them.
 
-Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The healing dial (below) determines exactly how hard they are to clear.
+Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The Tone Dial (below) determines exactly how hard they are to clear.
 
 **Physical Burden examples**: Broken Arm / Chronic Pain / Scarred / Missing Eye / Poisoned
 
@@ -106,18 +106,20 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **Cross-Side healing**: You heal with a different skill than the one that hurt you. A medic (Mental skill) heals Physical Hits. A comforting friend (Social skill) heals Mental Hits. A public ally vouching for you (Social skill) heals Social Hits. This means characters need each other — a lone wolf can fight, but they can't recover.
 
-## Healing Dial
+## Tone Dial
 
-The genre determines how harm clears. This is set during the World phase when you choose your setting, and should be noted where everyone can reference it during play.
+The genre determines the campaign's **Tone Dial** — a single setting that controls two things at once: how sticky harm is, and how volatile focusing is. Both move together. A Heroic tone is forgiving on both axes; a Hardcore tone punishes on both. Set during the World phase when you choose your setting, and noted where everyone can reference it during play.
 
-| Dial | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing |
-|------|------------|------------|------------|---------|-------------------|
-| **Heroic** | Clear end of scene | Clear end of scene | Clear end of scene | Between sessions | Yes — Power, Facet, or consumable |
-| **Standard** | Clear end of scene | Clear end of scene | Lingers, needs treatment | 1-2 sessions + fiction | Limited — Power or consumable only |
-| **Hardcore** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No. |
+| Setting | Slot 1 Hits | Slot 2 Hits | Slot 3 Hits | Burdens | Mid-Scene Healing | Crits |
+|---------|------------|------------|------------|---------|-------------------|-------|
+| **Heroic** | Clear end of scene | Clear end of scene | Clear end of scene | Between sessions | Yes — Power, Facet, or consumable | Crit fail only on all 1s |
+| **Standard** | Clear end of scene | Clear end of scene | Lingers, needs treatment | 1-2 sessions + fiction | Limited — Power or consumable only | Symmetric — any two 1s / any two 6s |
+| **Hardcore** | Clear end of scene | Requires treatment | Requires treatment | May be permanent | No | Crit success only on all 6s |
 
-**Heroic** (high fantasy, superhero): Heroes bounce back. Healers are common and effective. Burdens clear between arcs. Damage is dramatic in the moment but doesn't accumulate across the session.
+**Heroic** (high fantasy, superhero, school of magic): Heroes bounce back. Healers are common and effective. Burdens clear between arcs. Focusing is pure upside — catastrophe fades as you push harder. Damage is dramatic in the moment but doesn't accumulate across the session.
 
-**Standard** (space opera, cyberpunk, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions.
+**Standard** (space opera, cyberpunk, near-future action): Moderate lethality. Slot 3 Hits linger and need active treatment. Burdens are serious but clearable over a couple of sessions. Focusing is symmetric — extra dice increase both crit success and crit failure chance. The default for a reason.
 
-**Hardcore** (horror, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure.
+**Hardcore** (modern horror, post-apocalyptic, survival): Only minor scratches clear on their own. Everything else needs treatment. Burdens may be permanent — clearing one could be the objective of an entire adventure. Brilliance is rare — crit success requires all dice to show 6, so focusing before a roll is a desperate act.
+
+The crit effects of the Tone Dial are detailed under [Crit Effects by Tone Dial](the-roll.md#crit-effects-by-tone-dial) in The Roll.

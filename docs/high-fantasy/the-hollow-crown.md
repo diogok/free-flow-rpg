@@ -10,9 +10,7 @@ A dying village on the edge of the Thornwood has sent a desperate plea to anyone
 
 **Tone**: Epic/Heroic
 
-**Healing dial**: Heroic (Slot 1-3 Hits clear at end of scene; Burdens clear between sessions; mid-scene healing works with Powers, Facets, or consumables)
-
-**Crit dial**: Heroic (crit failure requires all dice to show 1)
+**Tone Dial**: Heroic — Slot 1-3 Hits clear at end of scene; Burdens clear between sessions; mid-scene healing works with Powers, Facets, or consumables. Crit failure requires all dice to show 1.
 
 **Skill set**: Fight / Athletics / Nature | Lore / Perception / Arcane | Charm / Command / Faith
 
@@ -534,7 +532,7 @@ This scenario is designed to exercise every major Three Fold Prism v6 mechanic. 
 | **Sparks (player-created)** | Battle Cry, Ward of Shielding, Warden's Sense, any improvised Set Up |
 | **Sparks (Scene Facets)** | Every location has 2-3 pre-built Scene Facets |
 | **Cross-Side harm** | Corrupting Bite (Physical attack, Mental harm), Crown's Wrath (Arcane attack, Mental harm), Vael's rhetoric (Social Side, Social harm against physically-focused characters) |
-| **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via Heroic dial, Wynn's satchel consumable |
+| **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via Heroic Tone Dial, Wynn's satchel consumable |
 | **The Choice** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
 | **Focus before/after asymmetry** | Wolf fight and Vael fight both present rolls where the choice between +1D6 and +2 matters |
 | **Power economy** | 3 Power, 3 Powers, per-scene recovery — players should feel the tension of choosing which Power to fire |

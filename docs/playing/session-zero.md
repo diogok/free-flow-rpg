@@ -80,7 +80,7 @@ Then briefly introduce Facets:
 
 ## World Phase — The World
 
-**Goal**: Pick a genre, name the nine skills, set the tone, set the healing dial, and create three World Facets.
+**Goal**: Pick a genre, name the nine skills, set the tone, set the Tone Dial, and create three World Facets.
 
 ### Step 1: Choose the Genre
 
@@ -109,7 +109,7 @@ Once a genre is chosen, note the following where everyone can see them:
 - The genre name
 - The nine skills (three Physical, three Mental, three Social)
 - The tone
-- The healing dial setting (Heroic, Standard, or Lethal)
+- The Tone Dial setting (Heroic, Standard, or Hardcore)
 
 Read the skills aloud as you write them.
 
@@ -118,7 +118,7 @@ Read the skills aloud as you write them.
 #### Tips
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is three per Side, nine total.
-- The healing dial matters. Explain it briefly: "Heroic means you bounce back fast. Lethal means injuries stick around. This shapes how dangerous the game feels."
+- The Tone Dial matters. Explain it briefly: "Heroic means you bounce back fast and focusing is safe. Hardcore means injuries stick around and pushing hard can backfire. Standard is the middle. This one knob shapes how dangerous the game feels."
 - Don't spend more than 3 minutes on genre selection. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
 ### Step 2: Create the World Facets
@@ -476,7 +476,7 @@ Seven Facets, nine skills, three Powers, plus tokens. This is a complete startin
 |-------|--------------|
 | CATS | Safety, consent, expectations |
 | World — The Rules | Explain the core roll |
-| World — The World | Pick genre, name 9 skills, set tone/healing dial, create 3 World tags |
+| World — The World | Pick genre, name 9 skills, set tone/Tone Dial, create 3 World tags |
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
 | Character — The Powers | Assign skill array, write 3 Powers, take tokens |
 

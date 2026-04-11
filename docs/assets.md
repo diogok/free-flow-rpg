@@ -14,7 +14,7 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 ## Reference
 
 [Player Reference](assets/reference/player-reference-a4.html){target=_blank} · [PDF](assets/pdf/player-reference-a4.pdf){target=_blank}
-:   All nine Moves (the 3×3 Embrace/Act/Push grid), Focus timing, Sparks, Health & Healing, Dials, and economy tips. Lives next to your character sheet.
+:   All nine Moves (the 3×3 Embrace/Act/Push grid), Focus timing, Sparks, Health & Healing, the Tone Dial, and economy tips. Lives next to your character sheet.
 
 [GM Reference](assets/reference/gm-reference-a4.html){target=_blank} · [PDF](assets/pdf/gm-reference-a4.pdf){target=_blank}
 :   Difficulty table, compel guide, NPC building (3 tiers), scene pacing, and session structure. Behind the screen.

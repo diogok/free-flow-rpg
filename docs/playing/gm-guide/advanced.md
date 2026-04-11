@@ -54,9 +54,9 @@ Each character gets three things:
 2. **Choose one: a new Power OR +1 to a Skill (max +5).** Breadth vs. depth.
 3. **Clear a Burden narratively.** The arc's resolution allows the wound to heal — if the fiction supports it.
 
-### Optional Dials
+### Optional Mods
 
-Two optional dials can adjust the game's feel. Set these at session zero or introduce them at any point during a campaign.
+Two optional binary toggles can adjust the game's feel. Unlike the Tone Dial (which every genre sets at session zero), these are opt-in tweaks. Introduce them at session zero or at any point during a campaign.
 
 - **Safe Focus**: If your table consistently finds before-focusing too risky, Safe Focus makes after-focusing (+3 instead of +2) more competitive with before-focusing (average +3.5). This shifts the game toward tactical certainty.
 - **Genre Resource Tracks**: For genres where different kinds of energy feel distinct, split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2 (total 6). Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
@@ -172,14 +172,14 @@ Use this at the start and end of each session.
 - [ ] Review each PC's sheet: Facets, Hits, Burdens, Focus, Power
 - [ ] Note which Facets you want to target for compels this session
 - [ ] Prepare 1-2 Scene Facets for your opening scene
-- [ ] Check the healing dial — which Hits carried over?
+- [ ] Check the Tone Dial — which Hits carried over?
 - [ ] Have at least one NPC statted out if you expect conflict
 
 ### End of Session
 
 - [ ] Reset Focus to starting values
 - [ ] Reset Power to starting values
-- [ ] Apply healing dial to remaining Hits
+- [ ] Apply Tone Dial to remaining Hits
 - [ ] Allow one Facet rewrite per character
 - [ ] Allow Edge Fold slots to be filled if something emerged
 - [ ] Ask: is this the end of an arc? If so, award a Major Milestone

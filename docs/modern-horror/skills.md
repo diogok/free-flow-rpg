@@ -20,7 +20,7 @@ The nine skills for Modern Horror, organized by Side. These are the skills of or
 
 **Investigation** -- Crime scenes, research, connecting dots. The detective's eye. Reading a room for what happened, finding the file that was supposed to be destroyed, noticing the detail that doesn't fit the official story. Roll Investigation to search a scene, research a subject in a library or online, analyze physical evidence, or reconstruct a sequence of events. Investigation finds the facts. What you do with them is another matter.
 
-**Medicine** -- First aid, trauma care, pharmacology. Keeping people alive when the hospital is too far away or when going to the hospital means answering questions you can't answer. Roll Medicine to stabilize a wound, identify a toxin, treat shock, or understand an autopsy report. In Lethal healing, Medicine is critical: Slot 2 and 3 Hits require treatment to clear, and the person rolling Medicine is often the only treatment available.
+**Medicine** -- First aid, trauma care, pharmacology. Keeping people alive when the hospital is too far away or when going to the hospital means answering questions you can't answer. Roll Medicine to stabilize a wound, identify a toxin, treat shock, or understand an autopsy report. Under Hardcore tone, Medicine is critical: Slot 2 and 3 Hits require treatment to clear, and the person rolling Medicine is often the only treatment available.
 
 ---
 
@@ -36,7 +36,7 @@ The nine skills for Modern Horror, organized by Side. These are the skills of or
 
 ## Skill Array Guidance
 
-The standard array is **3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0**. In Modern Horror, the three zeroes matter more than usual. A character with Occult +0 who encounters the supernatural has no framework for understanding it. A character with Medicine +0 can't treat the injuries that Lethal healing demands. A character with Fight +0 is in serious danger the moment violence starts.
+The standard array is **3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0**. In Modern Horror, the three zeroes matter more than usual. A character with Occult +0 who encounters the supernatural has no framework for understanding it. A character with Medicine +0 can't treat the injuries that Hardcore tone demands. A character with Fight +0 is in serious danger the moment violence starts.
 
 Build your array around who your character is, not what you think you'll need. A journalist puts points in Investigation and Contacts. A nurse puts points in Medicine and Empathy. A retired cop puts points in Fight and Investigation. The zeroes are where they need each other.
 

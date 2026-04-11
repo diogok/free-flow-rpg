@@ -1,6 +1,6 @@
 # Genres
 
-Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills, tone, and dials. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
+Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills, tone, and Tone Dial. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
 
 ---
 
@@ -14,8 +14,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward.
 
-**Healing**: Heroic — All Hits clear at end of scene.
-**Crits**: Heroic — Focusing is pure upside. Crit failure requires ALL dice to show 1.
+**Tone Dial**: Heroic — All Hits clear at end of scene. Focusing is pure upside; crit failure requires ALL dice to show 1.
 
 [Full genre kit →](../high-fantasy/index.md)
 
@@ -31,8 +30,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Gritty, Noir. The world is stacked against the characters. Trust is currency and betrayal is inflation.
 
-**Healing**: Standard — Slot 3 Hits linger. Street docs patch you up, but serious wounds stick.
-**Crits**: Standard — Extra dice increase both crit success and crit failure chance.
+**Tone Dial**: Standard — Slot 3 Hits linger; street docs patch you up, but serious wounds stick. Symmetric crits — extra dice increase both success and failure chance.
 
 [Full genre kit →](../cyberpunk/index.md)
 
@@ -48,8 +46,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Creepy, Paranoid, Tense. Characters are ordinary people facing extraordinary threats.
 
-**Healing**: Lethal — Only minor Hits clear on their own. Burdens may be permanent.
-**Crits**: Hardcore — Crit success requires ALL dice to show 6. Focusing before a roll is a desperate act.
+**Tone Dial**: Hardcore — Only minor Hits clear on their own; Burdens may be permanent. Crit success requires ALL dice to show 6; focusing before a roll is a desperate act.
 
 [Full genre kit →](../modern-horror/index.md)
 
@@ -65,7 +62,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Pulpy, Adventurous. Grand-scale conflicts with personal stakes. Heroes get in over their heads and talk their way out.
 
-**Healing**: Standard
+**Tone Dial**: Standard
 
 ---
 
@@ -79,7 +76,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Whimsical, Darkening. Starts light and curious. Turns serious as the stakes rise and the institution's secrets surface.
 
-**Healing**: Heroic
+**Tone Dial**: Heroic
 
 ---
 
@@ -93,7 +90,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point — they're just wrong about the solution.
 
-**Healing**: Heroic
+**Tone Dial**: Heroic
 
 ---
 
@@ -107,7 +104,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Harsh, Hopeful. Resources are scarce, trust is earned slowly, and every community is one bad winter from collapse. But people still build.
 
-**Healing**: Lethal
+**Tone Dial**: Hardcore
 
 ---
 
@@ -121,7 +118,7 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 
 **Tone**: Pulpy, Hopeful. Thriller pacing with tech-forward setpieces. Characters are competent professionals in over their heads.
 
-**Healing**: Standard
+**Tone Dial**: Standard
 
 ---
 
@@ -133,6 +130,6 @@ If none of the suggestions fit, build your own:
 2. **Name three Mental skills.** What do characters *know* or *perceive*?
 3. **Name three Social skills.** How do characters *interact*?
 4. **Set the tone.** One or two words that capture how the world feels.
-5. **Set the dials.** Healing (Heroic / Standard / Lethal) and Crits (Heroic / Standard / Hardcore).
+5. **Set the Tone Dial.** Heroic / Standard / Hardcore — controls both healing and crits together.
 
 The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.

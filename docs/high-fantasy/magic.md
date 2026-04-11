@@ -62,7 +62,7 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 ### Sample Faith Powers
 
 **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
-*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. This is the most valuable single Power in the Heroic healing dial — it keeps the party in the fight without waiting for end of scene.*
+*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. This is the most valuable single Power under Heroic tone — it keeps the party in the fight without waiting for end of scene.*
 
 **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Spark on an ally."
 *Type: Spark creation. Use: Combat. A divine shield that the target or anyone nearby can focus. First focus is free. Particularly effective when protecting a fragile ally — the wizard behind a Blessed Aegis is much harder to drop.*

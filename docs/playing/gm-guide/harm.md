@@ -1,18 +1,18 @@
 # Harm & Healing
 
-## How the Healing Dial Shapes Your Game
+## How the Tone Dial Shapes Your Game
 
-The healing dial isn't just a rule — it defines the feel of your campaign. Choose deliberately during session zero, and understand what you're signing up for.
+The Tone Dial isn't just a rule — it defines the feel of your campaign. Choose deliberately during session zero, and understand what you're signing up for. A single setting controls both healing stickiness and crit volatility — they move together.
 
-**Heroic** — Players take risks freely. Hits clear at the end of every scene. Mid-scene healing is available through Powers, Facets, and consumables. Burdens clear between sessions. This is the mode for high fantasy, superhero games, and any genre where the heroes should feel powerful. The danger comes from The Choice, not from accumulating Hits.
+**Heroic** — Players take risks freely. Hits clear at the end of every scene. Mid-scene healing is available through Powers, Facets, and consumables. Burdens clear between sessions. Focusing is pure upside — crit failure only on all 1s, so pushing harder barely risks catastrophe. This is the mode for high fantasy, superhero games, and any genre where the heroes should feel powerful. The danger comes from The Choice, not from accumulating Hits.
 
 *Practical effect*: You can push harder in individual scenes because the consequences don't carry over. A brutal fight followed by a tense negotiation works because the fight's Hits clear before the negotiation starts. The game has high highs and recovers fast.
 
-**Standard** — Moderate consequences. Minor and Moderate Hits clear at the end of a scene, but Severe Hits (slot 3) linger and need treatment. Burdens take 1-2 sessions to clear. Mid-scene healing is limited to Powers and consumables. This is the default for a reason — it creates tension without being punishing.
+**Standard** — Moderate consequences. Minor and Moderate Hits clear at the end of a scene, but Severe Hits (slot 3) linger and need treatment. Burdens take 1-2 sessions to clear. Mid-scene healing is limited to Powers and consumables. Crits are symmetric — any two 6s or any two 1s. This is the default for a reason — it creates tension without being punishing.
 
 *Practical effect*: Slot 3 Hits matter. Taking a Severe Hit in the first scene of the session means you're carrying it, and that's one fewer buffer before The Choice. Players start thinking about whether to avoid fights, which is a good instinct.
 
-**Lethal** — Only Minor Hits clear on their own. Everything else needs treatment. Burdens may be permanent. This is horror and survival territory. Characters are fragile, and every encounter could end someone's story.
+**Hardcore** — Only Minor Hits clear on their own. Everything else needs treatment. Burdens may be permanent. Crit success requires ALL dice to show 6, so focusing before a roll is a desperate act. This is horror and survival territory. Characters are fragile, and every encounter could end someone's story.
 
 *Practical effect*: Combat is a last resort. When it happens, it's terrifying. A single fight can set the pace for an entire session as characters scramble for healing. This mode demands that you provide non-combat solutions to most problems.
 
@@ -50,4 +50,4 @@ A Burden isn't just a mechanical penalty — it's a tag, which means it's always
 
 **Compel Burdens.** This is one of the most reliable sources of compels in the game. A Burden compel feels earned because the player chose the Burden over going Down. They opted into this story, and now the story is delivering.
 
-**Make clearing a Burden feel like an achievement.** In Lethal mode, clearing a Burden can be a quest in itself. Finding the healer, gathering the components, traveling to the sacred spring — the Burden becomes a plot thread.
+**Make clearing a Burden feel like an achievement.** Under Hardcore tone, clearing a Burden can be a quest in itself. Finding the healer, gathering the components, traveling to the sacred spring — the Burden becomes a plot thread.

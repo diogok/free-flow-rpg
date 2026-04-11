@@ -53,7 +53,7 @@ Three Fold Prism splits harm across **three Sides**: Physical, Mental, and Socia
 
 This means you can be physically fine but mentally broken, or socially ruined but able to fight. A dragon's fire fills your Physical track. A mind flayer's psychic assault fills your Mental track. A courtroom humiliation fills your Social track. Each tells a different story.
 
-In the Heroic healing dial, all Hits clear at end of scene. You don't carry a slowly draining HP pool from fight to fight — you bounce back between encounters, and the drama comes from surviving the scene you're in.
+Under the Heroic Tone Dial, all Hits clear at end of scene. You don't carry a slowly draining HP pool from fight to fight — you bounce back between encounters, and the drama comes from surviving the scene you're in.
 
 ---
 
@@ -98,7 +98,7 @@ Growth is slower and more meaningful than D&D levels. A character who has taken 
 
 ## Common Misconceptions from D&D Players
 
-**"I need a healer in the party."** On the Heroic dial, all Hits clear at end of scene. You need in-scene healing only if someone is about to reach The Choice. It's valuable, not mandatory.
+**"I need a healer in the party."** Under the Heroic Tone Dial, all Hits clear at end of scene. You need in-scene healing only if someone is about to reach The Choice. It's valuable, not mandatory.
 
 **"I'm useless outside combat because I'm a fighter."** Your Facets work everywhere. "Veteran of the Border Wars" is just as useful negotiating with a general as it is on the battlefield. Focus it for +1D6 or +2 on a Command roll. Your character's identity matters in every scene, not just fights.
 

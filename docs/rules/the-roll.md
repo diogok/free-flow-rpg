@@ -32,9 +32,9 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
-### Crit Dial (Optional)
+### Crit Effects by Tone Dial
 
-The genre can adjust the crit rules to match the tone. Set during the World phase alongside the healing dial.
+The [Tone Dial](harm.md#tone-dial) set during session zero adjusts crit rules alongside healing. Each setting changes how the dice behave:
 
 | Setting | Crit Success | Crit Failure | Feel |
 |---------|-------------|-------------|------|

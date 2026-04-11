@@ -34,13 +34,13 @@ This is the core mechanic for consumable scarcity. The player chooses. If they a
 
 ## Genre Calibration
 
-The healing dial already sets the tone for your game. Consumable scarcity should match it.
+The Tone Dial already sets the tone for your game. Consumable scarcity should match it.
 
 **Heroic** -- Supplies are abundant. Compels on consumable Facets are rare, maybe once every few sessions when it's dramatically interesting. The healer always has potions. The archer always has arrows. Running out is a special event, not a regular concern.
 
 **Standard** -- Supplies run out at dramatic moments. Compels on consumable Facets happen when they'll create tension -- mid-dungeon, during a siege, after a string of fights with no rest. The default is still abundance, but the GM watches for moments where scarcity raises the stakes.
 
-**Lethal** -- Scarcity is a constant threat. Compels on consumable Facets are frequent. Running out of bandages, ammo, food, water -- these are real problems. Characters may need to spend entire scenes foraging, bartering, or scavenging. A consumable Facet in Lethal mode is as much a liability as an asset, because it's a compel hook the GM will use.
+**Hardcore** -- Scarcity is a constant threat. Compels on consumable Facets are frequent. Running out of bandages, ammo, food, water -- these are real problems. Characters may need to spend entire scenes foraging, bartering, or scavenging. A consumable Facet under Hardcore tone is as much a liability as an asset, because it's a compel hook the GM will use.
 
 ---
 
@@ -64,7 +64,7 @@ Maps, scrolls, coded messages, contacts, favors owed. A favor is a consumable --
 
 ### Weapons and Ammunition
 
-Ammo, grenades, spell components, silver bullets, blessed bolts. In Heroic and Standard games, ammunition rarely matters -- the archer has arrows, the gunslinger has bullets, the mage has components. In Lethal games, ammunition scarcity can be a genuine source of tension. "Three silver bullets. Three werewolves. And only two of them are in front of you."
+Ammo, grenades, spell components, silver bullets, blessed bolts. Under Heroic and Standard tone, ammunition rarely matters -- the archer has arrows, the gunslinger has bullets, the mage has components. Under Hardcore tone, ammunition scarcity can be a genuine source of tension. "Three silver bullets. Three werewolves. And only two of them are in front of you."
 
 ---
 
@@ -100,6 +100,6 @@ This also means found consumables are compellable. "You're carrying that unstabl
 
 **Cyberpunk**: Stims, medpatches, hacking chips, burner phones, ammo clips, EMP grenades, fake IDs. A street doc with "Black Market Connections" has stims. A hacker with "Rigged Out" has the right tool for the network. A fixer with "I Know a Guy" has a contact -- but each contact is a favor spent.
 
-**Horror**: Batteries (always running out in Lethal mode), bandages, silver bullets, improvised torches, holy symbols, antivenom, first-aid kits. Horror is where consumable scarcity shines. Compel the flashlight batteries when the lights go out. Compel the bandages when a second person gets hurt. "You've got enough gauze for one wound. There are two of you bleeding."
+**Horror**: Batteries (always running out under Hardcore tone), bandages, silver bullets, improvised torches, holy symbols, antivenom, first-aid kits. Horror is where consumable scarcity shines. Compel the flashlight batteries when the lights go out. Compel the bandages when a second person gets hurt. "You've got enough gauze for one wound. There are two of you bleeding."
 
-**Space Opera**: Air canisters, repair kits, ration packs, emergency beacons, charged power cells, one-shot shield boosters. On a Heroic dial, supplies are plentiful and the ship's stores handle most needs. On a Lethal dial, the ship is damaged, the stores are compromised, and every EVA costs an air canister you might not be able to replace.
+**Space Opera**: Air canisters, repair kits, ration packs, emergency beacons, charged power cells, one-shot shield boosters. Under Heroic tone, supplies are plentiful and the ship's stores handle most needs. Under Hardcore tone, the ship is damaged, the stores are compromised, and every EVA costs an air canister you might not be able to replace.

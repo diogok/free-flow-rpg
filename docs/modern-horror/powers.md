@@ -42,7 +42,7 @@ Powers for four archetypes. Each follows the "When I ___, I can ___" template an
 *Type: Spark creation. Use: Exploration/Investigation. The scratches on the wall aren't random. The arrangement of the bodies means something. The dates of the disappearances follow a cycle. You can read the grammar of the supernatural, and what you read becomes a Spark the whole group can use.*
 
 **Blood Price** -- "When I perform a ritual that requires personal sacrifice, I can set up any Spark I name -- but I take a Mental Hit."
-*Type: Spark creation (with cost). Use: Any. The most powerful and most costly Power in this kit. You can create any Spark -- 'Hidden From Its Sight,' 'The Door Is Sealed,' 'It Cannot Lie While the Circle Holds' -- but you pay with a piece of yourself. The Mental Hit is real. In Lethal healing, Slot 2 and 3 Mental Hits require treatment. Use this when nothing else will work and accept the consequences.*
+*Type: Spark creation (with cost). Use: Any. The most powerful and most costly Power in this kit. You can create any Spark -- 'Hidden From Its Sight,' 'The Door Is Sealed,' 'It Cannot Lie While the Circle Holds' -- but you pay with a piece of yourself. The Mental Hit is real. Under Hardcore tone, Slot 2 and 3 Mental Hits require treatment. Use this when nothing else will work and accept the consequences.*
 
 ---
 
@@ -51,7 +51,7 @@ Powers for four archetypes. Each follows the "When I ___, I can ___" template an
 *Tough. Resourceful. Refuses to die. You're not the strongest or the smartest, but you're the one who's still standing when everyone else has given up. Your Powers are about outlasting, not outfighting -- about finding one more reason to keep going when the rational thing would be to stop.*
 
 **Refuse to Break** -- "When I dig in and refuse to give up, I can clear one Physical Hit on myself."
-*Type: Custom effect. Use: Any. You pull the glass out of your arm and keep moving. You stand up after being thrown into the wall. You're bleeding and you don't care. This is self-healing in a Lethal genre, which makes it extraordinarily valuable. One Power token to clear one Physical Hit -- on yourself only. It represents pure stubbornness, not medical skill.*
+*Type: Custom effect. Use: Any. You pull the glass out of your arm and keep moving. You stand up after being thrown into the wall. You're bleeding and you don't care. This is self-healing under Hardcore tone, which makes it extraordinarily valuable. One Power token to clear one Physical Hit -- on yourself only. It represents pure stubbornness, not medical skill.*
 
 **Improvise** -- "When I improvise a weapon or tool from available materials, I use Endurance instead of Fight."
 *Type: Skill swap. Use: Combat/Exploration. The fire extinguisher. The broken chair leg. The car antenna. The boiling water. You don't know how to fight, but you know how to survive, and that's close enough. Rolls Endurance instead of Fight, letting the Survivor contribute to violence without being trained for it.*
@@ -60,7 +60,7 @@ Powers for four archetypes. Each follows the "When I ___, I can ___" template an
 *Type: Skill swap. Use: Exploration. You're tired. Your eyes are burning. You've been staring at the tree line for three hours and nothing has moved. But you don't look away, and that's why you see it when it finally comes. Rolls Endurance instead of Investigation -- vigilance through sheer will.*
 
 **Brace for Impact** -- "When I throw myself in harm's way to protect someone, I get +2 to Endurance to resist."
-*Type: Skill bonus. Use: Combat/Action. You push them out of the way. You take the blow. You shield them with your body. The +2 to Endurance makes you harder to take down when you're protecting someone else -- but you're still taking the hit. In Lethal healing, this is sacrifice.*
+*Type: Skill bonus. Use: Combat/Action. You push them out of the way. You take the blow. You shield them with your body. The +2 to Endurance makes you harder to take down when you're protecting someone else -- but you're still taking the hit. Under Hardcore tone, this is sacrifice.*
 
 **One More Step** -- "When I push past my limits to keep moving, I set up a 'Won't Stop' Spark on myself -- but I take a Physical Hit."
 *Type: Spark creation (with cost). Use: Action/Exploration. Your body is telling you to stop. Your legs are shaking. Something is broken inside you. But you take one more step, and then another. The Spark lets you or anyone helping you focus on your refusal to quit. The Physical Hit is the price your body pays for what your will demands.*
@@ -75,7 +75,7 @@ Powers for four archetypes. Each follows the "When I ___, I can ___" template an
 *Type: Skill swap. Use: Social/Investigation. You don't analyze their words. You feel what they're feeling. The grief behind the composure. The fear they won't name. The guilt they've been carrying. Rolls Empathy instead of Investigation -- you understand people, not evidence.*
 
 **Something Is Wrong Here** -- "When I sense something unnatural about a person, place, or situation, I set up a 'Something Is Wrong Here' Spark -- but I take a Mental Hit."
-*Type: Spark creation (with cost). Use: Exploration/Investigation. Your skin crawls. Your stomach turns. Something in this room is wrong and you can feel it like pressure behind your eyes. The Spark is valuable -- it's an early warning the whole group can act on. But the Mental Hit is the price of sensitivity. In Lethal healing, a Mental Hit in Slot 2 or 3 doesn't just go away. The Empath absorbs the wrongness.*
+*Type: Spark creation (with cost). Use: Exploration/Investigation. Your skin crawls. Your stomach turns. Something in this room is wrong and you can feel it like pressure behind your eyes. The Spark is valuable -- it's an early warning the whole group can act on. But the Mental Hit is the price of sensitivity. Under Hardcore tone, a Mental Hit in Slot 2 or 3 doesn't just go away. The Empath absorbs the wrongness.*
 
 **Calm the Panic** -- "When I talk someone through their fear, I can clear one Mental Hit on an ally."
 *Type: Custom effect. Use: Social/Exploration. Your voice is steady. Your hands are warm. You say the right words -- not platitudes, but real things, true things, things that remind them who they are. This clears a Mental Hit on someone else (not yourself). In a genre where Mental Hits accumulate and Burdens can be permanent, this is the difference between a functioning team and a broken one.*
@@ -95,6 +95,6 @@ These archetypes are starting points, not cages. A character can take Powers fro
 When designing custom Powers for this genre, keep the tone in mind:
 
 - **Triggers should feel grounded.** "When I consult my occult library" is better than "When I channel dark energy." These are ordinary people.
-- **Effects should feel costly.** Consider adding a Hit or a compel risk to powerful effects. In Lethal healing, a Hit as a cost is genuinely steep.
+- **Effects should feel costly.** Consider adding a Hit or a compel risk to powerful effects. Under Hardcore tone, a Hit as a cost is genuinely steep.
 - **Combat Powers should be rare.** Most characters in this genre should have zero or one Power that helps in a fight. The rest should be investigative, social, or defensive.
 - **Powers are tags.** The GM should compel them. "Forbidden Library" means the GM can put those books in danger. "Something Is Wrong Here" means the GM can force the Empath to feel things they'd rather not. Build Powers you're willing to have turned against you.

@@ -262,7 +262,7 @@ A GM-less session follows the same three-phase structure, with adjustments.
 Run collaboratively. All players contribute:
 
 - **Genre and tone** — decided together.
-- **Healing dial** — voted on (Heroic / Standard / Lethal).
+- **Tone Dial** — voted on (Heroic / Standard / Hardcore).
 - **World tags** — each player contributes one. These are compellable tags on the table all session.
 - **Challenge Stacks** — each player builds one targeting another player's Trouble (see above).
 

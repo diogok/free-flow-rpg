@@ -84,7 +84,7 @@ The Card Edition structures session zero around a **dealing sequence**. The proc
 3. **Place Safety tool cards** (CATS, X Card, Script Change) in the center. Run the CATS conversation using the card as a guide.
 4. **Read the Core Roll card aloud.** This is the first and most important rule.
 5. **Spread Genre Suggestion cards.** The group picks a genre together.
-6. **Fill in the Genre & Tone card** with skills, tone, and healing dial.
+6. **Fill in the Genre & Tone card** with skills, tone, and Tone Dial.
 7. **Fill in World tag cards** collaboratively — a Place, a Faction, a Threat. Place them in the center of the table where everyone can see them.
 
 > "I'm going to deal you cards, one at a time. Each card teaches you one rule. By the time you've filled in all your cards, you'll know the system."

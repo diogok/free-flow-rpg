@@ -161,7 +161,7 @@ Watch for Facet rewrites that remove compel hooks. If a player rewrites their Tr
 
 There is no correct campaign length. But different configurations of the system produce natural rhythms that suggest how long the game will feel satisfying.
 
-### By Healing Dial
+### By Tone Dial
 
 **Heroic campaigns run longer.** Hits clear at the end of every scene. Burdens clear between sessions. Characters bounce back fast, which means you can push harder in individual scenes without accumulating long-term consequences. The fun is in the moment-to-moment drama, not the slow accretion of damage. Heroic campaigns can comfortably run 15-20 sessions (3-5 arcs) before the power ceiling becomes the dominant factor.
 
@@ -169,17 +169,17 @@ The rhythm of a Heroic campaign is: intense scene, full recovery, intense scene,
 
 **Standard campaigns hit their stride at 8-12 sessions.** Severe Hits linger. Burdens take time to clear. A character who takes a slot 3 Hit in session 3 is carrying it into session 4, which means their margin before The Choice is thinner. This accumulation creates a natural tension curve that peaks around the 10-session mark. Two or three arcs feels right — enough growth to see the Focus/Power split emerge, enough time for the world to respond to the characters.
 
-**Lethal campaigns run shortest.** When only Minor Hits clear on their own, every encounter leaves marks that compound over sessions. A character who fights twice in three sessions might be carrying two Severe Hits and a Burden by session 4. The system is telling you that this story is urgent — the characters are running out of time, out of body, out of options. Lethal campaigns naturally reach their climax in 6-10 sessions (1-2 arcs). Don't stretch them. The tension that makes Lethal mode compelling comes from the sense that everything is falling apart. Let it fall apart, then end the story.
+**Hardcore campaigns run shortest.** When only Minor Hits clear on their own, every encounter leaves marks that compound over sessions. A character who fights twice in three sessions might be carrying two Severe Hits and a Burden by session 4. The system is telling you that this story is urgent — the characters are running out of time, out of body, out of options. Hardcore campaigns naturally reach their climax in 6-10 sessions (1-2 arcs). Don't stretch them. The tension that makes Hardcore mode compelling comes from the sense that everything is falling apart. Let it fall apart, then end the story.
 
 ### By Genre
 
 Some genre conventions align naturally with campaign length:
 
-**High Fantasy and Space Opera** favor longer campaigns with Heroic healing. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World tags between them, and let the characters accumulate power until the fiction demands a final confrontation.
+**High Fantasy and Space Opera** favor longer campaigns with a Heroic Tone Dial. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World tags between them, and let the characters accumulate power until the fiction demands a final confrontation.
 
-**Horror and Survival** favor short campaigns with Lethal healing. The genre depends on vulnerability. Once characters have Focus 7 and Power 7, they are not vulnerable anymore — they are superheroes in a horror movie. Run one tight arc, maybe two. End the campaign before the characters outgrow the fear.
+**Horror and Survival** favor short campaigns with a Hardcore Tone Dial. The genre depends on vulnerability. Once characters have Focus 7 and Power 7, they are not vulnerable anymore — they are superheroes in a horror movie. Run one tight arc, maybe two. End the campaign before the characters outgrow the fear.
 
-**Mystery and Noir** favor medium campaigns with Standard healing. Each arc is a case. Between cases, the characters' Drives change, the World tags shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
+**Mystery and Noir** favor medium campaigns with a Standard Tone Dial. Each arc is a case. Between cases, the characters' Drives change, the World tags shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
 
 **One-Shot Genres** (heists, tournament arcs, bottle episodes) don't need campaigns at all. Run a one-shot arc, award no milestone, and either continue with the same characters into a new one-shot or start fresh.
 
