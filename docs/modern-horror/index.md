@@ -98,7 +98,3 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 **Let the Hardcore Tone Dial do its work.** When a player focuses before a roll and rolls two 1s, describe it as the world punishing them for trying too hard. The flashlight dies. The floor gives way. The thing in the dark notices them. When everything just barely works, that's the genre working as intended.
 
 **Respect The Choice.** When a character takes their fourth Hit on a Side and faces The Choice -- go Down or take a Burden -- make it matter. Under Hardcore tone, a Burden might never clear. "Shattered Knee" means the character limps for the rest of the campaign. "Can't Close My Eyes Without Seeing It" means the nightmares are permanent. The Choice should feel like a scar.
-
----
-
-*Three Fold Prism Modern Horror Genre Kit -- designed for Three Fold Prism System v6.*

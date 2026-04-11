@@ -10,7 +10,7 @@ Three Fold Prism is a tabletop roleplaying game where every character is defined
 
 The system runs on **2D6 + Skill** rolls, a dual currency of **Focus tokens** (for narrative moves) and **Power tokens** (for special abilities), and characters defined by short phrases that are always true.
 
-Characters are built in minutes, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
+Characters are built quickly, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 
 Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban horror — the same core handles all of them. You choose your setting during the first session, and the game adapts. Genre kits are included.
 

@@ -18,7 +18,7 @@
       <span class="section-title" style="font-size:11pt;margin-bottom:0;">GM Reference</span>
     </div>
     <div style="flex-shrink:0;">
-      <span style="font-size:6pt;color:var(--light);text-transform:uppercase;letter-spacing:.06em;">Three Fold Prism · v6</span>
+      <span style="font-size:6pt;color:var(--light);text-transform:uppercase;letter-spacing:.06em;">Three Fold Prism</span>
     </div>
   </div>
 
@@ -31,36 +31,48 @@
       <div class="section-title" style="font-size:9pt;">Difficulty</div>
       <table class="data-table" style="margin-bottom:2mm;">
         <tr><th>TN</th><th>Label</th><th>When to Use</th></tr>
-        <tr><td>6</td><td>Easy</td><td>Most trained characters succeed.</td></tr>
-        <tr class="highlight"><td>9</td><td>Standard</td><td>Default. Fair challenge for skilled.</td></tr>
-        <tr><td>12</td><td>Hard</td><td>Needs skill + focus or help.</td></tr>
-        <tr><td>15</td><td>Very Hard</td><td>Multiple resources. Dangerous.</td></tr>
+        <tr><td>6</td><td>Easy</td><td>Basic competence handles it; things could go wrong.</td></tr>
+        <tr class="highlight"><td>9</td><td>Standard</td><td>Default. Fair challenge for a skilled character.</td></tr>
+        <tr><td>12</td><td>Hard</td><td>Needs skill plus a focused tag.</td></tr>
+        <tr><td>15</td><td>Legendary</td><td>Everything has to go right — skill, tags, and luck.</td></tr>
       </table>
 
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">When NOT to Roll</div>
         Skilled + routine = <b>just say yes</b>. Only roll when failure is <b>interesting</b> and outcome is <b>uncertain</b>.
       </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">On the Fly</div>
-        <b>Start at 9.</b> Adjust by 3 for circumstances. Don't overthink it. Reserve 15 for walls.
+        <b>Start at 9.</b> Adjust by 3 for circumstances. Reserve 15 for walls.
       </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">Opposed Rolls</div>
         Both roll <b>2D6 + Skill</b>. Higher wins. Ties &rarr; defender. Both can focus tags.
+      </div>
+      <div class="gm-box" style="margin-bottom:1.5mm;">
+        <div class="gm-box__title">Succeed at a Cost</div>
+        Miss by 1–2: offer success with a price (a Hit, attention, gear damage, complication). Player chooses cost or clean fail.
+      </div>
+      <div class="gm-box" style="margin-bottom:0;">
+        <div class="gm-box__title">Success Tiers</div>
+        Beat by <b>3+</b> = strong success (player narrates bonus). Miss by <b>3+</b> = hard failure (GM escalates).
       </div>
 
       <hr class="divider" style="margin:1.5mm 0;">
 
       <!-- Compels -->
       <div class="section-title" style="font-size:9pt;">The Compel Economy</div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">How to Frame</div>
-        Name the tag, describe the complication, offer the choice. Aim for <b>2–3 compels per player per session</b>. Players can refuse (costs 1 Focus).
+        Name the tag, describe the complication, offer the choice. Aim for <b>2–3 compels per player per session</b>. Accept = +1 Focus. Refuse = &minus;1 Focus.
       </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">Good Compels</div>
-        Create a <b>choice, not punishment</b>. Compel tags they're proud of — Trait and Role produce richer drama than Trouble. Also compel Powers, Hits, and Burdens.
+        Create a <b>choice, not punishment</b>. Compel tags they're proud of — Trait and Role produce richer drama than Trouble. Also compel Powers, Hits, Burdens, Scene tags, Sparks.
+      </div>
+      <div class="gm-box" style="margin-bottom:1.5mm;">
+        <div class="gm-box__title">Player-Suggested Compels</div>
+        Players can point at NPC Facets or each other's tags and suggest a compel. Run it when it's fun. Same rules — target accepts or refuses.
       </div>
       <div class="gm-box" style="margin-bottom:0;">
         <div class="gm-box__title">Reading Focus Levels</div>
@@ -75,29 +87,33 @@
 
       <!-- NPCs -->
       <div class="section-title" style="font-size:9pt;">Building NPCs</div>
+      <table class="data-table" style="margin-bottom:1.5mm;font-size:6pt;">
+        <tr><th>Type</th><th>Facets</th><th>Skills</th><th>Hits</th><th>Pow</th><th>Foc</th></tr>
+        <tr><td><b>Mook</b></td><td>1</td><td>+2</td><td>1 &rarr; Down</td><td>0</td><td>0</td></tr>
+        <tr><td><b>Hitter</b></td><td>2</td><td>+4/+2</td><td>2 &rarr; Down</td><td>1</td><td>1</td></tr>
+        <tr><td><b>Tank</b></td><td>2</td><td>+4/+2</td><td>3 + Burden</td><td>1</td><td>1</td></tr>
+        <tr><td><b>Talker</b></td><td>3</td><td>+4/+3</td><td>2 &rarr; Down</td><td>1</td><td>2</td></tr>
+        <tr><td><b>Supporter</b></td><td>2</td><td>+3/+2</td><td>2 &rarr; Down</td><td>1</td><td>1</td></tr>
+        <tr class="highlight"><td><b>Boss</b></td><td>5</td><td>+5/+4/+3/+2</td><td>3 + Burden</td><td>2</td><td>3</td></tr>
+      </table>
       <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Mooks — disposable</div>
-        <b>1 Facet</b> (label). <b>1 skill</b> at +2. <b>1 hit</b> = down. No Focus pool.<br>
-        <b>Mobs</b>: base +2, then +1 per extra member. Each hit removes one.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Threats — named antagonists</div>
-        <b>2–3 Facets</b> (one compellable). <b>2–3 skills</b> at +1 to +3.<br>
-        <b>3 hits</b> on primary Side. <b>Focus: 2.</b> May have <b>1 Power</b>.
+        <div class="gm-box__title">Notes by Type</div>
+        <b>Mook</b>: disposable; group into Mobs. <b>Hitter</b>: 1 Power. <b>Tank</b>: gets The Choice. <b>Talker</b>: Facet-heavy, socially dangerous. <b>Supporter</b>: Set Up Power for the team. <b>Boss</b>: <b>2 actions per round</b>; focuses, declares, compels PCs' tags.
       </div>
       <div class="gm-box" style="margin-bottom:2mm;">
-        <div class="gm-box__title">Bosses — session-defining</div>
-        <b>3–5 Facets.</b> Skills +2 to +4, two Sides covered.<br>
-        <b>3 hits per Side</b> (often 2 Sides = 6 total).<br>
-        <b>Focus: 3–5.</b> <b>2–3 Powers.</b> Power pool: 3.<br>
-        They focus, declare, and compel PCs' tags.
+        <div class="gm-box__title">Mobs</div>
+        3+ Mooks as one entity. Skill = +2, then <b>+1 per extra Mook</b>. 3 = +4, 5 = +6, 8 = +9. Each Hit removes one Mook; <b>area effects remove two</b>. Bonus drops as the Mob shrinks.
       </div>
 
       <hr class="divider" style="margin:1.5mm 0;">
 
-      <!-- Pacing -->
-      <div class="section-title" style="font-size:9pt;">Pacing &amp; Sparks</div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <!-- Combat flow -->
+      <div class="section-title" style="font-size:9pt;">Combat &amp; Pacing</div>
+      <div class="gm-box" style="margin-bottom:1.5mm;">
+        <div class="gm-box__title">Popcorn Initiative</div>
+        GM picks who goes first (fiction decides). <b>After your turn, you pick who goes next</b> — any character who hasn't acted. Last to act picks who starts the next round. No rolls, no fixed order.
+      </div>
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">Before Each Scene</div>
         <b>1.</b> What do the PCs want here?<br>
         <b>2.</b> What's in the way?<br>
@@ -106,27 +122,27 @@
       </div>
       <div class="gm-box" style="margin-bottom:2mm;">
         <div class="gm-box__title">GM Sparks</div>
-        Create environmental Sparks freely: <i>Smoke &amp; Flames</i>, <i>Zero Visibility</i>. NPCs can Set Up too. NPCs can also act to <b>remove</b> player Sparks (costs their turn).
+        Environmental Sparks are free: <i>Smoke &amp; Flames</i>, <i>Zero Visibility</i>. NPCs can Set Up too — the free Focus token on the new Spark goes to the next NPC to focus it. NPCs can also <b>remove</b> player Sparks (costs their turn).
       </div>
 
       <hr class="divider" style="margin:1.5mm 0;">
 
       <!-- Session Structure -->
       <div class="section-title" style="font-size:9pt;">Session Structure</div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">Opening</div>
         Reset Focus &amp; Power to starting values. Check Facet rewrites. Review Drives. Recap. Drop into first scene.
       </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
+      <div class="gm-box" style="margin-bottom:1.5mm;">
         <div class="gm-box__title">During</div>
-        Alternate player-driven and GM-driven scenes. 3-hour session &asymp; 5–8 scenes. Track Focus: flush = pressure, dry = compels.
+        Alternate player-driven and GM-driven scenes. Aim for a handful of scenes per session. Track Focus: flush = pressure, dry = compels.
       </div>
       <div class="gm-box" style="margin-bottom:0;">
         <div class="gm-box__title">End-of-Session</div>
         <b>1. Reset</b> — Focus &amp; Power to starting values.<br>
-        <b>2. Rewrite</b> — each player may rewrite one Facet.<br>
-        <b>3. Heal</b> — apply Tone Dial.<br>
-        <b>4. Milestone?</b> — every 2–3 sessions. Player chooses: <b>+1 starting Focus</b> or <b>+1 starting Power</b>, then <b>new Power</b> or <b>+1 skill</b> (max +5). Clear one Burden.
+        <b>2. Rewrite</b> — each player may rewrite one Facet; fill a Free Facet if one emerged.<br>
+        <b>3. Heal</b> — apply the Tone Dial. Heal a Burden if the fiction supports it.<br>
+        <b>4. Milestone?</b> — end of arc. Each player picks: <b>+1 starting Focus</b> or <b>+1 Power</b>; then <b>new Power</b> or <b>+1 to a skill</b> (max +5); clear one Burden narratively. Two Powers may be combined into one (costs 2 Power).
       </div>
     </div>
   </div>

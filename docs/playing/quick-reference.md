@@ -34,7 +34,7 @@ Each player builds their character during the [Character phase](session-zero.md#
 | | Root | Where you're from / what shaped you |
 | **Bonds** | World Bond | Name or Faction : Feeling |
 | | Drive | What you want right now (can change between sessions) |
-| | Party Bond | Another PC : Feeling — **fill last** |
+| | Party Bond | Another PC : Feeling — **fill after the rest of Bonds** |
 | **Edge** | Trouble | **Required.** The compel hook |
 | | Free Facet ×2 | Blank at session zero — fill during play |
 

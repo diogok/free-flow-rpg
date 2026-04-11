@@ -1,6 +1,6 @@
 # The Hollow Crown
 
-> *A one-shot adventure for Three Fold Prism v6 — High Fantasy Genre Kit*
+> *A one-shot adventure for Three Fold Prism — High Fantasy Genre Kit*
 
 ---
 
@@ -510,7 +510,7 @@ A quick reference for the GM. For each common Facet type, here are compels speci
 
 ### Mechanics Checklist
 
-This scenario is designed to exercise every major Three Fold Prism v6 mechanic. Use this list to confirm coverage during play.
+This scenario is designed to exercise every major Three Fold Prism mechanic. Use this list to confirm coverage during play.
 
 | Mechanic | Where It Fires |
 |----------|---------------|

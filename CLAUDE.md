@@ -2,7 +2,7 @@
 
 ## What This Is
 
-Three Fold Prism is a traditional tabletop RPG system, currently at v6. This project contains the canonical rules, design rationale, card specifications, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
+Three Fold Prism is a traditional tabletop RPG system. This project contains the canonical rules, design rationale, card specifications, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
 
 The system has two play modes: **traditional** (character sheet + dice + tokens, no cards required) and **Card Edition** (same rules, but cards replace the character sheet and structure session zero). The traditional mode is the default; the Card Edition is a guided variant.
 
@@ -16,7 +16,7 @@ All canonical content lives in `docs/`, organized for mkdocs:
 - `docs/reference/` — Glossary, power catalog, genre table.
 - `docs/high-fantasy/`, `docs/cyberpunk/`, `docs/modern-horror/` — Genre kits.
 
-## v6 Vocabulary (Always Use These)
+## Vocabulary (Always Use These)
 
 | Use | Not |
 |-----|-----|

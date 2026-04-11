@@ -58,7 +58,3 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 4. **Play Phase**
    - GM places a Scene Facet, describes the opening, asks: "What do you do?"
-
----
-
-*Three Fold Prism Cyberpunk Genre Kit -- designed for Three Fold Prism System v6.*

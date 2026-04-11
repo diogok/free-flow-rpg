@@ -608,4 +608,4 @@ The war-priest's defining moment: wrath and mercy in the same gesture. Smite the
 
 ---
 
-*All Powers in this catalog use the universal template and v6 vocabulary. Adapt the trigger and skill names to fit your table's genre and skill set. The patterns are universal — the fiction is yours.*
+*All Powers in this catalog use the universal template and standard vocabulary. Adapt the trigger and skill names to fit your table's genre and skill set. The patterns are universal — the fiction is yours.*

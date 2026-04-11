@@ -23,9 +23,9 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 
 ## CATS Framework: Safety and Consent
 
-Before you start the Phases, take two minutes for a brief safety and consent check. This is standard good practice and worth doing even with close friends.
+Before you start the Phases, take a moment for a brief safety and consent check. This is standard good practice and worth doing even with close friends.
 
-> "Before we start building the world and characters, I want to take a couple of minutes to make sure we're all on the same page."
+> "Before we start building the world and characters, I want to make sure we're all on the same page."
 
 **Concept** — What is this game about?
 
@@ -94,7 +94,7 @@ Present the genre options to the table. You can list them verbally, write them o
 
 #### What to Wait For
 
-Give the group 2–3 minutes to browse, discuss, and settle on a genre. 
+Give the group a moment to browse, discuss, and settle on a genre. 
 
 Common patterns:
 
@@ -119,7 +119,7 @@ Read the skills aloud as you write them.
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is three per Side, nine total.
 - The Tone Dial matters. Explain it briefly: "Heroic means you bounce back fast and focusing is safe. Hardcore means injuries stick around and pushing hard can backfire. Standard is the middle. This one knob shapes how dangerous the game feels."
-- Don't spend more than 3 minutes on genre selection. If the group is stuck, pick one and say "We can always adjust after a session or two."
+- Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
 ### Step 2: Create the World Facets
 
@@ -180,7 +180,7 @@ Have each player find the **Trait** line on their character sheet (Self Fold).
 
 #### What to Wait For
 
-Give players 30–60 seconds. Some will know immediately. Others will deliberate. If someone is stuck:
+Give players a beat. Some will know immediately. Others will deliberate. If someone is stuck:
 
 > "Think about a character you've loved in a movie or book. What one word defined them? Now make it yours."
 
@@ -254,7 +254,7 @@ Move to the **World Bond** line (Bonds Fold).
 
 #### What to Wait For
 
-This card takes a bit longer. Players are making a choice about how their character fits into the setting. Give them a minute.
+This card takes a bit longer. Players are making a choice about how their character fits into the setting.
 
 #### Tips
 
@@ -380,7 +380,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 #### What to Wait For
 
-Give players a minute or two. This is usually fast — most players know what their character is good at.
+This is usually fast — most players know what their character is good at.
 
 #### What to Do
 
@@ -424,7 +424,7 @@ Give some example effects:
 
 #### What to Wait For
 
-Powers take the longest of any step in this Phase. Players want to get these right. Give them 2–3 minutes.
+Powers take the longest of any step in this Phase. Players want to get these right — let them.
 
 > "You have three Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
 

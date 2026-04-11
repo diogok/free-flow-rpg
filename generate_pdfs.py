@@ -16,7 +16,7 @@ SHEETS = [
     ("sheets/character-sheet-slim.html", False),
     ("reference/player-reference-a4.html", False),
     ("reference/gm-reference-a4.html", False),
-    ("reference/rules-intro-a4.html", False),
+    ("reference/quick-guide-a4.html", False),
     ("reference/character-creation-a4.html", False),
 ]
 

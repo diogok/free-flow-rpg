@@ -1,6 +1,6 @@
 # Running the Game
 
-> Practical advice for running Three Fold Prism v6.
+> Practical advice for running Three Fold Prism.
 > Read the system reference first. This guide assumes you know the rules and focuses on how to use them well.
 
 ---
