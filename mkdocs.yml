@@ -1,5 +1,8 @@
 site_name: Three Fold Prism - RPG
 site_description: "2D6 · Fiction First — A genre-agnostic tabletop RPG"
+copyright: >
+  Three Fold Prism © 2026 by Diogo Souza da Silva —
+  licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 
 theme:
   name: material
@@ -115,6 +118,8 @@ nav:
     - Card Edition: playing/card-edition.md
     - GM-Less Play: playing/gmless.md
     - Adventure Card Game: playing/acg.md
+    - If You Come from Fate: playing/from-fate.md
+    - The Full Set: playing/full-set.md
   - References:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md

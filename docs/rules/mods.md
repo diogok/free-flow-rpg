@@ -2,6 +2,8 @@
 
 These are optional binary toggles — on/off tweaks to specific mechanics. Unlike the [Tone Dial](tone-dial.md) (which every genre sets at session zero), these are not needed for default play and can be introduced at session zero or at any point during a campaign.
 
+For a larger opt-in variant that replaces the core roll, Focus, and Powers with polyhedral dice, see [The Full Set](../playing/full-set.md) in Extras.
+
 ## Safe Focus
 
 Focus After grants **+3** instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses.
