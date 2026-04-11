@@ -1,4 +1,4 @@
-.PHONY: serve build clean setup pdfs
+.PHONY: serve build clean setup pdfs pdf-setup site-pdfs static
 
 # Link printable assets into docs for serving
 setup:
@@ -6,18 +6,29 @@ setup:
 
 # Dev server with auto-reload
 serve: setup
-	uvx --with mkdocs-material mkdocs serve --livereload
+	uvx --with mkdocs-material --with mkdocs-exporter mkdocs serve --livereload
 
 # Build static site to site/
 build: setup
-	uvx --with mkdocs-material mkdocs build
+	uvx --with mkdocs-material --with mkdocs-exporter mkdocs build
 
 clean:
 	rm -rf site docs/assets
 
-# Generate PDF versions of printable sheets
+# Generate PDF versions of printable sheets (HTML assets in assets/)
 pdfs:
 	uv run generate_pdfs.py
 
+# One-time: install the Chromium build Playwright uses for site PDF export
+pdf-setup:
+	uvx --with playwright playwright install chromium
+
+# Build site AND export per-page PDFs via mkdocs-exporter.
+# Requires `make pdf-setup` to have been run once first.
+site-pdfs: setup
+	MKDOCS_EXPORTER_PDF=true uvx --with mkdocs-material --with mkdocs-exporter mkdocs build
+
 static:
-	python3 -m http.server  8001
+	cd site && python3 -m http.server 8001
+
+
