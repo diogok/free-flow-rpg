@@ -33,11 +33,10 @@ All canonical content lives in `docs/`, organized for mkdocs:
 
 ## Design Rules
 
-1. **Rule of Threes.** Everything comes in threes. New additions must fit the 3×3 pattern.
-2. **Cards teach rules.** Every card is self-explanatory. No rulebook lookups during play.
+1. **Cards teach rules.** Every card is self-explanatory. No rulebook lookups during play.
 3. **Readability over density.** Minimum 8pt on cards. If it doesn't fit one card legibly, split into two.
 4. **Fiction first.** Tags are always true regardless of mechanics.
-5. **Two economies, never one.** Focus (narrative) and Power (powers) are deliberately separate. The split is a core design pillar — don't merge them.
+5. **Two economies, never one.** Focus (narrative) and Resources (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 6. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 7. **Visible state.** All game state is physically on the table.
 8. **~30 minute session zero.** Don't add complexity to character creation.
@@ -50,7 +49,7 @@ Many "obvious improvements" were already considered and rejected. Check git hist
 Specific things not to touch without careful consideration:
 - **Focus before/after asymmetry**: Before (+1D6, risky gamble) vs After (+2, safe save). Same cost. Deliberate design.
 - **Crit scaling with extra dice**: Focusing increases both crit success and crit failure chance. This is intentional — pushing harder is volatile.
-- **Trouble required at session zero**: The GM needs at least one guaranteed compel hook per character from the start.
+- **Trouble required at session zero**: The GM needs at least one guaranteed Risk hook per character from the start.
 - **Skills are NOT tags**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
 
 ## Printable Assets (`assets/`)

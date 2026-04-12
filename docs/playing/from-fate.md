@@ -38,7 +38,7 @@ The curves are similar — both are bell-shaped and centered — but 2D6 has a w
 - **Any two 6s** = critical success.
 - **Any two 1s** = critical failure.
 
-Skills run **0 to +5** (starting array caps at +3). A +1 on 2D6 is a bigger swing than a +1 shift on 4dF, so don't reach for numbers as aggressively as you would in Fate — focus on hitting Standard (9) reliably.
+Skills run **0 to +6** (starting array caps at +3, growth ceiling +6). A +1 on 2D6 is a bigger swing than a +1 shift on 4dF, so don't reach for numbers as aggressively as you would in Fate — focus on hitting Standard (9) reliably.
 
 ---
 
@@ -50,7 +50,7 @@ The three Folds are **Self** (who you are), **Bonds** (who you're tied to), and 
 
 This is the biggest structural departure from Fate character design. Fate aspects float; Facets are slotted into a matrix that deliberately forces coverage of all three Sides. The 3×3 shape also feeds harm — see below.
 
-Your **Trouble** Facet is still a Trouble in the Fate sense: it's the pre-built compel hook the GM is expected to lean on from session one. Call it by the Fate name if it helps — the mechanics are almost identical.
+Your **Trouble** Facet is still a Trouble in the Fate sense: it's the pre-built complication hook the GM is expected to lean on from session one. (Three Fold Prism calls offered complications **Risks**; Fate calls them **compels**. Same mechanic.)
 
 Two important mechanical differences from Fate aspects:
 
@@ -84,13 +84,13 @@ See [Tokens](../rules/tokens.md) for the full economy.
 
 This is the biggest departure from Fate and the place most Fate-literate players need to slow down.
 
-In Fate, stunts are free-to-use abilities gated only by refresh (you pay once, at character creation). In Three Fold Prism, **Powers** use the same "When I ___, I can ___" template, **but each use costs 1 Power token**.
+In Fate, stunts are free-to-use abilities gated only by refresh (you pay once, at character creation). In Three Fold Prism, **Powers** use the same "When I ___, I can ___" template, **but each use costs 1 Resource**.
 
-Power tokens are a **second, independent currency**. You start with 3, max 9, and you recover roughly 1 per scene (fiction permitting) plus a full reset at rest. You can think of it as "spell slots that recharge between scenes" if that helps.
+Resources are a **second, independent currency**. You start with 3, max 9, and you recover roughly 1 per scene (fiction permitting) plus a full reset at rest. You can think of it as "spell slots that recharge between scenes" if that helps.
 
 Why two currencies? Fate collapses narrative control and special abilities into one pool (Fate Points), which means every stunt use competes with every invoke. Three Fold Prism deliberately keeps them separate so a "narrative powerhouse" build and a "cool abilities" build don't have to rob each other.
 
-**Focus → Power is allowed. Power → Focus is not.** You can spend a Focus token in place of a Power token (1:1) when you've run out and the moment demands it. You can't go the other way. This preserves Focus as the senior currency.
+**Focus → Power is allowed. Power → Focus is not.** You can spend a Focus token in place of a Resource (1:1) when you've run out and the moment demands it. You can't go the other way. This preserves Focus as the senior currency.
 
 If you had a Fate character with three stunts, the closest mapping is: three **Powers**, and expect them to hit hard but run dry faster than Fate stunts do.
 
@@ -154,7 +154,7 @@ At each **Major Milestone** (end of a story arc), you choose:
 - **A new Power OR +1 to a skill** — expand or deepen.
 - **Clear a Burden** narratively.
 
-There's no equivalent of Fate's "take a stunt for -1 refresh" trade — Powers cost Power tokens to use, not Starting Focus to own. Character growth is monotonic.
+There's no equivalent of Fate's "take a stunt for -1 refresh" trade — Powers cost Resources to use, not Starting Focus to own. Character growth is monotonic.
 
 See [Growth](../rules/growth.md).
 
@@ -162,9 +162,9 @@ See [Growth](../rules/growth.md).
 
 ## Tone Dial: No Fate Equivalent
 
-Three Fold Prism has one knob with no direct Fate analogue: the [Tone Dial](../rules/tone-dial.md). It's a table-wide setting (Heroic / Standard / Hardcore) that changes **how fast Hits clear** and **how volatile crits are** — simultaneously. Heroic tables bounce back between scenes and rarely crit-fail; Hardcore tables carry wounds between sessions and punish pushed rolls.
+Three Fold Prism has one knob with no direct Fate analogue: the optional [Tone Dial mod](../rules/mods.md#tone-dial). The default (Standard) is the middle position. You can opt into **Heroic Tone** or **Hardcore Tone** at session zero — the mod changes **how fast Hits clear** and **how volatile crits are** simultaneously. Heroic tables bounce back between scenes and rarely crit-fail; Hardcore tables carry wounds between sessions and punish pushed rolls.
 
-If you're used to running Fate at a specific grit level by instinct, pick the matching Tone Dial at session zero rather than fighting the default.
+If you're used to running Fate at a specific grit level by instinct, pick the matching mod at session zero rather than fighting the default Standard.
 
 ---
 
@@ -187,7 +187,7 @@ If it needs a rule, the rule is almost always "make it a tag." This is intention
 
 **"I'll take a compel when it's convenient."** Refusing a compel costs a token. The GM is encouraged to compel hard every scene. Treat accepted compels as your primary income, not an occasional bonus.
 
-**"My stunts are free once I bought them."** Powers are not. Each use is 1 Power token. Plan which Power matters most *this scene*.
+**"My stunts are free once I bought them."** Powers are not. Each use is 1 Resource. Plan which Power matters most *this scene*.
 
 **"I'll create an advantage so my ally gets free invokes."** You get one free focus at Spark creation, not a stack. The rest cost Focus tokens like any other tag.
 

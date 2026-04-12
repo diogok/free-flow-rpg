@@ -11,7 +11,7 @@
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward. Death is possible but never random — when a hero falls, it means something.
 
-**Tone Dial**: Heroic. Heroes bounce back between scenes — Slot 1–3 Hits clear at end of scene, Burdens clear between sessions, and mid-scene healing works with Powers, Facets, or consumables. Focusing is pure upside — crit failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Standard is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone). Heroes bounce back between scenes — all Hits clear at end of scene, the Burden clears between sessions, and mid-scene healing works with Powers, Facets, or consumables. Focusing is pure upside — crit failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Default Standard tone is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
 
 ---
 
@@ -44,7 +44,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 1. **World Phase**
    - Genre: High Fantasy
    - Tone: Epic, Heroic
-   - Tone Dial: Heroic
+   - Recommended mod: [Heroic Tone](../rules/mods.md#heroic-tone)
    - Skills: Fight, Athletics, Nature / Lore, Perception, Arcane / Charm, Command, Faith
    - Create 3 World Facets: one Place, one Faction, one Threat
 
@@ -54,8 +54,9 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 3. **Character Phase — The Powers**
    - Distribute skill array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
-   - Write 3 Powers (use examples in this kit or invent your own)
-   - Take 3 Focus tokens and 3 Power tokens
+   - Name Resource Tracks: **Mana** · **Stamina** · *player names the third*
+   - Write 3 Powers (use examples in this kit or invent your own) — each Power specifies which Resource it spends
+   - Take 3 Focus tokens and 2 tokens per Resource Track (6 total)
 
 4. **Play Phase**
    - GM places a Scene Facet, describes the opening, asks: "What do you do?"

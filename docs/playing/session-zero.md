@@ -14,7 +14,7 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 
 - [ ] **Character sheets** — one per player
 - [ ] **Focus tokens** — coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
-- [ ] **Power tokens** — a visually distinct second type. Same quantities
+- [ ] **Resource tokens** — a visually distinct second type. Three colors or shapes if possible (one per Resource Track). At least 6 per player, plus extras
 - [ ] **Pencils** — one per player
 - [ ] **Scratch paper or index cards** — for World tags, Scene tags, and Sparks during play
 - [ ] **This script** — or your own notes from it
@@ -80,7 +80,7 @@ Then briefly introduce Facets:
 
 ## World Phase — The World
 
-**Goal**: Pick a genre, name the nine skills, set the tone, set the Tone Dial, and create three World Facets.
+**Goal**: Pick a genre, name the nine skills, set the tone, and create three World Facets.
 
 ### Step 1: Choose the Genre
 
@@ -90,11 +90,11 @@ Present the genre options to the table. You can list them verbally, write them o
 
 > "Let's pick the kind of story we could tell. High Fantasy, Cyberpunk, Space Opera, Urban Horror, or other."
 >
-> "The genre sets three things: the nine skills your characters can have, the tone of the story, and how dangerous the world is."
+> "The genre sets two things: the nine skills your characters can have, and the tone of the story."
 
 #### What to Wait For
 
-Give the group a moment to browse, discuss, and settle on a genre. 
+Give the group a moment to browse, discuss, and settle on a genre.
 
 Common patterns:
 
@@ -109,7 +109,6 @@ Once a genre is chosen, note the following where everyone can see them:
 - The genre name
 - The nine skills (three Physical, three Mental, three Social)
 - The tone
-- The Tone Dial setting (Heroic, Standard, or Hardcore)
 
 Read the skills aloud as you write them.
 
@@ -118,7 +117,7 @@ Read the skills aloud as you write them.
 #### Tips
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is three per Side, nine total.
-- The Tone Dial matters. Explain it briefly: "Heroic means you bounce back fast and focusing is safe. Hardcore means injuries stick around and pushing hard can backfire. Standard is the middle. This one knob shapes how dangerous the game feels."
+- Default play uses **Standard** tone — Hits clear one per scene, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
 ### Step 2: Create the World Facets
@@ -191,8 +190,8 @@ Once everyone has written, go around the table:
 #### Tips
 
 - Traits with a built-in downside are the most fun to play. "Stubborn" is both a strength and a weakness. "Perfect" is neither.
-- If someone picks a purely positive word like "Brave" or "Kind," don't correct them — the GM can compel bravery into recklessness and kindness into vulnerability.
-- Celebrate each Trait briefly. "Oh, Paranoid — I can already see the compels." This sets the tone that compels are fun, not punishment.
+- If someone picks a purely positive word like "Brave" or "Kind," don't correct them — the GM can offer Risks that turn bravery into recklessness and kindness into vulnerability.
+- Celebrate each Trait briefly. "Oh, Paranoid — I can already see the Risks I'll be offering." This sets the tone that Risks are fun, not punishment.
 
 ### Self: Role
 
@@ -236,7 +235,7 @@ Sharing Roots often sparks conversation. Players start connecting their backstor
 #### Tips
 
 - The Self Fold now reads as a single identity: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
-  > "Notice how your three Self Fold Facets read together like a title. But each one is separate — each one can be focused independently, and the GM can compel each one separately."
+  > "Notice how your three Self Fold Facets read together like a title. But each one is separate — each one can be focused independently, and the GM can offer a Risk on each one separately."
 - This is a good moment to briefly reinforce what Facets do:
   > "Remember: Facets are always true. If your Root says you're from the Thornwall Marches, that's a fact — people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
 
@@ -259,7 +258,7 @@ This card takes a bit longer. Players are making a choice about how their charac
 #### Tips
 
 - Encourage connections to the World Facets the group just created. If someone writes a World Bond to the Faction That Matters, that faction is immediately more real.
-- The "feeling" half is the important part for play. It's what the GM compels. "The Iron Covenant" is a fact. "Grudging Respect" is a story hook.
+- The "feeling" half is the important part for play. It's what the GM offers Risks on. "The Iron Covenant" is a fact. "Grudging Respect" is a story hook.
 - If a player creates a new NPC or faction for their World Bond, write it down. You just got free world-building.
 
 ### Bonds: Drive
@@ -321,7 +320,7 @@ Move to the **Trouble** line (Edge Fold). This is the last Facet of session zero
 >
 > "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
 >
-> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will compel it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or refuse it and spend 1 Focus token. Either way, your Trouble makes the game better."
+> "This is my favorite card as a GM. Your Trouble is a built-in story engine. I will offer Risks on it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or decline it and spend 1 Focus token. Either way, your Trouble makes the game better."
 
 #### What to Wait For
 
@@ -331,7 +330,7 @@ Some players write Trouble easily — they already know their character's flaw. 
 
 #### Tips
 
-- Good Troubles have a clear trigger. "I have a dark past" is hard to compel. "I can't walk away from someone in need" fires every session.
+- Good Troubles have a clear trigger. "I have a dark past" is hard to use. "I can't walk away from someone in need" fires every session.
 - Trouble is the only Edge Fold Facet required at session zero. Emphasize this — the other two slots are intentionally blank.
 
 ### The Blank Slots
@@ -406,7 +405,7 @@ Have each player find the Powers section on their character sheet.
 >
 > "'When I ___, I can ___.'"
 >
-> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Power token to use."
+> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Resource from a specific track. You'll write which Resource it uses on the Power."
 
 Give some example effects:
 
@@ -418,7 +417,7 @@ Give some example effects:
 >
 > "**Set up a Spark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Spark.' No roll needed — the Spark just happens. First focus is free for anyone."
 >
-> "**Gear with a trick**: 'When I strike with my flaming sword, I can deal an extra Physical Hit as fire.' A magic weapon, a warded shield, a featherfall cloak — if a piece of your gear *does* something special on demand, it lives here and costs 1 Power token to fire."
+> "**Gear with a trick**: 'When I strike with my flaming sword, I can deal an extra Physical Hit as fire.' A magic weapon, a warded shield, a featherfall cloak — if a piece of your gear *does* something special on demand, it lives here and costs 1 Resource to fire."
 >
 > "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character. Discuss it with me."
 
@@ -432,7 +431,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 
 - The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
 - Powers are also Facets. Mention this:
-  > "Your Powers are Facets, which means two things. One, the GM can compel them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
+  > "Your Powers are Facets, which means two things. One, the GM can offer a Risk on them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
 - If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
 - **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Role and skills — don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play — focusable and compellable, but no activated effect. Only gear with an activated special effect — a flaming sword, a warding shield, a featherfall cloak — goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
@@ -441,11 +440,11 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 
 #### What to Say
 
-> "Take 3 Focus tokens and 3 Power tokens. Keep them visible in front of you."
+> "Take 3 Focus tokens and 2 tokens for each of your three Resource Tracks — 6 Resource tokens total. Keep them visible in front of you."
 >
-> "Focus is your narrative fuel. You spend it to Focus your Facets — to push a roll higher, to declare a fact about the world, or to refuse a complication. You earn it by accepting compels and by failing rolls."
+> "Focus is your narrative fuel. You spend it to Focus your Facets — to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
 >
-> "Power — Power — fuel your Powers. You spend 1 Power token to activate a Power. You recover 1 Power token at the start of each scene."
+> "Resources fuel your Powers. Each Power draws from a specific Resource Track — Mana, Stamina, or whatever your genre named them. You recover 1 Resource per scene to any track."
 >
 > "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
 
@@ -479,9 +478,9 @@ Seven Facets, nine skills, three Powers, plus tokens. This is a complete startin
 |-------|--------------|
 | CATS | Safety, consent, expectations |
 | World — The Rules | Explain the core roll |
-| World — The World | Pick genre, name 9 skills, set tone/Tone Dial, create 3 World tags |
+| World — The World | Pick genre, name 9 skills, set tone, create 3 World tags |
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
-| Character — The Powers | Assign skill array, write 3 Powers, take tokens |
+| Character — The Powers | Assign skill array, write 3 Powers, name Resource Tracks, take tokens |
 
 When the table is ready to play, continue with **[Session One](session-one.md)** — it picks up at the opening scene and carries teaching through the rest of play.
 
@@ -495,7 +494,7 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **The blanks are a feature.** Two blank Edge Fold slots and three untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, nine skills, and three Powers is a full starting character. The blanks are room to grow.
 
-**Compel early, compel often.** The Focus economy depends on compels. If you don't offer compels, players run out of Focus and the game stalls. Compel in the first scene. Compel Trouble. Compel Traits. Compel the Scene Facet. Every compel is an offer: "Something interesting happens, and you get paid."
+**Offer Risks early, offer Risks often.** The Focus economy depends on Risks (other systems call them compels). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on the Scene tag. Every Risk is an offer: "Something interesting happens, and you get paid."
 
 **Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Bond of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
 

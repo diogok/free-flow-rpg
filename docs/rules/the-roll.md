@@ -15,13 +15,29 @@ Walking across a room doesn't need a roll — it just happens. An impossible fea
 | 12 | Hard | Requires skill plus a focused tag on top |
 | 15 | Legendary | Everything has to go right — skill, tags, and luck |
 
-When in doubt, the difficulty is **9**. Multiples of three — like everything else in the system.
+When in doubt, the difficulty is **9**.
 
 ## Opposed Rolls
 
 When two characters act directly against each other — one attacking while the other defends, a liar trying to deceive an investigator, a thief picking a lock while a guard watches — both roll 2D6 + Skill. The higher total wins. Ties go to the defender.
 
 Use static difficulty as the default. Use opposed rolls when both sides are actively engaged.
+
+## Failure Earns Focus
+
+Whenever you miss a roll, you gain **1 Focus token**. Failure isn't just a setback — it's fuel. The more you push and fall short, the more you accumulate for the moments that truly matter.
+
+This isn't a discrete move; it's a property of the dice. Every miss pays. The cautious player who never fails stays dry; the bold player who pushes their luck stays flush.
+
+## Succeed at a Cost
+
+When you miss a roll, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
+
+This isn't a consolation prize — it's a dramatic choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+
+The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
+
+A clean failure still earns you the Focus from the miss. Succeeding at a cost doesn't change the Focus payout — the cost *is* the cost.
 
 ## Criticals
 
@@ -30,26 +46,11 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 **Any two 6s** — Critical Success. Something exceptional happens beyond simple success. The player narrates a bonus: extra information, a dramatic flourish, an unexpected Spark. The best possible outcome.
 
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
+
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
-The rules above assume Standard tone. The table's [Tone Dial](tone-dial.md) setting can shift the crit thresholds: **Heroic** raises the bar for crit failure (all 1s required, so focusing stays safe), while **Hardcore** raises the bar for crit success (all 6s required, so pushing hard is genuinely dangerous). See [The Tone Dial](tone-dial.md) for the full table.
+For tables that want crit thresholds tied to genre tone, see the [Tone Dial](mods.md#tone-dial) mod, which offers Heroic and Hardcore alternatives.
 
-## Failure and Focus
+## Margin Tiers (Mod)
 
-When you fail a roll, you trigger **[Fail Forward](moves.md#fail-forward)** — gain **1 Focus token**. Failure is an Embrace move: the dice delivering a complication that feeds your narrative economy. The more you push and fall short, the more fuel you accumulate for the moments that truly matter.
-
-## Succeed at a Cost
-
-When you miss a roll by **1–2**, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
-
-This isn't a consolation prize — it's a dramatic choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
-
-The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
-
-## Success Tiers
-
-Beat the difficulty by **3 or more** for a **strong success** — extra information, extra damage, a narrative advantage the character didn't expect. The player narrates the bonus.
-
-Miss the difficulty by **3 or more** for a **hard failure** — things get worse than simple failure. The GM escalates: a new complication, an enemy gains ground, the situation worsens in a way that demands a response.
-
-These tiers layer naturally over the base roll. Most rolls land in the standard range. Tiers reward investment (focusing, helping) and raise the stakes on bad rolls.
+Default play resolves rolls as binary: succeed, miss, or Succeed at a Cost. If your table wants the *margin* of success or failure to matter on every roll — Strong Successes for big beats, Hard Failures for cascading complications, Big Hits for devastating blows — see [Success and Failure Tiers](mods.md#success-and-failure-tiers) in the mods.

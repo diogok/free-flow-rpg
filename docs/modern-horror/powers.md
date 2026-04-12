@@ -1,6 +1,6 @@
 # Modern Horror Powers
 
-Powers for four archetypes. Each follows the "When I ___, I can ___" template and costs 1 Power token to activate. Remember: Powers are tags. The GM can compel them. In this genre, Powers represent the desperate, extraordinary things ordinary people do when pushed to their limits -- not heroic abilities.
+Powers for four archetypes. Each follows the "When I ___, I can ___" template and costs 1 Resource to activate. Remember: Powers are tags. The GM can compel them. In this genre, Powers represent the desperate, extraordinary things ordinary people do when pushed to their limits -- not heroic abilities.
 
 ---
 
@@ -51,7 +51,7 @@ Powers for four archetypes. Each follows the "When I ___, I can ___" template an
 *Tough. Resourceful. Refuses to die. You're not the strongest or the smartest, but you're the one who's still standing when everyone else has given up. Your Powers are about outlasting, not outfighting -- about finding one more reason to keep going when the rational thing would be to stop.*
 
 **Refuse to Break** -- "When I dig in and refuse to give up, I can clear one Physical Hit on myself."
-*Type: Custom effect. Use: Any. You pull the glass out of your arm and keep moving. You stand up after being thrown into the wall. You're bleeding and you don't care. This is self-healing under Hardcore tone, which makes it extraordinarily valuable. One Power token to clear one Physical Hit -- on yourself only. It represents pure stubbornness, not medical skill.*
+*Type: Custom effect. Use: Any. You pull the glass out of your arm and keep moving. You stand up after being thrown into the wall. You're bleeding and you don't care. This is self-healing under Hardcore tone, which makes it extraordinarily valuable. One Resource to clear one Physical Hit -- on yourself only. It represents pure stubbornness, not medical skill.*
 
 **Improvise** -- "When I improvise a weapon or tool from available materials, I use Endurance instead of Fight."
 *Type: Skill swap. Use: Combat/Exploration. The fire extinguisher. The broken chair leg. The car antenna. The boiling water. You don't know how to fight, but you know how to survive, and that's close enough. Rolls Endurance instead of Fight, letting the Survivor contribute to violence without being trained for it.*

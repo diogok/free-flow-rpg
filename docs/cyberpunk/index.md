@@ -13,7 +13,7 @@ Characters are operators. Runners. Fixers. Street docs. They take jobs from peop
 
 **Tone**: Gritty, Noir. The world is stacked against the characters. Victories are hard-won and often compromised. Trust is currency and betrayal is inflation. Characters aren't paragons -- they're people with debts, addictions, grudges, and principles they can't afford to keep. The question isn't whether the job goes sideways. It's what you're willing to lose when it does.
 
-**Tone Dial**: Standard. Slot 1-2 Hits clear at end of scene; Slot 3 lingers. Burdens persist for 1-2 sessions. You can take a beating and walk away, but the serious wounds stick. Street docs patch you up between jobs, but chrome rejection, neural damage, and bullet wounds don't vanish overnight. Crits are symmetric — any two 6s are a crit success, any two 1s a crit failure. Focusing a tag adds dice, and extra dice increase both crit success *and* crit failure chance. Pushing harder is volatile -- when a netrunner jacks deep into a corporate fortress and rolls 4D6, the extra dice might crack the ICE wide open or fry their neural link. The dial reinforces the noir feel -- consequences accumulate, and desperation and brilliance live on the same razor's edge.
+**Recommended mod**: None — default Standard fits noir. Hits clear at end of scene; Severe Hits linger and need treatment; the Burden persists between sessions. Street docs patch you up between jobs, but chrome rejection, neural damage, and bullet wounds don't vanish overnight. Crits are symmetric — any two 6s are a crit success, any two 1s a crit failure. Focusing a tag adds dice, and extra dice increase both crit success *and* crit failure chance. Pushing harder is volatile -- when a netrunner jacks deep into a corporate fortress and rolls 4D6, the extra dice might crack the ICE wide open or fry their neural link. Standard tone reinforces the noir feel -- consequences accumulate, and desperation and brilliance live on the same razor's edge.
 
 ---
 
@@ -43,7 +43,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 1. **World Phase**
    - Genre: Cyberpunk
    - Tone: Gritty, Noir
-   - Tone Dial: Standard
+   - Recommended mod: None — default Standard fits noir
    - Skills: Chrome, Reflex, Stealth / Netrunning, Analysis, Medicine / Streetwise, Deception, Influence
    - Create 3 World Facets: one Place, one Faction, one Threat
 
@@ -53,8 +53,9 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 3. **Character Phase -- The Powers**
    - Distribute skill array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
-   - Write 3 Powers (use examples in this kit or invent your own)
-   - Take 3 Focus tokens and 3 Power tokens
+   - Name Resource Tracks: **RAM** · **Ammo** · *player names the third*
+   - Write 3 Powers (use examples in this kit or invent your own) — each Power specifies which Resource it spends
+   - Take 3 Focus tokens and 2 tokens per Resource Track (6 total)
 
 4. **Play Phase**
    - GM places a Scene Facet, describes the opening, asks: "What do you do?"

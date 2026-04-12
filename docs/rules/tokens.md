@@ -1,57 +1,70 @@
-# Tokens
+# Tokens & Resources
 
-Three Fold Prism uses two currencies. **Focus tokens** fuels narrative moves — focusing, declaring, and refusing compels. **Power tokens** fuel your Powers — specialized abilities, spells, techniques, and gear effects. Both start at 3 and the limit is 9.
+Three Fold Prism uses two kinds of currency. **Focus tokens** fuel narrative moves — focusing tags, declaring facts, and declining Risks. **Resource Tracks** fuel your Powers — specialized abilities, spells, techniques, and gear effects.
 
 ## Focus Tokens
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Compel (accept) <br/ > Fail Forward <br/ > Take a Risk | Focus for bonus on a roll<br/ > Declare a story detail <br/ > Refuse a compel |
+| 3 | 9 | Accept a Risk <br /> Take a Risk <br /> Miss any roll | Focus a tag on a roll <br /> Declare a story detail <br /> Decline a Risk |
 
-Focus tokens resets to your starting value at the end of each session. Permanent Focus tokens increases come from major milestones.
+Focus tokens reset to your starting value at the end of each session. Permanent starting-Focus increases come from major milestones.
 
-Focus tokens is tight at session start — deliberately so. With 9 Facets but only 3 Focus tokens, players must obtain more via compels and risks.
+Focus is tight at session start — deliberately so. With 9 Facets but only 3 Focus tokens, players must obtain more by accepting and taking Risks.
 
-This means the GM's compel constantly, which means Facets matter from the first scene. 
+This means the GM offers Risks constantly, which means Facets matter from the first scene.
 
-The economy self-corrects: a cautious player who never fails and refuses compels stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in Focus tokens.
+The economy self-corrects: a cautious player who never fails and declines every Risk stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in Focus.
 
-## Power Tokens
+## Resource Tracks
 
-| Start | Maximum | How to Gain | How to Spend |
-|-------|---------|-------------|--------------|
-| 3 | 9 | Recover 1 per scene (fiction permitting) <br /> Rest or resupply | Activate a Power |
+Every character has **three Resource Tracks**, each named by the genre. Two are defined when the table picks its genre at session zero; the third is a blank the player fills themselves.
 
-Power tokens recovers more readily than Focus tokens because Powers are meant to be used. A warrior should be able to use Shield Wall more than once per session. The per-scene recovery ensures characters can use their signature abilities regularly without trivializing the economy.
+| Start | Recovery | How to Spend |
+|-------|----------|--------------|
+| 2 per track (6 total) | 1 per scene to any one track | Activate a Power (1 Resource from the track specified on the Power) |
 
-At 3 Power with 3 Powers, you can fire each Power exactly once before recovery kicks in. This creates clean tension — you choose *which* Power matters right now, not whether to use Powers at all.
+**Examples by genre**:
 
-## Focus tokens as a Substitute for Power tokens
+| Genre | Track 1 | Track 2 | Track 3 (player fills) |
+|-------|---------|---------|------------------------|
+| High Fantasy | Mana | Stamina | ___ |
+| Cyberpunk | RAM | Ammo | ___ |
+| Modern Horror | Nerve | Supplies | ___ |
+| Space Opera | Fuel | Tech | ___ |
 
-Because every Power is also a tag, you can spend **Focus tokens in place of Power tokens**.
+The third track is the player's to name — it should reflect something specific to their character. A bard might name it "Inspiration." A street doc might name it "Meds." A warlord might name it "Command."
+
+When you write a Power, you also write which Resource Track it draws from. "When I brace behind the Wardstone Shield, I can reroll a failed defense" might draw from Stamina. "When I channel lightning, I can deal an extra Hit as electricity" draws from Mana.
+
+## Recovery
+
+At the start of each scene (fiction permitting), recover **1 Resource to any one track**. The player chooses which track. Recovery is not guaranteed — if the fiction doesn't support it (you're in chains, unconscious, cut off from your resources), the GM can skip it.
+
+Resource Tracks reset to starting values at the end of each session.
+
+## Focus as a Substitute for Resources
+
+Because every Power is also a tag, you can spend **Focus in place of a Resource**.
 
 This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability.
 
-It's never the efficient choice, but when you're out of Power tokens and the moment demands your signature move, it's there.
+It's never the efficient choice, but when you're out of Resources and the moment demands your signature move, it's there.
 
-Power tokens cannot substitute for Focus tokens. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
+Resources cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
 
-## Symmetry
+## Growth
 
-Both currencies share the same structure: start 3, max 9. 
+At milestones, you choose: **+1 starting Focus** OR **+1 to a Resource Track** (any one). Over several milestones, the split tells you who the character has become.
 
-At milestones, you choose which to increase - this becomes the axis of character growth. 
+A character with Focus 7 and Resources at 2/2/2 is a narrative powerhouse — focusing and declaring constantly.
 
-A character with Focus 7 / Power 3 is a narrative powerhouse, focusing and declaring constantly. 
-
-A character with Focus 3 / Power 7 is a specialist, firing Powers every scene.
-
-The split tells you who the character has become.
+A character with Focus 3 and Resources at 4/3/3 is a specialist — firing Powers every scene.
 
 ## Physical Play
 
-Use different tokens for each currency — coins for Focus tokens, colored beads for Power tokens, or whatever's handy. The important thing is that the economy is visible.
+Use different tokens for each currency — coins for Focus, colored beads or dice for Resources. The important thing is that the economy is visible.
 
-When a player is running low on Focus tokens, everyone knows it. When they accept a compel and gain one back, everyone sees it.
+When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it.
 
-Spent Focus tokens goes to the GM's pool. Compels return Focus tokens from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM.
+Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM.

@@ -24,7 +24,7 @@ If you've already read the core rules, everything here will be familiar. This gu
 ### Cards to Sort and Stack
 
 - [ ] **Reference cards** (3): Welcome, The Roll, Tags & Facets
-- [ ] **Move cards** (9): the 3×3 grid — Embrace (Compel, Take a Risk, Fail Forward), Act (Overcome, Set Up, Help), Push (Focus, Declare, Use a Power)
+- [ ] **Move cards** (9): 5 Actions (Overcome, Set Up, Declare, Take a Risk, Use a Power) + 4 Reactions (Focus, Succeed at a Cost, Help a Friend, Accept/Decline a Risk)
 - [ ] **Safety tool cards** (3): CATS, X Card, Script Change
 - [ ] **Genre Suggestion cards** (6+): pre-printed genre options, plus blanks
 - [ ] **World tag cards** (3): A Place Everyone Knows, A Faction That Matters, A Threat or Mystery
@@ -40,7 +40,7 @@ If you've already read the core rules, everything here will be familiar. This gu
 ### Tokens
 
 - [ ] **Focus tokens** — coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
-- [ ] **Power tokens** — a visually distinct second type. Same quantities
+- [ ] **Resource tokens** — a visually distinct second type. Same quantities
 
 ### Other Materials
 
@@ -64,7 +64,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  (3 gaps for +0 skills)
 POWERS:      [Power 1]     [Power 2]     [Power 3]
 
-Focus: ooo (3 tokens)    Power: ooo (3 tokens)
+Focus: ooo (3 tokens)    Resources: ooo (3 tokens)
 ```
 
 Skills at +0 (Untrained) **don't get a card** — three visible gaps in your tableau show your weaknesses at a glance. Two blank Edge Fold cards sit visibly as slots to fill during play.
@@ -116,7 +116,7 @@ Each card has a prompt printed on it — the player reads it, writes their answe
 3. **Hand each player the matching Skill cards** — one card per skill at its assigned rating. Players write the skill name on each card.
 4. **Place the Power Reference** card on the table. Deal **3 blank Power cards** to each player.
 5. Players write their Powers using the "When I ___, I can ___" template.
-6. **Take 3 Focus tokens and 3 Power tokens.**
+6. **Take 3 Focus tokens and 3 Resource tokens.**
 
 ### Play Phase
 

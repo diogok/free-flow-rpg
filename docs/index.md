@@ -14,7 +14,7 @@
 
 Three Fold Prism is a tabletop roleplaying game where every character is defined by short phrases called **Facets** — things that are always true about them. 
 
-The system runs on **2D6 + Skill** rolls, a dual currency of **Focus tokens** (for narrative moves) and **Power tokens** (for special abilities), and characters defined by short phrases that are always true.
+The system runs on **2D6 + Skill** rolls, a dual currency of **Focus tokens** (for narrative moves) and **Resources** (for special abilities), and characters defined by short phrases that are always true.
 
 Characters are built quickly, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 

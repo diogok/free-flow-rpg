@@ -8,12 +8,12 @@ Good Scene Facets create opportunities for both sides:
 
 | Environment | Scene Facets | How They Play |
 |-------------|-------------|---------------|
-| Forest | "Dense Undergrowth" | Focus it for cover when hiding; compel it when chasing |
-| Tavern brawl | "Broken Furniture Everywhere" | Focus it for improvised weapons; compel it for tripping hazards |
-| Rooftop chase | "Slippery Tiles" | Focus it to slow pursuers; compel it for dangerous footing |
-| Senate debate | "All Eyes on You" | Focus it for dramatic effect; compel it for performance pressure |
-| Space station | "Zero Gravity Corridor" | Focus it for unexpected movement; compel it for loss of control |
-| Underground | "Ankle-Deep Water" | Focus it to track enemies by sound; compel it for slowed movement |
+| Forest | "Dense Undergrowth" | Focus it for cover when hiding; offer a Risk on it when chasing |
+| Tavern brawl | "Broken Furniture Everywhere" | Focus it for improvised weapons; offer a Risk on it for tripping hazards |
+| Rooftop chase | "Slippery Tiles" | Focus it to slow pursuers; offer a Risk on it for dangerous footing |
+| Senate debate | "All Eyes on You" | Focus it for dramatic effect; offer a Risk on it for performance pressure |
+| Space station | "Zero Gravity Corridor" | Focus it for unexpected movement; offer a Risk on it for loss of control |
+| Underground | "Ankle-Deep Water" | Focus it to track enemies by sound; offer a Risk on it for slowed movement |
 
 **Change Scene Facets during the scene.** "Dense Undergrowth" becomes "Forest Fire" when someone tips over a lantern. Cross out the old one, write the new one. The environment just changed, and everyone's tactics need to change with it.
 

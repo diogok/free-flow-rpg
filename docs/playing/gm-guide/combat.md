@@ -4,7 +4,7 @@
 
 Before the first punch is thrown:
 
-1. **Establish Scene tags.** Every combat scene needs at least one Scene tag. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." Write it where everyone can see it. The Scene tag makes the environment a participant in the fight, not just a backdrop — players can focus it, and you can compel it.
+1. **Establish Scene tags.** Every combat scene needs at least one Scene tag. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." Write it where everyone can see it. The Scene tag makes the environment a participant in the fight, not just a backdrop — players can focus it, and you can offer Risks on it.
 2. **Establish positioning.** You don't need a grid, but everyone should know roughly where they are. "The Mooks are blocking the door. The Boss is on the balcony. The Supporter is behind the pillar." This gives players tactical context for their decisions.
 3. **Decide who goes first.** Popcorn initiative starts with the GM picking who acts first based on the fiction. Who started this? Who was ready? If the players ambushed the NPCs, a player goes first. If the NPCs kicked in the door, an NPC goes first.
 
@@ -53,12 +53,14 @@ Grinding out the last three Mooks after the Boss is down is never fun. Skip it.
 
 ## The Choice: Making It Matter
 
-When a PC takes a 4th Hit in a Side, they face The Choice: Down or Burden. This is one of the most dramatic moments in the game. Don't rush it.
+When a PC fills all five Hit slots and another would land, they face The Choice: **Down + Burden** or **Out of Scene**. This is one of the most dramatic moments in the game. Don't rush it.
 
-**Slow down.** Describe what just happened. "The spell slams into you, and for a moment everything goes white. Your mind is fragmenting. You feel yourself slipping."
+**Slow down.** Describe what just happened. "The spell slams into you, and for a moment everything goes white. You feel yourself slipping."
 
-**Make both options vivid.** "You can go Down — your Mental Side shuts off. You can't think, can't perceive threats, can't use Mental skills. You're physically fine, but you're a shell until someone brings you back. Or you can take a Burden — something permanent. 'Flashbacks.' 'Trust Issues.' 'Haunted.' You stay in the fight, but you carry this wound forward."
+**Make both options vivid.** "You can take **Down + Burden** — you're out for the rest of this scene and you carry a lasting wound. 'Flashbacks.' 'Trust Issues.' 'Haunted.' Whatever fits. The wound persists between sessions and clears only through fiction. Or you can go **Out of Scene** — you bow out by your own choice. Maybe you slip into the alley before the next blow lands. Maybe an ally drags you out. Maybe the fight just ends for you. You return in the next scene or whenever the story allows. No Burden."
 
-**Let the player choose.** Don't pressure them either way. Down is dramatic and immediate. Burden is lasting and story-rich. Both are good choices.
+**Let the player choose.** Don't pressure them either way. The Burden is dramatic and lasting. Out of Scene is the player saying "my character bows out before they break." Both are good choices.
 
-**If they already have a Burden in that Side**, there is no choice. They're Down. Say it simply: "You already carry 'Chronic Pain.' There's no Burden left to take. You're Down."
+**If they already carry the Burden**, there is no choice left. Say it simply: "You already carry 'Chronic Pain.' The Burden slot is full. If this Hit lands, your character is **lost** — death, ruin, exile, oblivion, whatever the fiction demands. Last chance to find another way out of this. What do you do?"
+
+The "lost" outcome is the system's last resort. Use it sparingly and reverently. It only applies to characters who already chose the Burden once.

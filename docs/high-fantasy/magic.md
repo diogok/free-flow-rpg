@@ -8,9 +8,9 @@ Any character can have Powers from any tradition. A ranger might have one Nature
 
 ## How Magic Works in Three Fold Prism
 
-There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 Power token to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
+There are no spell slots, no spell lists, no daily limits. Magic is Powers. Each Power costs 1 Resource to activate, follows the "When I ___, I can ___" template, and does exactly what the card says. A wizard with 3 Power can cast three spells before needing to recover. At higher levels, a wizard with Power 7 can cast seven times per recovery cycle.
 
-Bigger effects come from stacking: activating a Power (1 Power token) then focusing a relevant Facet on the same roll (1 Focus token) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Power token, +2 to Arcane for attack) and then focuses "Graduate of the Silver Tower" (1 Focus token, +1D6 before) is rolling 3D6 + Arcane + 2 — a serious strike.
+Bigger effects come from stacking: activating a Power (1 Resource) then focusing a relevant Facet on the same roll (1 Focus token) for +1D6 or +2. A wizard who activates Arcane Bolt (1 Resource, +2 to Arcane for attack) and then focuses "Graduate of the Silver Tower" (1 Focus token, +1D6 before) is rolling 3D6 + Arcane + 2 — a serious strike.
 
 Ritual magic, lasting enchantments, or effects beyond a single action are handled through Challenge Stacks (the optional mod) or through the fiction. Want to ward an entire castle? That's multiple rolls across a scene, spending Power and Focus, with the GM setting escalating difficulties. The system handles it without needing a separate subsystem.
 
@@ -37,7 +37,7 @@ Arcane magic is the most flexible tradition. It covers direct damage, protection
 *Type: Skill swap. Use: Exploration. Detecting invisible creatures, sensing wards, finding hidden doors sealed by enchantment, reading the residue of old spells. The wizard's investigation tool.*
 
 **Counterspell** — "When I unravel another caster's magic, I get +2 to Arcane to resist or dispel."
-*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 Power token to oppose with Arcane +2. Also used to break enchantments, dispel wards, and undo magical traps.*
+*Type: Skill bonus. Use: Combat/Exploration. The defensive counter. Works as a reaction — when someone casts against you or your allies, you spend 1 Resource to oppose with Arcane +2. Also used to break enchantments, dispel wards, and undo magical traps.*
 
 **Telekinetic Grasp** — "When I seize an object or creature with arcane force, I use Arcane instead of Athletics."
 *Type: Skill swap. Use: Combat/Exploration. Move things at a distance. Yank a weapon from an enemy's hand, catch a falling ally, hurl a boulder, hold a door shut. All the physical feats, but from across the room and using your best skill.*
@@ -62,7 +62,7 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 ### Sample Faith Powers
 
 **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them."
-*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Power token, no roll required, clears one Hit. This is the most valuable single Power under Heroic tone — it keeps the party in the fight without waiting for end of scene.*
+*Type: Custom effect. Use: Combat/Exploration. The signature healing ability. Costs 1 Resource, no roll required, clears one Hit. This is the most valuable single Power under Heroic tone — it keeps the party in the fight without waiting for end of scene.*
 
 **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Spark on an ally."
 *Type: Spark creation. Use: Combat. A divine shield that the target or anyone nearby can focus. First focus is free. Particularly effective when protecting a fragile ally — the wizard behind a Blessed Aegis is much harder to drop.*
@@ -83,10 +83,10 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 *Type: Skill swap. Use: Social/Exploration. Divine truth-sense. Cuts through mundane lies and magical deception alike. Rolls Faith instead of Perception, letting a devoted cleric be the party's lie detector even without sharp natural senses.*
 
 **Oath of Sacrifice** — "When I take a blow meant for an ally, I can redirect a Hit from them to myself."
-*Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 Power token and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
+*Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 Resource and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
 
 **Revive the Fallen** — "When I pray over a Downed ally, I can bring them back with one Hit cleared."
-*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Power token) but worth every point.*
+*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Resource) but worth every point.*
 
 ---
 

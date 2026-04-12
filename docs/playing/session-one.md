@@ -30,7 +30,7 @@ Then turn to the players:
 ### Tips for the Opening Scene
 
 - **Start with action or tension.** Don't open with "you're in a tavern." Open with "the tavern door splinters inward and three figures in iron masks step through."
-- **Touch at least two players' Facets in the first scene.** Compel early. Let players see the Focus economy in motion.
+- **Touch at least two players' Facets in the first scene.** Offer Risks early. Let players see the Focus economy in motion.
 - **Don't rush.** The first scene is where the game clicks. Let players explore their characters.
 - **If a player forgets a rule, restate it in a sentence.** The rules are simple enough to explain on the fly.
 
@@ -38,9 +38,9 @@ Then turn to the players:
 
 ## First Session Blueprint
 
-Five scene types, designed to surface rules in order. 
+Five scene types, designed to surface rules in order.
 
-This is not a railroad — it's a checklist of situations to engineer. 
+This is not a railroad — it's a checklist of situations to engineer.
 
 The fiction wraps around them. You don't need all five in the first session, but aim for at least the first four.
 
@@ -68,35 +68,35 @@ When they fail:
 
 If everyone succeeds, raise the next obstacle to 12 so someone hits the failure economy soon.
 
-**Teaches:** Failure = Focus. Focus Before (+1D6) and After (+2).
+**Teaches:** Failure earns Focus. Focus Before (+1D6) and After (+2).
 
 ### Scene 3: The Complication
 
-**Goal:** First Compel. The Focus loop.
+**Goal:** First Risk. The Focus loop.
 
-Look at the characters' Troubles. Find one that fires naturally in the current scene. Engineer the situation so the Trouble is relevant, then offer the Compel.
+Look at the characters' Troubles. Find one that fires naturally in the current scene. Engineer the situation so the Trouble is relevant, then offer the Risk.
 
-> "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from deeper in the ruins — but the rest of the group is heading the other way. That's a Compel. Accept and you go in alone — gain 1 Focus. Refuse and you push past the instinct — spend 1 Focus."
+> "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from deeper in the ruins — but the rest of the group is heading the other way. That's a Risk on your Trouble. Accept and you go in alone — gain 1 Focus. Decline and you push past the instinct — spend 1 Focus."
 
-**Teaches:** Compels. Accept/refuse. The full Focus loop (earn from failure, earn from compels, spend on Focus).
+**Teaches:** Risks (other systems call them compels). Accept/decline. The full Focus loop (earn from failure, earn from Risks, spend on Focus).
 
-**Why this matters:** The Compel is the engine of the game. If players see it as punishment, they'll resist. If they see it as "I get paid for making my character's life interesting," they'll lean in. Frame the first Compel as an exciting story fork, not a tax.
+**Why this matters:** The Risk is the engine of the game. If players see it as punishment, they'll resist. If they see it as "I get paid for making my character's life interesting," they'll lean in. Frame the first Risk as an exciting story fork, not a tax.
 
 ### Scene 4: The Fight
 
-**Goal:** Hits, Sides, Help.
+**Goal:** Hits, the harm track, Help.
 
 Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Hit each). Keep it simple — this is a tutorial fight, not a boss encounter.
 
 When a character takes harm:
 
-> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, whatever fits the fiction. This Hit is a tag now. It's always true. I can Compel it, and you can Focus it."
+> "You take a Hit. Write it on your sheet — Scratched, Winded, whatever fits the fiction. This Hit is a tag now. It's always true. I can offer Risks on it, and you can Focus it."
 
 When a player wants to assist:
 
-> "That's Help. Spend your turn — no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
+> "That's Help a Friend. Spend your turn — no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
 
-**Teaches:** Hits as Facets. The three Sides. Help move.
+**Teaches:** Hits as tags. The single harm track. Help a Friend reaction.
 
 ### Scene 5: The Advantage (Optional)
 
@@ -108,7 +108,7 @@ If the opportunity arises — terrain to exploit, a trap to prepare, a distracti
 
 If no player initiates this naturally, have an NPC do it — an enemy sets up an advantage, and the players see how Sparks work from the other side.
 
-**Teaches:** Set Up move. Sparks as temporary Facets. Free first Focus.
+**Teaches:** Set Up action. Sparks as temporary tags. Free first Focus.
 
 ---
 
@@ -125,33 +125,33 @@ The blueprint above engineers the right scenes. This reference is what to say th
 **The first failure** — A player misses a roll.
 > "You fail. But you gain 1 Focus token — take a token. That failure just fueled your next big moment."
 
-**The first Compel** — A player's Facet creates a natural complication.
-> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a compel. Accept it and take 1 Focus token — you go in. Refuse it and spend 1 Focus token — you push past the instinct. What do you do?"
+**The first Risk** — A player's Facet creates a natural complication.
+> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token — you go in. Decline it and spend 1 Focus token — you push past the instinct. What do you do?"
 
 **The first Hit** — A player takes harm.
-> "You take a Physical Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can compel it."
+> "You take a Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can offer Risks on it."
 
 **The first Spark** — A player tries to create an advantage.
 > "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
 
 **The first Power use** — A player activates a Power.
-> "Spend 1 Power token. Your Power fires. Read the effect — that's what happens."
+> "Spend 1 Resource from the track your Power specifies. Your Power fires. Read the effect — that's what happens."
 
 ---
 
 ## GM Checklist
 
-Track which rules you've introduced during the first session. Don't force all of them — some may wait until session two. The goal is Overcome through Help by the end of the first session.
+Track which actions you've introduced during the first session. Don't force all of them — some may wait until session two. The goal is Overcome through Help by the end of the first session.
 
 ```
-□ Overcome        — Someone rolled and succeeded
-□ Fail Forward    — Someone failed and gained Focus
-□ Focus           — Someone spent Focus before or after a roll
-□ Compel          — Someone accepted or refused a Compel
-□ Hit             — Someone took harm and wrote a Hit on their sheet
-□ Help            — Someone spent their turn to help an ally
-□ Set Up / Spark  — Someone created a temporary advantage (optional session 1)
-□ Use a Power     — Someone activated a Power (optional session 1)
+□ Overcome           — Someone rolled and succeeded
+□ Failure → Focus    — Someone failed and gained Focus
+□ Focus              — Someone spent Focus before or after a roll
+□ Accept a Risk      — Someone accepted or declined a Risk
+□ Hit                — Someone took harm and wrote a Hit on their sheet
+□ Help a Friend      — Someone spent their turn to help an ally
+□ Set Up / Spark     — Someone created a temporary advantage (optional session 1)
+□ Use a Power        — Someone activated a Power (optional session 1)
 ```
 
 ---
@@ -165,16 +165,16 @@ Track which rules you've introduced during the first session. Don't force all of
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Three ways — the Embrace moves. **Compel** (accept the GM's offer): +1 Focus. **Take a Risk** (volunteer a complication on your own tag): +1 Focus. **Fail Forward** (miss a roll): +1 Focus. You reset to your starting amount at the end of the session.
+> Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on your own tag): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
 
 **"What are the blank Edge slots for?"**
 > When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
 
 **"What happens when I run out of Focus?"**
-> You can't Focus Facets, Declare facts, or refuse compels. You'll want to accept the next compel that comes your way to refill.
+> You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> Check the Tone Dial you set during the World phase. Minor Hits usually clear at the end of a scene. Bigger Hits depend on the genre's lethality. An ally with a healing Power, the right Facet, or a consumable can help.
+> One Hit clears at the end of each scene. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can clear a Hit mid-scene. (If you turned on a Tone Dial mod, that pace shifts.)
 
 ---
 
@@ -185,7 +185,7 @@ By the end of the first session, players should understand the core loop without
 - Roll dice, add skill, beat a number
 - Facets are always true and fuel the economy
 - Failure is a resource, not just a setback
-- Compels are story offers, not penalties
-- Hits are Facets — harm is fiction
+- Risks are story offers, not penalties
+- Hits are tags — harm is fiction
 
-Everything else — Declare, Take a Risk, The Choice, Burdens, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.
+Everything else — Declare, Take a Risk, The Choice, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.

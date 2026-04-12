@@ -10,7 +10,7 @@ A dying village on the edge of the Thornwood has sent a desperate plea to anyone
 
 **Tone**: Epic/Heroic
 
-**Tone Dial**: Heroic — Slot 1-3 Hits clear at end of scene; Burdens clear between sessions; mid-scene healing works with Powers, Facets, or consumables. Crit failure requires all dice to show 1.
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — All Hits clear at end of scene; the Burden clears between sessions; mid-scene healing works with Powers, Facets, or consumables. Crit failure requires all dice to show 1.
 
 **Skill set**: Fight / Athletics / Nature | Lore / Perception / Arcane | Charm / Command / Faith
 
@@ -23,17 +23,17 @@ These three World Facets are pre-built for the one-shot. Place them on the table
 **The Thornwood : Ancient and Hungry** (Place)
 The forest that borders the village is older than any kingdom. It grows back thicker wherever it is cut. Deep within, the trees think slow thoughts. The Blight has reached its outermost roots, and the forest is angry.
 *Focus it for*: natural knowledge, hidden paths, communion with forest spirits.
-*Compel it for*: the forest blocks your path, roots grab your ankles at the worst moment, something ancient and territorial notices you.
+*Risk it for*: the forest blocks your path, roots grab your ankles at the worst moment, something ancient and territorial notices you.
 
 **The Order of the Dawning Sun : Righteous but Rigid** (Faction)
 The nearest temple sent a junior acolyte three weeks ago to investigate the healer's disappearance. The acolyte hasn't returned either. The Order's rigid hierarchy means reinforcements won't come without proof of a genuine threat — and proof means paperwork, seals, and a formal petition.
 *Focus it for*: divine authority, healing knowledge, legal standing, knowledge of undead.
-*Compel it for*: the Order's rules conflict with urgent action, their judgment of the fallen knight is absolute (no mercy, no negotiation), their acolyte's failure reflects poorly on anyone associated with them.
+*Risk it for*: the Order's rules conflict with urgent action, their judgment of the fallen knight is absolute (no mercy, no negotiation), their acolyte's failure reflects poorly on anyone associated with them.
 
 **The Blight Is Spreading** (Threat)
 The corruption is visible. Blackened crops, grey-skinned trees, water that smells of iron. Animals flee westward. The villagers have weeks, not months. And it is getting worse every night.
 *Focus it for*: urgency that motivates NPCs, recognizing corrupted terrain, rallying people to act.
-*Compel it for*: the Blight has reached somewhere you need to go, a Blight-sick NPC collapses at the worst moment, the land itself resists your passage.
+*Risk it for*: the Blight has reached somewhere you need to go, a Blight-sick NPC collapses at the worst moment, the land itself resists your passage.
 
 ---
 
@@ -153,8 +153,8 @@ The party arrives and meets Reeve Marta. She briefs them: the Blight, the missin
 *Mechanics to exercise*:
 
 - **Charm or Command rolls** (Overcome) to get Marta to reveal what she knows about Cairn Hill. She holds back the cursed hill detail unless convinced (difficulty 9). A player with the Order of the Dawning Sun World Bond can focus it for +1D6 before or +2 after — the Order's name carries weight here.
-- **Compel opportunity (World Bond)**: If a character has a World Bond to the Order, the GM compels it: "The Order sent Brother Edric and he failed. Marta looks at you and says, 'Your people already tried. Why should I trust you to do better?'" Accept for 1 Focus, or refuse for 1 Focus.
-- **Compel opportunity (Trouble)**: If Caelen (or a similar character) is present, compel their Trouble in the social setting. Caelen snaps at a villager, offends Marta, or visibly bristles at the crowded common. Accept for 1 Focus.
+- **Risk opportunity (World Bond)**: If a character has a World Bond to the Order, the GM compels it: "The Order sent Brother Edric and he failed. Marta looks at you and says, 'Your people already tried. Why should I trust you to do better?'" Accept for 1 Focus, or refuse for 1 Focus.
+- **Risk opportunity (Trouble)**: If Caelen (or a similar character) is present, compel their Trouble in the social setting. Caelen snaps at a villager, offends Marta, or visibly bristles at the crowded common. Accept for 1 Focus.
 
 **Scene 2: Gathering Information**
 
@@ -225,7 +225,7 @@ Edric is not physically wounded. He is **Mentally and Socially broken**. He foun
 - **Mental threat (non-combat)**: Edric is a source of information, but talking to him is difficult. He has 2 Mental Hits ("Shattered Faith" and "Paralyzed by Visions") and 1 Social Hit ("Lost My Holy Symbol — I Am Nothing"). He can't give coherent answers unless someone helps him first.
 - **Healing (Mental)**: A character can attempt to heal Edric's Mental Hits. This requires a Social skill roll — Charm (talking him through it), Command (snapping him out of it), or Faith (calling on divine authority to steady his spirit). Difficulty 9. Success clears one Mental Hit. This demonstrates **cross-Side healing** — a Social skill clearing Mental harm.
 - **Faith rolls**: If a character has Faith, they can invoke divine authority to return Edric's confidence. This is a great Focus opportunity — "I channel the light of the Dawning Sun" + focusing the World Bond Facet for +1D6 before or +2 after.
-- **Compel opportunity (Drive)**: If a character's Drive is about protecting the innocent or stopping the Blight, the GM compels: "Edric is broken. Leaving him here means he dies — the wolves will come back, or the Blight will take him. But carrying him slows you down, and the Blight is getting worse every hour. What do you do?" Accept for 1 Focus.
+- **Risk opportunity (Drive)**: If a character's Drive is about protecting the innocent or stopping the Blight, the GM compels: "Edric is broken. Leaving him here means he dies — the wolves will come back, or the Blight will take him. But carrying him slows you down, and the Blight is getting worse every hour. What do you do?" Accept for 1 Focus.
 - **Information gained**: Once calmed, Edric describes the woman in the watchtower: she wears battered armor bearing the crest of a knight, she has a crown fragment on her brow that pulses with green-black light, and she spoke of raising her king from death. She called herself Ser Vael. The Blight pours from the crown fragment — Edric saw the life draining from the trees around the tower, feeding into the relic.
 
 #### Scene 6: The Approach to Cairn Hill
@@ -274,7 +274,7 @@ The party tries to convince Ser Vael to remove the crown fragment willingly. Thi
 
 - **Charm, Command, or Faith rolls** (Overcome, opposed by Ser Vael's +4 Command). The fragment is reinforcing her conviction — the difficulty is effectively opposed (+4 with focuses).
 - Ser Vael's Facet "My King Deserved Better" can be **focused by the players against her** — spending 1 Focus to use her own grief as leverage. "You're right, he deserved better. But this isn't better. This is the Hollow King wearing his face." The GM should allow this — it is a legitimate use of the Focus mechanic against an NPC's Facet.
-- **Compel opportunity (NPC Facet)**: The GM compels Ser Vael's own Trouble ("The Crown Speaks With His Voice") against her during the social confrontation. This is an internal compel — the fragment fights back, flooding her with false memories. Mechanically, this can deal Mental harm to the party if Vael lashes out with a psychic burst.
+- **Risk opportunity (NPC Facet)**: The GM compels Ser Vael's own Trouble ("The Crown Speaks With His Voice") against her during the social confrontation. This is an internal compel — the fragment fights back, flooding her with false memories. Mechanically, this can deal Mental harm to the party if Vael lashes out with a psychic burst.
 - If the party succeeds in the Social challenge (reducing Vael's Social Hits to 3, triggering her Choice), she hesitates. The fragment fights her. She needs **one more push** — a dramatic Focus-before roll at a critical moment.
 
 **Path B: Fight Her (Physical combat)**
@@ -430,9 +430,9 @@ If the party can break through the fragment's influence — by appealing to her 
 
 ---
 
-## 7. Compel Cheat Sheet
+## 7. Risk Cheat Sheet
 
-A quick reference for the GM. For each common Facet type, here are compels specific to this scenario.
+A quick reference for the GM. For each common Facet type, here are Risks specific to this scenario.
 
 ### Trait
 
@@ -518,7 +518,7 @@ This scenario is designed to exercise every major Three Fold Prism mechanic. Use
 | **Focus (before)** | Encouraged during wolf fight (high difficulty), Vael confrontation |
 | **Focus (after)** | Encouraged during social rolls (safe play), fragment destruction |
 | **Declare** | Act 1 investigation, Act 2 approach to Cairn Hill |
-| **Compel** | Throughout — Trouble compels, World Bond compels, Scene Facet compels (see cheat sheet) |
+| **Risk** | Throughout — Trouble Risks, World Bond Risks, Scene tag Risks (see cheat sheet) |
 | **Set Up** | Battle Cry creates "Shaken" Spark, Warden's Sense creates "The Forest Warns Me" Spark, Ward of Shielding creates "Warded" Spark |
 | **Help** | Wolf fight and Vael fight — simple +1 for characters without a clear action |
 | **Use a Power** | Every combat, Arcane Sight during investigation, Beast Tongue if wolves are negotiated with |
@@ -532,8 +532,8 @@ This scenario is designed to exercise every major Three Fold Prism mechanic. Use
 | **Sparks (player-created)** | Battle Cry, Ward of Shielding, Warden's Sense, any improvised Set Up |
 | **Sparks (Scene Facets)** | Every location has 2-3 pre-built Scene Facets |
 | **Cross-Side harm** | Corrupting Bite (Physical attack, Mental harm), Crown's Wrath (Arcane attack, Mental harm), Vael's rhetoric (Social Side, Social harm against physically-focused characters) |
-| **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via Heroic Tone Dial, Wynn's satchel consumable |
+| **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via [Heroic Tone mod](../rules/mods.md#heroic-tone), Wynn's satchel consumable |
 | **The Choice** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
 | **Focus before/after asymmetry** | Wolf fight and Vael fight both present rolls where the choice between +1D6 and +2 matters |
 | **Power economy** | 3 Power, 3 Powers, per-scene recovery — players should feel the tension of choosing which Power to fire |
-| **Focus economy** | Starts at 3, compels refill it, failed rolls refill it — the cycle should be visible by mid-Act 2 |
+| **Focus economy** | Starts at 3, accepted Risks refill it, failed rolls refill it — the cycle should be visible by mid-Act 2 |

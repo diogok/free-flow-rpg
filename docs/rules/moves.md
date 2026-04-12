@@ -1,62 +1,32 @@
 # Moves
 
-Moves are the things you can do when the fiction reaches a turning point. They're the verbs of the system — the specific mechanical actions available to players and the GM.
+Moves are the verbs of Three Fold Prism — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
-There are **nine player moves** in Three Fold Prism, arranged in a 3×3 grid: three **Embrace** moves feed the economy, three **Act** moves resolve the fiction, and three **Push** moves spend resources for advantage.
+There are **five Actions** and **four Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
 
-|   | **Embrace** *(gain Focus)* | **Act** *(resolve fiction)* | **Push** *(spend resources)* |
-|---|---|---|---|
-| 1 | [Compel](#compel) | [Overcome](#overcome) | [Focus](#focus) |
-| 2 | [Take a Risk](#take-a-risk) | [Set Up](#set-up) | [Declare](#declare) |
-| 3 | [Fail Forward](#fail-forward) | [Help](#help) | [Use a Power](#use-a-power) |
+| **Actions** *(you initiate)* | **Reactions** *(you respond)* |
+|---|---|
+| [Overcome](#overcome--do-something) — *Do something!* | [Focus](#focus) — *channel a tag* |
+| [Set Up](#set-up) — *create a Spark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
+| [Declare](#declare) — *make a fact true* | [Help a Friend](#help-a-friend) — *give an ally +1* |
+| [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
+| [Use a Power](#use-a-power) — *fire a Power* | |
 
-The grid teaches the economy at a glance: **Embrace feeds Focus, Push spends it, Act is where the fiction lives.** The hungrier you are for Focus, the more complications you'll accept — which means more story.
-
----
-
-## Embrace — Gain Focus
-
-Embrace moves feed your Focus pool by accepting trouble into the fiction. All three deliver the same payout (**+1 Focus token**) from three different directions: the GM pushes (Compel), you volunteer (Take a Risk), or the dice deliver (Fail Forward). Embrace moves are the engine — without them, your narrative economy runs dry.
-
-### Compel
-
-The GM offers a complication tied to a tag. "Your Trouble says you never leave anyone behind — the building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
-
-If you **accept** the compel, something interesting and difficult happens, and you gain **1 Focus token**. If you **refuse**, you spend **1 Focus token** to push past the complication.
-
-Compels are the engine of the game. They generate story, fuel the Focus economy, and make tags matter. A good compel isn't punishment — it's an offer. "Something interesting happens to you, and you get paid for it."
-
-Compels can target any tag in play: your Trouble, your Hits, your Burdens, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where compels flow naturally from the fiction.
-
-**Players can suggest compels too.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested compels follow the same rules — the target accepts (gaining 1 Focus token) or refuses (spending 1 Focus token). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
-
-### Take a Risk
-
-A player can volunteer a complication tied to one of their tags and gain **1 Focus token**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is a player-initiated compel: you offer the complication, the GM runs with it.
-
-Take a Risk gives quieter players who aren't getting compelled a way to self-feed, and it rewards players who actively make the fiction messier.
-
-The GM can veto a risk that doesn't actually make things harder. "I take a risk that there's a convenient rope here" isn't a risk — it's a declaration.
-
-### Fail Forward
-
-When you miss an Overcome roll, you gain **1 Focus token**. This is the system's way of rewarding risk — the more you push and fall short, the more fuel you accumulate for the moments that truly matter.
-
-Fail Forward applies to any roll, whether in combat, exploration, or social encounters. You tried, you failed, you learned something about your character. Take 1 Focus.
-
-Fail Forward is the third leg of the Embrace triangle: the GM can push complications (Compel), you can volunteer them (Take a Risk), and the dice can deliver them (Fail Forward). All three feed the same pool from three different directions.
+The two pillars of the economy are still here. **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power. The framing changed; the math is identical.
 
 ---
 
-## Act — Resolve the Fiction
+## Actions
 
-Act moves are how the fiction actually moves forward. These are the free verbs of play — rolling dice to resolve uncertainty, setting up tactical advantages, supporting allies. None of them cost a token on their own.
+Actions are what you do when it's your turn to drive the fiction forward. Each one is something *you* choose to do — overcoming an obstacle, setting up an advantage, declaring a fact, volunteering trouble, or firing a Power.
 
-### Overcome
+### Overcome — *Do something!*
 
-The basic roll. When you try to do something with an uncertain outcome, you **Overcome** — roll 2D6 + Skill vs. difficulty. This covers attacking, defending, investigating, sneaking, persuading, building, repairing, and anything else where the outcome matters.
+The basic move. You try to do something with an uncertain outcome — attack, defend, investigate, sneak, persuade, build, repair, anything. **Roll 2D6 + Skill vs. difficulty.**
 
 If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty.
+
+When you miss, you gain 1 Focus token. The dice always pay for failure — that's not a separate move, it's just how rolls work.
 
 ### Set Up
 
@@ -71,17 +41,31 @@ Write the Spark down where everyone can see it. **Place one Focus token on it** 
 
 Sparks disappear when the fiction no longer supports them.
 
-### Help
+### Declare
 
-You spend your turn to give an ally **+1 on their next roll**. No roll required from you. Multiple characters can Help the same ally, but the bonus caps at **+3**.
+When a tag suggests something should be true about the world, spend **1 Focus token** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
 
-Helping is simple, effective, and costs nothing but your turn. It's the easiest way to support another character without a specialized Power.
+Declarations let you shape the fiction beyond your character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
+
+### Take a Risk
+
+Volunteer a complication tied to one of your tags and gain **1 Focus token**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
+
+Take a Risk gives quieter players a way to self-feed when nothing is being offered to them, and it rewards players who actively make the fiction messier.
+
+The GM can veto a risk that doesn't actually make things harder. "I take a risk that there's a convenient rope here" isn't a risk — it's a declaration.
+
+### Use a Power
+
+Activate one of your Powers. This costs **1 Resource** from the track specified on the Power. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
+
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing tags, declaring, declining Risks); your Resources fuel your specialized abilities.
 
 ---
 
-## Push — Spend Resources
+## Reactions
 
-Push moves let you spend Focus or Power tokens for a mechanical or narrative edge. These are the levers you pull when a moment matters — the other side of the economy Embrace moves feed.
+Reactions are what you do in response to something landing on you — a roll you just made, a roll an ally is making, a complication the GM is offering, or any moment where something is happening *to* your character. None of them are turns; they're things you do between or around the action.
 
 ### Focus
 
@@ -108,14 +92,31 @@ You can focus multiple tags on the same roll, paying 1 Focus token each, mixing 
 
 The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
 
-### Declare
+### Succeed at a Cost
 
-When a tag suggests something should be true about the world, you can spend **1 Focus token** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
+When you miss a roll, the GM may offer you success with a price — take a Hit, attract attention, damage your gear, create a complication. You decide whether to accept the cost or take the clean failure.
 
-Declarations let players shape the fiction beyond their character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
+This isn't just a consolation prize — it's a dramatic fork. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
-### Use a Power
+You can refuse. Accept the failure cleanly — you still earn 1 Focus from the miss either way. The choice is yours.
 
-You activate one of your Powers. This costs **1 Power token**. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
+### Help a Friend
 
-Using a Power is a distinct move because it draws from a different resource pool. Your Focus fuels your narrative actions (focusing tags, declaring, refusing compels); your Power fuels your specialized abilities.
+When an ally is about to roll, spend your turn to give them **+1 on their next roll**. No roll required from you. Multiple characters can Help the same ally, but the bonus caps at **+3**.
+
+Helping is simple, effective, and costs nothing but your turn. It's the easiest way to support another character without a specialized Power.
+
+### Accept or Decline a Risk
+
+The GM offers a complication tied to one of your tags — a **Risk** on your character. "Your Trouble says you never leave anyone behind. The building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
+
+If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus token**. If you **decline**, you spend **1 Focus token** to push past the complication.
+
+Risks aren't punishments — they're offers. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
+
+Risks can target any tag in play: your Trouble, your Facets, your Hits, your Burden, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where Risks flow naturally from the fiction.
+
+**You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
+
+> **In other systems**, this kind of GM-offered or player-suggested complication is called a *compel*. Three Fold Prism uses **Risk** — same mechanic, framed as a fork the player can accept or refuse.
+

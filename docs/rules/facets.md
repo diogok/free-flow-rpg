@@ -32,10 +32,10 @@ The Self Fold breaks apart the core of your identity into three distinct angles,
 
 ### Edge Fold — What makes you dangerous?
 
-**Trouble** — What keeps getting you into trouble? "I never leave anyone behind, even when I should." "I'll take any bet." "The authorities want me dead." Trouble is the GM's best friend — it's pre-built compel material, and the player designed it themselves.
+**Trouble** — What keeps getting you into trouble? "I never leave anyone behind, even when I should." "I'll take any bet." "The authorities want me dead." Trouble is the GM's best friend — it's pre-built Risk material, and the player designed it themselves.
 
 **Free Facet** (x2) — Anything. A signature item, a catchphrase, a personality trait, a reputation, a secret. "My father's dented shield is the only thing I own." "I've been hit by worse." These are the wild cards that make your character unique. **These slots can be filled during play** — they don't need to be written at session zero. When a player discovers something about their character mid-session, they write it down and the Facet is live.
 
 ## Session Zero vs. Full Character
 
-Characters begin with **7 Facets** at session zero (Self 3 + Bonds 3 + Trouble). The two Free Facet slots in the Edge Fold fill organically during play, growing the character to 9. This creates a natural arc — early sessions have fewer focus and compel targets, making Focus tighter and discoveries more exciting. By session three, you know who you are.
+Characters begin with **7 Facets** at session zero (Self 3 + Bonds 3 + Trouble). The two Free Facet slots in the Edge Fold fill organically during play, growing the character to 9. This creates a natural arc — early sessions have fewer focus and Risk targets, making Focus tighter and discoveries more exciting. By session three, you know who you are.

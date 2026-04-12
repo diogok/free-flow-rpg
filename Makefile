@@ -28,7 +28,7 @@ pdf-setup:
 site-pdfs: setup
 	MKDOCS_EXPORTER_PDF=true uvx --with mkdocs-material --with mkdocs-exporter mkdocs build
 
-static:
-	cd site && python3 -m http.server 8001
+serve-site:
+	cd site && python3 -m http.server -b 0.0.0.0 8001
 
 

@@ -37,7 +37,7 @@ When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a bou
 
 ## Skill Ratings
 
-Skills are rated from +0 to +5. Each rating has a name that doubles as a narrative description — the number and what it means about your character.
+Skills are rated from +0 to +6. Each rating has a name that doubles as a narrative description — the number and what it means about your character.
 
 | Rating | Name | What It Means |
 |--------|------|---------------|
@@ -47,6 +47,7 @@ Skills are rated from +0 to +5. Each rating has a name that doubles as a narrati
 | +3 | Expert | Among the best around. People seek you out. |
 | +4 | Master | Exceptional and renowned. A lifetime of dedication. |
 | +5 | Legendary | The best alive. Stories are told about you. |
+| +6 | Mythic | Beyond living memory. Songs are sung about what you can do. |
 
 When you start with Fight at +3 (Expert), write "Fight — Expert +3" on your character sheet. At a milestone, you might upgrade it to "Fight — Master +4."
 
@@ -56,7 +57,7 @@ At character creation, you distribute this array across your nine skills — one
 
 This array gives you a clear shape: **one peak skill** (Expert +3), **two strong skills** (Practiced +2), **three baseline skills** (Novice +1), and **three untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
-Maximum starting rating: **+3 (Expert)**. Growth limit: **+5 (Legendary)**.
+Maximum starting rating: **+3 (Expert)**. Growth limit: **+6 (Mythic)**.
 
 ## Harm and Skills
 

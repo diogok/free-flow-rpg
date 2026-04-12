@@ -1,6 +1,6 @@
 # Sample Powers for Non-Magic Archetypes
 
-Powers for martial and social characters who don't rely on magic traditions. These follow the same "When I ___, I can ___" template and cost 1 Power token to activate.
+Powers for martial and social characters who don't rely on magic traditions. These follow the same "When I ___, I can ___" template and cost 1 Resource to activate.
 
 ---
 

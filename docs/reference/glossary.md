@@ -8,7 +8,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Tag** | Anything that can be focused and compelled. The umbrella mechanical term. Facets, Powers, Hits, Burdens, Sparks, World tags, and Scene tags are all tags. Skills, tokens, and moves are not. |
+| **Tag** | Anything that can be focused and compelled (offered as a Risk). The umbrella mechanical term. Facets, Powers, Hits, the Burden, Sparks, World tags, and Scene tags are all tags. Skills, tokens, and moves are not. |
 
 ---
 
@@ -17,7 +17,7 @@
 | Term | Definition |
 |------|-----------|
 | **Prism** | The whole character, or the game itself. A prism refracts light through different facets depending on the angle — so does a character. |
-| **Facet** | A short phrase that is **always true** about a character. The core building block of identity. Nine Facets in three Folds define who you are. Facets are tags — they can be focused and compelled. |
+| **Facet** | A short phrase that is **always true** about a character. The core building block of identity. Nine Facets in three Folds define who you are. Facets are tags — they can be focused and offered as Risks. |
 | **Fold** | A group of three Facets. Three Folds: **Self** (who you are), **Bonds** (who you're connected to), **Edge** (what makes you dangerous). |
 | **Trait** | Self Fold. One word — personality, temperament, defining quality. "Stubborn." "Paranoid." |
 | **Role** | Self Fold. What you do — vocation, calling, function. "Shield-Bearer." "Hacker." |
@@ -25,26 +25,41 @@
 | **World Bond** | Bonds Fold. Someone or something in the world. Format: Name/Faction : Feeling. |
 | **Party Bond** | Bonds Fold. Another player's character. Format: Character : Feeling. Filled in last at session zero. |
 | **Drive** | Bonds Fold. What drives you right now. Can change between sessions. |
-| **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best compel hook. Required at session zero. |
+| **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
 | **Free Facet** | Edge Fold (×2). Anything — item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 9 Skills, 3 Powers, Hit/Burden tracks, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 9 Skills, 3 Powers, the Hit track, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
 
 ---
 
-## Actions and Moves
+## Actions and Reactions
+
+The nine player verbs are split into Actions (you initiate) and Reactions (you respond). Five Actions, four Reactions.
+
+### Actions
 
 | Term | Definition |
 |------|-----------|
-| **Moves** | The nine player verbs, arranged in a 3×3 grid: three **Embrace** moves gain Focus (Compel, Take a Risk, Fail Forward), three **Act** moves resolve fiction (Overcome, Set Up, Help), three **Push** moves spend resources (Focus, Declare, Use a Power). |
-| **Overcome** | *Act.* The basic roll. 2D6 + Skill vs. difficulty. Covers attacking, defending, investigating, sneaking, persuading — anything with uncertain outcome. |
-| **Set Up** | *Act.* Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
-| **Help** | *Act.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
-| **Compel** | *Embrace.* GM offers a complication tied to a tag. Accept = gain a Focus token. Refuse = spend a Focus token. The engine of the game — generates story and fuels the economy. |
-| **Take a Risk** | *Embrace.* Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated compel. GM can veto if it doesn't make things harder. |
-| **Fail Forward** | *Embrace.* When you miss an Overcome roll, gain a Focus token. The dice-initiated leg of the Embrace triangle — Compel is GM-pushed, Take a Risk is player-volunteered, Fail Forward is dice-delivered. |
-| **Focus** (verb) | *Push.* Channel a relevant tag into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble — higher average but volatile). **After rolling**: add flat +2 (safe — you see the result first). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
-| **Declare** | *Push.* Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. "My Role is Hacker — I've been to this subnet before, there's a back door." |
-| **Use a Power** | *Push.* Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
+| **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers attacking, defending, investigating, sneaking, persuading — anything with uncertain outcome. Missing earns 1 Focus. |
+| **Set Up** | *Action.* Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
+| **Declare** | *Action.* Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. |
+| **Take a Risk** | *Action.* Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
+| **Use a Power** | *Action.* Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
+
+### Reactions
+
+| Term | Definition |
+|------|-----------|
+| **Focus** (verb) | *Reaction.* Channel a relevant tag into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble). **After rolling**: add flat +2 (safe). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
+| **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss. |
+| **Help a Friend** | *Reaction.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
+| **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to a tag — a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
+
+### Risk (umbrella concept)
+
+| Term | Definition |
+|------|-----------|
+| **Risk** | A complication tied to a tag. The GM offers Risks; players take or accept them. *In other systems this is called a Compel.* |
+| **Compel** | The legacy / GM-side word for offering a Risk. Same mechanic. Used in some GM-facing materials for clarity. |
 
 ---
 
@@ -52,9 +67,9 @@
 
 | Term | Definition |
 |------|-----------|
-| **Focus token** | Narrative currency. Spend to focus tags, declare facts, and refuse compels. Gain from accepted compels, failed rolls, and risks. Start 3, max 9. Resets to starting value each session. |
-| **Power token** | Currency for activating Powers. Spend a Power token to activate a Power. Recover 1 per scene (fiction permitting). Start 3, max 9. Resets each session. |
-| **Focus substitution** | A Focus token can substitute for a Power token at 1:1 (dig deeper to fuel a Power). Power tokens cannot substitute for Focus tokens. |
+| **Focus token** | Narrative currency. Spend to focus tags, declare facts, and decline Risks. Gain from accepting Risks, taking Risks, and missing rolls. Start 3, max 9. Resets to starting value each session. |
+| **Resource Track** | Currency for activating Powers. Three named tracks per character: two set by genre, one chosen by the player. Each track starts at 2. Recover 1 to any single track per scene. Resets each session. Powers each specify which track they draw from. |
+| **Focus substitution** | A Focus token can substitute for a Resource Track token at 1:1 (dig deeper to fuel a Power). Resource Track tokens cannot substitute for Focus tokens. |
 
 ---
 
@@ -63,14 +78,15 @@
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a tag** — cannot be focused or compelled. |
-| **Side** | A domain of action and harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has three Skills and three Hit slots. |
+| **Side** | A domain of action and (by default) flavor of harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has three skills. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side also has its own harm track. |
 | **Skill Array** | Starting allocation: 3/2/2/1/1/1/0/0/0 across nine skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
 | **Practiced (+2)** | Reliable under pressure. You do this regularly. |
 | **Expert (+3)** | Among the best around. People seek you out. Starting maximum. |
 | **Master (+4)** | Exceptional and renowned. Achieved through milestones. |
-| **Legendary (+5)** | The best alive. Stories are told about you. Growth cap. |
+| **Legendary (+5)** | The best alive. Stories are told about you. |
+| **Mythic (+6)** | Beyond living memory. Songs are sung about what you can do. Growth cap. |
 
 ---
 
@@ -78,7 +94,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Power** (ability) | A special ability, spell, technique, or gear effect. Template: "When I ___, I can ___." Cost: 1 Power token. Characters start with 3. Powers are tags — they can be focused and compelled. |
+| **Power** (ability) | A special ability, spell, technique, or gear effect. Template: "When I ___, I can ___." Cost: 1 token from the Power's specified Resource Track. Characters start with 3, max 5. Powers are tags — they can be focused and offered as Risks. |
 | **Power effects** | Common types: +2 to a skill (conditional), swap a skill for another, set up a Spark (auto, no roll), custom. |
 
 ---
@@ -97,12 +113,12 @@
 
 | Term | Definition |
 |------|-----------|
-| **Hit** | Harm that fills a slot in a Side's track. Written as a short description — becomes a tag immediately. Three slots per Side: Minor, Moderate, Severe. |
-| **Big Hit** | Failing a roll by 4+ means taking two Hits in the same Side at once. |
-| **The Choice** | Triggered by a 4th Hit in one Side. Choose: **Down** (lose that Side's capabilities) or **Burden** (lasting wound, stay standing). If you already have a Burden in that Side — no choice, you're Down. |
-| **Down** | Loss of one Side's capabilities. Physical Down: can't move/fight/endure. Mental Down: can't think/perceive/resist. Social Down: nobody listens. You keep the other two Sides. |
-| **Burden** | Lasting harm that persists between sessions. One per Side max (3 total). A tag — can be focused and compelled. Clears through fiction, paced by the Tone Dial. |
-| **Tone Dial** | Genre-set campaign setting. Controls both healing and crits together. Three settings: **Heroic** (Hits clear end of scene; focusing is pure upside), **Standard** (Slot 3 lingers; symmetric crits), **Hardcore** (most Hits require treatment; crit success needs all 6s). |
+| **Hit** | Harm that fills a slot in the Hit track. Written as a short description — becomes a tag immediately. Five slots; clear 1 per scene. Default: one shared track. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side has its own. |
+| **The Choice** | Triggered when a 6th Hit would land (all five slots full). Choose: **Down + Burden** (out for the scene; lasting wound) or **Out of Scene** (bow out by your own choice; return later, no Burden). |
+| **Down** | Out for the scene. Comes paired with the Burden as one half of The Choice. With [Three Sides of Harm](../rules/mods.md#three-sides-of-harm), Down is per Side — you lose only that Side's capabilities and keep the other two. |
+| **Out of Scene** | The system's escape hatch. Player-chosen withdrawal that avoids the Burden. The character returns later, in the next scene or whenever the fiction allows. |
+| **Burden** | A lasting wound that persists between sessions. One per character. A tag — can be focused and offered as a Risk. Clears through fiction. If a 6th Hit would land while you already carry the Burden, the character is **lost**. |
+| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character with the Burden faces a 6th Hit. The system's last resort. |
 
 ---
 
@@ -112,11 +128,9 @@
 |------|-----------|
 | **Difficulty** | Target number to beat. Default: 9 (Standard). Scale: 6 (Easy) / 9 (Standard) / 12 (Hard) / 15 (Legendary). |
 | **Opposed Roll** | Both sides roll 2D6 + Skill. Higher wins. Ties to defender. Used when both sides are actively engaged. |
-| **Critical Success** | Any two 6s among dice rolled (on Standard Tone). Something exceptional beyond simple success. |
-| **Critical Failure** | Any two 1s among dice rolled (on Standard Tone). Something dramatically wrong beyond simple failure. |
-| **Succeed at a Cost** | When you miss by 1–2, the GM can offer success with a complication. |
-| **Strong Success** | Beat difficulty by 3+. Extra narrative advantage. |
-| **Hard Failure** | Miss difficulty by 3+. Things get worse than simple failure. |
+| **Critical Success** | Any two 6s among dice rolled. Something exceptional beyond simple success. |
+| **Critical Failure** | Any two 1s among dice rolled. Something dramatically wrong beyond simple failure. |
+| **Succeed at a Cost** | When you miss a roll, the GM can offer success with a complication. You can accept or decline. |
 
 ---
 
@@ -126,7 +140,7 @@
 |------|-----------|
 | **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World tags), **Character** (Facets filled one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
-| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 starting Power. Choose new Power or +1 Skill. Clear a Burden. |
+| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 to a Resource Track (max 5). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden. |
 | **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |
 
 ---
@@ -149,5 +163,7 @@
 
 | Term | Definition |
 |------|-----------|
+| **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and crit failure; **Hardcore** makes everything stickier and pushes crit success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
+| **Three Sides of Harm** | Restores the older split-track model: each Side gets its own Hit slots, its own Burden, and its own Choice. See [mod](../rules/mods.md#three-sides-of-harm). |
+| **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
-| **Genre Resource Tracks** | Split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2. Specific Powers draw from specific tracks. |

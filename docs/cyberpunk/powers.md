@@ -1,6 +1,6 @@
 # Sample Powers
 
-Powers for four cyberpunk archetypes. These follow the "When I ___, I can ___" template and cost 1 Power token to activate.
+Powers for four cyberpunk archetypes. These follow the "When I ___, I can ___" template and cost 1 Resource to activate.
 
 ---
 

@@ -1,117 +1,85 @@
-# Sides and Harm
+# Harm
 
-Harm in Three Fold Prism targets one of three **Sides**: Physical, Mental, or Social. These represent the three fundamental ways a character can be hurt — physically, mentally, or socially. A sword wound hits Physical. A psychic assault hits Mental. A public humiliation hits Social.
+Characters get hurt. Three Fold Prism handles harm with one Hit track — five slots deep — and a single Burden slot for lasting damage.
 
-The Side system means a character can be physically fine but emotionally devastated, or mentally sharp but socially ruined. Harm is specific, and its consequences are too.
+## The Hit Track
 
-## The Three Sides
-
-**Physical** — Bodily integrity. Wounds, exhaustion, poison, starvation, environmental damage. When your Physical Side is compromised, you can't fight, run, or endure.
-
-**Mental** — Mental integrity. Fear, confusion, trauma, psychic attack, deception, drugs. When your Mental Side is compromised, you can't think clearly, perceive threats, or resist manipulation.
-
-**Social** — Social integrity. Humiliation, blackmail, betrayal, disgrace, isolation. When your Social Side is compromised, nobody listens, nobody trusts you, and your words carry no weight.
-
-## Hit Tracks
-
-Each Side has **three Hit slots** arranged in escalating severity, plus a trigger point called **The Choice**.
+Every character has **five Hit slots** plus a single **Burden** slot.
 
 ```
-PHYSICAL: [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
-MENTAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
-SOCIAL:   [1: Minor] [2: Moderate] [3: Severe] → [The Choice]
+HITS:    [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ]   →   THE CHOICE
+BURDEN:  ___
 ```
 
-When you take harm, fill the next open slot in the relevant Side. Write what happened — it's now a tag immediately and can be focused and compelled.
+When you take harm, fill the next open Hit slot. Name the Hit on the spot — it's a tag immediately and can be focused or offered as a Risk the same turn it appears.
 
-| Slot | Severity | What It Feels Like |
-|------|----------|--------------------|
-| 1 | **Minor** | A scratch. Winded. Rattled. A small slight. You're fine, but it's there. |
-| 2 | **Moderate** | A real wound. Shaken. Reputation damaged. This will affect you. |
-| 3 | **Severe** | Bad. Compromised. One more in this Side and you face The Choice. |
+## Clearing Hits
 
-**Big Hits**: When you fail a roll by a margin of 4 or more, you take **two Hits** in the same Side at once. A devastating blow skips past "scratch" straight to "real wound."
+Hits don't vanish between scenes. At the end of each scene, **clear one Hit** (your choice which). The fiction should support it — the adrenaline fades, you catch your breath, someone hands you a bandage. One slot opens up. The rest stay.
 
-## Recording Hits
+This means harm accumulates across a session. A character who takes two Hits in scene one and one in scene two is sitting at two Hits going into scene three (cleared one each time). A rough session leaves scars; a lucky one lets the track breathe.
 
-When you take a Hit, write it in the next open slot on the relevant Side of your character sheet. Name the injury — use the examples below or write your own.
+The Burden persists between sessions and clears only through fiction.
 
-**Physical Hit examples**: Scratched / Winded / Bruised / Sprained / Burned / Bleeding
-
-**Mental Hit examples**: Rattled / Distracted / Confused / Frightened / Deceived / Dazed
-
-**Social Hit examples**: Embarrassed / Insulted / Doubted / Caught Lying / Snubbed / Ignored
+For tables that want a different pace, the [Tone Dial](mods.md#tone-dial) mod offers Heroic (all Hits clear at end of scene) and Hardcore (no free clearing at all — treatment only).
 
 ## The Choice
 
-When you take a **4th Hit in a single Side**, you face The Choice:
+When all five slots are full and another Hit would land, you face **The Choice**:
 
-> **DOWN** — You lose access to this Side's capabilities. You can still act in the other two.
+> **DOWN + BURDEN** — You're out for the rest of the scene. You take a Burden — a lasting wound that persists between sessions until the fiction clears it.
 >
-> **BURDEN** — You take a lasting wound in this Side. You stay functional, but the wound persists between sessions.
+> **OUT OF SCENE** — You take yourself out by your own choice. Walk off, retreat, fall back, get separated. You return later, in the next scene or whenever the fiction allows. No Burden.
 
-If you already have a Burden in that Side, there is no choice. You're Down.
+If you **already carry a Burden** and would face The Choice again, the character is **lost**. Death, ruin, exile, oblivion — whatever the fiction demands. Lost characters don't come back.
 
-## Down (Symmetric Across All Sides)
+## Hits Are Tags
 
-Being Down in a Side means you lose access to that Side's capabilities, but you retain the other two. The experience is different for each Side, but the structure is the same.
+Every Hit you take is a tag. It's always true, it can be focused for +1D6 / +2 on a relevant roll, and the GM can offer it as a Risk.
 
-**Physical Down** — You can't move under your own power, can't fight, can't run, can't endure physical strain. But you're conscious (unless the fiction says otherwise). You can talk, observe, think, focus tags, and accept compels. Allies need to protect or carry you.
+**Hit examples**
 
-**Mental Down** — You can't think clearly, can't use Mental skills, can't perceive threats, can't resist mental influence. But you can move and act physically. You can still talk, though what you say may not make much sense.
+- *Physical*: Scratched · Winded · Bruised · Sprained · Burned · Bleeding
+- *Mental*: Rattled · Distracted · Confused · Frightened · Deceived · Dazed
+- *Social*: Embarrassed · Insulted · Doubted · Caught Lying · Snubbed · Ignored
 
-**Social Down** — Nobody listens. You can't persuade, negotiate, command, or inspire. But you can act physically and think clearly. You're invisible in a social sense — your words carry no weight.
+Hits aren't just physical health — they're whatever harm just landed. A betrayal at a banquet writes "Doubted" on the same track that a sword wound writes "Bleeding."
 
-All three follow the same pattern: **lose one Side, keep the other two.** This creates asymmetric situations that are more interesting than simply being "out." A Physical Down character can still shout tactical advice. A Mental Down character can still throw a punch. A Social Down character can still quietly pick the lock.
+## The Burden
 
-## Burdens (Lasting Harm)
+A Burden is the lasting wound — what stays after the session ends. The Burden is a tag. It's always true. The GM can offer Risks on it. You can focus it when the wound's history helps.
 
-A Burden is a lasting wound in a specific Side. One per Side maximum, so up to three total (one Physical, one Mental, one Social). Burdens are tags — they're always true, they can be focused, and the GM can compel them.
+You only get one Burden slot. If you already have a Burden, the next time The Choice would trigger, the character is lost instead.
 
-Burdens persist between sessions. They clear through fiction: time, treatment, a meaningful story moment. The Tone Dial (below) determines exactly how hard they are to clear.
+**Burden examples**: Broken Arm · Chronic Pain · Scarred · Missing Eye · Poisoned · Haunted · Paranoid · Flashbacks · Trust Issues · Known Liar · Exiled · Disgraced.
 
-**Physical Burden examples**: Broken Arm / Chronic Pain / Scarred / Missing Eye / Poisoned
-
-**Mental Burden examples**: Haunted / Paranoid / Flashbacks / Trust Issues / Phobia
-
-**Social Burden examples**: Known Liar / Exiled / Debt Owed / Enemy of the Crown / Disgraced 
-
-Burdens are written on the character sheet in the relevant Side's Burden slot. Use the examples below or write your own.
-
-## Hits Outside Combat
-
-Hits happen in any scene, not just fights. The system doesn't distinguish between a sword wound in combat and a betrayal at a dinner party — both are harm, and both land on a Side.
-
-- **Poisoned** (Physical Hit, exploration): Ongoing. Might worsen. "If you don't find an antidote by tomorrow, take another Physical Hit."
-- **Deceived** (Mental Hit, social scene): "You believe the vizier is your ally." A tag that can be focused against you.
-- **Blackmailed** (Social Hit, between scenes): "The guild knows your secret." You carry this into every social encounter.
-- **Heartbroken** (Mental Hit, roleplay): A betrayal, a loss. No combat involved.
-- **Bankrupt** (Social Hit, story event): You lost everything. Your social standing crumbles.
-
-All follow the same rules. The Side tells you which track the harm sits on.
+The Burden persists between sessions and clears only through fiction: time, treatment, a meaningful story moment.
 
 ## Healing
 
-Healing is intentionally limited. Not everyone can heal, and you can never fully heal yourself. This creates interdependence between characters — you need allies, supplies, or time.
+Healing is intentionally limited. Not everyone can heal, and you can never fully heal yourself.
 
 **Healing an ally** requires one of three things:
 
-**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 Power token. Automatic success. This is the healer role — a deliberate character build choice.
+**A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 Resource. Automatic success. This is the healer role — a deliberate character build choice.
 
 **A justified Facet + roll**: If your Role or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus token to focus the Facet, roll the relevant skill vs. difficulty. Success clears one Hit.
 
-**A consumable**: Potions, medkits, stims, a favor owed. Using one clears a Hit without a roll or Focus cost — but the item is used up. The consumable exists because a Facet says it does.
+**A consumable**: Potions, medkits, stims, a favor owed. Using one clears a Hit without a roll or cost — but the item is used up.
 
-**Self-healing** is possible but significantly harder. You can attempt to treat your own injuries, but the difficulty is **+2 higher** than it would be for an ally, and success creates a **complication** — the GM makes a soft move against you. You splinted your own arm, but the adrenaline crash hits you hard. You talked yourself down from the panic attack, but you're emotionally raw and the next compel on your Mental track is harder to refuse. Self-healing is a desperate act, not an efficient one.
+**Self-healing** is possible but significantly harder. The difficulty is **+2 higher** than it would be for an ally, and success creates a complication. Self-healing is a desperate act, not an efficient one.
 
-**Cross-Side healing**: You heal with a different skill than the one that hurt you. A medic (Mental skill) heals Physical Hits. A comforting friend (Social skill) heals Mental Hits. A public ally vouching for you (Social skill) heals Social Hits. This means characters need each other — a lone wolf can fight, but they can't recover.
+## Hits Outside Combat
 
-## Harm and the Tone Dial
+Hits happen in any scene, not just fights. A sword wound in combat and a betrayal at a dinner party are both harm, and both go on the track.
 
-How quickly Hits and Burdens clear depends on the table's [Tone Dial](tone-dial.md) setting, chosen at session zero:
+- **Poisoned** (physical, exploration): Ongoing. "If you don't find an antidote by tomorrow, take another Hit."
+- **Deceived** (mental, social scene): "You believe the vizier is your ally." A tag that can be focused against you.
+- **Blackmailed** (social, between scenes): "The guild knows your secret."
+- **Heartbroken** (mental, roleplay): A betrayal, a loss. No combat involved.
 
-- Under **Heroic** tone, all Hits clear at end of scene and Burdens clear between sessions. Mid-scene healing is available through Powers, Facets, and consumables.
-- Under **Standard** tone, Slots 1–2 clear at end of scene but Slot 3 Hits linger and need treatment. Burdens take 1–2 sessions plus fiction to clear. Mid-scene healing is limited to Powers or consumables.
-- Under **Hardcore** tone, only Minor Hits clear on their own. Slots 2–3 require treatment. Burdens may be permanent. No mid-scene healing.
+## Sides Live in Skills, Not Tracks
 
-See [The Tone Dial](tone-dial.md) for the full table, the design rationale, and guidance on changing the setting mid-campaign.
+Three Fold Prism organizes its skills by **Side** — Physical, Mental, Social — and the Side a Hit comes from informs how it gets named and which Risks it fuels. But all Hits land on the same single track.
+
+If your table wants three independent harm tracks (one per Side, each with its own Burden), turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod.

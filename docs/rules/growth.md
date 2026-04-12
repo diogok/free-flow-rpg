@@ -3,22 +3,22 @@
 ## End of Session
 
 - Reset Focus tokens to your starting value.
-- Reset Power tokens to your starting value.
+- Reset all Resource Tracks to their starting values.
 - Optionally rewrite one Facet.
-- Hits clear per the Tone Dial.
-- Heal a Burden if the fiction supports it.
+- Clear remaining Hits (or per the [Tone Dial mod](mods.md#tone-dial), if your table opted in).
+- Heal the Burden if the fiction supports it.
 - Fill an empty Edge Fold slot if something emerged during play.
 
 ## Major Milestone (End of Arc)
 
 When the table completes a significant story arc — the mystery is solved, the quest is finished, the threat is defeated — each character gains a Major Milestone:
 
-- Choose one: **+1 starting Focus token** OR **+1 starting Power token** (max 9 for either).
-- Choose one: **new Power** OR **+1 to a skill** (max +5).
-- Clear a Burden narratively.
+- Choose one: **+1 starting Focus** (max 9) OR **+1 to a Resource Track** (any one).
+- Choose one: **new Power** (max 5) OR **+1 to a skill** (max +6).
+- Clear the Burden narratively, if you carry one.
 
-The Focus token vs. Power token choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high Power).
+The Focus vs. Resource choice is the axis of character growth. Over time, a character's split tells you who they've become: a narrative powerhouse (high Focus) or a specialist (high Power).
 
 ## Advanced Powers
 
-At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Power tokens** to activate. This frees up a Power slot for something new.
+At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Resources** to activate. This frees up a Power slot for something new.

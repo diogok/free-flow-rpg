@@ -10,7 +10,7 @@ Three Fold Prism has three Sides -- Physical, Mental, Social -- each with 3 Hit 
 
 Worse, characters with Social and Mental skills feel irrelevant. The diplomat who took Charm +4 and Deception +3 never gets to shine if every threat is a sword. The investigator who built around Perception and Lore watches the fighters roll while they wait for a clue to show up.
 
-A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They compel player Facets. They deal Social Hits that carry forward just like Physical ones. A merchant prince who publicly humiliates a character can push them toward The Choice just as surely as an assassin with a knife.
+A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They offer Risks on player Facets. They deal Social Hits that fill the same track as Physical ones. A merchant prince who publicly humiliates a character can push them toward The Choice just as surely as an assassin with a knife.
 
 Use all three Sides. That's what they're for.
 
@@ -30,28 +30,28 @@ Roll at turning points. The moment the conversation shifts from exchange to oppo
 
 ### Talker NPCs as Genuine Threats
 
-A Talker (3 Facets, +4/+3, 2 Hits, 1 Power, 2 Focus) is built for social encounters. They focus almost every roll. They have Facets designed to compel. They deal Social Hits.
+A Talker (3 Facets, +4/+3, 2 Hits, 1 Power, 2 Focus) is built for social encounters. They focus almost every roll. They have Facets designed to draw Risks. They deal Social Hits.
 
 Play Talkers like Hitters play in combat -- aggressively. A Talker doesn't wait for the PCs to make their case. A Talker interrupts, redirects, flatters, threatens, and exploits weaknesses. They've read the room before the PCs walked in.
 
 **Focus their Facets.** A Talker with "Silver Tongue" and 2 Focus is rolling +4 with an extra die on their best social rolls. That's hitting totals of 13-14 regularly. Players will need to focus their own Facets to keep up.
 
-**Compel player Facets.** A Talker who knows a character's Trouble will use it. "Your Trouble says 'I can't resist a deal.' The merchant prince is offering you terms that are too good, and he knows you know it. He's counting on your greed." That's a compel -- the Talker is using the character's own nature against them.
+**Offer Risks on player Facets.** A Talker who knows a character's Trouble will use it. "Your Trouble says 'I can't resist a deal.' The merchant prince is offering you terms that are too good, and he knows you know it. He's counting on your greed." That's a Risk -- the Talker is using the character's own nature against them.
 
 **Inflict Social Hits.** When a character fails a social roll against a Talker, the consequence is a Social Hit. Write it on the character sheet. It's a tag now, and it's true.
 
 ### Social Harm Examples
 
-Social Hits describe what happened to the character's standing, composure, or relationships. They're tags -- always true, focusable, compellable.
+Social Hits describe what happened to the character's standing, composure, or relationships. They're tags -- always true, focusable, and the GM can offer Risks on them.
 
 | Situation | Social Hit | How It Plays |
 |-----------|-----------|--------------|
-| Public insult from a noble | "Humiliated" | Compel it when the character tries to assert authority. Focus it when righteous anger fuels a response. |
-| Betrayal by a trusted ally | "Doubted" | Compel it when the character needs to trust someone new. Focus it when suspicion is useful. |
-| Lost a negotiation badly | "Outmaneuvered" | Compel it when reputation matters. Focus it when the character has learned from the loss. |
-| Someone has leverage over you | "Blackmailed" | Compel it when the blackmailer makes demands. Focus it when desperation drives a reckless move. |
-| Caught in a public lie | "Exposed" | Compel it when credibility matters. Focus it when the character has nothing left to lose. |
-| Lost a debate in front of a crowd | "Dismissed" | Compel it when the character tries to speak up. Focus it when proving the crowd wrong. |
+| Public insult from a noble | "Humiliated" | Risk it when the character tries to assert authority. Focus it when righteous anger fuels a response. |
+| Betrayal by a trusted ally | "Doubted" | Risk it when the character needs to trust someone new. Focus it when suspicion is useful. |
+| Lost a negotiation badly | "Outmaneuvered" | Risk it when reputation matters. Focus it when the character has learned from the loss. |
+| Someone has leverage over you | "Blackmailed" | Risk it when the blackmailer makes demands. Focus it when desperation drives a reckless move. |
+| Caught in a public lie | "Exposed" | Risk it when credibility matters. Focus it when the character has nothing left to lose. |
+| Lost a debate in front of a crowd | "Dismissed" | Risk it when the character tries to speak up. Focus it when proving the crowd wrong. |
 
 ### Social Sparks
 
@@ -67,28 +67,29 @@ Social scenes need Scene tags just as much as combat does. The environment of a 
 
 | Setting | Scene Tag | How It Plays |
 |---------|-----------|-------------|
-| Throne room | "All Eyes on the Newcomer" | Compel it for performance anxiety. Focus it for dramatic presence. |
-| Royal court | "The King Is Watching" | Compel it for high stakes. Focus it for an appeal to authority. |
+| Throne room | "All Eyes on the Newcomer" | Risk it for performance anxiety. Focus it for dramatic presence. |
+| Royal court | "The King Is Watching" | Risk it for high stakes. Focus it for an appeal to authority. |
 | Packed ballroom | "Crowded Ballroom" | Focus it to disappear into the crowd. Compel it for unwanted eavesdroppers. |
 | Private meeting | "Private Chamber -- No Witnesses" | Focus it for speaking freely. Compel it for no one to hear you scream. |
 | Seedy tavern | "Nobody Here Wants Trouble" | Focus it to keep things civil. Compel it when the mood shifts. |
-| Open market | "A Hundred Ears" | Compel it for secrets being overheard. Focus it to spread a rumor fast. |
+| Open market | "A Hundred Ears" | Risk it for secrets being overheard. Focus it to spread a rumor fast. |
 
 ### Example: Negotiation with a Talker
 
 **Setup.** The party needs trade rights through the Gilded Straits. They're meeting Merchant Prince Casimir -- a Talker NPC (3 Facets: "Silver Tongue," "Knows Your Price," "The Straits Are Mine"; +4 Charm, +3 Deception; 1 Power; 2 Focus).
 
+
 The GM places a Scene tag: **"His Palace, His Rules."**
 
 **Opening.** The diplomat, Sable (Charm +3, Trait: "Disarming Honesty"), makes her case. She rolls 2D6 + 3 vs. difficulty 9. She gets a 10 -- success. The merchant prince listens, nods, and names a price that's too high.
 
-**The compel.** The GM looks at Kael's Trouble: "I'll take any bet." Casimir notices Kael eyeing the gold fixtures and says: "Your friend seems restless. Perhaps a wager to pass the time while we negotiate? Double or nothing on the tariff." The GM offers the compel to Kael. Kael's player accepts -- Kael can't resist, and the negotiation just got more complicated. Kael gains 1 Focus.
+**The Risk.** The GM looks at Kael's Trouble: "I'll take any bet." Casimir notices Kael eyeing the gold fixtures and says: "Your friend seems restless. Perhaps a wager to pass the time while we negotiate? Double or nothing on the tariff." The GM offers the Risk to Kael. Kael's player accepts -- Kael can't resist, and the negotiation just got more complicated. Kael gains 1 Focus.
 
 **The Social Hit.** Sable pushes back on the price. She rolls again -- 2D6 + 3 vs. difficulty 9. She gets a 7. Failure. Casimir smiles and says, "You come to my home, eat my food, and insult me with this offer?" His words carry weight. The courtiers murmur. Sable takes a Social Hit: **"Outmaneuvered."**
 
-**Focusing a Spark.** Kael's wager creates chaos -- he wins the bet, and the court erupts in surprised laughter. The GM allows this as a Spark: **"The Prince Lost a Bet."** Sable focuses it on her next roll (free first focus): "While Casimir is off-balance from losing to Kael, I press the real terms." She rolls 2D6 + 3 + 1D6 (focus) vs. 9. She gets a 14 -- a strong success. Casimir, rattled by the laughter, agrees to terms better than the party hoped for.
+**Focusing a Spark.** Kael's wager creates chaos -- he wins the bet, and the court erupts in surprised laughter. The GM allows this as a Spark: **"The Prince Lost a Bet."** Sable focuses it on her next roll (free first focus): "While Casimir is off-balance from losing to Kael, I press the real terms." She rolls 2D6 + 3 + 1D6 (focus) vs. 9. She gets a 14 -- a clean success with five points to spare. Casimir, rattled by the laughter, agrees to terms better than the party hoped for.
 
-**Focus flow.** Kael earned 1 Focus from the compel on his Trouble. Sable spent nothing on the Spark focus (first use is free). The merchant prince spent 1 Focus focusing "Silver Tongue" on his winning roll against Sable. The economy moved. The scene felt like a fight -- because it was one.
+**Focus flow.** Kael earned 1 Focus from the Risk on his Trouble. Sable spent nothing on the Spark focus (first use is free). The merchant prince spent 1 Focus focusing "Silver Tongue" on his winning roll against Sable. The economy moved. The scene felt like a fight -- because it was one.
 
 ---
 
@@ -122,7 +123,7 @@ Being lied to is a Mental Hit. The character believes something false. Write it 
 
 This is one of the most powerful tools in the GM's kit. A character with the Hit "Deceived -- Trusts the Vizier" acts on false information. The player knows the Vizier is lying. The character does not. The Hit is a Facet, and Facets are always true.
 
-**Compel the deception later.** "Your Hit says you trust the Vizier. He's asking you to open the gate. Every instinct says to obey your trusted advisor. Accept the compel?" This is devastating because the player chose to trust -- or rather, the player's character was forced to trust by a lie they couldn't detect. The compel gives the player agency over the consequences.
+**Offer a Risk on the deception later.** "Your Hit says you trust the Vizier. He's asking you to open the gate. Every instinct says to obey your trusted advisor. Accept the Risk?" This is devastating because the player chose to trust -- or rather, the player's character was forced to trust by a lie they couldn't detect. The Risk gives the player agency over the consequences.
 
 **Uncovering deception clears the Hit.** When the character learns the truth, the "Deceived" Hit clears. But the fallout might create a new Hit -- "Betrayed" on the Social Side, or "I Was a Fool" on the Mental Side. One truth revealed can cascade into new harm.
 
@@ -132,7 +133,7 @@ Mental Sparks reflect the state of a character's mind or the group's understandi
 
 Good mental Sparks: "The Pieces Are Falling Into Place," "Distracted," "On Edge," "I've Seen This Pattern Before," "Hyper-Focused," "Dread," "A Theory Takes Shape," "Clarity."
 
-These work like any Spark. "The Pieces Are Falling Into Place" can be focused on an Investigation roll (the first clue helps interpret the second). "Distracted" can be focused against a character by an NPC (they're not paying attention, exploit it). "On Edge" can be focused by the character for heightened awareness or compelled for paranoid overreaction.
+These work like any Spark. "The Pieces Are Falling Into Place" can be focused on an Investigation roll (the first clue helps interpret the second). "Distracted" can be focused against a character by an NPC (they're not paying attention, exploit it). "On Edge" can be focused by the character for heightened awareness or have a Risk offered on it for paranoid overreaction.
 
 ### Scene Tags for Mental Scenes
 

@@ -1,6 +1,8 @@
 # Genres
 
-Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills, tone, and Tone Dial. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
+Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
+
+By default, every genre runs on **Standard** tone. Tables that want a different temperature can opt into the [Tone Dial mod](../rules/mods.md#tone-dial) (Heroic for forgiving recovery and safe focusing, or Hardcore for sticky wounds and dangerous focusing). The recommendations below are suggestions, not requirements.
 
 ---
 
@@ -11,10 +13,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Fight, Athletics, Nature
 **Mental**: Lore, Perception, Arcane
 **Social**: Charm, Command, Faith
+**Resource Tracks**: Mana · Stamina · *player names third*
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward.
 
-**Tone Dial**: Heroic — All Hits clear at end of scene. Focusing is pure upside; crit failure requires ALL dice to show 1.
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — for paladins who should feel powerful, not anxious.
 
 [Full genre kit →](../high-fantasy/index.md)
 
@@ -27,10 +30,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Chrome, Reflex, Stealth
 **Mental**: Netrunning, Analysis, Medicine
 **Social**: Streetwise, Deception, Influence
+**Resource Tracks**: RAM �� Ammo · *player names third*
 
 **Tone**: Gritty, Noir. The world is stacked against the characters. Trust is currency and betrayal is inflation.
 
-**Tone Dial**: Standard — Slot 3 Hits linger; street docs patch you up, but serious wounds stick. Symmetric crits — extra dice increase both success and failure chance.
+**Recommended mod**: None — Standard fits noir. Optionally [Heroic Tone](../rules/mods.md#heroic-tone) for action-thriller Cyberpunk.
 
 [Full genre kit →](../cyberpunk/index.md)
 
@@ -43,10 +47,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Fight, Stealth, Endurance
 **Mental**: Occult, Investigation, Medicine
 **Social**: Manipulation, Empathy, Contacts
+**Resource Tracks**: Nerve · Supplies · *player names third*
 
 **Tone**: Creepy, Paranoid, Tense. Characters are ordinary people facing extraordinary threats.
 
-**Tone Dial**: Hardcore — Only minor Hits clear on their own; Burdens may be permanent. Crit success requires ALL dice to show 6; focusing before a roll is a desperate act.
+**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — fragile characters, sticky wounds, dangerous focusing. The horror works best when every Hit lingers.
 
 [Full genre kit →](../modern-horror/index.md)
 
@@ -59,10 +64,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Combat, Piloting, EVA
 **Mental**: Tech, Science, Xeno
 **Social**: Diplomacy, Smuggling, Leadership
+**Resource Tracks**: Fuel · Tech · *player names third*
 
 **Tone**: Pulpy, Adventurous. Grand-scale conflicts with personal stakes. Heroes get in over their heads and talk their way out.
 
-**Tone Dial**: Standard
+**Recommended mod**: None — Standard. Add [Heroic Tone](../rules/mods.md#heroic-tone) for swashbuckling adventures.
 
 ---
 
@@ -73,10 +79,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Mischief, Athletics, Brawl
 **Mental**: Spellcraft, Lore, Perception
 **Social**: Charm, Deception, Reputation
+**Resource Tracks**: Mana · Guts �� *player names third*
 
 **Tone**: Whimsical, Darkening. Starts light and curious. Turns serious as the stakes rise and the institution's secrets surface.
 
-**Tone Dial**: Heroic
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) early; switch to Standard or [Hardcore Tone](../rules/mods.md#hardcore-tone) when the secrets surface.
 
 ---
 
@@ -87,10 +94,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Power, Agility, Toughness
 **Mental**: Detection, Strategy, Science
 **Social**: Presence, Connection, Reputation
+**Resource Tracks**: Energy · Willpower · *player names third*
 
 **Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point — they're just wrong about the solution.
 
-**Tone Dial**: Heroic
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — superheroes bounce back.
 
 ---
 
@@ -101,10 +109,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Scavenge, Survival, Combat
 **Mental**: Repair, Awareness, Navigation
 **Social**: Barter, Intimidation, Leadership
+**Resource Tracks**: Scrap · Grit · *player names third*
 
 **Tone**: Harsh, Hopeful. Resources are scarce, trust is earned slowly, and every community is one bad winter from collapse. But people still build.
 
-**Tone Dial**: Hardcore
+**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — every wound matters.
 
 ---
 
@@ -115,10 +124,11 @@ Three Fold Prism is genre-agnostic. The same core handles any setting — you ch
 **Physical**: Combat, Mobility, Endurance
 **Mental**: Tech, Tactics, Awareness
 **Social**: Influence, Contacts, Deception
+**Resource Tracks**: Gear · Intel · *player names third*
 
 **Tone**: Pulpy, Hopeful. Thriller pacing with tech-forward setpieces. Characters are competent professionals in over their heads.
 
-**Tone Dial**: Standard
+**Recommended mod**: None — Standard works. Add [Heroic Tone](../rules/mods.md#heroic-tone) for high-octane spy thriller energy.
 
 ---
 
@@ -129,7 +139,8 @@ If none of the suggestions fit, build your own:
 1. **Name three Physical skills.** What do characters *do* with their bodies in this world?
 2. **Name three Mental skills.** What do characters *know* or *perceive*?
 3. **Name three Social skills.** How do characters *interact*?
-4. **Set the tone.** One or two words that capture how the world feels.
-5. **Set the Tone Dial.** Heroic / Standard / Hardcore — controls both healing and crits together.
+4. **Name two Resource Tracks.** What fuels the Powers in this world? The third track is named by each player.
+5. **Set the tone.** One or two words that capture how the world feels.
+6. **Optional**: Pick a [Tone Dial mod](../rules/mods.md#tone-dial) — Heroic for forgiving, Hardcore for harsh. Default is Standard.
 
 The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.

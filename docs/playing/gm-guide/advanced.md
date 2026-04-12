@@ -50,22 +50,25 @@ In practice, arcs usually take 3-6 sessions. Some are shorter (a tightly focused
 
 Each character gets three things:
 
-1. **Choose one: +1 starting Focus OR +1 starting Power.** This is the identity axis. Each choice tells you who the character is becoming.
-2. **Choose one: a new Power OR +1 to a Skill (max +5).** Breadth vs. depth.
-3. **Clear a Burden narratively.** The arc's resolution allows the wound to heal — if the fiction supports it.
+1. **Choose one: +1 starting Focus OR +1 to a Resource Track** (any one). This is the identity axis. Each choice tells you who the character is becoming.
+2. **Choose one: a new Power (max 5) OR +1 to a Skill (max +6).** Breadth vs. depth.
+3. **Clear the Burden narratively** if the character carries one. The arc's resolution allows the wound to heal — if the fiction supports it.
 
 ### Optional Mods
 
-Two optional binary toggles can adjust the game's feel. Unlike the Tone Dial (which every genre sets at session zero), these are opt-in tweaks. Introduce them at session zero or at any point during a campaign.
+Several optional toggles can adjust the game's feel. They're all opt-in tweaks, decided at session zero or any point during a campaign. See the [full Mods page](../../rules/mods.md) for details.
 
-- **Safe Focus**: If your table consistently finds before-focusing too risky, Safe Focus makes after-focusing (+3 instead of +2) more competitive with before-focusing (average +3.5). This shifts the game toward tactical certainty.
-- **Genre Resource Tracks**: For genres where different kinds of energy feel distinct, split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2 (total 6). Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
+- **Tone Dial** (Heroic / Hardcore alternatives to Standard): the table picks a Tone if the genre wants something other than the default. Heroic softens healing and crit failures; Hardcore makes wounds stick and pushes crit success to all 6s.
+- **Three Sides of Harm**: restores three independent harm tracks (one per Side) instead of the single default track. Adds tracking and asymmetric pressure points.
+- **Success and Failure Tiers**: adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution.
+- **Safe Focus**: Focus After grants +3 instead of +2. Shifts the game toward tactical certainty.
+- **Genre Resource Tracks**: split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2. Specific Powers draw from specific tracks.
 
 ### The Focus vs. Power Growth Axis
 
 Over several Milestones, each character's Focus/Power split tells a story:
 
-- **Focus 7 / Power 3**: This character is a narrative powerhouse. They focus constantly, declare facts, refuse compels at will. They use Powers sparingly — one per scene at most. They shape the world through who they are.
+- **Focus 7 / Power 3**: This character is a narrative powerhouse. They focus constantly, declare facts, decline Risks at will. They use Powers sparingly — one per scene at most. They shape the world through who they are.
 - **Focus 3 / Power 7**: This character is a specialist. They fire Powers every scene, often multiple times. They focus only in critical moments. They define themselves by what they can do.
 - **Focus 5 / Power 5**: This character is versatile. Never starved for either resource, but never dominant in either mode. Adaptable.
 
@@ -113,13 +116,13 @@ For open tables, keep a brief log of World Facet changes and major events. A sen
 
 These are the mistakes that trip up new GMs most often. If your game feels off, check this list first.
 
-### Compelling Too Rarely
+### Offering Risks Too Rarely
 
-**The symptom**: Players have 0-1 Focus most of the time. They can't focus Facets, can't declare, and every roll is a bare 2D6 + Skill. The game feels flat.
+**The symptom**: Players have 0–1 Focus most of the time. They can't focus Facets, can't declare, and every roll is a bare 2D6 + Skill. The game feels flat.
 
-**The cause**: You're not offering enough compels. The Focus economy depends on compels as its primary fuel source. Failure gives Focus too, but compels are the mechanism you control.
+**The cause**: You're not offering enough Risks. The Focus economy depends on Risks as its primary fuel source. Failure gives Focus too, but Risks are the mechanism you control.
 
-**The fix**: Target 2-3 compel offers per scene. Not all will be accepted — that's fine. Scan each character sheet: every Facet, every Hit, every Burden is a compel opportunity. Trouble is always there. Use it.
+**The fix**: Target 2–3 Risk offers per scene. Not all will be accepted — that's fine. Scan each character sheet: every Facet, every Hit, the Burden — all Risk opportunities. Trouble is always there. Use it.
 
 ### Setting Difficulties Too High
 
@@ -151,7 +154,7 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not placing Scene Facets, or you're placing them and forgetting they exist.
 
-**The fix**: Every scene gets at least one Scene tag. In combat, write it where everyone can see it. Reference it in your descriptions. Compel it. When a player looks for an opportunity, point them at the Scene tag. "The Scene tag is 'Narrow Catwalks.' What does that mean for your plan?"
+**The fix**: Every scene gets at least one Scene tag. In combat, write it where everyone can see it. Reference it in your descriptions. Offer Risks on it. When a player looks for an opportunity, point them at the Scene tag. "The Scene tag is 'Narrow Catwalks.' What does that mean for your plan?"
 
 ### Treating Combat as the Only Source of Hits
 
@@ -169,17 +172,17 @@ Use this at the start and end of each session.
 
 ### Start of Session
 
-- [ ] Review each PC's sheet: Facets, Hits, Burdens, Focus, Power
-- [ ] Note which Facets you want to target for compels this session
-- [ ] Prepare 1-2 Scene Facets for your opening scene
-- [ ] Check the Tone Dial — which Hits carried over?
+- [ ] Review each PC's sheet: Facets, Hits, Burden, Focus, Power
+- [ ] Note which Facets you want to target for Risks this session
+- [ ] Prepare 1–2 Scene tags for your opening scene
+- [ ] Check what Hits carried over from last scene (per the default rules or your chosen Tone mod)
 - [ ] Have at least one NPC statted out if you expect conflict
 
 ### End of Session
 
 - [ ] Reset Focus to starting values
 - [ ] Reset Power to starting values
-- [ ] Apply Tone Dial to remaining Hits
+- [ ] Clear residual Hits per default rules (or your Tone mod)
 - [ ] Allow one Facet rewrite per character
 - [ ] Allow Edge Fold slots to be filled if something emerged
 - [ ] Ask: is this the end of an arc? If so, award a Major Milestone

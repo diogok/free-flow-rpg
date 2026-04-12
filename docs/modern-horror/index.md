@@ -15,19 +15,19 @@ Modern Horror in Three Fold Prism isn't about monsters jumping out of the dark. 
 
 **Tone**: Creepy, Paranoid, Tense
 
-**Tone Dial**: Hardcore. Only minor Hits (Slot 1) clear on their own at the end of a scene. Slot 2 and 3 Hits require treatment -- someone with Medicine, a hospital, time. Burdens may be permanent. Clearing a Burden could be the objective of an entire story arc. Every wound matters. Crits are asymmetric — crit success requires ALL dice to show 6, crit failure triggers on any two 1s. Focusing before a roll increases your crit failure chance dramatically (from 2.8% at 2D6 to 7.4% at 3D6 to 13.2% at 4D6) but barely improves crit success chance (from 2.8% at 2D6 to a mere 0.46% at 3D6 to 0.08% at 4D6). Pushing harder is genuinely dangerous. Characters accumulate damage across sessions and feel it.
+**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone). Only Slot 1 Hits clear on their own at the end of a scene. Slot 2 and 3 Hits require treatment -- someone with Medicine, a hospital, time. The Burden may be permanent. Clearing it could be the objective of an entire story arc. Every wound matters. Crits are asymmetric — crit success requires ALL dice to show 6, crit failure triggers on any two 1s. Focusing before a roll increases your crit failure chance dramatically (from 2.8% at 2D6 to 7.4% at 3D6 to 13.2% at 4D6) but barely improves crit success chance (from 2.8% at 2D6 to a mere 0.46% at 3D6 to 0.08% at 4D6). Pushing harder is genuinely dangerous. Characters accumulate damage across sessions and feel it.
 
 ---
 
 ## How This Changes the Game
 
-If you've played Three Fold Prism with the High Fantasy kit, forget what you know about the economy. Hardcore tone combines sticky wounds and dangerous focusing into a fundamentally different experience.
+If you've played Three Fold Prism with the High Fantasy kit, forget what you know about the economy. The Hardcore Tone mod combines sticky wounds and dangerous focusing into a fundamentally different experience.
 
-**Every Hit matters.** In High Fantasy, all Hits clear at the end of a scene. Here, only Slot 1 clears on its own. A character who takes two Hits in a fight is carrying the second one into the next scene, and the next, until someone treats it. Three Hits on a single Side means The Choice -- and under Hardcore tone, the Burden you take might never go away.
+**Every Hit matters.** Under default Standard tone (and especially under [Heroic Tone](../rules/mods.md#heroic-tone)), Hits clear at the end of a scene. Under Hardcore, only Slot 1 clears on its own. A character who takes two Hits in a fight is carrying the second one into the next scene, and the next, until someone treats it. Three Hits and the next one means The Choice -- and under Hardcore, the Burden you take might never go away.
 
 **Focusing before a roll is a genuine risk.** At 3D6 (one before-focus), you have a 7.4% chance of crit failure but only a 0.46% chance of crit success. At 4D6, it's 13.2% crit failure versus 0.08% crit success. Spending Focus before a roll is a desperate act, not a tactical advantage. After-focuses (+2, no crit risk) are safer but more expensive over time. This creates real tension around every Focus decision.
 
-**Powers are desperate measures.** A Power that clears a Hit isn't a tactical cooldown -- it's the difference between walking away and not walking away. A Power that creates a Spark isn't setting up a combo -- it's the only thing keeping the group alive. Spend Power tokens carefully. You recover 1 per scene, and scenes in horror tend to be long.
+**Powers are desperate measures.** A Power that clears a Hit isn't a tactical cooldown -- it's the difference between walking away and not walking away. A Power that creates a Spark isn't setting up a combo -- it's the only thing keeping the group alive. Spend Resources carefully. You recover 1 per scene, and scenes in horror tend to be long.
 
 **Combat is a last resort.** Characters in this genre are not fighters. Fight +3 is expert-level, and that represents a retired cop's training -- not a warrior's. Most characters will have Fight +0 or +1. When violence happens, it's ugly, fast, and someone gets hurt. Run. Hide. Outsmart. Fight only when there's no other option.
 
@@ -60,7 +60,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 - Genre: Modern Horror
 - Tone: Creepy, Paranoid, Tense
-- Tone Dial: Hardcore
+- Recommended mod: [Hardcore Tone](../rules/mods.md#hardcore-tone)
 - Skills: Fight, Stealth, Endurance / Occult, Investigation, Medicine / Manipulation, Empathy, Contacts
 - Create 3 World Facets: one Place, one Faction, one Threat
 - Set safety expectations. Horror can cross lines. Use the safety tool cards. Discuss content boundaries before play begins, not after.
@@ -76,8 +76,9 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 ### 3. Character Phase -- The Powers
 
 - Distribute skill array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
-- Write 3 Powers (use archetypes in this kit or invent your own)
-- Take 3 Focus tokens and 3 Power tokens
+- Name Resource Tracks: **Nerve** · **Supplies** · *player names the third*
+- Write 3 Powers (use archetypes in this kit or invent your own) — each Power specifies which Resource it spends
+- Take 3 Focus tokens and 2 tokens per Resource Track (6 total)
 - Remind players: Powers in this genre feel different. They're not heroic abilities. They're the things people do when they're pushed past their limits.
 
 ### 4. Play Phase
@@ -93,8 +94,8 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 **Make the mundane unreliable.** The phone that doesn't get signal. The road that should lead home but doesn't. The neighbor who doesn't blink. Horror comes from the familiar becoming unfamiliar.
 
-**Compel aggressively.** Troubles in this genre are psychological weaknesses, and the horror will find them. A character with "I drink to forget" will be offered a drink at the worst possible moment. A character with "Guilt over a patient I lost" will find echoes of that loss in the horror they're investigating. Every compel earns Focus, and characters need Focus desperately -- so the economy rewards characters for engaging with their worst qualities.
+**Offer Risks aggressively.** Troubles in this genre are psychological weaknesses, and the horror will find them. A character with "I drink to forget" will be offered a drink at the worst possible moment. A character with "Guilt over a patient I lost" will find echoes of that loss in the horror they're investigating. Every accepted Risk earns Focus, and characters need Focus desperately -- so the economy rewards characters for engaging with their worst qualities.
 
-**Let the Hardcore Tone Dial do its work.** When a player focuses before a roll and rolls two 1s, describe it as the world punishing them for trying too hard. The flashlight dies. The floor gives way. The thing in the dark notices them. When everything just barely works, that's the genre working as intended.
+**Let the Hardcore Tone mod do its work.** When a player focuses before a roll and rolls two 1s, describe it as the world punishing them for trying too hard. The flashlight dies. The floor gives way. The thing in the dark notices them. When everything just barely works, that's the genre working as intended.
 
-**Respect The Choice.** When a character takes their fourth Hit on a Side and faces The Choice -- go Down or take a Burden -- make it matter. Under Hardcore tone, a Burden might never clear. "Shattered Knee" means the character limps for the rest of the campaign. "Can't Close My Eyes Without Seeing It" means the nightmares are permanent. The Choice should feel like a scar.
+**Respect The Choice.** When a character takes their fourth Hit and faces The Choice -- Down + Burden, or Out of Scene -- make it matter. Under Hardcore tone, the Burden might never clear. "Shattered Knee" means the character limps for the rest of the campaign. "Can't Close My Eyes Without Seeing It" means the nightmares are permanent. The Choice should feel like a scar. And if the character already carries the Burden, the next Hit is the end -- death, ruin, oblivion. Use that finality with reverence.

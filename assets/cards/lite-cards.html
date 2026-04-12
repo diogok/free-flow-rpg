@@ -586,10 +586,10 @@
         </div>
         <p>Stack freely. Cap: <strong>5D6</strong>.</p>
         <table class="econ-table">
-          <tr><th>Spend 1 Focus (Push)</th><th>Gain 1 Focus (Embrace)</th></tr>
-          <tr><td>Focus a Facet</td><td>Compel (accept)</td></tr>
-          <tr><td>Declare a fact</td><td>Fail Forward</td></tr>
-          <tr><td>Refuse a compel</td><td>Take a Risk</td></tr>
+          <tr><th>Spend 1 Focus</th><th>Gain 1 Focus</th></tr>
+          <tr><td>Focus a tag</td><td>Accept a Risk</td></tr>
+          <tr><td>Declare a fact</td><td>Take a Risk</td></tr>
+          <tr><td>Decline a Risk</td><td>Miss a roll</td></tr>
         </table>
       </div>
       <div class="card__footer">Start 3. Max 9.</div>
@@ -602,15 +602,18 @@
       </div>
       <div class="card__body">
         <ul class="move-list">
-          <li><strong>Overcome</strong> &mdash; Roll 2D6 vs difficulty.</li>
+          <li><strong>Overcome</strong> &mdash; Roll 2D6 vs difficulty. Miss = +1 Focus.</li>
           <li><strong>Focus</strong> &mdash; 1 Focus: Before +1D6, After +2.</li>
-          <li><strong>Declare</strong> &mdash; 1 Focus: State a true fact from a Facet.</li>
-          <li><strong>Compel</strong> &mdash; Accept complication = +1 Focus. Refuse = &minus;1 Focus.</li>
+          <li><strong>Declare</strong> &mdash; 1 Focus: State a true fact from a tag.</li>
           <li><strong>Set Up</strong> &mdash; Create a Spark. First focus free.</li>
-          <li><strong>Help</strong> &mdash; +1 to ally's next roll (max +3).</li>
+          <li><strong>Take a Risk</strong> &mdash; Volunteer trouble. +1 Focus.</li>
+          <li><strong>Use a Power</strong> &mdash; 1 Power. Effect as written.</li>
+          <li><strong>Succeed at a Cost</strong> &mdash; After a miss, accept a price for success.</li>
+          <li><strong>Help a Friend</strong> &mdash; +1 to ally's next roll (max +3).</li>
+          <li><strong>Accept/Decline a Risk</strong> &mdash; GM offers a complication. &plusmn;1 Focus.</li>
         </ul>
       </div>
-      <div class="card__footer">All six things you can do.</div>
+      <div class="card__footer">5 Actions you initiate &middot; 4 Reactions you respond with.</div>
     </div>
 
     <!-- W.1 — Genre & Tone -->
@@ -637,7 +640,7 @@
       <div class="card__body">
         <div class="write-area"></div>
       </div>
-      <div class="card__footer">This is a Facet. Anyone can focus or compel it.</div>
+      <div class="card__footer">This is a tag. Anyone can focus it. The GM can offer Risks on it.</div>
     </div>
 
     <!-- W.3 — Faction -->
@@ -649,7 +652,7 @@
       <div class="card__body">
         <div class="write-area"></div>
       </div>
-      <div class="card__footer">This is a Facet. Anyone can focus or compel it.</div>
+      <div class="card__footer">This is a tag. Anyone can focus it. The GM can offer Risks on it.</div>
     </div>
 
     <!-- W.4 — Threat -->
@@ -661,7 +664,7 @@
       <div class="card__body">
         <div class="write-area"></div>
       </div>
-      <div class="card__footer">This is a Facet. Anyone can focus or compel it.</div>
+      <div class="card__footer">This is a tag. Anyone can focus it. The GM can offer Risks on it.</div>
     </div>
 
   </div>
@@ -686,7 +689,7 @@
         <div class="examples">Stubborn &middot; Paranoid &middot; Charming &middot; Reckless &middot; Gentle</div>
         <div class="write-line--large"></div>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">This is a tag. Always true. Can be focused. GM can offer Risks on it.</div>
     </div>
 
     <!-- F.2 — Role -->
@@ -700,7 +703,7 @@
         <div class="examples">Shield-Bearer &middot; Hacker &middot; Con Artist &middot; Scholar &middot; Hunter</div>
         <div class="write-line--large"></div>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">This is a tag. Always true. Can be focused. GM can offer Risks on it.</div>
     </div>
 
     <!-- F.3 — Root -->
@@ -714,7 +717,7 @@
         <div class="examples">of the Thornwall Marches &middot; from the Stacks &middot; of the Floating Markets</div>
         <div class="write-line--large"></div>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">This is a tag. Always true. Can be focused. GM can offer Risks on it.</div>
     </div>
 
     <!-- F.4 — Trouble -->
@@ -728,7 +731,7 @@
         <div class="examples">Never leaves anyone behind &middot; I'll take any bet &middot; The authorities want me dead</div>
         <div class="write-line--large"></div>
       </div>
-      <div class="card__footer">This is a Facet. The GM's best compel hook.</div>
+      <div class="card__footer">This is a tag. The GM's best Risk hook.</div>
     </div>
 
     <!-- F.5 — Power -->
@@ -748,7 +751,7 @@
         </p>
         <div class="write-line"></div>
       </div>
-      <div class="card__footer">This is a Facet. Costs 1 Focus to activate. Can be compelled.</div>
+      <div class="card__footer">This is a tag. Costs 1 Power to activate. GM can offer Risks on it.</div>
     </div>
 
     <!-- F.6 — Free -->
@@ -761,7 +764,7 @@
         <p class="prompt">Anything &mdash; item, trait, catchphrase, reputation, secret.</p>
         <div class="write-line--large"></div>
       </div>
-      <div class="card__footer">This is a Facet. Always true. Can be focused and compelled.</div>
+      <div class="card__footer">This is a tag. Always true. Can be focused. GM can offer Risks on it.</div>
     </div>
 
     <!-- Character Creation -->
@@ -926,7 +929,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -939,7 +942,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -954,7 +957,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -967,7 +970,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -982,7 +985,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -995,7 +998,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -1010,7 +1013,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -1023,7 +1026,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -1038,7 +1041,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -1051,7 +1054,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -1066,7 +1069,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -1079,7 +1082,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -1094,7 +1097,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -1107,7 +1110,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
     <div class="card card--red">
@@ -1122,7 +1125,7 @@
           <div class="hit-arrow">&rarr;</div>
           <div class="hit-slot">3</div>
           <div class="hit-arrow">&rarr;</div>
-          <div class="hit-down">DOWN</div>
+          <div class="hit-down">CHOICE</div>
         </div>
         <p style="font-size: 7pt;">Circle slot. Write what happened:</p>
         <div class="circle-options">
@@ -1135,7 +1138,7 @@
         </div>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">This is a Facet. Focus it (+1D6 or +2). GM can compel it.</div>
+      <div class="card__footer">This is a tag. Focus it (+1D6 or +2). GM can offer a Risk on it.</div>
     </div>
 
   </div>
@@ -1156,7 +1159,7 @@
       <div class="card__body">
         <div class="write-area"></div>
         <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
+        <p>Anyone can focus. GM can offer Risks.</p>
       </div>
       <div class="card__footer">Moonless Night &middot; Narrow Catwalks &middot; Burning Building</div>
     </div>
@@ -1168,7 +1171,7 @@
       <div class="card__body">
         <div class="write-area"></div>
         <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
+        <p>Anyone can focus. GM can offer Risks.</p>
       </div>
       <div class="card__footer">Crowded Bazaar &middot; Howling Storm &middot; Dead Silence</div>
     </div>
@@ -1180,7 +1183,7 @@
       <div class="card__body">
         <div class="write-area"></div>
         <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
+        <p>Anyone can focus. GM can offer Risks.</p>
       </div>
       <div class="card__footer">High Ground &middot; Trapped &middot; Under Watch</div>
     </div>
@@ -1192,7 +1195,7 @@
       <div class="card__body">
         <div class="write-area"></div>
         <p>GM places at start of scene.</p>
-        <p>Anyone can focus or compel.</p>
+        <p>Anyone can focus. GM can offer Risks.</p>
       </div>
       <div class="card__footer">Waist-Deep Water &middot; Pitch Dark &middot; Thick Fog</div>
     </div>
@@ -1257,7 +1260,7 @@
           <li>Reveal a secret</li>
           <li>Let someone shine</li>
         </ul>
-        <p style="margin-top: 2mm;"><strong>Compel often.</strong> Troubles, Hits, Powers.</p>
+        <p style="margin-top: 2mm;"><strong>Offer Risks often.</strong> Troubles, Hits, Powers.</p>
       </div>
       <div class="card__footer">Popcorn initiative. GM picks first.</div>
     </div>
@@ -1319,7 +1322,7 @@
         <p class="small" style="margin-top: 1.5mm;">Power:</p>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">These are Facets. Compel them.</div>
+      <div class="card__footer">These are tags. Offer Risks on them.</div>
     </div>
 
     <div class="card card--teal">
@@ -1337,7 +1340,7 @@
         <p class="small" style="margin-top: 1.5mm;">Power:</p>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">These are Facets. Compel them.</div>
+      <div class="card__footer">These are tags. Offer Risks on them.</div>
     </div>
 
     <!-- Tough -->
@@ -1356,14 +1359,14 @@
         <p class="small" style="margin-top: 1.5mm;">Power:</p>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">These are Facets. Compel them.</div>
+      <div class="card__footer">These are tags. Offer Risks on them.</div>
     </div>
 
     <!-- Talker -->
     <div class="card card--teal">
       <div class="card__head">
         <div class="card__title">NPC &mdash; Talker</div>
-        <div class="card__subtitle">Facet-heavy. Compels hard.</div>
+        <div class="card__subtitle">Facet-heavy. Risks hard.</div>
       </div>
       <div class="card__body">
         <p class="small">Facet 1:</p>
@@ -1377,7 +1380,7 @@
         <p class="small" style="margin-top: 1.5mm;">Power:</p>
         <div class="write-line--small"></div>
       </div>
-      <div class="card__footer">3 Facets = lots of compel hooks.</div>
+      <div class="card__footer">3 Facets = lots of Risk hooks.</div>
     </div>
 
     <!-- Supporter -->
@@ -1417,7 +1420,7 @@
         <p class="npc-stat">3 Focus &middot; 2 Powers</p>
         <p class="npc-stat" style="color: var(--red);"><strong>2 ACTIONS PER ROUND</strong></p>
       </div>
-      <div class="card__footer">Focus Facets and compel often.</div>
+      <div class="card__footer">Focus Facets and offer Risks often.</div>
     </div>
 
   </div>

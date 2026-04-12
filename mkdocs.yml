@@ -75,7 +75,6 @@ nav:
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
     - Growth: rules/growth.md
-    - Tone Dial: rules/tone-dial.md
     - Optionals: rules/mods.md
   - Gameplay:
     - Session Zero: playing/session-zero.md
@@ -83,7 +82,7 @@ nav:
     - Quick Reference: playing/quick-reference.md
     - GM Guide:
       - Running the Game: playing/gm-guide/index.md
-      - The Compel Engine: playing/gm-guide/compels.md
+      - Offering Risks: playing/gm-guide/compels.md
       - NPCs: playing/gm-guide/npcs.md
       - Combat: playing/gm-guide/combat.md
       - Harm & Healing: playing/gm-guide/harm.md
@@ -119,9 +118,12 @@ nav:
     - GM-Less Play: playing/gmless.md
     - Adventure Card Game: playing/acg.md
     - If You Come from Fate: playing/from-fate.md
-    - The Full Set: playing/full-set.md
+    - Full Dice Set: playing/full-set.md
   - References:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
     - Genres: reference/genres.md
+  - Design Notes:
+    - Changelog: design/changelog.md
+    - Design Decisions: design/decisions.md
   - Assets: assets.md

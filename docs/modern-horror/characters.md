@@ -102,7 +102,7 @@ Her Drive ("Find out what really happened to the Garza family") is the group's e
 
 Mara is the group's lifeline. Medicine +3 under Hardcore tone is critical -- she's the only reason Slot 2 and 3 Hits have a chance of clearing. She's the one who bandages the wound, sets the bone, talks through the dose. Without her, the group accumulates damage until it breaks them.
 
-Calm the Panic makes her the Mental healer too. In a genre where the supernatural inflicts psychological harm, being able to clear a Mental Hit on an ally for 1 Power token is enormously valuable. She's the one who sits with someone after they've seen something they can't explain and talks them back to functional.
+Calm the Panic makes her the Mental healer too. In a genre where the supernatural inflicts psychological harm, being able to clear a Mental Hit on an ally for 1 Resource is enormously valuable. She's the one who sits with someone after they've seen something they can't explain and talks them back to functional.
 
 Threshold Sense is her bridge to the supernatural. Occult +1 gives her a glimmer of awareness -- her grandmother's stories, half-remembered prayers, a sensitivity she doesn't fully understand. The Power lets her use Empathy +2 instead of Occult when sensing the unnatural. She doesn't know the names or the rituals, but she feels when something is wrong. This makes her the group's early warning system, at a cost: the wrongness she senses sticks with her.
 
@@ -110,7 +110,7 @@ Her weakness is social influence. Manipulation +0 and Contacts +0 mean she can't
 
 Her Trouble ("I lost a patient named Tomás Garza and I can't stop seeing his face") connects her to Dana's investigation. Tomás Garza -- maybe the father of the family Dana is looking into, maybe a son, maybe someone whose death doesn't match the official record. The Trouble means the GM can compel her whenever the investigation echoes that loss. A body on a table. A symptom she recognizes. A face that looks like his. Every compel earns Focus, and Mara's guilt is a deep well.
 
-Refuse to Break is her one concession to physical durability. She can't fight, but she can survive. One Power token to clear a Physical Hit on herself -- stubbornness learned from long shifts and longer nights. Under Hardcore tone, this is the difference between walking out and being carried out.
+Refuse to Break is her one concession to physical durability. She can't fight, but she can survive. One Resource to clear a Physical Hit on herself -- stubbornness learned from long shifts and longer nights. Under Hardcore tone, this is the difference between walking out and being carried out.
 
 ---
 

@@ -411,7 +411,7 @@ For 2 or 4 players, the scenario includes variant location and encounter cards. 
 4. Place mini-bosses face-up next to their locations.
 5. Place the final boss card in the center, face-up.
 6. Set the Threat Track to 0.
-7. Each player picks a pre-made character (or builds one). Lay out your tableau: Facet cards, Skill cards, Power cards. Take Focus and Power tokens (3 each).
+7. Each player picks a pre-made character (or builds one). Lay out your tableau: Facet cards, Skill cards, Power cards. Take Focus tokens and Resource tokens (3 each).
 8. Each player places their token on a starting location (scenario specifies, or free choice).
 9. Choose turn order (clockwise, or agree on popcorn).
 10. Play.

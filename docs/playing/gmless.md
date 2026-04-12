@@ -24,37 +24,26 @@ Take a Risk already lets players self-compel. The Pressure Deck adds *external* 
 
 ---
 
-## The 3×3 Move Grid
+## The Moves
 
-The nine player moves form a 3×3 grid — three **Embrace** moves, three **Act** moves, three **Push** moves. This is the core structure from [moves.md](../rules/moves.md); GM-less mode uses it identically. The grid names the economy pattern so players can see the self-regulating loop at a glance.
+Five Actions you initiate. Four Reactions you do when something lands on you. This is the core structure from [moves.md](../rules/moves.md); GM-less mode uses it identically.
 
-### Embrace (gain Focus — accept trouble)
+### Actions (you initiate)
 
-You accept a complication and gain 1 Focus for it.
-
-- **Compel** — Accept a compel (from the Pressure Deck or a Ritual Phrase) → +1 Focus
-- **Take a Risk** — volunteer a complication from one of your own tags → +1 Focus
-- **Fail Forward** — miss a roll → +1 Focus
-
-Embrace moves are the engine. Without a GM pushing compels, the Pressure Deck and Ritual Phrases create opportunities to Embrace. Players who avoid trouble run dry. Players who lean into it have Focus to burn.
-
-### Act (no cost — resolve fiction)
-
-The core of play. These moves don't cost a token.
-
-- **Overcome** — Roll 2D6 + Skill vs. difficulty.
+- **Overcome** — Roll 2D6 + Skill vs. difficulty. Miss = +1 Focus.
 - **Set Up** — Create a Spark (temporary tag).
-- **Help** — Give an ally +1 on their next roll.
+- **Declare** — Spend 1 Focus to make something true about the world from a tag.
+- **Take a Risk** — Volunteer a complication from one of your own tags → +1 Focus.
+- **Use a Power** — Spend 1 Power to activate a Power.
 
-### Push (spend resources — gain advantage)
+### Reactions (you respond)
 
-You spend Focus or Power for an edge.
+- **Focus** — Spend 1 Focus to channel a tag (+1D6 before or +2 after).
+- **Succeed at a Cost** — When you miss, accept success with a price (or take the clean fail).
+- **Help a Friend** — Give an ally +1 on their next roll.
+- **Accept or Decline a Risk** — When the Pressure Deck or a Ritual Phrase offers a Risk on one of your tags, accept (+1 Focus) or decline (−1 Focus).
 
-- **Focus** — Spend 1 Focus to channel a tag (+1D6 before or +2 after)
-- **Declare** — Spend 1 Focus to make something true about the world from a tag
-- **Use a Power** — Spend 1 Power to activate a Power
-
-The loop: Embrace feeds Focus. Push spends it. Act is where the fiction lives. Players self-regulate — the hungrier you are for Focus, the more compels you'll accept, which means more story.
+The loop: Risks and failures feed Focus. Focus, Declare, and declining Risks spend it. Actions move the fiction. Players self-regulate — the hungrier you are for Focus, the more Risks you'll accept, which means more story.
 
 ---
 
@@ -295,7 +284,7 @@ Everything not mentioned above works identically to GM mode:
 
 - The roll (2D6 + Skill vs. difficulty)
 - Focus and Power economies (start 3, cap 9)
-- All nine player moves (the 3×3 Embrace / Act / Push grid)
+- All nine player moves (5 Actions + 4 Reactions)
 - Tags, Facets, Sparks, Hits, Burdens
 - Harm, healing, The Choice, being Down
 - Milestones and character growth

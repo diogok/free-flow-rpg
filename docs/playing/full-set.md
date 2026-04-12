@@ -38,7 +38,7 @@ Skills are rated by **die size**, not by a flat bonus. Replace the `+0 to +5` la
 
 Replace Focus tokens with a **Focus dice pool** — a growing and shrinking pile of varied dice that sits next to your sheet.
 
-**Earning.** When you'd gain a Focus token under the default rules ([Compel](../rules/moves.md#compel) accepted, [Take a Risk](../rules/moves.md#take-a-risk), [Fail Forward](../rules/moves.md#fail-forward)), you gain a **Focus die** instead. The die size is set by the **tag category** in play:
+**Earning.** When you'd gain a Focus token under the default rules ([Accept a Risk](../rules/moves.md#accept-or-decline-a-risk), [Take a Risk](../rules/moves.md#take-a-risk), miss a roll), you gain a **Focus die** instead. The die size is set by the **tag category** in play:
 
 | Tag Category | Focus Die |
 |---|:---:|
@@ -74,7 +74,7 @@ Each Power is **a die plus a condition plus an effect**. Your Powers are your si
 
 **Growth at milestones** can upgrade a Power die one step (d8 → d10 → d12) or unlock a fourth Power slot.
 
-**Refresh.** Each Power's die refreshes at the start of a scene — fires once cleanly, holds steady after. Matches the default "one Power token per scene" pacing.
+**Refresh.** Each Power's die refreshes at the start of a scene — fires once cleanly, holds steady after. Matches the default "one Resource per scene" pacing.
 
 ### Three Power Shapes
 
@@ -164,7 +164,7 @@ Novices are volatile — scrappy, sometimes brilliant, sometimes disastrous. Mas
 
 ## Tone Dial Interaction
 
-Under The Full Set, the [Tone Dial](../rules/tone-dial.md) shifts *which direction* doubles count:
+Under The Full Set, the [Tone Dial mod](../rules/mods.md#tone-dial) shifts *which direction* doubles count:
 
 | Tone | Doubles on Success | Doubles on Failure |
 |------|:---:|:---:|
@@ -207,7 +207,7 @@ Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent
 | Focus tokens (flat count) | Focus dice pool (varied sizes) |
 | Focus Before: +1D6 | +1d(Focus die), max 1 per roll |
 | Focus After: +2 flat | +2 flat (unchanged) |
-| Power tokens (flat count) | Power dice (per-Power, scene refresh) |
+| Resources (flat count) | Power dice (per-Power, scene refresh) |
 | Powers: free-form text | Edge / Reach / Twist shapes with a die |
 | Crit: any two 6s / two 1s | Any doubles, direction from success/failure |
 | Tone Dial crit thresholds | Tone Dial crit directions |

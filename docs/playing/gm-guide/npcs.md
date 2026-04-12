@@ -20,7 +20,7 @@ The social threat. A politician, a cult leader, a con artist, an information bro
 The force multiplier. A battlefield medic, a hacker providing overwatch, a bard buffing allies. Supporters have a Set Up Power, which means they create Sparks for their side. A Supporter behind a Mob of Mooks is nasty — the Supporter creates a Spark ("Coordinated Assault"), and the Mooks focus it for free. Use Supporters to make otherwise simple encounters unpredictable.
 
 **Boss** (5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Power, 3 Focus)
-The climax. A Boss gets **2 actions per round**, 5 Facets, and 3 Focus. That's enough to focus on almost every roll and compel player Facets in return. Bosses should feel overwhelming. They should force the players to coordinate, spend resources, and make hard choices.
+The climax. A Boss gets **2 actions per round**, 5 Facets, and 3 Focus. That's enough to focus on almost every roll and offer Risks on player Facets in return. Bosses should feel overwhelming. They should force the players to coordinate, spend resources, and make hard choices.
 
 ---
 
@@ -59,8 +59,8 @@ This creates a natural arc: the Mob is terrifying at first (a Mob of 5 rolling a
 
 A Boss should feel like a genuine crisis. Here's how:
 
-- **Use both actions.** A Boss who attacks twice is scary. A Boss who attacks and then uses a Set Up Power to create a Spark for next round is terrifying. Mix attacks with Sparks, compels, and environmental manipulation.
+- **Use both actions.** A Boss who attacks twice is scary. A Boss who attacks and then uses a Set Up Power to create a Spark for next round is terrifying. Mix attacks with Sparks, Risks, and environmental manipulation.
 - **Focus aggressively.** A Boss has 3 Focus and 5 Facets. Spend that Focus. A Boss rolling +5 with an extra die from a focus is hitting totals of 15-16. Players will need to coordinate, focus their own Facets, and help each other to keep up.
-- **Compel the players.** Bosses have Focus. They don't just spend it on their own rolls — they're a source of compels too. "The Boss knows your Trouble. She uses it against you." This is fiction, not a mechanical spend, but it makes the Boss feel intelligent and personal.
+- **Offer Risks on the players.** Bosses have Focus. They don't just spend it on their own rolls — they're a source of Risks too. "The Boss knows your Trouble. She uses it against you." This is fiction, not a mechanical spend, but it makes the Boss feel intelligent and personal.
 - **Have an agenda.** A Boss who just attacks is a damage sponge. A Boss who's trying to activate the ritual, escape with the artifact, or force a surrender has a goal the players can disrupt. That creates tension beyond hit points.
 - **Don't fight alone.** A Boss with a Supporter and a Mob of Mooks is a proper encounter. The Mooks absorb attention, the Supporter creates Sparks, and the Boss focuses on the most dangerous PC.

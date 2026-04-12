@@ -14,7 +14,7 @@ You know an arc is ending when the table exhales. The Threat is resolved. The my
 
 A single question, raised and answered in one sitting. The heist. The trial. The dungeon. The negotiation that decides the war.
 
-One-shots work best when the premise is clear from the opening scene. Start with the characters already in motion — no slow buildup. Use the World tags from session zero as-is. A one-shot rarely needs more than one Scene Facet change per scene. The economy barely gets to breathe: players start at 3 Focus, earn a few from compels and failures, and spend them on the climactic roll. That tight economy is a feature — every Focus spent feels like it matters.
+One-shots work best when the premise is clear from the opening scene. Start with the characters already in motion — no slow buildup. Use the World tags from session zero as-is. A one-shot rarely needs more than one Scene tag change per scene. The economy barely gets to breathe: players start at 3 Focus, earn a few from accepted Risks and failures, and spend them on the climactic roll. That tight economy is a feature — every Focus spent feels like it matters.
 
 One-shot arcs don't award Major Milestones. They're self-contained. If you run a series of one-shots with the same characters, treat every 3-4 one-shots as an arc for milestone purposes.
 
@@ -22,9 +22,9 @@ One-shot arcs don't award Major Milestones. They're self-contained. If you run a
 
 The sweet spot. Three to five sessions gives enough room for characters to establish identity, face complications, make hard choices, and reach a resolution. Most arcs should be this length.
 
-A short arc has a natural three-act rhythm. Sessions 1-2 establish the situation: introduce the threat, compel Facets to create entanglement, let the players choose their approach. Session 3-4 is the middle: complications mount, plans go wrong, Hits start accumulating, the Focus economy cycles through scarcity and abundance two or three times. The final session is the climax: everything converges, the question gets answered, and the Milestone follows.
+A short arc has a natural three-act rhythm. Sessions 1-2 establish the situation: introduce the threat, offer Risks on Facets to create entanglement, let the players choose their approach. Session 3-4 is the middle: complications mount, plans go wrong, Hits start accumulating, the Focus economy cycles through scarcity and abundance two or three times. The final session is the climax: everything converges, the question gets answered, and the Milestone follows.
 
-Short arcs teach you to trust the system. Five sessions is long enough to see the Focus economy regulate itself — dry players accepting compels, flush players burning Focus on ambitious declares and multi-focus rolls. If you are running your first campaign, aim for short arcs.
+Short arcs teach you to trust the system. Five sessions is long enough to see the Focus economy regulate itself — dry players accepting Risks, flush players burning Focus on ambitious declares and multi-focus rolls. If you are running your first campaign, aim for short arcs.
 
 ### Long Arcs (6+ Sessions)
 
@@ -42,13 +42,13 @@ Major Milestones happen at the end of arcs. For most campaigns, that means one e
 
 ### Early Game (0-2 Milestones)
 
-Characters start hungry. Focus 3 with 9 Facets means players can focus three times before they are dry. The compel engine runs hot — players accept compels because they need the Focus, and every accepted compel deepens the fiction. This is the game at its most dynamic.
+Characters start hungry. Focus 3 with 9 Facets means players can focus three times before they are dry. The Risk engine runs hot — players accept Risks because they need the Focus, and every accepted Risk deepens the fiction. This is the game at its most dynamic.
 
 Skills are modest. A +3 against difficulty 9 succeeds about 72% of the time, which feels like competence under pressure but not certainty. Players lean on each other — the character with Charm +3 handles negotiations while the character with Fight +0 stays quiet or causes problems.
 
 Powers fire sparingly. Three Power with three Powers means each Power fires once before recovery. Players choose which Power matters right now, not whether to use Powers at all.
 
-At this stage, the economy does most of your work. Compel generously. Let failures accumulate Focus. Watch Facets generate stories organically. Don't worry about escalation — the characters are still figuring out who they are.
+At this stage, the economy does most of your work. Offer Risks generously. Let failures accumulate Focus. Watch Facets generate stories organically. Don't worry about escalation — the characters are still figuring out who they are.
 
 ### Mid Game (3-5 Milestones)
 
@@ -58,7 +58,7 @@ Skills start diverging. A character who has invested two milestones into skills 
 
 The world should be responding to who the characters have become. If the party has a character with Charm +5, NPCs have heard of them. If someone has Focus 7, they are a presence — people feel the weight of their convictions. Let the fiction reflect the mechanical reality.
 
-This is also where Burdens start telling longer stories. A character who took a Burden in session 2 and still carries it in session 8 has a defining scar. Compel it. Let it shape how NPCs react to them.
+This is also where the Burden starts telling longer stories. A character who took the Burden in session 2 and still carries it in session 8 has a defining scar. Offer Risks on it. Let it shape how NPCs react to them.
 
 ### Late Game (6+ Milestones)
 
@@ -68,25 +68,25 @@ This is not a problem to solve. This is a signal. The characters have arrived. T
 
 Escalate the fiction, not the numbers. Don't start setting difficulty 15 on everything. Instead, make the stakes larger. The character can effortlessly defeat any single opponent — but can they save the city and protect the people they love at the same time? The character can talk anyone into anything — but the person they need to convince is someone whose trust they already broke.
 
-Compels become more interesting at this stage because characters have the Focus to refuse them. A compel that a starting character would accept out of necessity, a late-game character refuses because they can afford to. That refusal is itself a story — it tells you the character has changed.
+Risks become more interesting at this stage because characters have the Focus to decline them. A Risk that a starting character would accept out of necessity, a late-game character declines because they can afford to. That refusal is itself a story — it tells you the character has changed.
 
 ---
 
 ## The Power Ceiling
 
-Three Fold Prism has a hard ceiling. Focus caps at 9. Power caps at 9. Skills cap at +5. These caps are structural — the system is built around them.
+Three Fold Prism has a hard ceiling. Focus caps at 9. Power caps at 9. Skills cap at +6. These caps are structural — the system is built around them.
 
 ### The Math
 
 A character at maximum investment in a single roll:
 
-- Skill +5
+- Skill +6
 - 3 before-focuses (5D6, keeping the best two): average total around 15-16
 - Additional after-focuses (+2 each) push the total higher
 
-At 5D6 + 5, difficulty 15 (Legendary) becomes routine. The character has exceeded the difficulty table. No number you set will challenge them on a raw roll in their specialty.
+At 5D6 + 6, difficulty 15 (Legendary) becomes routine. The character has exceeded the difficulty table. No number you set will challenge them on a raw roll in their specialty.
 
-This is the system telling you it is at capacity. The dice have done their job — they created uncertainty for twelve or more sessions, and now the character has grown past uncertainty in their area of mastery. Respect that. A Legendary swordfighter should not be rolling to hit a guard. A Legendary diplomat should not be rolling to convince a merchant. Their Facets and skills grant them automatic success in their domain, just as a starting character's Role grants them narrative permission for basic tasks.
+This is the system telling you it is at capacity. The dice have done their job — they created uncertainty for twelve or more sessions, and now the character has grown past uncertainty in their area of mastery. Respect that. A Mythic swordfighter should not be rolling to hit a guard. A Mythic diplomat should not be rolling to convince a merchant. Their Facets and skills grant them automatic success in their domain, just as a starting character's Role grants them narrative permission for basic tasks.
 
 ### Where Tension Lives at the Ceiling
 
@@ -98,9 +98,9 @@ When the dice stop providing challenge, tension comes from:
 
 **Other characters' weaknesses.** A party is only as strong as its gaps. The Legendary fighter still has Charm +0. The Legendary diplomat has Fight +1. When the fiction targets those gaps, the powerful character is forced to rely on others or push into territory where their power means nothing.
 
-**Compels on power.** A character with Focus 9 can refuse any compel — but they only refuse compels that don't interest them. Offer compels that are genuinely tempting. "Your Trouble is 'I never leave anyone behind.' The person calling for help is the one who betrayed you last arc. Do you go?"
+**Risks on power.** A character with Focus 9 can decline any Risk — but they only decline Risks that don't interest them. Offer Risks that are genuinely tempting. "Your Trouble is 'I never leave anyone behind.' The person calling for help is the one who betrayed you last arc. Do you go?"
 
-**The world pushes back.** Powerful characters attract powerful enemies. Not mechanically stronger enemies (don't just add +5 to NPC skills) — fictionally powerful ones. A Boss who can't be fought because killing them triggers a war. A rival who exploits the character's Burdens. An enemy who targets the character's Bonds instead of the character.
+**The world pushes back.** Powerful characters attract powerful enemies. Not mechanically stronger enemies (don't just add +5 to NPC skills) — fictionally powerful ones. A Boss who can't be fought because killing them triggers a war. A rival who exploits the character's Burden. An enemy who targets the character's Bonds instead of the character.
 
 ### Signs of Endgame
 
@@ -108,7 +108,7 @@ Watch for these:
 
 - **Multiple characters have Focus 7+ or Power 7+.** The economy is flush. Scarcity — the engine of early play — is gone.
 - **Two or more skills at +5 on the same character.** Mastery in one domain is a story. Mastery in two means the character is approaching legend.
-- **Players stop accepting compels.** Not because you are offering bad compels, but because they can afford to refuse. The give-and-take that drives early play has shifted to take-and-take.
+- **Players stop accepting Risks.** Not because you are offering bad ones, but because they can afford to decline. The give-and-take that drives early play has shifted to take-and-take.
 - **The World tags feel small.** The Threat was defeated. The Faction is an ally. The Place is their home now. The world the characters started in has been outgrown.
 
 When you see three or more of these signs, the campaign is ready for its final arc. Don't fight it. Run toward the ending.
@@ -127,7 +127,7 @@ World tags are not permanent. They are the current state of the world — and th
 
 **The Place is known.** "The Burned Library" has been visited, explored, and its secrets uncovered. It no longer generates new scenes or new tensions.
 
-**The compels dry up.** If you look at the World tags and can't find a compel in any of them, they are spent. World tags should be as compellable as character Facets. When they stop generating complications, replace them.
+**The Risks dry up.** If you look at the World tags and can't find a Risk to offer on any of them, they are spent. World tags should be as workable as character Facets. When they stop generating complications, replace them.
 
 ### The World Tag Ceremony
 
@@ -137,7 +137,7 @@ Refreshing World tags is lighter than session zero. It takes one scene — ten m
 2. **For each replacement, use the same prompts from session zero.** A new Place Everyone Knows. A new Faction That Matters. A new Threat or Mystery. The table collaborates, same as before.
 3. **Write the new tags where everyone can see them.** The world has shifted. The characters are in a different story now.
 
-You don't have to replace all three. If the Faction still has legs but the Threat is resolved, replace only the Threat. If the Place has changed (the Burned Library was rebuilt), update the tag to reflect the new reality — "The Rebuilt Library" is a different Facet than "The Burned Library," with different compel angles.
+You don't have to replace all three. If the Faction still has legs but the Threat is resolved, replace only the Threat. If the Place has changed (the Burned Library was rebuilt), update the tag to reflect the new reality — "The Rebuilt Library" is a different tag than "The Burned Library," with different Risk angles.
 
 ### Drives Change With the World
 
@@ -149,11 +149,11 @@ After a World tag ceremony, go around the table and ask each player: "Does your 
 
 Characters can rewrite one Facet between sessions. Over a long campaign, this quiet mechanic becomes the primary vehicle for character development.
 
-A character who started as a "Paranoid Hacker" might become a "Cautious Hacker" after learning to trust the party. That is mechanical growth with no milestone involved — the player chose to update who their character is based on what happened in play. The compel angles change, the narrative permission shifts, and the character's story is visible in how their sheet has changed.
+A character who started as a "Paranoid Hacker" might become a "Cautious Hacker" after learning to trust the party. That is mechanical growth with no milestone involved — the player chose to update who their character is based on what happened in play. The Risk angles change, the narrative permission shifts, and the character's story is visible in how their sheet has changed.
 
-Encourage Facet rewrites at arc boundaries. After a Major Milestone, the character has changed — the fiction says so. Their Facets should reflect that change. A character who took a Burden and then cleared it at the milestone might rewrite their Trait to reflect the experience. "Stubborn" becomes "Hardened." The scar is gone mechanically, but it left its mark on who the character is.
+Encourage Facet rewrites at arc boundaries. After a Major Milestone, the character has changed — the fiction says so. Their Facets should reflect that change. A character who took the Burden and then cleared it at the milestone might rewrite their Trait to reflect the experience. "Stubborn" becomes "Hardened." The scar is gone mechanically, but it left its mark on who the character is.
 
-Watch for Facet rewrites that remove compel hooks. If a player rewrites their Trouble to something less compellable, talk to them about it. Trouble needs teeth. The rest of the character is the player's to shape — but Trouble is the contract between the player and the GM.
+Watch for Facet rewrites that remove Risk hooks. If a player rewrites their Trouble to something the GM can't pull on, talk to them about it. Trouble needs teeth. The rest of the character is the player's to shape — but Trouble is the contract between the player and the GM.
 
 ---
 
@@ -161,25 +161,25 @@ Watch for Facet rewrites that remove compel hooks. If a player rewrites their Tr
 
 There is no correct campaign length. But different configurations of the system produce natural rhythms that suggest how long the game will feel satisfying.
 
-### By Tone Dial
+### By Tone
 
-**Heroic campaigns run longer.** Hits clear at the end of every scene. Burdens clear between sessions. Characters bounce back fast, which means you can push harder in individual scenes without accumulating long-term consequences. The fun is in the moment-to-moment drama, not the slow accretion of damage. Heroic campaigns can comfortably run 15-20 sessions (3-5 arcs) before the power ceiling becomes the dominant factor.
+**[Heroic Tone](../../rules/mods.md#heroic-tone) campaigns run longer.** Hits clear at the end of every scene. The Burden clears between sessions. Characters bounce back fast, which means you can push harder in individual scenes without accumulating long-term consequences. The fun is in the moment-to-moment drama, not the slow accretion of damage. Heroic campaigns can comfortably run 15-20 sessions (3-5 arcs) before the power ceiling becomes the dominant factor.
 
 The rhythm of a Heroic campaign is: intense scene, full recovery, intense scene, full recovery. This creates a high-energy game that sustains itself through variety — new situations, new complications, new NPCs — rather than through mounting stakes.
 
-**Standard campaigns hit their stride at 8-12 sessions.** Severe Hits linger. Burdens take time to clear. A character who takes a slot 3 Hit in session 3 is carrying it into session 4, which means their margin before The Choice is thinner. This accumulation creates a natural tension curve that peaks around the 10-session mark. Two or three arcs feels right — enough growth to see the Focus/Power split emerge, enough time for the world to respond to the characters.
+**Default Standard campaigns hit their stride at 8-12 sessions.** Severe Hits linger past the scene. The Burden takes time to clear. A character who takes a slot 3 Hit in session 3 is carrying it into session 4, which means their margin before The Choice is thinner. This accumulation creates a natural tension curve that peaks around the 10-session mark. Two or three arcs feels right — enough growth to see the Focus/Power split emerge, enough time for the world to respond to the characters.
 
-**Hardcore campaigns run shortest.** When only Minor Hits clear on their own, every encounter leaves marks that compound over sessions. A character who fights twice in three sessions might be carrying two Severe Hits and a Burden by session 4. The system is telling you that this story is urgent — the characters are running out of time, out of body, out of options. Hardcore campaigns naturally reach their climax in 6-10 sessions (1-2 arcs). Don't stretch them. The tension that makes Hardcore mode compelling comes from the sense that everything is falling apart. Let it fall apart, then end the story.
+**[Hardcore Tone](../../rules/mods.md#hardcore-tone) campaigns run shortest.** When only Minor Hits clear on their own, every encounter leaves marks that compound over sessions. A character who fights twice in three sessions might be carrying two Severe Hits and the Burden by session 4. The system is telling you that this story is urgent — the characters are running out of time, out of body, out of options. Hardcore campaigns naturally reach their climax in 6-10 sessions (1-2 arcs). Don't stretch them. The tension that makes Hardcore compelling comes from the sense that everything is falling apart. Let it fall apart, then end the story.
 
 ### By Genre
 
 Some genre conventions align naturally with campaign length:
 
-**High Fantasy and Space Opera** favor longer campaigns with a Heroic Tone Dial. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World tags between them, and let the characters accumulate power until the fiction demands a final confrontation.
+**High Fantasy and Space Opera** favor longer campaigns with the Heroic Tone mod. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World tags between them, and let the characters accumulate power until the fiction demands a final confrontation.
 
-**Horror and Survival** favor short campaigns with a Hardcore Tone Dial. The genre depends on vulnerability. Once characters have Focus 7 and Power 7, they are not vulnerable anymore — they are superheroes in a horror movie. Run one tight arc, maybe two. End the campaign before the characters outgrow the fear.
+**Horror and Survival** favor short campaigns with the Hardcore Tone mod. The genre depends on vulnerability. Once characters have Focus 7 and Power 7, they are not vulnerable anymore — they are superheroes in a horror movie. Run one tight arc, maybe two. End the campaign before the characters outgrow the fear.
 
-**Mystery and Noir** favor medium campaigns with a Standard Tone Dial. Each arc is a case. Between cases, the characters' Drives change, the World tags shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
+**Mystery and Noir** favor medium campaigns with the default Standard tone. Each arc is a case. Between cases, the characters' Drives change, the World tags shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
 
 **One-Shot Genres** (heists, tournament arcs, bottle episodes) don't need campaigns at all. Run a one-shot arc, award no milestone, and either continue with the same characters into a new one-shot or start fresh.
 

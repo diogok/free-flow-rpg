@@ -1,13 +1,70 @@
 # Optional Mods
 
-These are optional binary toggles — on/off tweaks to specific mechanics. Unlike the [Tone Dial](tone-dial.md) (which every genre sets at session zero), these are not needed for default play and can be introduced at session zero or at any point during a campaign.
+These are optional toggles — opt-in tweaks to specific mechanics. Default play uses none of them. Introduce mods at session zero or at any point during a campaign by table consensus.
 
 For a larger opt-in variant that replaces the core roll, Focus, and Powers with polyhedral dice, see [The Full Set](../playing/full-set.md) in Extras.
+
+---
+
+## Tone Dial
+
+The default Tone is **Standard** — Hits clear at end of scene, the Burden persists between sessions and clears through fiction, criticals trigger on any two 6s (success) or any two 1s (failure). The Tone Dial mod gives the table two opt-in alternatives. Pick at most one.
+
+### Heroic Tone
+
+*High fantasy, superhero, school of magic, pulpy space opera.*
+
+Heroes bounce back. Healers are common and effective. The Burden clears between sessions or between arcs. Crit failure requires *all* dice to show 1, which becomes nearly impossible with extra dice — focusing is pure upside.
+
+- **All Hits clear at end of scene** (replaces the default 1-per-scene clearing).
+- The Burden clears between sessions.
+- Mid-scene healing is available through Powers, Facets, and consumables.
+- Crit success: any two 6s. Crit failure: all 1s.
+
+When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. The danger comes from being pushed all the way to the Burden, not from accumulating Hits across scenes. The game has high highs and recovers fast.
+
+### Hardcore Tone
+
+*Modern horror, post-apocalyptic, survival, grim fantasy.*
+
+Only Minor Hits clear on their own. Everything else needs treatment. The Burden may be permanent — clearing it could be the objective of an entire arc. Crit success requires *all* dice to show 6, so focusing before a roll is a desperate act, not a tactical choice.
+
+- **No free clearing** — all Hits require treatment (replaces the default 1-per-scene clearing).
+- The Burden may be permanent.
+- No mid-scene healing.
+- Crit success: all 6s. Crit failure: any two 1s.
+
+Combat is a last resort. When it happens, it's terrifying. Characters are fragile, and every encounter could end someone's story. The GM should provide non-combat solutions to most problems.
+
+---
+
+## Three Sides of Harm
+
+By default, harm fills a single track of five Hits and one Burden. This mod splits it into three independent harm tracks — one for each Side (Physical, Mental, Social).
+
+- Each Side has its own Hit slots (split the five across three Sides as your table prefers — e.g., 2/2/1 or 3/3/3).
+- Each Side has its own Burden slot, so up to three Burdens total.
+- The Choice triggers per Side: a 4th Hit on Mental triggers it for Mental specifically; Physical and Social are untouched.
+- Going **Down** in a Side means losing that Side's capabilities while keeping the other two — a Physical Down character can still talk and think; a Social Down character can still fight; a Mental Down character can still throw a punch.
+
+This mod adds tracking and creates richer asymmetric situations. Pick it for tables that want each Side to be its own pressure point — the diplomat who's mentally sharp but socially ruined; the warrior who's bleeding but fierce.
+
+The Sides themselves still exist in default play: they organize the nine skills, they describe what kind of harm a Hit is (Bleeding vs. Doubted), and they shape compels. This mod is what changes when *tracking* harm by Side rather than pooling it.
+
+---
+
+## Success and Failure Tiers
+
+Adds tier effects beyond the basic success/miss split.
+
+- **Beat the difficulty by 3+** → **Strong Success**. Extra information, extra damage, a narrative advantage the character didn't expect. The player narrates the bonus.
+- **Miss the difficulty by 3+** → **Hard Failure**. Things get worse than simple failure. The GM escalates: a new complication, an enemy gains ground, the situation worsens in a way that demands a response.
+- **Miss by 4+ in a harm context** → **Big Hit**. Two Hits at once, instead of one.
+
+These tiers reward investment (focusing, helping) and raise the stakes on bad rolls. Default play keeps roll resolution simple — succeed, miss, or Succeed at a Cost — for cleaner dramatic beats. Turn this on if your table wants margin to matter on every roll.
+
+---
 
 ## Safe Focus
 
 Focus After grants **+3** instead of +2. Closes the gap between the safe and risky options, making after-focuses more competitive with before-focuses.
-
-## Genre Resource Tracks
-
-Split Power into three named tracks (Mana / Stamina / Gold, or whatever fits the genre). Each starts at 2 (total 6, vs. the default 3). Specific Powers draw from specific tracks. Adds fiction and tactical depth at the cost of more tracking.
