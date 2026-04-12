@@ -1,6 +1,6 @@
 # Genres
 
-Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your nine skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is three per Side, nine total.
+Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your eighteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is six per Side, eighteen total.
 
 By default, every genre runs on **Standard** tone. Tables that want a different temperature can opt into the [Tone Dial mod](../rules/mods.md#tone-dial) (Heroic for forgiving recovery and safe focusing, or Hardcore for sticky wounds and dangerous focusing). The recommendations below are suggestions, not requirements.
 

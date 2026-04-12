@@ -92,5 +92,5 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 
 ## Open Design Questions
 
-- Skill array: alternatives to 3/2/2/1/1/1/0/0/0?
+- Skill array: alternatives to 3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0?
 - Vehicle/companion rules

@@ -82,7 +82,25 @@
 /* --- Power overrides -------------------------------------- */
 .slim-page .power-box   { border-color: #C49A2A; }
 .slim-page .power-label { font-size: 6.5pt; color: #C49A2A; }
-.slim-page .power-input { min-height: 15.5mm; }
+.slim-page .power-field-row {
+  display: flex;
+  align-items: center;
+  gap: 1mm;
+  margin-bottom: .5mm;
+}
+
+.slim-page .power-field-label {
+  font-size: 5.5pt;
+  color: #C49A2A;
+  white-space: nowrap;
+  min-width: 9mm;
+}
+
+.slim-page .power-field-input {
+  flex: 1;
+  border-bottom: .15mm solid #C49A2A;
+  min-height: 5mm;
+}
 .slim-page .power-box   { margin-bottom: 2mm; }
 .slim-page .power-box:last-of-type { margin-bottom: 3mm; }
 .slim-page .token-dot--power       { border-color: #C49A2A; }

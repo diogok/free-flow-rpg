@@ -112,7 +112,7 @@ Each card has a prompt printed on it — the player reads it, writes their answe
 ### Character Phase — Skills and Powers
 
 1. **Place the Skill Allocation Guide** card in the center.
-2. Players assign the array **3/2/2/1/1/1/0/0/0** across their nine skills.
+2. Players assign the array **3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0** across their eighteen skills.
 3. **Hand each player the matching Skill cards** — one card per skill at its assigned rating. Players write the skill name on each card.
 4. **Place the Power Reference** card on the table. Deal **3 blank Power cards** to each player.
 5. Players write their Powers using the "When I ___, I can ___" template.

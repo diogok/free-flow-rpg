@@ -102,9 +102,9 @@ See [Powers](../rules/powers.md).
 
 ## Skills: Pyramid Becomes a Fixed Array
 
-Fate's skill pyramid gives you a Great, two Good, three Fair, four Average. Three Fold Prism uses a genre-specific list of **nine skills** (three per Side) and a fixed starting array: **3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0**.
+Fate's skill pyramid gives you a Great, two Good, three Fair, four Average. Three Fold Prism uses a genre-specific list of **eighteen skills** (six per Side) and a fixed starting array: **3 / 2 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0**.
 
-You have one peak (+3), two strong (+2), three decent (+1), and three zeros. The zeros are deliberate — being untrained in three skills is fine, because your Facets can still carry scenes that touch them.
+You have one peak (+3), four strong (+2), seven decent (+1), and six zeros. The zeros are deliberate — being untrained in six skills is fine, because your Facets can still carry scenes that touch them.
 
 Two things Fate players need to hear clearly:
 

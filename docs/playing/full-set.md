@@ -26,7 +26,7 @@ Skills are rated by **die size**, not by a flat bonus. Replace the `+0 to +5` la
 
 **The base roll is `2d(skill die)`** — no flat bonus on top. Your die size *is* your proficiency.
 
-**Starting array.** One d10, two d8s, three d6s, three d4s — the same shape as the default skill array (`3/2/2/1/1/1/0/0/0`), expressed as dice. Distribute across your nine skills however you like.
+**Starting array.** One d10, four d8s, seven d6s, six d4s — the same shape as the default skill array (`3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0`), expressed as dice. Distribute across your eighteen skills however you like.
 
 **Growth at milestones** upgrades one skill die by one step (d4 → d6 → d8 → d10 → d12). The d12 is the cap — "Legendary" under The Full Set isn't a larger die; it's what a Master *does* with their Power dice (see below).
 
@@ -203,7 +203,7 @@ Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent
 | Default Rule | Under The Full Set |
 |---|---|
 | 2D6 + skill | 2d(skill die) |
-| Skill array `3/2/2/1/1/1/0/0/0` | `1× d10, 2× d8, 3× d6, 3× d4` |
+| Skill array `3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0` | `1× d10, 4× d8, 7× d6, 6× d4` |
 | Focus tokens (flat count) | Focus dice pool (varied sizes) |
 | Focus Before: +1D6 | +1d(Focus die), max 1 per roll |
 | Focus After: +2 flat | +2 flat (unchanged) |

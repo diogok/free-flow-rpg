@@ -78,8 +78,8 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a tag** — cannot be focused or compelled. |
-| **Side** | A domain of action and (by default) flavor of harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has three skills. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side also has its own harm track. |
-| **Skill Array** | Starting allocation: 3/2/2/1/1/1/0/0/0 across nine skills. |
+| **Side** | A domain of action and (by default) flavor of harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has six skills. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side also has its own harm track. |
+| **Skill Array** | Starting allocation: 3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0 across eighteen skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
 | **Practiced (+2)** | Reliable under pressure. You do this regularly. |

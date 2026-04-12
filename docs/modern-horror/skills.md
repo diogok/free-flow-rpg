@@ -1,6 +1,6 @@
 # Modern Horror Skills
 
-The nine skills for Modern Horror, organized by Side. These are the skills of ordinary people -- competent, sometimes specialized, but fundamentally human.
+The eighteen skills for Modern Horror, organized by Side. These are the skills of ordinary people -- competent, sometimes specialized, but fundamentally human.
 
 ---
 
@@ -36,7 +36,7 @@ The nine skills for Modern Horror, organized by Side. These are the skills of or
 
 ## Skill Array Guidance
 
-The standard array is **3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0**. In Modern Horror, the three zeroes matter more than usual. A character with Occult +0 who encounters the supernatural has no framework for understanding it. A character with Medicine +0 can't treat the injuries that Hardcore tone demands. A character with Fight +0 is in serious danger the moment violence starts.
+The standard array is **3 / 2 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0**. In Modern Horror, the six zeroes matter more than usual. A character with Occult +0 who encounters the supernatural has no framework for understanding it. A character with Medicine +0 can't treat the injuries that Hardcore tone demands. A character with Fight +0 is in serious danger the moment violence starts.
 
 Build your array around who your character is, not what you think you'll need. A journalist puts points in Investigation and Contacts. A nurse puts points in Medicine and Empathy. A retired cop puts points in Fight and Investigation. The zeroes are where they need each other.
 

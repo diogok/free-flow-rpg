@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across nine skills, and 3 Powers. The two Free Edge Fold slots are left blank — they fill during play.
+Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across eighteen skills, and 3 Powers. The two Free Edge Fold slots are left blank — they fill during play.
 
 ---
 

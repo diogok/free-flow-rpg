@@ -33,7 +33,7 @@ If you've played Three Fold Prism with the High Fantasy kit, forget what you kno
 
 ---
 
-## The Nine Skills
+## The Eighteen Skills
 
 | Physical | Mental | Social |
 |----------|--------|--------|
@@ -75,7 +75,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 ### 3. Character Phase -- The Powers
 
-- Distribute skill array: 3 / 2 / 2 / 1 / 1 / 1 / 0 / 0 / 0
+- Distribute skill array: 3 / 2 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0
 - Name Resource Tracks: **Nerve** · **Supplies** · *player names the third*
 - Write 3 Powers (use archetypes in this kit or invent your own) — each Power specifies which Resource it spends
 - Take 3 Focus tokens and 2 tokens per Resource Track (6 total)

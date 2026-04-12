@@ -80,7 +80,7 @@ Then briefly introduce Facets:
 
 ## World Phase — The World
 
-**Goal**: Pick a genre, name the nine skills, set the tone, and create three World Facets.
+**Goal**: Pick a genre, name the eighteen skills, set the tone, and create three World Facets.
 
 ### Step 1: Choose the Genre
 
@@ -90,7 +90,7 @@ Present the genre options to the table. You can list them verbally, write them o
 
 > "Let's pick the kind of story we could tell. High Fantasy, Cyberpunk, Space Opera, Urban Horror, or other."
 >
-> "The genre sets two things: the nine skills your characters can have, and the tone of the story."
+> "The genre sets two things: the eighteen skills your characters can have, and the tone of the story."
 
 #### What to Wait For
 
@@ -107,16 +107,16 @@ Common patterns:
 Once a genre is chosen, note the following where everyone can see them:
 
 - The genre name
-- The nine skills (three Physical, three Mental, three Social)
+- The eighteen skills (six Physical, six Mental, six Social)
 - The tone
 
 Read the skills aloud as you write them.
 
-> "Our Physical skills are \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_. Nine skills total. Every roll you make will use one of these."
+> "Our Physical skills are \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_. Eighteen skills total. Every roll you make will use one of these."
 
 #### Tips
 
-- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is three per Side, nine total.
+- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is six per Side, eighteen total.
 - Default play uses **Standard** tone — Hits clear one per scene, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
@@ -371,9 +371,9 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 #### What to Say
 
-> "You have nine skills — the ones we named when we picked our genre. Now you decide how good your character is at each one."
+> "You have eighteen skills — the ones we named when we picked our genre. Now you decide how good your character is at each one."
 >
-> "The array is: 3, 2, 2, 1, 1, 1, 0, 0, 0. Assign one number to each skill. One skill at Expert +3. Two at Practiced +2. Three at Novice +1. And three at Untrained +0."
+> "The array is: 3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0. Assign one number to each skill. One skill at Expert +3. Four at Practiced +2. Seven at Novice +1. And six at Untrained +0."
 >
 > "Your +3 is what you're best at — what people come to you for. Your zeros are where you genuinely struggle. A scholar with Combat 0, Stealth 0, and Endurance 0 is in real trouble when the fighting starts. Those gaps matter — they're what make teamwork essential."
 
@@ -462,7 +462,7 @@ POWERS:      [Power 1]     [Power 2]     [Power 3]
 Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 ```
 
-Seven Facets, nine skills, three Powers, plus tokens. This is a complete starting character.
+Seven Facets, eighteen skills, three Powers, plus tokens. This is a complete starting character.
 
 ### Transition
 
@@ -478,7 +478,7 @@ Seven Facets, nine skills, three Powers, plus tokens. This is a complete startin
 |-------|--------------|
 | CATS | Safety, consent, expectations |
 | World — The Rules | Explain the core roll |
-| World — The World | Pick genre, name 9 skills, set tone, create 3 World tags |
+| World — The World | Pick genre, name 18 skills, set tone, create 3 World tags |
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
 | Character — The Powers | Assign skill array, write 3 Powers, name Resource Tracks, take tokens |
 
@@ -492,7 +492,7 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 
-**The blanks are a feature.** Two blank Edge Fold slots and three untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, nine skills, and three Powers is a full starting character. The blanks are room to grow.
+**The blanks are a feature.** Two blank Edge Fold slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, eighteen skills, and three Powers is a full starting character. The blanks are room to grow.
 
 **Offer Risks early, offer Risks often.** The Focus economy depends on Risks (other systems call them compels). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on the Scene tag. Every Risk is an offer: "Something interesting happens, and you get paid."
 

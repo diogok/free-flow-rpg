@@ -22,4 +22,4 @@ First physical playtest with printed materials. Feedback: too many tracks, too m
 
 **Powers**: Max increased from 3 to 5 (start at 3, grow at milestones).
 
-**Rule of Threes**: No longer a hard constraint. Kept where it serves the design (3 Folds, 3 Sides, 3 Skills per Side) but dropped where it forced artificial limits (3 Hits, 3 Powers, 3x3 moves).
+**Rule of Threes**: No longer a hard constraint. Kept where it serves the design (3 Folds, 3 Sides) but dropped where it forced artificial limits (3 Hits, 3 Powers, 3x3 moves). Skills expanded to 6 per Side (18 total) for broader genre coverage.
