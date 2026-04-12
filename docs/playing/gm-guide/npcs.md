@@ -20,7 +20,7 @@ The social threat. A politician, a cult leader, a con artist, an information bro
 The force multiplier. A battlefield medic, a hacker providing overwatch, a bard buffing allies. Supporters have a Set Up Power, which means they create Sparks for their side. A Supporter behind a Mob of Mooks is nasty — the Supporter creates a Spark ("Coordinated Assault"), and the Mooks focus it for free. Use Supporters to make otherwise simple encounters unpredictable.
 
 **Boss** (5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Power, 3 Focus)
-The climax. A Boss gets **2 actions per round**, 5 Facets, and 3 Focus. That's enough to focus on almost every roll and offer Risks on player Facets in return. Bosses should feel overwhelming. They should force the players to coordinate, spend resources, and make hard choices.
+The climax. A Boss gets **players−1 actions per round** (minimum 1; solo Bosses get +1), 5 Facets, and 3 Focus. That's enough to focus on almost every roll and offer Risks on player Facets in return. Bosses should feel overwhelming. They should force the players to coordinate, spend resources, and make hard choices.
 
 ---
 
@@ -59,8 +59,61 @@ This creates a natural arc: the Mob is terrifying at first (a Mob of 5 rolling a
 
 A Boss should feel like a genuine crisis. Here's how:
 
-- **Use both actions.** A Boss who attacks twice is scary. A Boss who attacks and then uses a Set Up Power to create a Spark for next round is terrifying. Mix attacks with Sparks, Risks, and environmental manipulation.
-- **Focus aggressively.** A Boss has 3 Focus and 5 Facets. Spend that Focus. A Boss rolling +5 with an extra die from a focus is hitting totals of 15-16. Players will need to coordinate, focus their own Facets, and help each other to keep up.
+- **Vary your actions.** A Boss who only attacks is a damage sponge. A Boss who attacks, uses a Set Up Power to create a Spark, and offers a Risk on a player's Trouble — that's terrifying. Mix action types across the Boss's turns.
+- **Focus aggressively.** A Boss has 3 Focus and 5 Facets. Spend that Focus. A Boss rolling +5 with an extra die from a focus is hitting totals of 15–16. Players will need to coordinate, focus their own Facets, and help each other to keep up.
 - **Offer Risks on the players.** Bosses have Focus. They don't just spend it on their own rolls — they're a source of Risks too. "The Boss knows your Trouble. She uses it against you." This is fiction, not a mechanical spend, but it makes the Boss feel intelligent and personal.
-- **Have an agenda.** A Boss who just attacks is a damage sponge. A Boss who's trying to activate the ritual, escape with the artifact, or force a surrender has a goal the players can disrupt. That creates tension beyond hit points.
-- **Don't fight alone.** A Boss with a Supporter and a Mob of Mooks is a proper encounter. The Mooks absorb attention, the Supporter creates Sparks, and the Boss focuses on the most dangerous PC.
+- **Have an agenda.** A Boss who's trying to activate the ritual, escape with the artifact, or force a surrender has a goal the players can disrupt. That creates tension beyond hit points.
+- **Don't fight alone** (usually). A Boss with a Supporter and a Mob of Mooks is a proper encounter. The Mooks absorb attention, the Supporter creates Sparks, and the Boss focuses on the most dangerous PC.
+
+### Scaling Actions in Practice
+
+A Boss acts **players − 1** times per round (minimum 1). Distribute those actions across the round via Popcorn Initiative — the Boss does not take all its actions at once. Each action is a separate turn in the initiative order. When a player hands initiative to the Boss (or when the Boss is the only unacted character), the Boss takes one action and returns to the pool for the rest.
+
+A Boss with three actions in a round of four players might: (1) attack the most dangerous PC, (2) use a Power to create a Spark, (3) offer a Risk on a player's Facet while repositioning. Vary the action types — the Boss should feel like a thinking adversary, not a hit-point sponge.
+
+### Lair Actions
+
+A Boss's lair is an extension of the Boss itself. Place a Scene tag representing the lair at the start of the encounter. The Boss focuses this tag **for free** once per round — no Focus cost. This represents the environment responding to the Boss's will.
+
+The lair escalates at Hit thresholds:
+
+- **Fresh**: The lair is active. The Scene tag is in play and the Boss focuses it.
+- **2 Hits**: The lair worsens. Update the Scene tag. The new tag is more dangerous.
+- **Burden taken**: The lair is desperate. The Scene tag escalates to its most dangerous form.
+
+**Example: A dragon Boss in its volcanic lair.**
+
+| Boss State | Scene Tag | Lair Effect |
+|-----------|-----------|-------------|
+| Fresh | "Bubbling Lava Pools" | Boss focuses for free on defense rolls |
+| 2 Hits | "Lava Erupts from the Floor" | Deals a Hit to a random PC each round |
+| Burden | "The Cavern Is Collapsing" | All PCs take a Hit at the end of round 3 |
+
+### Phase Transitions
+
+Phase transitions turn a single fight into a multi-act story. At a predetermined Hit threshold, the Boss transforms. Announce the transition dramatically: describe the change, update the fiction, and give the players a moment to react before the new phase begins.
+
+**Phase transition checklist:**
+
+- [ ] New or updated Scene tag.
+- [ ] One Power changes or a new Power becomes available.
+- [ ] One Facet is lost or replaced. This changes the Risk targets available — a Boss that loses "Impenetrable Armor" is now physically vulnerable.
+- [ ] Narrate the transformation: armor cracks, a mask falls, wings unfurl.
+
+Two phases for most encounters. Three for climactic campaign-ending Bosses.
+
+### Weakness Discovery
+
+Every Boss should have one discoverable weakness — a specific vulnerability the players can find and exploit during the fight.
+
+**How players find it**: Overcome (Investigation, Perception, Lore) against difficulty 12, or a Set Up that creates a "Weak Spot" Spark on the Boss. Once the Spark exists, anyone can focus it (first focus free).
+
+**Hint at the weakness through fiction.** Describe the rune glowing when the golem attacks. Mention that the lich flinches when someone says a name. The clues should be there for observant players to notice before anyone rolls.
+
+**The weakness should be fictional.** "The golem's control rune is on its back" is better than "it takes extra damage." It creates a tactical question: how do you get behind the golem?
+
+### Solo Bosses
+
+A Boss with no supporting NPCs gets **+1 action** per round (beyond the party-scaling baseline) and always has a lair action. This ensures a solo Boss is never action-starved.
+
+A solo Boss against four players has four actions per round plus a free lair focus. Distribute those actions across the round — the Boss should act between player turns, not in a single burst.

@@ -186,9 +186,13 @@ BURDEN:  ___
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets The Choice |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Facet-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
-| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **2 actions per round** |
+| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1; solo +1)** |
 
 **Mob** — 3+ Mooks as one entity. Base skill **+2, +1 per extra Mook** beyond the first. Each Hit removes one Mook (area effects remove two); bonus drops as the Mob shrinks.
+
+### Status Effects
+
+**Players always act.** Status effects (Stunned, Blinded, Poisoned, etc.) are tags — [Hits](../rules/harm.md#conditions-as-hits) or [Sparks](../rules/sparks.md#conditions-as-sparks) — not a skip-your-turn mechanic. They make acting harder, not impossible. NPCs can be removed from play by conditions; players cannot.
 
 ### Milestones
 

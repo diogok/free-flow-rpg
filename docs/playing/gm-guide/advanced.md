@@ -28,7 +28,31 @@ Every Power is a Facet, and Focus can substitute for Power at a 1:1 rate. This m
 
 This substitution should feel dramatic, not routine. When a player spends Focus to fuel a Power, narrate it as digging deeper, pushing past their limits, drawing on willpower instead of training. "You're out of Power. Your Shield Wall should be spent. But you grit your teeth, plant your feet, and the wall holds — pure stubbornness." That's Focus (narrative willpower) replacing Power (mechanical ability).
 
-If a player is routinely substituting Focus for Power, they might want to invest their next Milestone into +1 starting Power rather than +1 starting Focus.
+If a player is routinely substituting Focus for Resources, they might want to invest their next Milestone into +1 to a Resource Track rather than +1 starting Focus.
+
+### Magic as Skill vs. Magic as Power
+
+The magic skill (Arcane, Occult, Spellcraft — whatever the genre names it) covers knowledge, perception, and basic magical competence. A character with Arcane +3 can sense magical auras, identify enchantments, recall arcane lore, and attempt minor magical feats with an Overcome roll.
+
+Big effects require a Power. Each Power slot represents a specific spell the character has mastered — their spellbook. A character with five Powers has five spells they can reliably cast. Everything else requires improvisation.
+
+### Improvised Magic
+
+A caster can attempt magic beyond their written Powers by rolling the magic skill as an Overcome action. The GM sets the difficulty based on the scope:
+
+- **Minor effect** (light a candle, sense the presence of magic, translate a rune): Difficulty 9, no Resource cost. This is the magic skill doing what skills do.
+- **Moderate effect** (break a simple enchantment, create a brief illusion, move a small object): Difficulty 12, costs 1 Resource.
+- **Major effect** (anything that would normally require a Power): Not available through improvisation. Write it as a Power or use the [Advanced Magic mod](../../rules/mods.md#advanced-magic).
+
+Improvised magic should feel limited and uncertain compared to a written Power. The Power is the mastered spell — reliable, efficient, automatic success where applicable. Improvised magic is the caster reaching beyond their expertise, and the dice reflect that uncertainty.
+
+### The Spellbook Framing
+
+Frame Powers as a spellbook for magic-focused characters. "Your five Power slots are the spells you have mastered. Everything else, you attempt through skill rolls at higher difficulty and with less control."
+
+This answers the common player question: "Can my wizard do things that aren't on my Power list?" Yes — through the skill. But the skill covers basic magical competence, not the dramatic, reliable effects that Powers provide.
+
+For tables that want ritual magic and overcasting, see the [Advanced Magic mod](../../rules/mods.md#advanced-magic).
 
 ---
 

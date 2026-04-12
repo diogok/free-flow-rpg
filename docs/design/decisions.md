@@ -69,3 +69,41 @@ Skills give numerical bonuses only. No focusing, no Risking skills. This prevent
 Focus (narrative) and Resources (powers) are deliberately separate. The split is a core design pillar. Focus represents who you are; Resources represent what you can do. Merging them would collapse the growth axis (the milestone choice between +1 Focus and +1 Resource is the character's identity trajectory).
 
 Focus can substitute for Resources at 1:1 (narrative will fueling a Power in a desperate moment) but never the reverse.
+
+---
+
+## Summons Don't Get Their Own Turn
+
+A summon with its own turn, skills, and Hit track is a second character one player controls. This doubles that player's screen time, breaks action economy parity, and slows the game. The three summon patterns (Spark, Skill Swap, Companion) keep the summoner's turn length equal to every other player's. The Companion pattern — "it acts instead of me" — is the upper bound: maximum companion potency, maximum player cost.
+
+---
+
+## Multiple Attacks Are One Roll
+
+Fiction-first means the dice resolve intent, not individual swings. "I attack three times" describes a flurry; the Overcome roll determines whether the flurry succeeds. Separate rolls for each attack would triple the mechanical weight of a single turn and create statistical advantages for multi-attack characters. Powers can add extra consequences to a single roll (extra Hit on success), which is the mechanical lever for "I hit harder," not "I roll more often."
+
+---
+
+## Magic Skill vs. Magic Power
+
+The skill covers competence; the Power covers mastery. This prevents the common failure mode where a magic-using character can do anything as long as they describe it as magic. The skill handles basic magical tasks (sense, identify, recall). The Power handles dramatic effects (damage, healing, transformation). Improvised magic fills the gap at higher difficulty and lower reliability, which keeps Power slots meaningful as growth choices.
+
+---
+
+## Boss Actions Scale With Party Size
+
+Fixed Boss actions (the old "2 per round") fail at both extremes: too few against a large party (the Boss is overwhelmed), too many against a small party (the Boss dominates). Scaling to players−1 keeps the threat proportional while ensuring the players always have the action advantage. The +1 for solo Bosses prevents them from being action-starved with no supporting NPCs.
+
+---
+
+## Status Effects Are Tags, Not a Subsystem
+
+Every status effect is either a Hit (persistent, fills a track slot) or a Spark (temporary, on the table). This eliminates the need for a separate condition list, duration tracking, or save-every-round mechanics. The tag system already handles everything a condition needs: it's true, it can be focused, and it can be offered as a Risk.
+
+The "players always act" golden rule prevents the most common complaint about status effects: losing your turn. A Stunned player still gets to play. The Stun makes their turn harder and more interesting, not absent.
+
+---
+
+## Hazard Clocks
+
+Countdown-to-disaster is a common fiction pattern that needed mechanical support. A Hazard Clock is a Scene tag with a number attached — the simplest possible implementation. It ticks once per round (no roll, no decision), which makes the pressure visible and predictable. Players interact with it through existing moves (Overcome, Set Up, Declare), so no new mechanics are needed.

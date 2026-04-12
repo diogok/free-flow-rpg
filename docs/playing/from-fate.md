@@ -1,6 +1,8 @@
 # If You Come from Fate
 
-Three Fold Prism owes an enormous debt to **Fate Core** and **Fate Condensed**. Aspects, invokes, compels, and fiction-first play are all baked into its DNA — the [Home](../index.md) page lists Fate as the direct ancestor. If you've played Fate, a lot of this game will feel immediately familiar.
+Three Fold Prism owes an enormous debt to **Fate Core** and **Fate Condensed**. Tags that are always true, a give-and-take economy between GM and players, fiction-first resolution — all of it starts with Fate. If you've played Fate, a lot of this game will feel immediately familiar.
+
+Three Fold Prism is not a Fate hack. It's a distinct system — different dice (2D6 vs 4dF), a different economy (Focus + three Resource Tracks vs a single Fate Point pool), a different harm system, and a modular design layer Fate doesn't have. But the philosophy is shared, and the vocabulary translates cleanly.
 
 This page is not a pitch to leave Fate. Fate is excellent at what it does, and many of the things below are differences in taste, not improvements. What this page *is* is a translation aid: if you already think in Aspects and Fate Points, here's how to map that vocabulary onto Three Fold Prism so you can sit down at a table and play without re-learning from scratch.
 

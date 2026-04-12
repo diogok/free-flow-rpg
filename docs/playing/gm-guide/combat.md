@@ -51,6 +51,36 @@ Grinding out the last three Mooks after the Boss is down is never fun. Skip it.
 
 ---
 
+## Environment Actions
+
+The environment is not passive. In dynamic scenes — collapsing buildings, rising floodwater, spreading fire, a magical storm — the environment acts.
+
+### Hazard Clocks
+
+A Hazard Clock is a countdown that ticks once per round. Write the clock where everyone can see it: "Flood: 0 / 4." Each round, advance it by one. At the threshold (tick 4 in this example), the hazard triggers: everyone in the area takes a Hit, the exit is blocked, the building collapses, or the scene ends.
+
+Hazard Clocks are Scene tags. They can be focused ("The rising water gives me cover") and the GM can offer Risks on them ("The Flood is at 3. Your escape route is narrowing. Accept the Risk?").
+
+Players can interact with Hazard Clocks:
+
+- **Overcome**: "I brace the support beam to slow the collapse." Success delays the clock by one tick.
+- **Set Up**: "I find a secondary exit." Creates a Spark the party can use when the clock triggers.
+- **Declare**: "My Root is 'Grew Up in the Mines' — I know these tunnels have drainage channels." Spend 1 Focus; if reasonable, it's true.
+
+### Escalating Scene Tags
+
+The environment "acts" by the GM changing Scene tags at dramatic moments. "Burning Building" becomes "Collapsing Burning Building." "Narrow Catwalks" becomes "Catwalks Over a Widening Chasm." Cross out the old tag, write the new one.
+
+Escalation can be tied to the Hazard Clock ("at tick 2, the Scene tag worsens") or to events in the fiction (a spell goes wrong, a support collapses, an NPC triggers a trap).
+
+### Environment as a Source of Harm
+
+The environment can deal Hits directly. A character caught in a collapsing building takes a Hit ("Buried in Rubble"). A character standing in rising floodwater at tick 4 takes a Hit ("Dragged Under"). These are not attacks with rolls — they are consequences of the fiction, applied by the GM when the environment's danger becomes unavoidable.
+
+Players can avoid environmental Hits through their actions: moving to safety, bracing against the impact, or using a Power to protect themselves. If the player acts to avoid the danger, they roll as normal. If they do nothing, the environment acts on them.
+
+---
+
 ## The Choice: Making It Matter
 
 When a PC fills all five Hit slots and another would land, they face The Choice: **Down + Burden** or **Out of Scene**. This is one of the most dramatic moments in the game. Don't rush it.

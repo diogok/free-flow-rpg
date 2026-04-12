@@ -78,6 +78,18 @@ Hits happen in any scene, not just fights. A sword wound in combat and a betraya
 - **Blackmailed** (social, between scenes): "The guild knows your secret."
 - **Heartbroken** (mental, roleplay): A betrayal, a loss. No combat involved.
 
+## Conditions as Hits
+
+Some conditions persist and worsen over time. These go on the Hit track.
+
+**Poisoned**, **Burned**, **Cursed**, **Infected**, **Hexed** — ongoing conditions where the harm compounds if left untreated. Write them as Hits. They fill a slot, they are tags, and they follow all Hit rules.
+
+**Escalation.** When a condition would worsen over time, use this pattern: "If untreated by the end of the next scene, take another Hit." This creates urgency without adding a separate tracking mechanic. The Poisoned Hit sits on the track, the clock is ticking, and the player decides how to spend their next scene.
+
+Conditions as Hits work identically to any other Hit — they count toward The Choice, they clear normally (one per scene end, or via healing), and they are tags the GM can offer Risks on. "Your Hit says Poisoned. The antidote vendor wants something in return. That's a Risk on your condition."
+
+For temporary conditions that don't fill the Hit track (Stunned, Blinded, Frightened), see [Conditions as Sparks](sparks.md#conditions-as-sparks).
+
 ## Sides Live in Skills, Not Tracks
 
 Three Fold Prism organizes its skills by **Side** — Physical, Mental, Social — and the Side a Hit comes from informs how it gets named and which Risks it fuels. But all Hits land on the same single track.

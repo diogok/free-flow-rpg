@@ -359,6 +359,24 @@ Custom effects generally produce results that fall into one of the following sub
 
 ---
 
+#### Companion Powers
+
+*Direct a summoned or bonded companion. The companion acts on your turn using one of your skills. You cannot also act that turn.*
+
+24. **War Golem** — "When I direct my war golem, it acts on my turn using my Arcane instead of Fight. I cannot act myself that turn."
+    *Type: Custom (Companion). Shines in: Combat. Genre: Fantasy.*
+    The golem fights with your magical expertise. You stand back and command. If the golem is destroyed, the Power cannot activate until the fiction restores it.
+
+25. **Bonded Elemental** — "When I channel through my bonded elemental, it acts on my turn using my Arcane instead of the relevant skill. I cannot act myself that turn."
+    *Type: Custom (Companion). Shines in: Combat / Exploration. Genre: Fantasy.*
+    Fire, water, earth, air — the elemental is an extension of your will. It fights, scouts, or shapes the environment, but you are occupied directing it.
+
+26. **Attack Drone** — "When I deploy my combat drone, it acts on my turn using my Tech instead of Combat. I cannot act myself that turn."
+    *Type: Custom (Companion). Shines in: Combat. Genre: Cyberpunk / Space Opera.*
+    The drone fights; you pilot. Your Tech skill determines its effectiveness.
+
+---
+
 ## 3. Building Good Powers: Guidelines
 
 ### Triggers Should Be Specific Enough to Matter

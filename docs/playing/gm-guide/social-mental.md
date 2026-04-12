@@ -6,7 +6,7 @@
 
 ## Why This Matters
 
-Three Fold Prism has three Sides -- Physical, Mental, Social -- each with 3 Hit slots, The Choice, and a Burden. That's nine Hit slots and three potential Burdens across the full harm system. If you only deal Physical harm, six Hit slots and two Burdens sit unused for the entire campaign.
+Three Fold Prism has three Sides -- Physical, Mental, Social -- and a single Hit track of five slots. Every Hit gets named for the kind of harm it was: a sword wound writes "Bleeding," a psychic assault writes "Shaken," a public humiliation writes "Doubted." The Side tells you how the harm lands, even though all Hits share the same track. If you only deal Physical harm, you're leaving two-thirds of the fiction untouched.
 
 Worse, characters with Social and Mental skills feel irrelevant. The diplomat who took Charm +4 and Deception +3 never gets to shine if every threat is a sword. The investigator who built around Perception and Lore watches the fighters roll while they wait for a clue to show up.
 

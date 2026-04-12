@@ -202,7 +202,7 @@ NPCs with Focus can compel player tags, same as in GM mode. The player controlli
 
 ### Boss Fights
 
-Bosses (5 Facets, 2 actions per round, 3 Focus) need a dedicated controller. Assign the Boss to the player with the *weakest* fictional connection to it — the player least likely to go easy. That player runs the Boss for the entire fight, spending its Focus and Power aggressively. The Boss's 5 Facets are compel targets for all players.
+Bosses (5 Facets, players−1 actions per round, 3 Focus) need a dedicated controller. Assign the Boss to the player with the *weakest* fictional connection to it — the player least likely to go easy. That player runs the Boss for the entire fight, spending its Focus and Power aggressively. The Boss's 5 Facets are compel targets for all players.
 
 ---
 

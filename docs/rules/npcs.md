@@ -9,7 +9,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets The Choice |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Facet-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
-| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **2 actions per round** |
+| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1)** |
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round — that's what makes them terrifying.
 
@@ -18,3 +18,51 @@ NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A
 Three or more Mooks acting as a single entity. Base skill +2, plus **+1 per extra Mook** beyond the first. Three Mooks = +4. Five = +6. Eight = +9.
 
 Each Hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob shrinks, its bonus drops. This creates a satisfying mechanical arc — the horde is overwhelming at first, then manageable, then scattered.
+
+## Boss Encounters
+
+### Scaling Actions
+
+A Boss acts **once per player character in the scene, minus one** — with a minimum of one action per round. A party of three faces a Boss with two actions. A party of five faces a Boss with four.
+
+A **solo Boss** (no other NPCs in the scene) gets **+1 action** beyond the baseline. This ensures a solo Boss is never action-starved.
+
+| Players | Boss (with minions) | Solo Boss |
+|---------|:---:|:---:|
+| 1 | 1 | 2 |
+| 2 | 1 | 2 |
+| 3 | 2 | 3 |
+| 4 | 3 | 4 |
+| 5 | 4 | 5 |
+
+Distribute the Boss's actions across the round via Popcorn Initiative. Each action is a separate turn in the initiative order — the Boss does not take all its actions at once.
+
+### Lair Actions
+
+A Boss's environment can act on its behalf. Place a Scene tag representing the lair at the start of the encounter. The Boss focuses this Scene tag **for free** once per round (no Focus cost). This is the lair acting.
+
+The lair escalates at Hit thresholds. When the Boss takes its second Hit, the Scene tag worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old tag, write the new one.
+
+| Boss State | Example Scene Tag | Effect |
+|-----------|-----------|--------|
+| Fresh | "Bubbling Lava Pools" | Boss focuses for free on defense |
+| 2 Hits | "Lava Erupts from the Floor" | Deals a Hit to a random PC each round |
+| Burden | "The Cavern Is Collapsing" | All PCs take a Hit at the end of round 3 |
+
+### Phase Transitions
+
+A Boss can transform at Hit thresholds. When the Boss takes a specific Hit (usually Hit 2 or when the Burden is taken), the Boss enters a new phase:
+
+- A new Scene tag appears or the existing one transforms.
+- The Boss gains access to a new Power or changes an existing one.
+- The Boss may lose a Facet — armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
+
+Two phases is standard. Three phases is for climactic campaign-ending encounters.
+
+### Weakness Discovery
+
+Every Boss should have a discoverable weakness — a specific vulnerability the players can exploit.
+
+Players discover weaknesses through **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or through a **Set Up** that creates a "Weak Spot" Spark on the Boss. Once discovered, anyone can focus the Spark.
+
+The weakness should be fictional, not just mechanical. "The dragon's left eye is scarred shut — approach from that side" or "The lich's phylactery pulses in rhythm with its spells" gives the players something to act on in the fiction.

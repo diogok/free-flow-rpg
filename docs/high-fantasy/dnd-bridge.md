@@ -53,7 +53,7 @@ Three Fold Prism uses one Hit track of three slots plus one Burden slot. When yo
 
 A sword wound names a Hit "Bleeding." A mind flayer's psychic assault names one "Shaken." A courtroom humiliation names one "Doubted." Same track, different flavor — and the kind of harm informs which Risks the GM can offer on it.
 
-Under the [Heroic Tone mod](../rules/mods.md#heroic-tone), all Hits clear at end of scene. You don't carry a slowly draining HP pool from fight to fight — you bounce back between encounters, and the drama comes from surviving the scene you're in. (Default Standard tone is similar but the third slot lingers and needs treatment. Your table picks the dial.)
+Under the [Heroic Tone mod](../rules/mods.md#heroic-tone), all Hits clear at end of scene. You don't carry a slowly draining HP pool from fight to fight — you bounce back between encounters, and the drama comes from surviving the scene you're in. (Default Standard tone clears one Hit per scene — harm accumulates across sessions. Your table picks the dial.)
 
 If your table prefers the older split-track model (one harm track per Side, with The Choice triggered per Side), turn on the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod.
 

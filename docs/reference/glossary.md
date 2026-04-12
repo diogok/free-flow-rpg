@@ -43,7 +43,7 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | **Set Up** | *Action.* Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Declare** | *Action.* Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. |
 | **Take a Risk** | *Action.* Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
-| **Use a Power** | *Action.* Activate a Power. Cost: 1 Power token. Effect as written on the Power. |
+| **Use a Power** | *Action.* Activate a Power. Cost: 1 Resource (from the track specified on the Power). Effect as written. |
 
 ### Reactions
 
@@ -104,6 +104,9 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | Term | Definition |
 |------|-----------|
 | **Spark** | A temporary tag created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it — allies or enemies. Disappears when fiction no longer supports it. |
+| **Persistent Spark** | A Spark that lasts until a specific removal condition is met. Used for summons, sustained effects, and environmental features. Follows all normal Spark rules. |
+| **Condition Spark** | A temporary status effect written as a Spark: Stunned, Blinded, Frightened, etc. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
+| **Hazard Clock** | A countdown (ticks once per round) representing an escalating environmental threat. At the threshold, the hazard triggers. A Scene tag. Players can Overcome to delay it, Set Up to mitigate it, or Declare to find an escape. |
 | **Scene tag** | A tag placed by the GM at the start of a scene. "Moonless Night." "Narrow Catwalks." Works like a Spark but isn't created by player action. |
 | **World tag** | A tag about the setting, created during session zero. A place, a faction, or a threat. Active for the whole campaign. |
 
@@ -154,7 +157,9 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | **Tank** | 2 Facets, +4/+2, 3 Hits + Burden, 1 Power. Gets The Choice. |
 | **Talker** | 3 Facets, +4/+3, 2 Hits → Down, 1 Power. Facet-heavy. |
 | **Supporter** | 2 Facets, +3/+2, 2 Hits → Down, 1 Set Up Power. |
-| **Boss** | 5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Powers, **2 actions per round**. |
+| **Boss** | 5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Powers. **Players−1 actions per round** (min 1; solo +1). |
+| **Lair Action** | A Boss's free focus of its lair Scene tag, once per round. The lair escalates at Hit thresholds. |
+| **Phase** | A Boss transformation at a Hit threshold. New Scene tag, new or changed Power, lost Facet. |
 | **Mob** | 3+ Mooks as one entity. Base +2, +1 per extra Mook. Each Hit removes one Mook. |
 
 ---
@@ -167,3 +172,5 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | **Three Sides of Harm** | Restores the older split-track model: each Side gets its own Hit slots, its own Burden, and its own Choice. See [mod](../rules/mods.md#three-sides-of-harm). |
 | **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
+| **Surge** | Opt-in extra Action. Cost: 2 Resources + 1 Hit. Once per scene. See [mod](../rules/mods.md#surge). |
+| **Advanced Magic** | Opt-in mod adding Rituals (Challenge Stack spellcasting) and Overcasting (push a Power beyond its effect for extra cost). See [mod](../rules/mods.md#advanced-magic). |

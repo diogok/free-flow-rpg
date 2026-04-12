@@ -16,6 +16,32 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 **Custom**: Anything that makes sense in the fiction. "When I touch a lock, I can open it without tools." "When I speak to animals, they understand me." Discuss with the GM. The template is flexible enough to cover almost any character concept.
 
+## Summons and Companions
+
+Summoning a creature, calling a familiar, or deploying a drone is a Power, not a separate character. A summon does not get its own turn, its own skills, or its own Hit track. It enhances *your* turn.
+
+Three patterns for summons, from lightest to heaviest:
+
+### Summon as a Spark
+
+> "When I call my shadow hawk, I set up a 'Shadow Hawk Circling' Spark."
+
+The summon exists as a [persistent Spark](sparks.md#persistent-sparks). Anyone can focus it. It disappears when the fiction removes it (the hawk is dismissed, driven away, killed). This is the lightest summon — the hawk scouts, the spirit distracts, the familiar delivers a message. No separate action economy.
+
+### Summon as a Skill Swap
+
+> "When my wolf companion fights beside me, I use Nature instead of Fight."
+
+The summon lets you apply a different skill. The companion acts through your roll on your turn. Narratively the wolf is fighting; mechanically you're rolling Nature. One action, one roll.
+
+### Companion (Directed Action)
+
+> "When I direct my war golem, it acts on my turn using my Arcane instead of Fight. I cannot act myself that turn."
+
+You give up your action to direct the companion. The companion uses one of your skills (specified by the Power). You do not also act — the companion *is* your action. This is the heaviest summon pattern: the companion is mechanically potent, but it costs your entire turn.
+
+A companion is a tag (the Power itself). The GM can offer Risks on it. If the fiction removes the companion (the golem is destroyed, the spirit is banished), the Power still exists but cannot be activated until the fiction restores it.
+
 ## Gear as Powers
 
 A Power isn't always an innate ability — it can just as easily be a **piece of gear with a special effect.** A flaming sword, a warding shield, a cloak that breaks a fall — all fit the same template:
