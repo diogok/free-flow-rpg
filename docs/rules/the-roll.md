@@ -49,7 +49,7 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
-For tables that want crit thresholds tied to genre tone, see the [Tone Dial](mods.md#tone-dial) mod, which offers Heroic and Hardcore alternatives.
+For tables that want critical thresholds tied to genre tone, see the [Tone Dial](mods.md#tone-dial) mod, which offers Heroic and Hardcore alternatives.
 
 ## Margin Tiers (Mod)
 

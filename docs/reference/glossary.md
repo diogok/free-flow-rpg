@@ -116,12 +116,12 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 
 | Term | Definition |
 |------|-----------|
-| **Hit** | Harm that fills a slot in the Hit track. Written as a short description — becomes a tag immediately. Five slots; clear 1 per scene. Default: one shared track. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side has its own. |
-| **The Choice** | Triggered when a 6th Hit would land (all five slots full). Choose: **Down + Burden** (out for the scene; lasting wound) or **Out of Scene** (bow out by your own choice; return later, no Burden). |
+| **Hit** | Harm that fills a slot in the Hit track. Written as a short description — becomes a tag immediately. Three slots; clear 1 per scene. Default: one shared track. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side has its own. |
+| **The Choice** | Triggered when a 4th Hit would land (all three slots full). Choose: **Down + Burden** (out for the scene; lasting wound) or **Out of Scene** (bow out by your own choice; return later, no Burden). |
 | **Down** | Out for the scene. Comes paired with the Burden as one half of The Choice. With [Three Sides of Harm](../rules/mods.md#three-sides-of-harm), Down is per Side — you lose only that Side's capabilities and keep the other two. |
 | **Out of Scene** | The system's escape hatch. Player-chosen withdrawal that avoids the Burden. The character returns later, in the next scene or whenever the fiction allows. |
-| **Burden** | A lasting wound that persists between sessions. One per character. A tag — can be focused and offered as a Risk. Clears through fiction. If a 6th Hit would land while you already carry the Burden, the character is **lost**. |
-| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character with the Burden faces a 6th Hit. The system's last resort. |
+| **Burden** | A lasting wound that persists between sessions. One per character. A tag — can be focused and offered as a Risk. Clears through fiction. If a 4th Hit would land while you already carry the Burden, the character is **lost**. |
+| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character with the Burden faces a 4th Hit. The system's last resort. |
 
 ---
 
@@ -168,7 +168,7 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 
 | Term | Definition |
 |------|-----------|
-| **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and crit failure; **Hardcore** makes everything stickier and pushes crit success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
+| **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and critical failure; **Hardcore** makes everything stickier and pushes critical success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
 | **Three Sides of Harm** | Restores the older split-track model: each Side gets its own Hit slots, its own Burden, and its own Choice. See [mod](../rules/mods.md#three-sides-of-harm). |
 | **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |

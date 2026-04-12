@@ -159,7 +159,7 @@ Track which actions you've introduced during the first session. Don't force all 
 ## Common First-Session Questions
 
 **"Can I focus more than one Facet on the same roll?"**
-> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher crit failure chance.
+> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher critical failure chance.
 
 **"Can I focus my Power?"**
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.

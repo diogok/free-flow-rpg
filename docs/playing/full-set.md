@@ -138,7 +138,7 @@ This cap is what keeps the specialist gap bounded. Without it, a Master stacking
 
 ## Criticals — Any Doubles
 
-The default crit rule (any two 6s / any two 1s) assumes 2D6. Under The Full Set, dice are varied — "any two 6s" doesn't translate across d4 through d12.
+The default critical rule (any two 6s / any two 1s) assumes 2D6. Under The Full Set, dice are varied — "any two 6s" doesn't translate across d4 through d12.
 
 **Replace with: any doubles on the two base dice trigger a critical.** The direction follows the result.
 
@@ -146,9 +146,9 @@ The default crit rule (any two 6s / any two 1s) assumes 2D6. Under The Full Set,
 - **Doubles + failure** → Critical Failure. Something goes worse than simple failure.
 - **Doubles + tie** → nothing special. Status quo / defender wins cleanly.
 
-Only the **two base dice** (from skill) can trigger a critical. Focus Before dice, Reach Power dice, and any other extras don't join the doubles check — they add to the total but not to the crit roll. This keeps crit probability stable regardless of how many extras are in the pool.
+Only the **two base dice** (from skill) can trigger a critical. Focus Before dice, Reach Power dice, and any other extras don't join the doubles check — they add to the total but not to the critical roll. This keeps critical probability stable regardless of how many extras are in the pool.
 
-**Crit rates by skill die:**
+**Critical rates by skill die:**
 
 | Skill | Doubles Rate |
 |:---:|:---:|
@@ -158,7 +158,7 @@ Only the **two base dice** (from skill) can trigger a critical. Focus Before dic
 | d10 | 10% |
 | d12 | 8% |
 
-Novices are volatile — scrappy, sometimes brilliant, sometimes disastrous. Masters are smoother — less likely to crit either way, but when they do it matters more.
+Novices are volatile — scrappy, sometimes brilliant, sometimes disastrous. Masters are smoother — less likely to roll a critical either way, but when they do it matters more.
 
 ---
 
@@ -172,7 +172,7 @@ Under The Full Set, the [Tone Dial mod](../rules/mods.md#tone-dial) shifts *whic
 | **Standard** | Critical Success | Critical Failure |
 | **Hardcore** | — | Critical Failure |
 
-Heroic means you crit up but not down — pushing hard is pure upside. Hardcore means you crit down but not up — pushing hard is dangerous. Standard is symmetric. Same three settings, adapted to the doubles-based crit rule.
+Heroic means criticals only trigger upward — pushing hard is pure upside. Hardcore means criticals only trigger downward — pushing hard is dangerous. Standard is symmetric. Same three settings, adapted to the doubles-based critical rule.
 
 The Tone Dial's **harm-and-healing axis** (Hit clearing, Burden pace, mid-scene healing) is **unchanged** under The Full Set.
 
@@ -209,7 +209,7 @@ Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent
 | Focus After: +2 flat | +2 flat (unchanged) |
 | Resources (flat count) | Power dice (per-Power, scene refresh) |
 | Powers: free-form text | Edge / Reach / Twist shapes with a die |
-| Crit: any two 6s / two 1s | Any doubles, direction from success/failure |
-| Tone Dial crit thresholds | Tone Dial crit directions |
+| Critical: any two 6s / two 1s | Any doubles, direction from success/failure |
+| Tone Dial critical thresholds | Tone Dial critical directions |
 
 Everything else is unchanged. Facets, Folds, Sides, moves, harm, Sparks, growth structure, session zero, genre kits — all the rest of the game works exactly as written in the default rules.

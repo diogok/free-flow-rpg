@@ -20,7 +20,7 @@ Ritual magic, lasting enchantments, or effects beyond a single action are handle
 
 Arcane magic is learned. It comes from study, innate talent honed through practice, or pacts with entities that grant forbidden knowledge. Wizards study in towers. Sorcerers channel raw power through their bloodline. Enchanters weave subtle threads of influence. All roll Arcane.
 
-Arcane magic is the most flexible tradition. It covers direct damage, protection, deception, information gathering, and reality manipulation. That flexibility is its strength — and its danger. Arcane Powers that fail or crit-fail tend to produce spectacular, unpredictable side effects. The GM should lean into this when compelling a caster's Facets or narrating critical failures.
+Arcane magic is the most flexible tradition. It covers direct damage, protection, deception, information gathering, and reality manipulation. That flexibility is its strength — and its danger. Arcane Powers that fail or critically fail tend to produce spectacular, unpredictable side effects. The GM should lean into this when compelling a caster's Facets or narrating critical failures.
 
 ### Sample Arcane Powers
 

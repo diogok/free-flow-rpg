@@ -48,7 +48,7 @@ Many "obvious improvements" were already considered and rejected. Check git hist
 
 Specific things not to touch without careful consideration:
 - **Focus before/after asymmetry**: Before (+1D6, risky gamble) vs After (+2, safe save). Same cost. Deliberate design.
-- **Crit scaling with extra dice**: Focusing increases both crit success and crit failure chance. This is intentional — pushing harder is volatile.
+- **Critical scaling with extra dice**: Focusing increases both critical success and critical failure chance. This is intentional — pushing harder is volatile.
 - **Trouble required at session zero**: The GM needs at least one guaranteed Risk hook per character from the start.
 - **Skills are NOT tags**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
 

@@ -1,13 +1,13 @@
 # Harm
 
-Characters get hurt. Three Fold Prism handles harm with one Hit track — five slots deep — and a single Burden slot for lasting damage.
+Characters get hurt. Three Fold Prism handles harm with one Hit track — three slots deep — and a single Burden slot for lasting damage.
 
 ## The Hit Track
 
-Every character has **five Hit slots** plus a single **Burden** slot.
+Every character has **three Hit slots** plus a single **Burden** slot.
 
 ```
-HITS:    [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ]   →   THE CHOICE
+HITS:    [ 1 ] [ 2 ] [ 3 ]   →   THE CHOICE
 BURDEN:  ___
 ```
 
@@ -25,7 +25,7 @@ For tables that want a different pace, the [Tone Dial](mods.md#tone-dial) mod of
 
 ## The Choice
 
-When all five slots are full and another Hit would land, you face **The Choice**:
+When all three slots are full and another Hit would land, you face **The Choice**:
 
 > **DOWN + BURDEN** — You're out for the rest of the scene. You take a Burden — a lasting wound that persists between sessions until the fiction clears it.
 >
@@ -49,7 +49,7 @@ Hits aren't just physical health — they're whatever harm just landed. A betray
 
 A Burden is the lasting wound — what stays after the session ends. The Burden is a tag. It's always true. The GM can offer Risks on it. You can focus it when the wound's history helps.
 
-You only get one Burden slot. If you already have a Burden, the next time The Choice would trigger, the character is lost instead.
+You only get one Burden slot. If you already have a Burden, the next time a 4th Hit would land, the character is lost instead.
 
 **Burden examples**: Broken Arm · Chronic Pain · Scarred · Missing Eye · Poisoned · Haunted · Paranoid · Flashbacks · Trust Issues · Known Liar · Exiled · Disgraced.
 

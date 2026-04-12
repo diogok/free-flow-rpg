@@ -2,10 +2,10 @@
 
 ## The Default: One Track
 
-Three Fold Prism's default harm system is a single Hit track of five slots plus one Burden slot. Every character has the same shape:
+Three Fold Prism's default harm system is a single Hit track of three slots plus one Burden slot. Every character has the same shape:
 
 ```
-HITS:    [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ]   →   THE CHOICE
+HITS:    [ 1 ] [ 2 ] [ 3 ]   →   THE CHOICE
 BURDEN:  ___
 ```
 
@@ -33,7 +33,7 @@ The Side flavors the Hit; the slot is the same. Pick the Side that fits the sour
 
 ## Running The Choice
 
-When all five slots are full and another Hit would land, they face **The Choice**:
+When all three slots are full and another Hit would land, they face **The Choice**:
 
 > **DOWN + BURDEN** — They go down for the rest of the scene and take a Burden, a lasting wound that persists between sessions until the fiction clears it.
 >

@@ -10,7 +10,7 @@ A dying village on the edge of the Thornwood has sent a desperate plea to anyone
 
 **Tone**: Epic/Heroic
 
-**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — All Hits clear at end of scene; the Burden clears between sessions; mid-scene healing works with Powers, Facets, or consumables. Crit failure requires all dice to show 1.
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — All Hits clear at end of scene; the Burden clears between sessions; mid-scene healing works with Powers, Facets, or consumables. Critical failure requires all dice to show 1.
 
 **Skill set**: Fight / Athletics / Nature | Lore / Perception / Arcane | Charm / Command / Faith
 

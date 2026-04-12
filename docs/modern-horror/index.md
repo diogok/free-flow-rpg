@@ -15,7 +15,7 @@ Modern Horror in Three Fold Prism isn't about monsters jumping out of the dark. 
 
 **Tone**: Creepy, Paranoid, Tense
 
-**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone). Only Slot 1 Hits clear on their own at the end of a scene. Slot 2 and 3 Hits require treatment -- someone with Medicine, a hospital, time. The Burden may be permanent. Clearing it could be the objective of an entire story arc. Every wound matters. Crits are asymmetric — crit success requires ALL dice to show 6, crit failure triggers on any two 1s. Focusing before a roll increases your crit failure chance dramatically (from 2.8% at 2D6 to 7.4% at 3D6 to 13.2% at 4D6) but barely improves crit success chance (from 2.8% at 2D6 to a mere 0.46% at 3D6 to 0.08% at 4D6). Pushing harder is genuinely dangerous. Characters accumulate damage across sessions and feel it.
+**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone). Only Slot 1 Hits clear on their own at the end of a scene. Slot 2 and 3 Hits require treatment -- someone with Medicine, a hospital, time. The Burden may be permanent. Clearing it could be the objective of an entire story arc. Every wound matters. Criticals are asymmetric — critical success requires ALL dice to show 6, critical failure triggers on any two 1s. Focusing before a roll increases your critical failure chance dramatically (from 2.8% at 2D6 to 7.4% at 3D6 to 13.2% at 4D6) but barely improves critical success chance (from 2.8% at 2D6 to a mere 0.46% at 3D6 to 0.08% at 4D6). Pushing harder is genuinely dangerous. Characters accumulate damage across sessions and feel it.
 
 ---
 
@@ -25,7 +25,7 @@ If you've played Three Fold Prism with the High Fantasy kit, forget what you kno
 
 **Every Hit matters.** Under default Standard tone (and especially under [Heroic Tone](../rules/mods.md#heroic-tone)), Hits clear at the end of a scene. Under Hardcore, only Slot 1 clears on its own. A character who takes two Hits in a fight is carrying the second one into the next scene, and the next, until someone treats it. Three Hits and the next one means The Choice -- and under Hardcore, the Burden you take might never go away.
 
-**Focusing before a roll is a genuine risk.** At 3D6 (one before-focus), you have a 7.4% chance of crit failure but only a 0.46% chance of crit success. At 4D6, it's 13.2% crit failure versus 0.08% crit success. Spending Focus before a roll is a desperate act, not a tactical advantage. After-focuses (+2, no crit risk) are safer but more expensive over time. This creates real tension around every Focus decision.
+**Focusing before a roll is a genuine risk.** At 3D6 (one before-focus), you have a 7.4% chance of critical failure but only a 0.46% chance of critical success. At 4D6, it's 13.2% critical failure versus 0.08% critical success. Spending Focus before a roll is a desperate act, not a tactical advantage. After-focuses (+2, no critical risk) are safer but more expensive over time. This creates real tension around every Focus decision.
 
 **Powers are desperate measures.** A Power that clears a Hit isn't a tactical cooldown -- it's the difference between walking away and not walking away. A Power that creates a Spark isn't setting up a combo -- it's the only thing keeping the group alive. Spend Resources carefully. You recover 1 per scene, and scenes in horror tend to be long.
 

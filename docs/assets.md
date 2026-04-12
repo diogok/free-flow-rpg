@@ -19,5 +19,3 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 [GM Reference](assets/reference/gm-reference-a4.html){target=_blank} · [PDF](assets/pdf/gm-reference-a4.pdf){target=_blank}
 :   Difficulty table, Risk guide, NPC building (6 tiers: Mook/Hitter/Tank/Talker/Supporter/Boss), Popcorn Initiative, scene pacing, and session structure. Behind the screen.
 
-[Quick Guide](assets/reference/quick-guide-a4.html){target=_blank} · [PDF](assets/pdf/quick-guide-a4.pdf){target=_blank}
-:   Hand to a new player. Single-page read covering what the game is, how turns work, the moves (Actions / Reactions), character anatomy, harm, and Popcorn Initiative.

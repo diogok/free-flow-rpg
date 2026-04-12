@@ -75,11 +75,11 @@ When a tag is relevant to a roll, you can spend a **Focus token** to focus it. Y
 
 The timing of your focus determines its effect:
 
-**Focus Before** — Commit before the dice hit the table. Add **+1D6** to your roll (rolling 3D6 + Skill instead of 2D6 + Skill). Higher ceiling, lower floor, increased crit chance. A gamble.
+**Focus Before** — Commit before the dice hit the table. Add **+1D6** to your roll (rolling 3D6 + Skill instead of 2D6 + Skill). Higher ceiling, lower floor, increased critical chance. A gamble.
 
 **Focus After** — See your result first, then spend. Add a flat **+2** to your total. Safe, tactical, precise. This is the clutch save — you know exactly what you're buying.
 
-You can focus multiple tags on the same roll, paying 1 Focus token each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both crit success and crit failure chance — the more you push, the more volatile the outcome.
+You can focus multiple tags on the same roll, paying 1 Focus token each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both critical success and critical failure chance — the more you push, the more volatile the outcome.
 
 **Stacking examples** (all cost 1 Focus token each):
 
@@ -88,7 +88,7 @@ You can focus multiple tags on the same roll, paying 1 Focus token each, mixing 
 - 1 before + 1 after: 3D6 + Skill + 2 (mean +5.5)
 - 2 after: 2D6 + Skill + 4 (guaranteed +4)
 
-**Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice. This keeps the math bounded and the crit table complete.
+**Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice. This keeps the math bounded and the critical table complete.
 
 The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
 

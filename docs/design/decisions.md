@@ -46,9 +46,9 @@ Heroic Tone mod restores full scene-clearing for tables that want it.
 
 ---
 
-## Five Hits, Five Powers
+## Three Hits, Five Powers
 
-The old limit of three (Hits, Powers) was set by the Rule of Threes — a useful constraint for initial design that became an artificial cap at the table. Five Hits gives a longer degradation curve appropriate for a system where Hits stick. Five Powers gives room for character identity to develop over a campaign without running out of slots.
+The Hit track was reduced back to three from five. Three Hits keeps encounters tense — every Hit matters, and The Choice arrives quickly. With one Hit clearing per scene, three slots mean characters carry real risk into every conflict. Five Powers gives room for character identity to develop over a campaign without running out of slots.
 
 ---
 

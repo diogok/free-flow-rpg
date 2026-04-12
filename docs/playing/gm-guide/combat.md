@@ -83,7 +83,7 @@ Players can avoid environmental Hits through their actions: moving to safety, br
 
 ## The Choice: Making It Matter
 
-When a PC fills all five Hit slots and another would land, they face The Choice: **Down + Burden** or **Out of Scene**. This is one of the most dramatic moments in the game. Don't rush it.
+When a PC fills all three Hit slots and another would land, they face The Choice: **Down + Burden** or **Out of Scene**. This is one of the most dramatic moments in the game. Don't rush it.
 
 **Slow down.** Describe what just happened. "The spell slams into you, and for a moment everything goes white. You feel yourself slipping."
 

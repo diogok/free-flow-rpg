@@ -82,7 +82,7 @@ Each character gets three things:
 
 Several optional toggles can adjust the game's feel. They're all opt-in tweaks, decided at session zero or any point during a campaign. See the [full Mods page](../../rules/mods.md) for details.
 
-- **Tone Dial** (Heroic / Hardcore alternatives to Standard): the table picks a Tone if the genre wants something other than the default. Heroic softens healing and crit failures; Hardcore makes wounds stick and pushes crit success to all 6s.
+- **Tone Dial** (Heroic / Hardcore alternatives to Standard): the table picks a Tone if the genre wants something other than the default. Heroic softens healing and critical failures; Hardcore makes wounds stick and pushes critical success to all 6s.
 - **Three Sides of Harm**: restores three independent harm tracks (one per Side) instead of the single default track. Adds tracking and asymmetric pressure points.
 - **Success and Failure Tiers**: adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution.
 - **Safe Focus**: Focus After grants +3 instead of +2. Shifts the game toward tactical certainty.

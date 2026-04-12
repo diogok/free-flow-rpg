@@ -51,10 +51,10 @@ Spend **1 Focus** to focus a relevant Facet. The timing determines the effect:
 
 | Timing | Effect | Feel |
 |--------|--------|------|
-| **Before** | **+1D6** | Bold. Volatile. More crits. |
+| **Before** | **+1D6** | Bold. Volatile. More criticals. |
 | **After** | **+2** | Safe. Tactical. The clutch save. |
 
-Stack multiple focuses, mix freely (before-focuses cap at 5D6). Each before-focus adds another die and increases crit chance both ways.
+Stack multiple focuses, mix freely (before-focuses cap at 5D6). Each before-focus adds another die and increases critical chance both ways.
 
 **Sparks:** Create a temporary Facet in the scene ("Pinned Down," "High Ground"). First focus is **free**. Then 1 Focus each. Anyone can focus it.
 

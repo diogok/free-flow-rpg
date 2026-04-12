@@ -32,7 +32,7 @@ This page is not a pitch to leave Fate. Fate is excellent at what it does, and m
 
 Fate Core rolls 4 Fudge dice + skill against a ladder target. Three Fold Prism rolls **2D6 + skill** against a difficulty (Standard is **9**).
 
-The curves are similar — both are bell-shaped and centered — but 2D6 has a wider spread and sharper crits. The numbers that matter:
+The curves are similar — both are bell-shaped and centered — but 2D6 has a wider spread and sharper criticals. The numbers that matter:
 
 - **Beat the difficulty by 3+** = strong success (extra narrative value).
 - **Beat by 1–2** = success at a cost (the equivalent of a Fate "success with minor cost").
@@ -69,7 +69,7 @@ Focus tokens play the same role as Fate Points: spend to boost rolls, spend to d
 
 **Before vs. after is priced differently.** In Fate, you invoke for a flat +2 (or reroll) whenever you like. In Three Fold Prism, you choose *when* to pay:
 
-- **Focus before the roll** → add **+1D6** (an extra die). Bigger average, bigger variance, risks crit-fail more often.
+- **Focus before the roll** → add **+1D6** (an extra die). Bigger average, bigger variance, risks critical failure more often.
 - **Focus after the roll** → add **+2** (flat). Safer, the Fate-style invoke.
 
 Same 1-token cost, but two different tools. This is a deliberate design pillar — don't house-rule it into a single number.
@@ -164,7 +164,7 @@ See [Growth](../rules/growth.md).
 
 ## Tone Dial: No Fate Equivalent
 
-Three Fold Prism has one knob with no direct Fate analogue: the optional [Tone Dial mod](../rules/mods.md#tone-dial). The default (Standard) is the middle position. You can opt into **Heroic Tone** or **Hardcore Tone** at session zero — the mod changes **how fast Hits clear** and **how volatile crits are** simultaneously. Heroic tables bounce back between scenes and rarely crit-fail; Hardcore tables carry wounds between sessions and punish pushed rolls.
+Three Fold Prism has one knob with no direct Fate analogue: the optional [Tone Dial mod](../rules/mods.md#tone-dial). The default (Standard) is the middle position. You can opt into **Heroic Tone** or **Hardcore Tone** at session zero — the mod changes **how fast Hits clear** and **how volatile criticals are** simultaneously. Heroic tables bounce back between scenes and rarely critically fail; Hardcore tables carry wounds between sessions and punish pushed rolls.
 
 If you're used to running Fate at a specific grit level by instinct, pick the matching mod at session zero rather than fighting the default Standard.
 

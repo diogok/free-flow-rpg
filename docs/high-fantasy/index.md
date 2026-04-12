@@ -11,7 +11,7 @@
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward. Death is possible but never random — when a hero falls, it means something.
 
-**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone). Heroes bounce back between scenes — all Hits clear at end of scene, the Burden clears between sessions, and mid-scene healing works with Powers, Facets, or consumables. Focusing is pure upside — crit failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Default Standard tone is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
+**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone). Heroes bounce back between scenes — all Hits clear at end of scene, the Burden clears between sessions, and mid-scene healing works with Powers, Facets, or consumables. Focusing is pure upside — critical failures require all dice to show 1, which becomes nearly impossible with extra dice. This rewards bold, dramatic play. When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. Default Standard tone is a valid alternative for tables that want pushing harder to feel genuinely volatile, but Heroic is the recommendation for the classic high fantasy feel.
 
 ---
 

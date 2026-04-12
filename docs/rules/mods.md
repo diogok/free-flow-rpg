@@ -14,12 +14,12 @@ The default Tone is **Standard** — one Hit clears per scene, the Burden persis
 
 *High fantasy, superhero, school of magic, pulpy space opera.*
 
-Heroes bounce back. Healers are common and effective. The Burden clears between sessions or between arcs. Crit failure requires *all* dice to show 1, which becomes nearly impossible with extra dice — focusing is pure upside.
+Heroes bounce back. Healers are common and effective. The Burden clears between sessions or between arcs. Critical failure requires *all* dice to show 1, which becomes nearly impossible with extra dice — focusing is pure upside.
 
 - **All Hits clear at end of scene** (replaces the default 1-per-scene clearing).
 - The Burden clears between sessions.
 - Mid-scene healing is available through Powers, Facets, and consumables.
-- Crit success: any two 6s. Crit failure: all 1s.
+- Critical success: any two 6s. Critical failure: all 1s.
 
 When a paladin calls on her oath and rolls 4D6, she should feel powerful, not anxious. The danger comes from being pushed all the way to the Burden, not from accumulating Hits across scenes. The game has high highs and recovers fast.
 
@@ -27,12 +27,12 @@ When a paladin calls on her oath and rolls 4D6, she should feel powerful, not an
 
 *Modern horror, post-apocalyptic, survival, grim fantasy.*
 
-Only Minor Hits clear on their own. Everything else needs treatment. The Burden may be permanent — clearing it could be the objective of an entire arc. Crit success requires *all* dice to show 6, so focusing before a roll is a desperate act, not a tactical choice.
+Only Minor Hits clear on their own. Everything else needs treatment. The Burden may be permanent — clearing it could be the objective of an entire arc. Critical success requires *all* dice to show 6, so focusing before a roll is a desperate act, not a tactical choice.
 
 - **No free clearing** — all Hits require treatment (replaces the default 1-per-scene clearing).
 - The Burden may be permanent.
 - No mid-scene healing.
-- Crit success: all 6s. Crit failure: any two 1s.
+- Critical success: all 6s. Critical failure: any two 1s.
 
 Combat is a last resort. When it happens, it's terrifying. Characters are fragile, and every encounter could end someone's story. The GM should provide non-combat solutions to most problems.
 
@@ -40,7 +40,7 @@ Combat is a last resort. When it happens, it's terrifying. Characters are fragil
 
 ## Three Sides of Harm
 
-By default, harm fills a single track of five Hits and one Burden. This mod splits it into three independent harm tracks — one for each Side (Physical, Mental, Social).
+By default, harm fills a single track of three Hits and one Burden. This mod splits it into three independent harm tracks — one for each Side (Physical, Mental, Social).
 
 - Each Side has its own Hit slots (split the five across three Sides as your table prefers — e.g., 2/2/1 or 3/3/3).
 - Each Side has its own Burden slot, so up to three Burdens total.

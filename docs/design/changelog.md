@@ -8,7 +8,7 @@ Design changes to Three Fold Prism, most recent first.
 
 First physical playtest with printed materials. Feedback: too many tracks, too much tracking, dial choice was never used.
 
-**Harm**: Single track of 5 Hits + 1 Burden (was three Sides, each with 3 Hits + Burden). The Choice becomes Down+Burden vs Out of Scene (was Down vs Burden per Side). Hits clear 1 per scene (was all-at-end-of-scene). Multi-Side tracking moved to Mods.
+**Harm**: Single track of 3 Hits + 1 Burden (was three Sides, each with 3 Hits + Burden). The Choice becomes Down+Burden vs Out of Scene (was Down vs Burden per Side). Hits clear 1 per scene (was all-at-end-of-scene). Multi-Side tracking moved to Mods.
 
 **Tone Dial**: Default is Standard only. Heroic and Hardcore moved to Mods (were the three positions of a default-set dial).
 

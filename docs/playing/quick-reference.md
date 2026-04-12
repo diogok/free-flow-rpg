@@ -106,7 +106,7 @@ Three named tracks replace Power Tokens. Each starts at **2** (total 6).
 |:---:|:---:|---|---|
 | 3 | 9 | Miss a roll <br /> Accept a Risk <br /> Take a Risk | Focus a tag <br /> Declare <br /> Decline a Risk |
 
-**Focus Before** the roll → **+1D6** (roll 3D6+Skill — gamble: bigger ceiling, more crit risk).
+**Focus Before** the roll → **+1D6** (roll 3D6+Skill — gamble: bigger ceiling, more critical risk).
 
 **Focus After** the roll → **flat +2** (safe save — you know exactly what you're buying).
 
@@ -142,15 +142,15 @@ Temporary tags created by Set Up. Write where everyone can see them. **Place 1 F
 
 **Scene tags** are GM-declared environmental tags (not Sparks) but behave the same — always true, focusable, compellable.
 
-### Harm — One Track, Five Hits
+### Harm — One Track, Three Hits
 
 ```
-HITS:    [ 1: Minor ]  [ 2: Minor ]  [ 3: Moderate ]  [ 4: Moderate ]  [ 5: Severe ]   →   THE CHOICE
+HITS:    [ 1 ]  [ 2 ]  [ 3 ]   →   THE CHOICE
 BURDEN:  ___
 ```
 
 - **Take a Hit** → fill the next open slot and name it. The Hit is now a tag (focusable, compellable).
-- **6th Hit** → face **The Choice**:
+- **4th Hit** → face **The Choice**:
     - **DOWN + BURDEN** — out for the scene; take a lasting wound that persists between sessions.
     - **OUT OF SCENE** — bow out by your own choice. You return later, no Burden.
 - **Already carry the Burden?** → no choice, you're **lost**. Last resort.
@@ -167,7 +167,7 @@ BURDEN:  ___
 
 **Self-healing**: +2 difficulty AND creates a complication. Desperate, not efficient.
 
-**Default pace**: Clear **1 Hit per scene**. Severe Hits (slot 5) linger until treated. The Burden persists between sessions and clears through fiction. (Tables can opt into [Heroic or Hardcore Tone](../rules/mods.md#tone-dial) for a different rhythm.)
+**Default pace**: Clear **1 Hit per scene**. The Burden persists between sessions and clears through fiction. (Tables can opt into [Heroic or Hardcore Tone](../rules/mods.md#tone-dial) for a different rhythm.)
 
 ### Combat
 
