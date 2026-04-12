@@ -1,18 +1,18 @@
 # Social & Mental Encounters
 
-> The game has three Sides of harm. Use all three.
+> The game has four Sides of skills and three flavors of harm. Use them all.
 
 ---
 
 ## Why This Matters
 
-Three Fold Prism has three Sides -- Physical, Mental, Social -- and a single Hit track of three slots. Every Hit gets named for the kind of harm it was: a sword wound writes "Bleeding," a psychic assault writes "Shaken," a public humiliation writes "Doubted." The Side tells you how the harm lands, even though all Hits share the same track. If you only deal Physical harm, you're leaving two-thirds of the fiction untouched.
+Three Fold Prism has four Sides -- Physical, Mental, Social, Domain -- and a single Hit track of three slots. Every Hit gets named for the kind of harm it was: a sword wound writes "Bleeding," a psychic assault writes "Shaken," a public humiliation writes "Doubted." The Side tells you how the harm lands, even though all Hits share the same track. If you only deal Physical harm, you're leaving most of the fiction untouched.
 
 Worse, characters with Social and Mental skills feel irrelevant. The diplomat who took Charm +4 and Deception +3 never gets to shine if every threat is a sword. The investigator who built around Perception and Lore watches the fighters roll while they wait for a clue to show up.
 
 A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They offer Risks on player Facets. They deal Social Hits that fill the same track as Physical ones. A merchant prince who publicly humiliates a character can push them toward The Choice just as surely as an assassin with a knife.
 
-Use all three Sides. That's what they're for.
+Use all four Sides. That's what they're for.
 
 ---
 

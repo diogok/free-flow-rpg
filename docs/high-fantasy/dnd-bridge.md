@@ -110,7 +110,7 @@ Growth is slower and more meaningful than D&D levels. A character who has taken 
 
 **"The GM is trying to screw me with Risks."** Risks (some systems call them compels) are offers, not punishments. The GM says "your Trouble makes this situation interesting" and you get paid a Focus token for accepting. You can always decline — it just costs 1 Focus token. The best Risks make the story better for everyone, including you.
 
-**"I should optimize my skill array for combat."** Three Fold Prism has three Sides of action — Physical, Mental, Social. If you dump Mental and Social skills, you can't roll dice in two-thirds of the situations the game throws at you. A fast-talking villain or a psychic monster will eat you alive because you have nothing to roll. Spread your skills at least a little across all three Sides.
+**"I should optimize my skill array for combat."** Three Fold Prism has four Sides of action — Physical, Mental, Social, and Domain. If you dump everything outside Physical, you can't roll dice in most of the situations the game throws at you. A fast-talking villain or a psychic monster will eat you alive because you have nothing to roll. Spread your skills at least a little across all four Sides.
 
 **"Where's my equipment list?"** If a Facet says you have it, you have it. "Ancestral Greatsword" is a Facet — it's always true. You don't need to track gold, weight, or a shopping list. Consumables exist when a Facet says they do and are used up when they're spent.
 

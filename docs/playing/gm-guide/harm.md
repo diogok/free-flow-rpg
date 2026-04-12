@@ -13,7 +13,7 @@ When a character takes harm, fill the next open slot. Name the Hit on the spot. 
 
 At the end of each scene, **one Hit clears** (the player's choice). The rest stay. Harm accumulates across a session — a rough stretch leaves the character carrying wounds into the next scene. Healing Powers, Facets, and consumables can clear additional Hits mid-scene.
 
-The Sides (Physical, Mental, Social) still organize your skills and inform how a Hit gets named, but they're not separate tracks unless your table opted into the [Three Sides of Harm](../../rules/mods.md#three-sides-of-harm) mod.
+The Sides (Physical, Mental, Social, Domain) still organize your skills and inform how a Hit gets named, but they're not separate tracks unless your table opted into the [Three Sides of Harm](../../rules/mods.md#three-sides-of-harm) mod. Domain skills route harm to Physical, Mental, or Social based on the fiction.
 
 ---
 

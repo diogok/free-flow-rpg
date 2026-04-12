@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across eighteen skills, and 3 Powers. The two Free Edge Fold slots are left blank -- they fill during play.
+Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Edge Fold slots are left blank -- they fill during play.
 
 The three characters are built as a crew. Their Party Bonds reference each other. Their World Bonds connect to the same city.
 
@@ -160,7 +160,7 @@ Her Trouble ("I keep too many secrets") is a slow-burn compel. The GM should let
 
 ### The Crew Dynamic
 
-Three characters, three Sides, three approaches to the same city. Kira shoots. Lev hacks. Sable talks. Each one is devastating in their domain and vulnerable outside it.
+Three characters, three approaches to the same city. Kira shoots. Lev hacks. Sable talks. Each one is devastating in their domain and vulnerable outside it.
 
 The Party Bonds form a triangle: Kira owes Lev for saving her life. Lev depends on Sable for human connection. Sable sees Kira as both weapon and responsibility. The World Bonds tie them to the same geography -- the Substrate corporation, the Hollows neighborhood, and the Neon Bazaar market -- giving the GM three hooks that pull in different directions.
 

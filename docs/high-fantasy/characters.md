@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across eighteen skills, and 3 Powers. The two Free Edge Fold slots are left blank — they fill during play.
+Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Edge Fold slots are left blank — they fill during play.
 
 ---
 
@@ -148,4 +148,4 @@ Their Social dump is a feature, not a bug. Caelen's Trouble ("The civilized worl
 
 Beast Tongue turns every animal into a potential ally, informant, or distraction. Warden's Sense is the exploration Power — it creates a Spark the whole party benefits from, and it's the early warning system for ambushes, traps, and unnatural corruption.
 
-The interplay with the other two sample characters is deliberate. Aldric protects Caelen in melee. Mirael provides the arcane knowledge Caelen lacks. Caelen keeps them both alive in the wilderness and provides the primal counterpart to Mirael's studied magic. Three characters, three Sides emphasized, three different approaches to the same world.
+The interplay with the other two sample characters is deliberate. Aldric protects Caelen in melee. Mirael provides the arcane knowledge Caelen lacks. Caelen keeps them both alive in the wilderness and provides the primal counterpart to Mirael's studied magic. Three characters, three different Sides emphasized, three different approaches to the same world.

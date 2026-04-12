@@ -12,7 +12,7 @@
 Filled during the World phase of [session zero](session-zero.md). Write everything where everyone can see it.
 
 - **Genre** — name and tone
-- **9 Skills** — 3 Physical · 3 Mental · 3 Social
+- **16 Skills** — 4 Physical · 4 Mental · 4 Social · 4 Domain
 - **3 World tags**:
     - A Place Everyone Knows
     - A Faction That Matters
@@ -24,7 +24,7 @@ Filled during the World phase of [session zero](session-zero.md). Write everythi
 
 ## Characters
 
-Each player builds their character during the Character phase of [session zero](session-zero.md). Seven Facets at session zero; two blanks fill during play.
+Each player builds their character during the Character phase of [session zero](session-zero.md). Seven Facets at session zero; two blanks fill during play. Sixteen skills across four Sides.
 
 ### 9 Facets in 3 Folds
 
@@ -43,7 +43,7 @@ Every Facet is a **tag** — always true, focusable, can be offered as a Risk.
 
 ### Skills
 
-Array: **+3 · +2 · +2 · +1 · +1 · +1 · +0 · +0 · +0**
+Array: **+3 · +2 · +2 · +2 · +1 · +1 · +1 · +1 · +1 · +1 · +0 · +0 · +0 · +0 · +0 · +0**
 
 | Rating | Name |
 |:---:|---|

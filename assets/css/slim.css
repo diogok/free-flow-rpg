@@ -78,6 +78,23 @@
 .side--physical .skill-circle { border-color: var(--phys); }
 .side--mental   .skill-circle { border-color: var(--ment); }
 .side--social   .skill-circle { border-color: var(--soci); }
+.side--domain   .skill-circle { border-color: var(--domain); }
+
+/* --- Skills grid (2×2, one box for all Sides) ------------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5mm 3mm;
+  border: .3mm solid var(--faint);
+  border-radius: 2mm;
+  padding: 2.5mm;
+}
+
+.skills-grid .side__title {
+  font-size: 7.5pt;
+  margin-bottom: 1mm;
+  padding-bottom: 1mm;
+}
 
 /* --- Power overrides -------------------------------------- */
 .slim-page .power-box   { border-color: #C49A2A; }

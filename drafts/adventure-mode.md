@@ -14,7 +14,7 @@ Adventure Mode is a cooperative dungeon-crawl card game built on Three Fold Pris
 - Focus Before (+1D6) and Focus After (+2)
 - Powers ("When I ___, I can ___")
 - Harm: 3 Hits per Side, Burdens, The Choice
-- Skill array: 3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0
+- Skill array: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0
 
 **What's new:**
 
@@ -60,7 +60,7 @@ Pre-made characters matter because:
 - Balanced party composition is important in a structured challenge game
 - Pick up and play — grab a character, read your cards, go
 
-**Custom characters** still work. Use the standard character creation rules from core TFP with the scenario's genre skill set. The skill array (3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0) keeps custom characters at the same power level as pre-mades.
+**Custom characters** still work. Use the standard character creation rules from core TFP with the scenario's genre skill set. The skill array (3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0) keeps custom characters at the same power level as pre-mades.
 
 ---
 
@@ -343,7 +343,7 @@ Players also start each scenario at full Power (3, or higher if increased by mil
 
 Harm works as in core TFP:
 
-- 3 Hit slots per Side (Physical, Mental, Social)
+- 3 Hit slots per Side (Physical, Mental, Social — Domain routes harm to these three)
 - Fill all 3 on a Side → Taken Out on that Side (can't use skills on that Side, Threat Track +2)
 - Burdens persist between scenarios within an arc
 - The Choice: when you'd take a 4th Hit on a Side, choose — accept a Burden, or be Taken Out

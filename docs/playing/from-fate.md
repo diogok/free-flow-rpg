@@ -48,9 +48,9 @@ Skills run **0 to +6** (starting array caps at +3, growth ceiling +6). A +1 on 2
 
 In Fate, aspects are a flat list: high concept, trouble, and three more of your choosing. In Three Fold Prism they're organized on a **3×3 grid** called the Prism — three **Folds** × three **Sides**.
 
-The three Folds are **Self** (who you are), **Bonds** (who you're tied to), and **Edge** (what bites you and what you've earned). The three Sides are **Physical**, **Mental**, and **Social**. Every permanent tag is a **Facet** and lives in one cell of that grid.
+The three Folds are **Self** (who you are), **Bonds** (who you're tied to), and **Edge** (what bites you and what you've earned). The four Sides are **Physical**, **Mental**, **Social**, and **Domain**. Every permanent tag is a **Facet** and lives in one cell of that grid.
 
-This is the biggest structural departure from Fate character design. Fate aspects float; Facets are slotted into a matrix that deliberately forces coverage of all three Sides. The 3×3 shape also feeds harm — see below.
+This is the biggest structural departure from Fate character design. Fate aspects float; Facets are slotted into a matrix that deliberately forces coverage of all four Sides. The grid shape also feeds harm — see below.
 
 Your **Trouble** Facet is still a Trouble in the Fate sense: it's the pre-built complication hook the GM is expected to lean on from session one. (Three Fold Prism calls offered complications **Risks**; Fate calls them **compels**. Same mechanic.)
 
@@ -102,9 +102,9 @@ See [Powers](../rules/powers.md).
 
 ## Skills: Pyramid Becomes a Fixed Array
 
-Fate's skill pyramid gives you a Great, two Good, three Fair, four Average. Three Fold Prism uses a genre-specific list of **eighteen skills** (six per Side) and a fixed starting array: **3 / 2 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0**.
+Fate's skill pyramid gives you a Great, two Good, three Fair, four Average. Three Fold Prism uses a genre-specific list of **sixteen skills** (four per Side) and a fixed starting array: **3 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0**.
 
-You have one peak (+3), four strong (+2), seven decent (+1), and six zeros. The zeros are deliberate — being untrained in six skills is fine, because your Facets can still carry scenes that touch them.
+You have one peak (+3), three strong (+2), six decent (+1), and six zeros. The zeros are deliberate — being untrained in six skills is fine, because your Facets can still carry scenes that touch them.
 
 Two things Fate players need to hear clearly:
 
@@ -119,11 +119,11 @@ See [Skills](../rules/skills.md).
 
 Fate gives you a stress track (usually 2–4 boxes) and a menu of consequences (mild / moderate / severe). Three Fold Prism restructures this in two big ways:
 
-**Harm is split across three Sides.** Physical, Mental, and Social each have their **own** 3-slot Hit track. A dragon's fire fills Physical. A mind-worm fills Mental. A courtroom humiliation fills Social. You can be a wreck in one Side and completely fine in another — there's no pooled stress.
+**All harm lands on one track.** A single 3-slot Hit track plus one Burden. A dragon's fire, a mind-worm's assault, and a courtroom humiliation all fill the same slots — the Side flavors the Hit's name and the Risks it generates, but the track is shared. (The [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod restores per-Side tracks if your table wants that asymmetry.)
 
-**Consequences are gated behind The Choice.** In Fate, you choose to take a consequence *instead* of stress. Here, you fill Hit slots until the fourth would-be Hit, and *then* you hit **The Choice**: go **Down** in that Side (you're out of it for the scene) or take a **Burden** (a lasting tag that persists across sessions).
+**Consequences are gated behind The Choice.** In Fate, you choose to take a consequence *instead* of stress. Here, you fill Hit slots until the fourth would-be Hit, and *then* you hit **The Choice**: go **Down** (you're out for the scene) or take a **Burden** (a lasting tag that persists across sessions).
 
-This means the early Hits are cheap and fast — no stop to negotiate consequence severity every time someone gets punched. The dramatic negotiation happens exactly once per Side, at The Choice.
+This means the early Hits are cheap and fast — no stop to negotiate consequence severity every time someone gets punched. The dramatic negotiation happens exactly once, at The Choice.
 
 Burdens are tags and work like any other tag: focusable, compellable, written in the fiction. Clearing them is a milestone reward.
 

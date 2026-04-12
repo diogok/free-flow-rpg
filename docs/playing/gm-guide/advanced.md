@@ -186,7 +186,7 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not inflicting harm outside of combat. A cutting insult is a Social Hit. A terrifying revelation is a Mental Hit. A public betrayal is a Social Hit. Harm happens in every kind of scene, not just fights.
 
-**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — write "Humiliated" on the sheet. When a player learns something horrifying, that's a Mental Hit — write "Shaken" on the sheet. Apply Hits wherever the fiction supports them, across all three Sides.
+**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — write "Humiliated" on the sheet. When a player learns something horrifying, that's a Mental Hit — write "Shaken" on the sheet. Apply Hits wherever the fiction supports them, across all four Sides.
 
 ---
 

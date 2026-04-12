@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across eighteen skills, and 3 Powers. The two Free Edge Fold slots are left blank -- they fill during play.
+Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Edge Fold slots are left blank -- they fill during play.
 
 These three know each other. They wouldn't call themselves friends, exactly -- they occupy adjacent orbits in the same mid-sized city. The journalist interviewed the cop once. The nurse treated the journalist's kid in the ER. The cop's partner used to date the nurse. They're connected by the ordinary threads that link people who live in the same place long enough.
 

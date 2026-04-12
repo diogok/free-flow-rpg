@@ -1,6 +1,6 @@
 # Cyberpunk Skills
 
-The eighteen skills for cyberpunk, organized by Side.
+The sixteen skills for cyberpunk, organized by Side.
 
 ---
 

@@ -1,6 +1,6 @@
 # Genres
 
-Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your eighteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is six per Side, eighteen total.
+Three Fold Prism is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your sixteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is four per Side, sixteen total.
 
 By default, every genre runs on **Standard** tone. Tables that want a different temperature can opt into the [Tone Dial mod](../rules/mods.md#tone-dial) (Heroic for forgiving recovery and safe focusing, or Hardcore for sticky wounds and dangerous focusing). The recommendations below are suggestions, not requirements.
 
@@ -136,11 +136,12 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 If none of the suggestions fit, build your own:
 
-1. **Name three Physical skills.** What do characters *do* with their bodies in this world?
-2. **Name three Mental skills.** What do characters *know* or *perceive*?
-3. **Name three Social skills.** How do characters *interact*?
-4. **Name two Resource Tracks.** What fuels the Powers in this world? The third track is named by each player.
-5. **Set the tone.** One or two words that capture how the world feels.
-6. **Optional**: Pick a [Tone Dial mod](../rules/mods.md#tone-dial) — Heroic for forgiving, Hardcore for harsh. Default is Standard.
+1. **Name four Physical skills.** What do characters *do* with their bodies in this world?
+2. **Name four Mental skills.** What do characters *know* or *perceive*?
+3. **Name four Social skills.** How do characters *interact*?
+4. **Name four Domain skills.** What does this world uniquely demand?
+5. **Name two Resource Tracks.** What fuels the Powers in this world? The third track is named by each player.
+6. **Set the tone.** One or two words that capture how the world feels.
+7. **Optional**: Pick a [Tone Dial mod](../rules/mods.md#tone-dial) — Heroic for forgiving, Hardcore for harsh. Default is Standard.
 
 The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.

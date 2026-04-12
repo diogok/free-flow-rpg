@@ -92,6 +92,6 @@ For temporary conditions that don't fill the Hit track (Stunned, Blinded, Fright
 
 ## Sides Live in Skills, Not Tracks
 
-Three Fold Prism organizes its skills by **Side** — Physical, Mental, Social — and the Side a Hit comes from informs how it gets named and which Risks it fuels. But all Hits land on the same single track.
+Three Fold Prism organizes its skills by **Side** — Physical, Mental, Social, and Domain — and the Side a Hit comes from informs how it gets named and which Risks it fuels. But all Hits land on the same single track. Domain skills route harm to Physical, Mental, or Social based on the fiction.
 
 If your table wants three independent harm tracks (one per Side, each with its own Burden), turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod.

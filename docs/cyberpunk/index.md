@@ -17,7 +17,7 @@ Characters are operators. Runners. Fixers. Street docs. They take jobs from peop
 
 ---
 
-## The Eighteen Skills
+## The Sixteen Skills
 
 | Physical | Mental | Social |
 |----------|--------|--------|
@@ -31,7 +31,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 ## Kit Contents
 
-- **[Skills](skills.md)** -- The 9 skill descriptions for cyberpunk
+- **[Skills](skills.md)** -- The 16 skill descriptions for cyberpunk
 - **[Sample Powers](powers.md)** -- Powers for four archetypes: Street Samurai, Netrunner, Fixer, Medtech
 - **[World Facets](world-facets.md)** -- Place, Faction, and Threat seeds for session zero
 - **[Sample Characters](characters.md)** -- Three complete starting characters
@@ -52,7 +52,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
    - 7 Facets written, 2 Free Edge slots left blank
 
 3. **Character Phase -- The Powers**
-   - Distribute skill array: 3 / 2 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0
+   - Distribute skill array: 3 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0
    - Name Resource Tracks: **RAM** · **Ammo** · *player names the third*
    - Write 3 Powers (use examples in this kit or invent your own) — each Power specifies which Resource it spends
    - Take 3 Focus tokens and 2 tokens per Resource Track (6 total)

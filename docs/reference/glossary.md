@@ -27,7 +27,7 @@
 | **Drive** | Bonds Fold. What drives you right now. Can change between sessions. |
 | **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
 | **Free Facet** | Edge Fold (×2). Anything — item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 9 Skills, 3 Powers, the Hit track, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 16 Skills, 3 Powers, the Hit track, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
 
 ---
 
@@ -78,8 +78,8 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a tag** — cannot be focused or compelled. |
-| **Side** | A domain of action and (by default) flavor of harm. Three Sides: **Physical**, **Mental**, **Social**. Each Side has six skills. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side also has its own harm track. |
-| **Skill Array** | Starting allocation: 3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0 across eighteen skills. |
+| **Side** | A domain of action and (by default) flavor of harm. Four Sides: **Physical**, **Mental**, **Social**, **Domain**. Each Side has four skills. Domain skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each harm Side also has its own track. |
+| **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
 | **Practiced (+2)** | Reliable under pressure. You do this regularly. |

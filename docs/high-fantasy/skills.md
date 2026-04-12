@@ -1,6 +1,6 @@
 # High Fantasy Skills
 
-The eighteen skills for high fantasy, organized by Side.
+The sixteen skills for high fantasy, organized by Side.
 
 ---
 

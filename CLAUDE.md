@@ -23,7 +23,7 @@ All canonical content lives in `docs/`, organized for mkdocs:
 | Tag (umbrella: anything that can be focused/compelled) | — |
 | Facet (character identity tag) | ~~Aspect~~ |
 | Fold (Self, Bonds, Edge) | — |
-| Side (Physical, Mental, Social) | ~~Pillar, Domain~~ |
+| Side (Physical, Mental, Social, Domain) | ~~Pillar~~ |
 | Spark (temporary tag) | ~~Advantage, Edge~~ |
 | Focus (noun: currency) | ~~AP, EP, Fate Points~~ |
 | Focus (verb: channel a tag) | ~~Invoke~~ |
@@ -73,7 +73,7 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 
 **Class naming convention** (documented in `common.css` header):
 - `.facet`, `.facet-label`, `.facet-input` — form field blocks
-- `.side--physical`, `.side--mental`, `.side--social` — Side modifiers
+- `.side--physical`, `.side--mental`, `.side--social`, `.side--domain` — Side modifiers
 - `.hit-*`, `.skill-*`, `.token-*`, `.power-*` — prefixed by system concept
 - `.rules-box`, `.rules-box__title` — reference text blocks
 - BEM-like: `block--modifier` or `block__element`
@@ -82,6 +82,7 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 - Physical / Skills & Powers: Burnt Orange `#C4572A`
 - Mental / Character Facets: Deep Blue `#2B5EA7`
 - Social / World Facets: Forest Green `#2D7D4F`
+- Domain: Purple `#7B2D8E`
 - Moves / Sparks: Deep Teal `#1B6B6D`
 - The Choice: Red `#DC2626`
 - Burdens: Dark Red `#991B1B`
@@ -92,5 +93,5 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 
 ## Open Design Questions
 
-- Skill array: alternatives to 3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0?
+- Skill array: alternatives to 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0?
 - Vehicle/companion rules

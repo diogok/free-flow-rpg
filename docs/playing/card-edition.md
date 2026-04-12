@@ -29,7 +29,7 @@ If you've already read the core rules, everything here will be familiar. This gu
 - [ ] **Genre Suggestion cards** (6+): pre-printed genre options, plus blanks
 - [ ] **World tag cards** (3): A Place Everyone Knows, A Faction That Matters, A Threat or Mystery
 - [ ] **Facet cards** per player (9 each): Trait, Role, Root, World Bond, Drive, Party Bond, Trouble, two blank Free Facet cards
-- [ ] **Skill cards**: sorted by Side (Physical, Mental, Social) and rating (+1, +2, +3). Keep +4 and +5 stored — those come at milestones
+- [ ] **Skill cards**: sorted by Side (Physical, Mental, Social, Domain) and rating (+1, +2, +3). Keep +4 and +5 stored — those come at milestones
 - [ ] **Blank Power cards** (3 per player)
 - [ ] **Skill Allocation Guide** card (1, shared)
 - [ ] **Power Reference** card (1, shared)
@@ -112,7 +112,7 @@ Each card has a prompt printed on it — the player reads it, writes their answe
 ### Character Phase — Skills and Powers
 
 1. **Place the Skill Allocation Guide** card in the center.
-2. Players assign the array **3/2/2/2/2/1/1/1/1/1/1/1/0/0/0/0/0/0** across their eighteen skills.
+2. Players assign the array **3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0** across their sixteen skills.
 3. **Hand each player the matching Skill cards** — one card per skill at its assigned rating. Players write the skill name on each card.
 4. **Place the Power Reference** card on the table. Deal **3 blank Power cards** to each player.
 5. Players write their Powers using the "When I ___, I can ___" template.

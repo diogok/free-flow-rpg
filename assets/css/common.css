@@ -6,8 +6,8 @@
    NAMING CONVENTIONS:
    - .facet, .facet-label, .facet-subtitle, .facet-input
      Form field blocks for writeable character data.
-   - .side, .side--physical, .side--mental, .side--social
-     Columns representing the three Sides (Physical/Mental/Social).
+   - .side, .side--physical, .side--mental, .side--social, .side--domain
+     Columns representing the four Sides (Physical/Mental/Social/Domain).
    - .hit-*, .skill-*, .token-*, .power-*, .spark-*
      Prefixed by system concept.
    - .rules-box, .rules-box__title
@@ -39,6 +39,8 @@
   --ment-mid: #8EADE8;
   --soci: #2D7D4F;
   --soci-mid: #8EE8AD;
+  --domain: #7B2D8E;
+  --domain-mid: #C09BCC;
 
   /* Accent colors */
   --teal: #1B6B6D;
@@ -253,7 +255,7 @@ body {
   margin-bottom: 1.5mm;
 }
 
-/* --- Side (Physical / Mental / Social) --------------------- */
+/* --- Side (Physical / Mental / Social / Domain) ------------ */
 .side {
   border: .4mm solid var(--faint);
   border-radius: 2.5mm;
@@ -271,6 +273,10 @@ body {
 
 .side--social {
   border-color: var(--soci-mid);
+}
+
+.side--domain {
+  border-color: var(--domain-mid);
 }
 
 .side__title {
@@ -298,6 +304,11 @@ body {
 .side--social .side__title {
   color: var(--soci);
   border-color: var(--soci);
+}
+
+.side--domain .side__title {
+  color: var(--domain);
+  border-color: var(--domain);
 }
 
 .side__bottom {
@@ -373,6 +384,10 @@ body {
 
 .hit-check--social {
   border-color: var(--soci);
+}
+
+.hit-check--domain {
+  border-color: var(--domain);
 }
 
 .hit-num {

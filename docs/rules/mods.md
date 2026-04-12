@@ -49,7 +49,7 @@ By default, harm fills a single track of three Hits and one Burden. This mod spl
 
 This mod adds tracking and creates richer asymmetric situations. Pick it for tables that want each Side to be its own pressure point — the diplomat who's mentally sharp but socially ruined; the warrior who's bleeding but fierce.
 
-The Sides themselves still exist in default play: they organize the eighteen skills, they describe what kind of harm a Hit is (Bleeding vs. Doubted), and they shape compels. This mod is what changes when *tracking* harm by Side rather than pooling it.
+The Sides themselves still exist in default play: they organize the sixteen skills, they describe what kind of harm a Hit is (Bleeding vs. Doubted), and they shape compels. This mod is what changes when *tracking* harm by Side rather than pooling it.
 
 ---
 
