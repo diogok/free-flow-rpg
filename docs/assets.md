@@ -14,7 +14,7 @@ Everything you need to play Three Fold Prism at the table. Open any sheet in you
 ## Reference
 
 [Player Reference](assets/reference/player-reference-a4.html){target=_blank} · [PDF](assets/pdf/player-reference-a4.pdf){target=_blank}
-:   All nine Moves (5 Actions + 4 Reactions), Focus timing, Sparks, Harm & Healing, and economy tips. Lives next to your character sheet.
+:   All ten Moves (5 Actions + 5 Reactions), Focus timing, Sparks, Harm & Healing, and economy tips. Lives next to your character sheet.
 
 [GM Reference](assets/reference/gm-reference-a4.html){target=_blank} · [PDF](assets/pdf/gm-reference-a4.pdf){target=_blank}
 :   Difficulty table, Risk guide, NPC building (6 tiers: Mook/Hitter/Tank/Talker/Supporter/Boss), Popcorn Initiative, scene pacing, and session structure. Behind the screen.

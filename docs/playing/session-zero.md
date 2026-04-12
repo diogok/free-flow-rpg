@@ -440,7 +440,7 @@ Powers take the longest of any step in this Phase. Players want to get these rig
 
 #### What to Say
 
-> "Take 3 Focus tokens and 2 tokens for each of your three Resource Tracks — 6 Resource tokens total. Keep them visible in front of you."
+> "On the Focus track on your sheet, bold the first 3 circles — that's your starting Focus. It resets to that number each session. Then take 2 tokens for each of your three Resource Tracks — 6 Resource tokens total. Keep them visible in front of you."
 >
 > "Focus is your narrative fuel. You spend it to Focus your Facets — to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
 >

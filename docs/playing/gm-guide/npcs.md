@@ -11,7 +11,7 @@ The disposable threat. Guards, grunts, wildlife, minor obstacles. A Mook goes do
 The dangerous individual. An assassin, a skilled duelist, a pack alpha. A Hitter can't take much punishment, but that +4 skill and 1 Power mean they hit hard. Use Hitters as the "mini-boss" in a scene — the one enemy that demands respect. Two or three Hitters alongside a Mob of Mooks is a classic fight structure.
 
 **Tank** (2 Facets, +4/+2, 3 Hits + Burden, 1 Power, 1 Focus)
-The wall. A heavily armored knight, a cybernetic enforcer, a creature that just won't die. Tanks get The Choice, which means they can take a Burden and keep fighting. Use Tanks when you want a fight that lasts — when the players need to wear something down. A Tank holding a chokepoint while Mooks flank is a great tactical scenario.
+The wall. A heavily armored knight, a cybernetic enforcer, a creature that just won't die. Tanks get a Burden slot, which means they can take a Burden and keep fighting. Use Tanks when you want a fight that lasts — when the players need to wear something down. A Tank holding a chokepoint while Mooks flank is a great tactical scenario.
 
 **Talker** (3 Facets, +4/+3, 2 Hits, 1 Power, 2 Focus)
 The social threat. A politician, a cult leader, a con artist, an information broker. Talkers have 3 Facets and 2 Focus, which means they're focusing almost every roll in a social encounter. They're not physically tough — 2 Hits and they're Down — but in their element, they're formidable. Use Talkers for investigation scenes, negotiations, and any situation where words are weapons. A Talker is often more dangerous than a Hitter because they attack the Social Side, where most PCs are weakest.

@@ -24,7 +24,7 @@ If you've already read the core rules, everything here will be familiar. This gu
 ### Cards to Sort and Stack
 
 - [ ] **Reference cards** (3): Welcome, The Roll, Tags & Facets
-- [ ] **Move cards** (9): 5 Actions (Overcome, Set Up, Declare, Take a Risk, Use a Power) + 4 Reactions (Focus, Succeed at a Cost, Help a Friend, Accept/Decline a Risk)
+- [ ] **Move cards** (10): 5 Actions (Overcome, Set Up, Declare, Take a Risk, Use a Power) + 5 Reactions (Focus, Succeed at a Cost, Help a Friend, Accept/Decline a Risk, Concede)
 - [ ] **Safety tool cards** (3): CATS, X Card, Script Change
 - [ ] **Genre Suggestion cards** (6+): pre-printed genre options, plus blanks
 - [ ] **World tag cards** (3): A Place Everyone Knows, A Faction That Matters, A Threat or Mystery

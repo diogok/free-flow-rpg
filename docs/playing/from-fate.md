@@ -20,7 +20,7 @@ This page is not a pitch to leave Fate. Fate is excellent at what it does, and m
 | Boost | **Spark** | Temporary tag, slightly more structured |
 | Create an Advantage | **Set Up** | Creates a Spark |
 | Stress | **Hit** (1st–3rd slot) | Three separate tracks |
-| Consequence | **Burden** | Taken at **The Choice**, not earlier |
+| Consequence | **Burden** | Taken at the **4th Hit**, not earlier |
 | Refresh | **Starting Focus / Starting Power** | Two numbers instead of one |
 | Milestone | **Milestone** | Same name, axis choice is different |
 | Skill / Approach | **Skill** | 2D6 + skill, not 4dF + skill |
@@ -115,15 +115,15 @@ See [Skills](../rules/skills.md).
 
 ---
 
-## Stress and Consequences Become Hits, Burdens, and The Choice
+## Stress and Consequences Become Hits, Burdens, and the 4th Hit
 
 Fate gives you a stress track (usually 2–4 boxes) and a menu of consequences (mild / moderate / severe). Three Fold Prism restructures this in two big ways:
 
 **All harm lands on one track.** A single 3-slot Hit track plus one Burden. A dragon's fire, a mind-worm's assault, and a courtroom humiliation all fill the same slots — the Side flavors the Hit's name and the Risks it generates, but the track is shared. (The [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod restores per-Side tracks if your table wants that asymmetry.)
 
-**Consequences are gated behind The Choice.** In Fate, you choose to take a consequence *instead* of stress. Here, you fill Hit slots until the fourth would-be Hit, and *then* you hit **The Choice**: go **Down** (you're out for the scene) or take a **Burden** (a lasting tag that persists across sessions).
+**Consequences are gated behind the 4th Hit.** In Fate, you choose to take a consequence *instead* of stress. Here, you fill Hit slots until the fourth would-be Hit, and *then* you're **out for the scene** and take a **Burden** — a lasting tag that persists across sessions. No choice — the 4th Hit breaks you. If you want to avoid that fate, you can **Concede** before it lands (a Reaction move available at 1+ Hits): walk away from the scene, no Burden, but the opposition wins this moment.
 
-This means the early Hits are cheap and fast — no stop to negotiate consequence severity every time someone gets punched. The dramatic negotiation happens exactly once, at The Choice.
+This means the early Hits are cheap and fast — no stop to negotiate consequence severity every time someone gets punched. The dramatic moment happens at the 4th Hit — and the smart player Concedes before it arrives.
 
 Burdens are tags and work like any other tag: focusable, compellable, written in the fiction. Clearing them is a milestone reward.
 
@@ -193,7 +193,7 @@ If it needs a rule, the rule is almost always "make it a tag." This is intention
 
 **"I'll create an advantage so my ally gets free invokes."** You get one free focus at Spark creation, not a stack. The rest cost Focus tokens like any other tag.
 
-**"Consequences are a menu I pick from when I'm hit."** The menu is gone until you hit The Choice. Early Hits are just slots — no negotiation, no naming. Burdens only appear at the fourth Hit.
+**"Consequences are a menu I pick from when I'm hit."** The menu is gone. Early Hits are just slots — no negotiation. The Burden lands automatically at the 4th Hit. If you see it coming, Concede before it arrives.
 
 **"My high concept tells me what I do; my trouble tells me what bites me."** That maps cleanly: your Role Facet covers high concept, and your Trouble Facet does the biting. Everything else on the 3×3 grid is new real estate you don't get in Fate — use it.
 

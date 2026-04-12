@@ -48,7 +48,7 @@ Heroic Tone mod restores full scene-clearing for tables that want it.
 
 ## Three Hits, Five Powers
 
-The Hit track was reduced back to three from five. Three Hits keeps encounters tense — every Hit matters, and The Choice arrives quickly. With one Hit clearing per scene, three slots mean characters carry real risk into every conflict. Five Powers gives room for character identity to develop over a campaign without running out of slots.
+The Hit track was reduced back to three from five. Three Hits keeps encounters tense — every Hit matters, and the 4th Hit arrives quickly. With one Hit clearing per scene, three slots mean characters carry real risk into every conflict. Five Powers gives room for character identity to develop over a campaign without running out of slots.
 
 ---
 

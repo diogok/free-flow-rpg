@@ -5,7 +5,7 @@
 Three Fold Prism's default harm system is a single Hit track of three slots plus one Burden slot. Every character has the same shape:
 
 ```
-HITS:    [ 1 ] [ 2 ] [ 3 ]   →   THE CHOICE
+HITS:    [ 1 ] [ 2 ] [ 3 ]   →   4TH HIT: OUT + BURDEN
 BURDEN:  ___
 ```
 
@@ -31,29 +31,29 @@ The Side flavors the Hit; the slot is the same. Pick the Side that fits the sour
 
 ---
 
-## Running The Choice
+## Running the 4th Hit
 
-When all three slots are full and another Hit would land, they face **The Choice**:
-
-> **DOWN + BURDEN** — They go down for the rest of the scene and take a Burden, a lasting wound that persists between sessions until the fiction clears it.
->
-> **OUT OF SCENE** — They take themselves out of the scene by their own choice. They walk off, retreat, fall back, get separated. They return later, no Burden.
+When all three slots are full and another Hit would land, the character is **out for the scene** and takes a **Burden** — a lasting wound that persists between sessions until the fiction clears it. There is no choice here. The 4th Hit breaks you.
 
 This is one of the most dramatic moments in the game. Don't rush it.
 
-**Slow down.** Describe what just happened. "The blow lands and you feel something inside give. You're still on your feet, but barely. The world is graying out at the edges."
+**Slow down.** Describe what just happened. "The blow lands and you feel something inside give. You're still on your feet, but barely. The world is graying out at the edges. And then you're not on your feet anymore."
 
-**Make both options vivid.**
+**Name the Burden vividly.** "'Broken Ribs.' 'Trust Issues.' 'Disgraced.' Whatever fits. The wound persists between sessions and clears only through fiction. This scar is part of who you are now."
 
-> "You can take **Down + Burden** — you're out for the rest of this scene and you carry a lasting wound. 'Broken Ribs.' 'Trust Issues.' 'Disgraced.' Whatever fits. The wound persists between sessions and clears only through fiction.
->
-> Or you can go **Out of Scene** — you bow out by your own choice. Maybe you're dragged out by an ally. Maybe you slip into the alley before the next blow lands. Maybe the fight just ends for you. You return in the next scene or whenever the story allows. No Burden."
+**If they already carry the Burden**, say it simply: "You already carry 'Chronic Pain.' The Burden slot is full. This Hit means your character is **lost** — death, ruin, exile, oblivion, whatever the fiction demands." Give it the gravity it deserves.
 
-**Let the player choose.** Don't pressure them either way. The Burden is dramatic and lasting — it shapes the next sessions. Out of Scene is the player saying "my character bows out before they break." Both are good choices.
+The "lost" outcome is the system's last resort. It exists so the Burden has weight — the player walked into danger carrying a lasting wound. It does not come up often. When it does, give the table a moment.
 
-**If they already carry the Burden**, there is no choice. Say it simply: "You already carry 'Chronic Pain.' The Burden slot is full. If this Hit lands, your character is **lost** — death, ruin, exile, oblivion, whatever the fiction demands. Last chance to find another way out of this. What do you do?"
+## Running Concede
 
-The "lost" outcome is the system's last resort. It exists so the Burden has weight — the player chose it once, and chose to keep walking into danger anyway. It does not come up often. When it does, give it the gravity it deserves.
+Concede is the player's escape hatch. At any point with 1 or more Hits, a player can walk away from the scene before taking the next Hit. They're gone for the rest of the scene — no Burden — but the opposition gets what they wanted in this moment.
+
+**Don't punish Conceding.** Conceding is a smart, dramatic choice. The diplomat who leaves the negotiation before being humiliated further, the fighter who retreats before the killing blow — these are character-defining moments. The cost is narrative: the enemy wins this round.
+
+**Make the opposition's victory concrete.** When a player Concedes, tell them what the opposition gains. "The assassin escapes into the crowd. The merchant prince gets his terms. The interrogator walks away with the information." The player chose to avoid the Burden, and the price is the fiction moving against them.
+
+**Remind players it exists.** At 3 Hits, before the next roll that could land harm, say: "You're at three Hits. If this one lands, you're out and you take a Burden. You can Concede now — walk away, no Burden, but the opposition wins this moment. What do you do?"
 
 ---
 
@@ -63,7 +63,7 @@ The Burden isn't just a mechanical penalty — it's a tag, which means it's alwa
 
 **Work the Burden into the fiction.** Reference it when it's relevant. When the character with "Chronic Pain" tries to sprint, mention the pain flaring up — even if you're not offering a Risk on it. The Burden exists in every scene, not just when it's mechanically convenient.
 
-**Offer Risks on the Burden.** This is one of the most reliable Risk hooks in the game. A Burden Risk feels earned because the player chose the Burden over taking themselves out of the scene. They opted into this story, and now the story is delivering.
+**Offer Risks on the Burden.** This is one of the most reliable Risk hooks in the game. A Burden Risk feels earned because the player didn't Concede before the 4th Hit landed. They pushed into danger and now carry the scar. The story is delivering.
 
 **Make clearing the Burden feel like an achievement.** Under [Hardcore Tone](../../rules/mods.md#hardcore-tone), clearing a Burden can be a quest in itself. Finding the healer, gathering the components, traveling to the sacred spring — the Burden becomes a plot thread.
 
@@ -79,7 +79,7 @@ When you describe a non-physical Hit, name it from the fiction:
 - A character sees something that breaks their understanding of the world → "Shaken" hits the track.
 - The character is lied to and believes it → "Deceived" hits the track.
 
-These work like sword wounds. They're tags. They count toward The Choice. They can be focused. The GM can offer Risks on them. The system doesn't care that nothing physical happened — harm is harm.
+These work like sword wounds. They're tags. They count toward the 4th Hit. They can be focused. The GM can offer Risks on them. The system doesn't care that nothing physical happened — harm is harm.
 
 ---
 

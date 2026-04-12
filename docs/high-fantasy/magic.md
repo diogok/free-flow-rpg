@@ -86,7 +86,7 @@ Faith magic is the most reliable tradition. Where arcane magic is flexible and n
 *Type: Custom effect. Use: Combat. The paladin's signature move. An ally takes a Hit — you spend 1 Resource and take it instead. The Hit still happens, just on your track. Works on any Side: you can absorb a Physical blow, share a Mental burden, or take the social fallout for someone else.*
 
 **Revive the Fallen** — "When I pray over a Downed ally, I can bring them back with one Hit cleared."
-*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who chose Down on The Choice can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Resource) but worth every point.*
+*Type: Custom effect. Use: Combat. The emergency resurrection. An ally who was taken out by the 4th Hit can be brought back into the fight. They return with one Hit cleared but all others remaining. This is the Power that turns a near-TPK into a dramatic comeback — expensive (1 Resource) but worth every point.*
 
 ---
 

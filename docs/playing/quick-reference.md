@@ -120,7 +120,7 @@ Same cost, same token. Both asymmetric by design.
 
 ### Moves — Actions and Reactions
 
-Five Actions you initiate. Four Reactions you do in response. Listed from the player's point of view.
+Five Actions you initiate. Five Reactions you do in response. Listed from the player's point of view.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
@@ -128,7 +128,7 @@ Five Actions you initiate. Four Reactions you do in response. Listed from the pl
 | **Set Up** — create a Spark. Power = auto; skill = roll. First focus free. | **Succeed at a Cost** — when you miss, take success with a price (or refuse). |
 | **Declare** *(1 Focus)* — make a fact true from a tag. | **Help a Friend** — spend your turn → +1 to an ally's next roll. Max **+3**. |
 | **Take a Risk** — volunteer a complication on your own tag → **+1 Focus**. | **Accept or Decline a Risk** — GM offers a complication on a tag. Accept → **+1 Focus**. Decline → **−1 Focus**. |
-| **Use a Power** *(1 Resource)* — effect is whatever the Power says. | |
+| **Use a Power** *(1 Resource)* — effect is whatever the Power says. | **Concede** — at 1+ Hits, walk away from the scene. No Burden, but the opposition wins. |
 
 ### Tags
 
@@ -145,15 +145,14 @@ Temporary tags created by Set Up. Write where everyone can see them. **Place 1 F
 ### Harm — One Track, Three Hits
 
 ```
-HITS:    [ 1 ]  [ 2 ]  [ 3 ]   →   THE CHOICE
+HITS:    [ 1 ]  [ 2 ]  [ 3 ]   →   4TH HIT: OUT + BURDEN
 BURDEN:  ___
 ```
 
 - **Take a Hit** → fill the next open slot and name it. The Hit is now a tag (focusable, compellable).
-- **4th Hit** → face **The Choice**:
-    - **DOWN + BURDEN** — out for the scene; take a lasting wound that persists between sessions.
-    - **OUT OF SCENE** — bow out by your own choice. You return later, no Burden.
-- **Already carry the Burden?** → no choice, you're **lost**. Last resort.
+- **4th Hit** → you're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions.
+- **Already carry the Burden?** → the character is **lost**. Last resort.
+- **Concede** *(Reaction)* → at 1+ Hits, walk away before taking another. No Burden, but the opposition wins this moment.
 
 *Three independent harm tracks (one per Side) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
 
@@ -183,7 +182,7 @@ BURDEN:  ___
 |------|:---:|:---:|:---:|:---:|:---:|---|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | Has 1 Power |
-| **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets The Choice |
+| **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Facet-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1; solo +1)** |

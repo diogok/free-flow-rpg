@@ -285,25 +285,25 @@ If negotiation fails or the party chooses force, Ser Vael fights. She is a Boss 
 - **Multiple Sides in play**: Physical harm from her blade, Mental harm from the crown, and Social harm if she turns her rhetoric against the party ("You call yourselves heroes? You would kill a grieving woman to save a few trees?").
 - **Boss Focus economy**: Vael has 3 Focus and 5 Facets. She should focus aggressively — "My King Deserved Better" on attack rolls, "Grief-Forged Resolve" on defense. The players should feel the pressure of a Boss who hits hard and resists everything.
 - **Spark warfare**: The "Crown's Whisper" Scene Facet is in play. Vael can focus it. The party should counter with their own Sparks — Battle Cry's "Shaken," Ward of Shielding's "Warded," anything they set up.
-- **The Choice**: Vael has 3 Hits + Burden. She gets The Choice. If the party pushes her to it, she can choose Down (Physical — collapses, the fragment still active) or Burden (she keeps fighting but is diminished). Either way, the fragment is still attached and still draining the land.
+- **The 4th Hit**: Vael has 3 Hits + Burden. If the party pushes her to the 4th Hit, she's out for the scene and takes a Burden (collapses, the fragment still active). The fragment is still attached and still draining the land.
 
 **Path C: Destroy the Fragment (Mixed challenge)**
 
 Whether Vael is talked down, subdued, or somewhere in between, the fragment must be dealt with. Removing it requires either Vael's willing cooperation (from Path A) or magical/divine intervention (from Path B).
 
-- **Arcane roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 Power for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make The Choice feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
+- **Arcane roll** (difficulty 12 — Hard) to shatter the fragment. This is the kind of roll that demands stacking: Arcane Bolt (1 Power for +2), focus "Graduate of the Silver Tower" (1 Focus for +1D6 before or +2 after), maybe a Help from Caelen (+1). The difficulty is high enough to make the 4th Hit feel possible — if Mirael is already carrying Hits, pushing hard here risks everything.
 - **Faith roll** (difficulty 12) to sanctify the fragment and neutralize it without destroying it. Safer for Vael but leaves the fragment intact and the Order will demand custody. Good for a character with Faith and a World Bond to the Order.
 - **Nature roll** (difficulty 12) to channel the Thornwood's power through the fragment, reversing the Blight. Caelen's path — the forest reclaims what was stolen. Dramatically satisfying but requires the forest's cooperation (focus the Thornwood World Facet).
 
-#### The Choice
+#### The 4th Hit
 
-At least one character should realistically face The Choice during Act 3. The GM can engineer this through:
+At least one character should realistically face the 4th Hit during Act 3. The GM can engineer this through:
 
-- **Accumulated Hits**: If a character took 2 Hits in the wolf fight and hasn't healed them (or healed only one), they enter Act 3 with 1-2 Hits already. Two more in the Boss fight triggers The Choice.
+- **Accumulated Hits**: If a character took 2 Hits in the wolf fight and hasn't healed them (or healed only one), they enter Act 3 with 1-2 Hits already. Two more in the Boss fight triggers the 4th Hit.
 - **Cross-Side pressure**: The crown fragment deals Mental harm even to characters who are physically fine. A character with good Physical defense but weak Mental defense (like Aldric with Arcane +0 and no Mental Facets to focus) is particularly vulnerable.
-- **Big Hits**: If a character fails a roll against Vael by 4+, they take two Hits at once. On a character who already has one Hit, that is the third slot — one more and it is The Choice.
+- **Big Hits**: If a character fails a roll against Vael by 4+, they take two Hits at once. On a character who already has one Hit, that is the third slot — one more and they face the 4th Hit.
 
-The GM should not force The Choice, but should not pull punches either. If it happens, play it. It is the most dramatic moment in the system.
+The GM should not force the 4th Hit, but should not pull punches either. If it happens, play it. It is the most dramatic moment in the system. Remind players they can Concede at 3 Hits to walk away before it lands.
 
 #### Resolution
 
@@ -533,7 +533,7 @@ This scenario is designed to exercise every major Three Fold Prism mechanic. Use
 | **Sparks (Scene Facets)** | Every location has 2-3 pre-built Scene Facets |
 | **Cross-Side harm** | Corrupting Bite (Physical attack, Mental harm), Crown's Wrath (Arcane attack, Mental harm), Vael's rhetoric (Social Side, Social harm against physically-focused characters) |
 | **Healing** | Mid-scene via Powers (Second Wind, Healing Touch if a player has it), post-scene via [Heroic Tone mod](../rules/mods.md#heroic-tone), Wynn's satchel consumable |
-| **The Choice** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
+| **The 4th Hit** | Vael has it built in (3 + Burden); engineered for at least one PC through accumulated Hits |
 | **Focus before/after asymmetry** | Wolf fight and Vael fight both present rolls where the choice between +1D6 and +2 matters |
 | **Power economy** | 3 Power, 3 Powers, per-scene recovery — players should feel the tension of choosing which Power to fire |
 | **Focus economy** | Starts at 3, accepted Risks refill it, failed rolls refill it — the cycle should be visible by mid-Act 2 |

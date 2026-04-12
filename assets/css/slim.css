@@ -87,18 +87,46 @@
   gap: 1.5mm 3mm;
   border: .3mm solid var(--faint);
   border-radius: 2mm;
-  padding: 2.5mm;
+  padding: 2mm 2.5mm;
 }
 
 .skills-grid .side__title {
   font-size: 7.5pt;
   margin-bottom: 1mm;
-  padding-bottom: 1mm;
+  padding-bottom: .5mm;
+}
+
+.skills-grid .skill-row {
+  padding: 1mm 0;
 }
 
 /* --- Power overrides -------------------------------------- */
 .slim-page .power-box   { border-color: #C49A2A; }
+.slim-page .power-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: .5mm;
+}
+
 .slim-page .power-label { font-size: 6.5pt; color: #C49A2A; }
+
+.slim-page .power-cost-row {
+  display: flex;
+  align-items: baseline;
+  gap: .5mm;
+}
+
+.slim-page .power-cost-label {
+  font-size: 5.5pt;
+  color: #C49A2A;
+}
+
+.slim-page .power-cost-input {
+  border-bottom: .15mm solid #C49A2A;
+  min-width: 18mm;
+  min-height: 3.5mm;
+}
 .slim-page .power-field-row {
   display: flex;
   align-items: center;
@@ -236,6 +264,12 @@
 .slim-page .hit-row,
 .slim-page .skill-row      { border-bottom: none; }
 .slim-skills .side          { padding: 3.5mm 2.5mm 3.5mm 1.5mm; }
+
+/* --- Compact token dots ----------------------------------- */
+.slim-page .token-dot          { width: 4mm; height: 4mm; border-width: .3mm; }
+.slim-page .token-dot--large   { width: 4.5mm; height: 4.5mm; }
+.slim-page .token-number       { width: 4.5mm; font-size: 5pt; }
+.slim-page .token-number--large { width: 4.5mm; font-size: 5pt; }
 
 /* --- Section spacing -------------------------------------- */
 .slim-page .section-title { margin-bottom: 2mm; }

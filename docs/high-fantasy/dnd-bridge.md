@@ -49,13 +49,13 @@ For bigger magical moments, you can spend **Focus** as a substitute for Power (1
 
 D&D gives you a single HP pool. When it hits 0, you're dying.
 
-Three Fold Prism uses one Hit track of three slots plus one Burden slot. When you take harm, you fill the next slot and name the Hit. At the 4th Hit, you face **The Choice** — take Down + Burden (out for the scene, lasting wound) or step Out of Scene (bow out by your own choice, return later, no Burden). If you already carry the Burden, the 4th Hit is the end.
+Three Fold Prism uses one Hit track of three slots plus one Burden slot. When you take harm, you fill the next slot and name the Hit. At the 4th Hit, you're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions. If you already carry the Burden, the 4th Hit means the character is **lost**. You can **Concede** before the 4th Hit lands — walk away, no Burden, but the opposition wins this moment.
 
 A sword wound names a Hit "Bleeding." A mind flayer's psychic assault names one "Shaken." A courtroom humiliation names one "Doubted." Same track, different flavor — and the kind of harm informs which Risks the GM can offer on it.
 
 Under the [Heroic Tone mod](../rules/mods.md#heroic-tone), all Hits clear at end of scene. You don't carry a slowly draining HP pool from fight to fight — you bounce back between encounters, and the drama comes from surviving the scene you're in. (Default Standard tone clears one Hit per scene — harm accumulates across sessions. Your table picks the dial.)
 
-If your table prefers the older split-track model (one harm track per Side, with The Choice triggered per Side), turn on the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod.
+If your table prefers the older split-track model (one harm track per Side, with the 4th Hit triggered per Side), turn on the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod.
 
 ---
 
@@ -100,7 +100,7 @@ Growth is slower and more meaningful than D&D levels. A character who has taken 
 
 ## Common Misconceptions from D&D Players
 
-**"I need a healer in the party."** Under the [Heroic Tone mod](../rules/mods.md#heroic-tone), all Hits clear at end of scene. You need in-scene healing only if someone is about to reach The Choice. It's valuable, not mandatory.
+**"I need a healer in the party."** Under the [Heroic Tone mod](../rules/mods.md#heroic-tone), all Hits clear at end of scene. You need in-scene healing only if someone is about to reach the 4th Hit. It's valuable, not mandatory.
 
 **"I'm useless outside combat because I'm a fighter."** Your Facets work everywhere. "Veteran of the Border Wars" is just as useful negotiating with a general as it is on the battlefield. Focus it for +1D6 or +2 on a Command roll. Your character's identity matters in every scene, not just fights.
 

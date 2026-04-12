@@ -2,7 +2,7 @@
 
 Moves are the verbs of Three Fold Prism — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
-There are **five Actions** and **four Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
+There are **five Actions** and **five Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
@@ -10,7 +10,7 @@ There are **five Actions** and **four Reactions**. You don't need to memorize th
 | [Set Up](#set-up) — *create a Spark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
 | [Declare](#declare) — *make a fact true* | [Help a Friend](#help-a-friend) — *give an ally +1* |
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
-| [Use a Power](#use-a-power) — *fire a Power* | |
+| [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
 
 The two pillars of the economy are still here. **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power. The framing changed; the math is identical.
 
@@ -119,4 +119,12 @@ Risks can target any tag in play: your Trouble, your Facets, your Hits, your Bur
 **You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 > **In other systems**, this kind of GM-offered or player-suggested complication is called a *compel*. Three Fold Prism uses **Risk** — same mechanic, framed as a fork the player can accept or refuse.
+
+### Concede
+
+When you have at least one Hit, you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits and no Burden. The opposition gets what they wanted in this moment.
+
+Concede is the pressure valve. A 4th Hit means you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding at 3 Hits lets you avoid that. But the cost is real: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
+
+You can Concede at any Hit count, not just 3. A character at 1 Hit might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
 

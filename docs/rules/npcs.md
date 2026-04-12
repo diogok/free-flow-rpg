@@ -6,7 +6,7 @@ NPCs come in six types, scaled by complexity and threat level.
 |------|--------|--------|------|-----|-----|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
-| **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets The Choice |
+| **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Facet-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1)** |

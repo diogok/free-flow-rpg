@@ -81,16 +81,14 @@ Players can avoid environmental Hits through their actions: moving to safety, br
 
 ---
 
-## The Choice: Making It Matter
+## The 4th Hit
 
-When a PC fills all three Hit slots and another would land, they face The Choice: **Down + Burden** or **Out of Scene**. This is one of the most dramatic moments in the game. Don't rush it.
+When a PC fills all three Hit slots and another would land, they're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions. This is one of the most dramatic moments in the game. Don't rush it.
 
-**Slow down.** Describe what just happened. "The spell slams into you, and for a moment everything goes white. You feel yourself slipping."
+**Slow down.** Describe what just happened. "The spell slams into you, and for a moment everything goes white. You feel yourself slipping. And then the ground."
 
-**Make both options vivid.** "You can take **Down + Burden** — you're out for the rest of this scene and you carry a lasting wound. 'Flashbacks.' 'Trust Issues.' 'Haunted.' Whatever fits. The wound persists between sessions and clears only through fiction. Or you can go **Out of Scene** — you bow out by your own choice. Maybe you slip into the alley before the next blow lands. Maybe an ally drags you out. Maybe the fight just ends for you. You return in the next scene or whenever the story allows. No Burden."
+**Name the Burden.** "'Flashbacks.' 'Trust Issues.' 'Haunted.' Whatever fits. The wound persists between sessions and clears only through fiction. This scar is part of the character now."
 
-**Let the player choose.** Don't pressure them either way. The Burden is dramatic and lasting. Out of Scene is the player saying "my character bows out before they break." Both are good choices.
+**If they already carry the Burden**, say it simply: "You already carry 'Chronic Pain.' The Burden slot is full. This Hit means your character is **lost** — death, ruin, exile, oblivion, whatever the fiction demands." Give it the gravity it deserves.
 
-**If they already carry the Burden**, there is no choice left. Say it simply: "You already carry 'Chronic Pain.' The Burden slot is full. If this Hit lands, your character is **lost** — death, ruin, exile, oblivion, whatever the fiction demands. Last chance to find another way out of this. What do you do?"
-
-The "lost" outcome is the system's last resort. Use it sparingly and reverently. It only applies to characters who already chose the Burden once.
+**Remind players about Concede.** At 3 Hits, before the next roll that could deal harm, say: "You're at three Hits. If this one lands, you're out and you take a Burden. You can Concede now — walk away, no Burden, but the opposition wins this moment." Concede is a Reaction move available at 1+ Hits. The smart time to use it is at 3, but it works at any Hit count if the fiction supports it.

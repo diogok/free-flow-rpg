@@ -10,7 +10,7 @@ Three Fold Prism has four Sides -- Physical, Mental, Social, Domain -- and a sin
 
 Worse, characters with Social and Mental skills feel irrelevant. The diplomat who took Charm +4 and Deception +3 never gets to shine if every threat is a sword. The investigator who built around Perception and Lore watches the fighters roll while they wait for a clue to show up.
 
-A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They offer Risks on player Facets. They deal Social Hits that fill the same track as Physical ones. A merchant prince who publicly humiliates a character can push them toward The Choice just as surely as an assassin with a knife.
+A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They offer Risks on player Facets. They deal Social Hits that fill the same track as Physical ones. A merchant prince who publicly humiliates a character can push them toward the 4th Hit just as surely as an assassin with a knife.
 
 Use all four Sides. That's what they're for.
 
@@ -115,7 +115,7 @@ Horror is where Mental harm shines. When characters encounter something that bre
 
 **Don't ask for a roll to avoid the fear.** The character sees what they see. The Hit happens because the fiction happened. A roll can determine whether the character pushes through the fear or freezes -- but the Hit is already written. This keeps horror visceral. You don't get to dodge a revelation.
 
-When the horror is ongoing -- a haunted house, a cursed forest, a ship where time runs wrong -- each new revelation can deal another Mental Hit. Three Mental Hits and the character faces The Choice: go Down (catatonic, screaming, fetal position) or take a Mental Burden ("Haunted," "Paranoid," "I Don't Sleep Anymore").
+When the horror is ongoing -- a haunted house, a cursed forest, a ship where time runs wrong -- each new revelation can deal another Mental Hit. Three Mental Hits and the next one is the 4th Hit: out for the scene and a Mental Burden ("Haunted," "Paranoid," "I Don't Sleep Anymore"). Or the player can Concede before it lands.
 
 ### Deception as Mental Harm
 
@@ -218,6 +218,6 @@ If the party succeeds at a cost, the seal holds -- but something came through be
 
 The most memorable encounters cross Sides. A fight in a throne room might deal Physical Hits from the guards and Social Hits from the king's condemnation. A horror investigation might deal Mental Hits from the revelations and Physical Hits from the collapsing building.
 
-When you mix Sides, track harm on the correct Side for each source. A character can be one Hit away from The Choice on Mental, fresh on Physical, and carrying a Social Hit from last session -- all at the same time. This is the system working as intended. Three independent harm tracks mean three independent pressure points.
+When you mix Sides, track harm on the correct Side for each source. A character can be one Hit away from the 4th Hit on Mental, fresh on Physical, and carrying a Social Hit from last session -- all at the same time. This is the system working as intended. Three independent harm tracks mean three independent pressure points.
 
 The Talker who fights alongside a Hitter is a terrifying combination. The Hitter deals Physical Hits. The Talker deals Social Hits. The party has to defend on two fronts with different skills. That's a fight worth remembering.

@@ -33,7 +33,7 @@
 
 ## Actions and Reactions
 
-The nine player verbs are split into Actions (you initiate) and Reactions (you respond). Five Actions, four Reactions.
+The ten player verbs are split into Actions (you initiate) and Reactions (you respond). Five Actions, five Reactions.
 
 ### Actions
 
@@ -53,6 +53,7 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss. |
 | **Help a Friend** | *Reaction.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
 | **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to a tag — a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
+| **Concede** | *Reaction.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no Burden — but the opposition gets what they wanted in this moment. The smart time to Concede is at 3 Hits, before the 4th Hit lands. |
 
 ### Risk (umbrella concept)
 
@@ -117,9 +118,8 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | Term | Definition |
 |------|-----------|
 | **Hit** | Harm that fills a slot in the Hit track. Written as a short description — becomes a tag immediately. Three slots; clear 1 per scene. Default: one shared track. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each Side has its own. |
-| **The Choice** | Triggered when a 4th Hit would land (all three slots full). Choose: **Down + Burden** (out for the scene; lasting wound) or **Out of Scene** (bow out by your own choice; return later, no Burden). |
-| **Down** | Out for the scene. Comes paired with the Burden as one half of The Choice. With [Three Sides of Harm](../rules/mods.md#three-sides-of-harm), Down is per Side — you lose only that Side's capabilities and keep the other two. |
-| **Out of Scene** | The system's escape hatch. Player-chosen withdrawal that avoids the Burden. The character returns later, in the next scene or whenever the fiction allows. |
+| **The 4th Hit** | Triggered when a 4th Hit would land (all three slots full). You're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions. If you already carry a Burden, the character is **lost**. |
+| **Concede** | *Reaction move.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no Burden — but the opposition gets what they wanted in this moment. |
 | **Burden** | A lasting wound that persists between sessions. One per character. A tag — can be focused and offered as a Risk. Clears through fiction. If a 4th Hit would land while you already carry the Burden, the character is **lost**. |
 | **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character with the Burden faces a 4th Hit. The system's last resort. |
 
@@ -154,7 +154,7 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 |------|-----------|
 | **Mook** | 1 Facet, +2 skill, 1 Hit → Down. Group into Mobs. |
 | **Hitter** | 2 Facets, +4/+2, 2 Hits → Down, 1 Power. |
-| **Tank** | 2 Facets, +4/+2, 3 Hits + Burden, 1 Power. Gets The Choice. |
+| **Tank** | 2 Facets, +4/+2, 3 Hits + Burden, 1 Power. Gets a Burden slot. |
 | **Talker** | 3 Facets, +4/+3, 2 Hits → Down, 1 Power. Facet-heavy. |
 | **Supporter** | 2 Facets, +3/+2, 2 Hits → Down, 1 Set Up Power. |
 | **Boss** | 5 Facets, +5/+4/+3/+2, 3 Hits + Burden, 2 Powers. **Players−1 actions per round** (min 1; solo +1). |
@@ -169,7 +169,7 @@ The nine player verbs are split into Actions (you initiate) and Reactions (you r
 | Term | Definition |
 |------|-----------|
 | **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and critical failure; **Hardcore** makes everything stickier and pushes critical success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
-| **Three Sides of Harm** | Restores the older split-track model: each Side gets its own Hit slots, its own Burden, and its own Choice. See [mod](../rules/mods.md#three-sides-of-harm). |
+| **Three Sides of Harm** | Restores the older split-track model: each Side gets its own Hit slots, its own Burden, and its own 4th Hit trigger. See [mod](../rules/mods.md#three-sides-of-harm). |
 | **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
 | **Surge** | Opt-in extra Action. Cost: 2 Resources + 1 Hit. Once per scene. See [mod](../rules/mods.md#surge). |

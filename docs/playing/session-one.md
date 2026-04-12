@@ -188,4 +188,4 @@ By the end of the first session, players should understand the core loop without
 - Risks are story offers, not penalties
 - Hits are tags — harm is fiction
 
-Everything else — Declare, Take a Risk, The Choice, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.
+Everything else — Declare, Take a Risk, the 4th Hit, Concede, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.

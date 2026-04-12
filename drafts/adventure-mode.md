@@ -13,7 +13,7 @@ Adventure Mode is a cooperative dungeon-crawl card game built on Three Fold Pris
 - Tags: Facets, Sparks, Hits, Burdens — all focusable and compellable
 - Focus Before (+1D6) and Focus After (+2)
 - Powers ("When I ___, I can ___")
-- Harm: 3 Hits per Side, Burdens, The Choice
+- Harm: 3 Hits per Side, Burdens, the 4th Hit, Concede
 - Skill array: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0
 
 **What's new:**
@@ -346,7 +346,7 @@ Harm works as in core TFP:
 - 3 Hit slots per Side (Physical, Mental, Social — Domain routes harm to these three)
 - Fill all 3 on a Side → Taken Out on that Side (can't use skills on that Side, Threat Track +2)
 - Burdens persist between scenarios within an arc
-- The Choice: when you'd take a 4th Hit on a Side, choose — accept a Burden, or be Taken Out
+- The 4th Hit: when you'd take a 4th Hit on a Side, you're out and take a Burden. Concede before it lands to walk away without a Burden
 
 ### Healing
 

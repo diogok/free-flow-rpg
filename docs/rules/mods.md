@@ -44,8 +44,8 @@ By default, harm fills a single track of three Hits and one Burden. This mod spl
 
 - Each Side has its own Hit slots (split the five across three Sides as your table prefers — e.g., 2/2/1 or 3/3/3).
 - Each Side has its own Burden slot, so up to three Burdens total.
-- The Choice triggers per Side: a 4th Hit on Mental triggers it for Mental specifically; Physical and Social are untouched.
-- Going **Down** in a Side means losing that Side's capabilities while keeping the other two — a Physical Down character can still talk and think; a Social Down character can still fight; a Mental Down character can still throw a punch.
+- The 4th Hit triggers per Side: a 4th Hit on Mental triggers it for Mental specifically; Physical and Social are untouched.
+- Going **out** in a Side means losing that Side's capabilities while keeping the other two — a Physical-out character can still talk and think; a Social-out character can still fight; a Mental-out character can still throw a punch.
 
 This mod adds tracking and creates richer asymmetric situations. Pick it for tables that want each Side to be its own pressure point — the diplomat who's mentally sharp but socially ruined; the warrior who's bleeding but fierce.
 

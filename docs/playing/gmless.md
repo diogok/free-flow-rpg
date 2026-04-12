@@ -2,7 +2,7 @@
 
 > *Same Prism, no Game Master. The deck pushes, the table responds.*
 
-Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all nine player moves work exactly as written. What changes is where compels come from and who narrates consequences.
+Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all ten player moves work exactly as written. What changes is where compels come from and who narrates consequences.
 
 The GM-less variant supports **2–5 players** for group play. A solo appendix with oracle tables is included at the end.
 
@@ -284,9 +284,9 @@ Everything not mentioned above works identically to GM mode:
 
 - The roll (2D6 + Skill vs. difficulty)
 - Focus and Power economies (start 3, cap 9)
-- All nine player moves (5 Actions + 4 Reactions)
+- All ten player moves (5 Actions + 5 Reactions)
 - Tags, Facets, Sparks, Hits, Burdens
-- Harm, healing, The Choice, being Down
+- Harm, healing, the 4th Hit, Concede
 - Milestones and character growth
 - Powers, skills, and the skill array
 - Card-based character sheets and tableaux

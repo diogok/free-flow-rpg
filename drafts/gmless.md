@@ -2,7 +2,7 @@
 
 > *Same Prism, no Game Master. The deck pushes, the table responds.*
 
-Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all seven player moves work exactly as written. What changes is where compels come from and who narrates consequences.
+Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all ten player moves work exactly as written. What changes is where compels come from and who narrates consequences.
 
 The GM-less variant supports **2–5 players** for group play. A solo appendix with oracle tables is included at the end.
 
@@ -26,7 +26,7 @@ Take a Risk already lets players self-compel. The Pressure Deck adds *external* 
 
 ## Tiered Moves
 
-The seven player moves naturally sort into three tiers. This framing isn't new rules — it names the economy pattern that already exists so players can see the self-regulating loop.
+The ten player moves naturally sort into three tiers. This framing isn't new rules — it names the economy pattern that already exists so players can see the self-regulating loop.
 
 ### Embrace (gain resources — accept trouble)
 
@@ -297,7 +297,7 @@ Everything not mentioned above works identically to GM mode:
 - Focus and Power economies (start 3, cap 9)
 - All seven player moves
 - Tags, Facets, Sparks, Hits, Burdens
-- Harm, healing, The Choice, being Down
+- Harm, healing, the 4th Hit, Concede
 - Milestones and character growth
 - Powers, skills, and the skill array
 - Card-based character sheets and tableaux

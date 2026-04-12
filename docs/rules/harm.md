@@ -7,7 +7,7 @@ Characters get hurt. Three Fold Prism handles harm with one Hit track — three 
 Every character has **three Hit slots** plus a single **Burden** slot.
 
 ```
-HITS:    [ 1 ] [ 2 ] [ 3 ]   →   THE CHOICE
+HITS:    [ 1 ] [ 2 ] [ 3 ]   →   4TH HIT: OUT + BURDEN
 BURDEN:  ___
 ```
 
@@ -23,15 +23,17 @@ The Burden persists between sessions and clears only through fiction.
 
 For tables that want a different pace, the [Tone Dial](mods.md#tone-dial) mod offers Heroic (all Hits clear at end of scene) and Hardcore (no free clearing at all — treatment only).
 
-## The Choice
+## The 4th Hit
 
-When all three slots are full and another Hit would land, you face **The Choice**:
+When all three slots are full and another Hit would land, you're **out for the scene** and you take a **Burden** — a lasting wound that persists between sessions until the fiction clears it.
 
-> **DOWN + BURDEN** — You're out for the rest of the scene. You take a Burden — a lasting wound that persists between sessions until the fiction clears it.
->
-> **OUT OF SCENE** — You take yourself out by your own choice. Walk off, retreat, fall back, get separated. You return later, in the next scene or whenever the fiction allows. No Burden.
+If you **already carry a Burden** when a 4th Hit lands, the character is **lost**. Death, ruin, exile, oblivion — whatever the fiction demands. Lost characters don't come back.
 
-If you **already carry a Burden** and would face The Choice again, the character is **lost**. Death, ruin, exile, oblivion — whatever the fiction demands. Lost characters don't come back.
+## Concede
+
+When you have at least one Hit, you can **Concede** before taking another. You pull yourself out — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits and no Burden. The opposition gets what they wanted in this moment.
+
+Concede is a Reaction move. The smart time to use it is at 3 Hits, when the next Hit would break you. But you can Concede at 1 or 2 Hits if the fiction supports it — the diplomat who leaves the negotiation before it turns ugly, the thief who abandons the heist when the alarm sounds.
 
 ## Hits Are Tags
 
@@ -86,7 +88,7 @@ Some conditions persist and worsen over time. These go on the Hit track.
 
 **Escalation.** When a condition would worsen over time, use this pattern: "If untreated by the end of the next scene, take another Hit." This creates urgency without adding a separate tracking mechanic. The Poisoned Hit sits on the track, the clock is ticking, and the player decides how to spend their next scene.
 
-Conditions as Hits work identically to any other Hit — they count toward The Choice, they clear normally (one per scene end, or via healing), and they are tags the GM can offer Risks on. "Your Hit says Poisoned. The antidote vendor wants something in return. That's a Risk on your condition."
+Conditions as Hits work identically to any other Hit — they count toward the 4th Hit, they clear normally (one per scene end, or via healing), and they are tags the GM can offer Risks on. "Your Hit says Poisoned. The antidote vendor wants something in return. That's a Risk on your condition."
 
 For temporary conditions that don't fill the Hit track (Stunned, Blinded, Frightened), see [Conditions as Sparks](sparks.md#conditions-as-sparks).
 
