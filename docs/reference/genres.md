@@ -10,16 +10,17 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Swords, sorcery, divine power, and untamed wilds.*
 
-**Physical**: Fight, Athletics, Nature
-**Mental**: Lore, Perception, Arcane
-**Social**: Charm, Command, Faith
-**Resource Tracks**: Mana · Stamina · *player names third*
+- **Physical**: Fight, Athletics, Stealth, Endurance
+- **Mental**: Lore, Perception, Medicine, Investigation
+- **Social**: Charm, Command, Insight, Contacts
+- **Domain**: Arcane, Faith, Nature, Craft
+- **Resource Tracks**: Mana · Stamina · *player names third*
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward.
 
 **Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — for paladins who should feel powerful, not anxious.
 
-[Full genre kit →](../high-fantasy/index.md)
+[Full genre kit →](../genre-kits/high-fantasy/index.md)
 
 ---
 
@@ -27,16 +28,17 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Rain-slicked megacities. Corporate tyranny. Flesh replaced with chrome.*
 
-**Physical**: Chrome, Reflex, Stealth
-**Mental**: Netrunning, Analysis, Medicine
-**Social**: Streetwise, Deception, Influence
-**Resource Tracks**: RAM �� Ammo · *player names third*
+- **Physical**: Fight, Reflex, Stealth, Endurance
+- **Mental**: Analysis, Medicine, Awareness, Investigation
+- **Social**: Streetwise, Deception, Influence, Contacts
+- **Domain**: Netrunning, Tech, Cybernetics, Surveillance
+- **Resource Tracks**: RAM · Ammo · *player names third*
 
 **Tone**: Gritty, Noir. The world is stacked against the characters. Trust is currency and betrayal is inflation.
 
 **Recommended mod**: None — Standard fits noir. Optionally [Heroic Tone](../rules/mods.md#heroic-tone) for action-thriller Cyberpunk.
 
-[Full genre kit →](../cyberpunk/index.md)
+[Full genre kit →](../genre-kits/cyberpunk/index.md)
 
 ---
 
@@ -44,16 +46,17 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Something is wrong with the world, and no one else seems to notice.*
 
-**Physical**: Fight, Stealth, Endurance
-**Mental**: Occult, Investigation, Medicine
-**Social**: Manipulation, Empathy, Contacts
-**Resource Tracks**: Nerve · Supplies · *player names third*
+- **Physical**: Fight, Stealth, Endurance, Athletics
+- **Mental**: Investigation, Medicine, Awareness, Research
+- **Social**: Manipulation, Empathy, Contacts, Persuasion
+- **Domain**: Occult, Firearms, Driving, Technology
+- **Resource Tracks**: Nerve · Supplies · *player names third*
 
 **Tone**: Creepy, Paranoid, Tense. Characters are ordinary people facing extraordinary threats.
 
 **Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — fragile characters, sticky wounds, dangerous focusing. The horror works best when every Hit lingers.
 
-[Full genre kit →](../modern-horror/index.md)
+[Full genre kit →](../genre-kits/modern-horror/index.md)
 
 ---
 
@@ -61,10 +64,11 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Vast empires, alien diplomacy, and smugglers on the frontier.*
 
-**Physical**: Combat, Piloting, EVA
-**Mental**: Tech, Science, Xeno
-**Social**: Diplomacy, Smuggling, Leadership
-**Resource Tracks**: Fuel · Tech · *player names third*
+- **Physical**: Combat, Piloting, EVA, Endurance
+- **Mental**: Science, Perception, Medicine, Navigation
+- **Social**: Diplomacy, Smuggling, Leadership, Contacts
+- **Domain**: Xeno, Tech, Astrogation, Engineering
+- **Resource Tracks**: Fuel · Power · *player names third*
 
 **Tone**: Pulpy, Adventurous. Grand-scale conflicts with personal stakes. Heroes get in over their heads and talk their way out.
 
@@ -76,10 +80,11 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Young practitioners, ancient institutions, and secrets that weren't supposed to be found.*
 
-**Physical**: Mischief, Athletics, Brawl
-**Mental**: Spellcraft, Lore, Perception
-**Social**: Charm, Deception, Reputation
-**Resource Tracks**: Mana · Guts �� *player names third*
+- **Physical**: Mischief, Athletics, Brawl, Stealth
+- **Mental**: Lore, Perception, Study, Investigation
+- **Social**: Charm, Deception, Reputation, Empathy
+- **Domain**: Spellcraft, Alchemy, Familiar, Ritual
+- **Resource Tracks**: Mana · Guts · *player names third*
 
 **Tone**: Whimsical, Darkening. Starts light and curious. Turns serious as the stakes rise and the institution's secrets surface.
 
@@ -91,10 +96,11 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *Powers, responsibilities, and the tension between the mask and the person behind it.*
 
-**Physical**: Power, Agility, Toughness
-**Mental**: Detection, Strategy, Science
-**Social**: Presence, Connection, Reputation
-**Resource Tracks**: Energy · Willpower · *player names third*
+- **Physical**: Power, Agility, Toughness, Stealth
+- **Mental**: Detection, Strategy, Science, Medicine
+- **Social**: Presence, Connection, Reputation, Insight
+- **Domain**: Origin, Gadgets, Mutation, Psionics
+- **Resource Tracks**: Energy · Willpower · *player names third*
 
 **Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point — they're just wrong about the solution.
 
@@ -106,10 +112,11 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *The world ended. Something survived. You're deciding what comes next.*
 
-**Physical**: Scavenge, Survival, Combat
-**Mental**: Repair, Awareness, Navigation
-**Social**: Barter, Intimidation, Leadership
-**Resource Tracks**: Scrap · Grit · *player names third*
+- **Physical**: Combat, Survival, Scavenge, Endurance
+- **Mental**: Awareness, Navigation, Medicine, Repair
+- **Social**: Barter, Intimidation, Leadership, Contacts
+- **Domain**: Wasteland, Vehicles, Crafting, Mutation
+- **Resource Tracks**: Scrap · Grit · *player names third*
 
 **Tone**: Harsh, Hopeful. Resources are scarce, trust is earned slowly, and every community is one bad winter from collapse. But people still build.
 
@@ -121,10 +128,11 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 *The tech is five minutes ahead of ours, and someone is already using it to do terrible things.*
 
-**Physical**: Combat, Mobility, Endurance
-**Mental**: Tech, Tactics, Awareness
-**Social**: Influence, Contacts, Deception
-**Resource Tracks**: Gear · Intel · *player names third*
+- **Physical**: Combat, Mobility, Endurance, Stealth
+- **Mental**: Tactics, Awareness, Investigation, Medicine
+- **Social**: Influence, Contacts, Deception, Interrogation
+- **Domain**: Gadgets, Firearms, Hacking, Vehicles
+- **Resource Tracks**: Gear · Intel · *player names third*
 
 **Tone**: Pulpy, Hopeful. Thriller pacing with tech-forward setpieces. Characters are competent professionals in over their heads.
 

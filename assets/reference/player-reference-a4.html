@@ -58,7 +58,7 @@
       <div class="rules-box" style="margin-bottom:2mm;">
         <div class="rules-box__title">The Hit Track</div>
         One track of three slots. Mark the next open slot and write what happened — each Hit is a <b>tag</b> that can be focused or offered as a Risk. <b>1 Hit clears per scene</b> (your choice which).<br>
-        Harm is flavored by Side: <b style="color:var(--phys);">Physical</b> (wounds), <b style="color:var(--ment);">Mental</b> (fear, deceit), <b style="color:var(--soci);">Social</b> (humiliation, betrayal).
+        Each Hit takes a flavor from the attack: <b style="color:var(--phys);">Physical</b> (wounds), <b style="color:var(--ment);">Mental</b> (fear, deceit), or <b style="color:var(--soci);">Social</b> (humiliation, betrayal). Domain routes to one of these based on fiction.
       </div>
       <div class="rules-box" style="margin-bottom:2mm;">
         <div class="rules-box__title">4th Hit — Out + Burden</div>
@@ -91,12 +91,16 @@
 
       <!-- Moves -->
       <div class="section-title" style="font-size:9pt;">Moves &mdash; Actions &amp; Reactions</div>
-      <div style="font-size:6.5pt;color:var(--light);font-style:italic;margin-bottom:1mm;">5 Actions you initiate &middot; 5 Reactions you respond with.</div>
+      <div style="font-size:6.5pt;color:var(--light);font-style:italic;margin-bottom:1mm;">6 Actions you initiate &middot; 6 Reactions you respond with.</div>
 
       <div style="font-size:7pt;font-weight:700;color:var(--phys);text-transform:uppercase;letter-spacing:.1mm;margin-bottom:.5mm;">Actions</div>
       <div class="rules-box" style="margin-bottom:1.5mm;">
         <div class="rules-box__title">Overcome &mdash; Do something!</div>
-        The default move. When you try to do something with an uncertain outcome — fight, sneak, persuade, investigate — <b>roll 2D6 + Skill</b> against the difficulty. On a miss, you gain 1 Focus.
+        The default move. When you try to do something with an uncertain outcome — sneak, persuade, investigate, climb — <b>roll 2D6 + Skill</b> against the difficulty. On a miss, you gain 1 Focus. When the intent is to <i>deal a Hit</i>, use Attack instead.
+      </div>
+      <div class="rules-box" style="margin-bottom:1.5mm;">
+        <div class="rules-box__title">Attack &mdash; Deal a Hit</div>
+        Any action whose intent is to cause harm — a sword strike, a cutting insult, a spell that burns. <b>Roll 2D6 + Skill vs. the target's Defend.</b> Higher wins, ties to the defender. On a win, the target takes a Hit. <b>Missing an Attack does NOT grant Focus.</b>
       </div>
       <div class="rules-box" style="margin-bottom:1.5mm;">
         <div class="rules-box__title">Set Up &mdash; Create a Spark</div>
@@ -112,13 +116,17 @@
       </div>
       <div class="rules-box" style="margin-bottom:1.5mm;">
         <div class="rules-box__title">Use a Power &mdash; (1 Resource)</div>
-        Activate one of your Powers. Spend 1 from the Resource track the Power specifies. The effect happens as written. Focus can substitute for a Resource one for one — never the reverse.
+        Activate one of your Powers. Spend 1 from the Resource track the Power specifies. The effect happens as written. Focus can substitute for a Resource one for one — never the reverse. <b>A Power with a reactive trigger</b> ("When an ally is attacked...") <b>fires as a Reaction</b> without costing your turn.
       </div>
 
       <div style="font-size:7pt;font-weight:700;color:var(--ment);text-transform:uppercase;letter-spacing:.1mm;margin-bottom:.5mm;">Reactions</div>
       <div class="rules-box" style="margin-bottom:1.5mm;">
         <div class="rules-box__title">Focus &mdash; (1 Focus per tag)</div>
         Channel a relevant tag into a roll. <b>Before</b> rolling: +1D6 (volatile, higher ceiling but more risk). <b>After</b> rolling: flat +2 (safe, guaranteed). You can stack and mix freely, up to a maximum of 5D6.
+      </div>
+      <div class="rules-box" style="margin-bottom:1.5mm;">
+        <div class="rules-box__title">Defend &mdash; Avoid a Hit</div>
+        When someone Attacks you, <b>roll 2D6 + Skill</b> against their total. Higher wins, ties to you. Pick the skill that fits the defense: dodge with Athletics, resist manipulation with Will, weather an insult with Composure. <b>Missing a Defend does NOT grant Focus</b> — losing means you take the Hit.
       </div>
       <div class="rules-box" style="margin-bottom:1.5mm;">
         <div class="rules-box__title">Succeed at a Cost</div>

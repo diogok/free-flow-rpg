@@ -24,9 +24,9 @@ Three Fold Prism is genre-agnostic. High fantasy, cyberpunk, space opera, urban 
 
     New to Three Fold Prism? Here's the fastest path to the table:
 
-    1. **[Session Zero](playing/session-zero.md)** — The complete read-aloud script. Print it and run a session cold.
+    1. **[Session Zero](gameplay/session-zero.md)** — The complete read-aloud script. Print it and run a session cold.
     2. **[The Rules](rules/the-roll.md)** — Start with The Roll and read through the core system.
-    3. **[GM Guide](playing/gm-guide/index.md)** — Practical advice for running the game well.
+    3. **[GM Guide](gameplay/gm-guide/index.md)** — Practical advice for running the game well.
 
 ---
 
@@ -38,7 +38,7 @@ Three Fold Prism stands on the shoulders of games that shaped its design:
 - **[Forged in the Dark](https://bladesinthedark.com/)** (John Harper) — Consequence-forward design, clocks as visible pressure, and the idea that harm should stick around and shape future scenes. Hazard Clocks and the Hit track's sticky degradation arc owe a debt here.
 - **[Cortex Prime](https://www.cortexrpg.com/)** (Dire Wolf Digital) — Modular design philosophy. The idea that a game should ship with a solid default and let tables swap components in and out. The Mod system is Cortex-inspired in spirit.
 - **[Dungeon World](https://dungeon-world.com/)** / **Powered by the Apocalypse** (Sage LaTorra & Adam Koebel / Vincent Baker) — 2D6 resolution, moves as player verbs, and the "fiction first, then mechanics" flow. The Action/Reaction structure and Succeed at a Cost are PbtA cousins.
-- **[Daggerheart](https://www.daggerheart.com/)** (Darrington Press) — Dual-currency pacing and "when I ___, I can ___" powers.
+- **[Daggerheart](https://www.daggerheart.com/)** (Darrington Press) — Dual-currency pacing and "when I \_\_\_, I can \_\_\_" powers.
 - **[Legend in the Mist](https://cityofmist.co/)** (Son of Oak) — Tag-driven characters and narrative weight on every word.
 - **[Freeform Universal](https://www.perilplanet.com/freeform-universal/)** (Nathan Russell / Peril Planet) — Yes/No oracle dice and lightweight GM-less friendliness.
 

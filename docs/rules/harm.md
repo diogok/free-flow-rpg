@@ -13,6 +13,8 @@ BURDEN:  ___
 
 When you take harm, fill the next open Hit slot. Name the Hit on the spot — it's a tag immediately and can be focused or offered as a Risk the same turn it appears.
 
+Harm typically lands when you lose a [Defend](moves.md#defend) roll against someone's [Attack](moves.md#attack) — any Side, physical or otherwise. Hits can also land from Succeed at a Cost, Risks, ongoing conditions, and the fiction itself (a fall, a fire, a betrayal the GM declares). The track doesn't care where the Hit came from.
+
 ## Clearing Hits
 
 Hits don't vanish between scenes. At the end of each scene, **clear one Hit** (your choice which). The fiction should support it — the adrenaline fades, you catch your breath, someone hands you a bandage. One slot opens up. The rest stay.

@@ -8,11 +8,11 @@
 
 A **Power** is a special ability, spell, technique, or piece of signature gear that sets your character apart. Every Power follows one template:
 
-> **"When I ___, I can ___."**
+> **"When I \_\_\_, I can \_\_\_."**
 
 The first blank is the **trigger** — the fictional situation that must be true before the Power fires. The second blank is the **effect** — what mechanically happens.
 
-**Cost.** Activating a Power costs **1 Resource**. Characters start with 3 Power and 3 Powers, so you can fire each Power exactly once before per-scene recovery kicks in. Choosing *which* Power matters right now is a core tactical decision.
+**Cost.** Activating a Power costs **1 Resource**. Characters start with 3 Power and 2 resources in each resource track. Choosing *which* Power matters right now is a core tactical decision.
 
 **Powers are Facets.** Every Power is also a Facet, which means two things:
 

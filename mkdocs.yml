@@ -33,20 +33,17 @@ theme:
     - content.tabs.link
 
 plugins:
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: pt
+          name: Português
+          build: true
   - search
-  - exporter:
-      buttons:
-        - title: Download as PDF
-          icon: material-file-download-outline
-          enabled: !!python/name:mkdocs_exporter.formats.pdf.buttons.download.enabled
-          attributes: !!python/name:mkdocs_exporter.formats.pdf.buttons.download.attributes
-
-      formats:
-        pdf:
-          enabled: !ENV [MKDOCS_EXPORTER_PDF, false]
-          concurrency: 8
-          stylesheets:
-            - assets/css/site-pdf.css
 
 markdown_extensions:
   - tables
@@ -77,48 +74,45 @@ nav:
     - Growth: rules/growth.md
     - Optionals: rules/mods.md
   - Gameplay:
-    - Session Zero: playing/session-zero.md
-    - Session One: playing/session-one.md
-    - Quick Reference: playing/quick-reference.md
+    - Session Zero: gameplay/session-zero.md
+    - Session One: gameplay/session-one.md
+    - Quick Reference: gameplay/quick-reference.md
     - GM Guide:
-      - Running the Game: playing/gm-guide/index.md
-      - Offering Risks: playing/gm-guide/compels.md
-      - NPCs: playing/gm-guide/npcs.md
-      - Combat: playing/gm-guide/combat.md
-      - Harm & Healing: playing/gm-guide/harm.md
-      - Sparks & Scenes: playing/gm-guide/sparks.md
-      - Advanced Topics: playing/gm-guide/advanced.md
-      - Campaign Pacing: playing/gm-guide/pacing.md
-      - Social & Mental Encounters: playing/gm-guide/social-mental.md
-      - Consumables: playing/gm-guide/consumables.md
+      - Running the Game: gameplay/gm-guide/index.md
+      - Offering Risks: gameplay/gm-guide/compels.md
+      - NPCs: gameplay/gm-guide/npcs.md
+      - Combat: gameplay/gm-guide/combat.md
+      - Harm & Healing: gameplay/gm-guide/harm.md
+      - Sparks & Scenes: gameplay/gm-guide/sparks.md
+      - Advanced Topics: gameplay/gm-guide/advanced.md
+      - Campaign Pacing: gameplay/gm-guide/pacing.md
+      - Social & Mental Encounters: gameplay/gm-guide/social-mental.md
+      - Consumables: gameplay/gm-guide/consumables.md
   - Genre Kits:
     - High Fantasy:
-        - Overview: high-fantasy/index.md
-        - Skills: high-fantasy/skills.md
-        - Magic System: high-fantasy/magic.md
-        - Sample Powers: high-fantasy/powers.md
-        - D&D Bridge: high-fantasy/dnd-bridge.md
-        - World Facets: high-fantasy/world-facets.md
-        - Sample Characters: high-fantasy/characters.md
-        - The Hollow Crown: high-fantasy/the-hollow-crown.md
+        - Overview: genre-kits/high-fantasy/index.md
+        - Skills: genre-kits/high-fantasy/skills.md
+        - Magic System: genre-kits/high-fantasy/magic.md
+        - Sample Powers: genre-kits/high-fantasy/powers.md
+        - World Facets: genre-kits/high-fantasy/world-facets.md
+        - Sample Characters: genre-kits/high-fantasy/characters.md
     - Cyberpunk:
-        - Overview: cyberpunk/index.md
-        - Skills: cyberpunk/skills.md
-        - Sample Powers: cyberpunk/powers.md
-        - Sample Characters: cyberpunk/characters.md
-        - World Facets: cyberpunk/world-facets.md
+        - Overview: genre-kits/cyberpunk/index.md
+        - Skills: genre-kits/cyberpunk/skills.md
+        - Sample Powers: genre-kits/cyberpunk/powers.md
+        - Sample Characters: genre-kits/cyberpunk/characters.md
+        - World Facets: genre-kits/cyberpunk/world-facets.md
     - Modern Horror:
-        - Overview: modern-horror/index.md
-        - Skills: modern-horror/skills.md
-        - Sample Powers: modern-horror/powers.md
-        - Sample Characters: modern-horror/characters.md
-        - World Facets: modern-horror/world-facets.md
+        - Overview: genre-kits/modern-horror/index.md
+        - Skills: genre-kits/modern-horror/skills.md
+        - Sample Powers: genre-kits/modern-horror/powers.md
+        - Sample Characters: genre-kits/modern-horror/characters.md
+        - World Facets: genre-kits/modern-horror/world-facets.md
   - Extras:
-    - Card Edition: playing/card-edition.md
-    - GM-Less Play: playing/gmless.md
-    - Adventure Card Game: playing/acg.md
-    - If You Come from Fate: playing/from-fate.md
-    - Full Dice Set: playing/full-set.md
+    - GM-Less Play: extras/gmless.md
+    - If You Come from Fate: extras/from-fate.md
+    - If You Come from D&D: extras/from-dnd.md
+    - Full Dice Set: extras/full-set.md
   - References:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md

@@ -12,12 +12,12 @@ A tabletop RPG system built on the Rule of Threes. Characters are defined by sho
 make serve
 ```
 
-Opens the full docs site at `localhost:8000`. Prebuilt printables (character sheets, card decks, trifolds) live in `assets/` as standalone HTML; run `make pdfs` to export them to `assets/pdf/`.
+Opens the full docs site at `localhost:8000`. Prebuilt printables (character sheets, trifolds) live in `assets/` as standalone HTML; run `make pdfs` to export them to `assets/pdf/`.
 
 ## Repo Tour
 
 - `docs/` — Canonical rules, GM guide, genre kits, and references. This is the mkdocs source.
-- `assets/` — Printable HTML sheets, card decks, trifolds, and CSS. No build step; open in a browser.
+- `assets/` — Printable HTML sheets, trifolds, and CSS. No build step; open in a browser.
 - `generate_pdfs.py` — Playwright-based exporter that turns `assets/*.html` into `assets/pdf/`.
 - `Makefile` — `serve`, `build`, `pdfs`, `site-pdfs`. See `make` targets for details.
 - `mkdocs.yml` — Site configuration.

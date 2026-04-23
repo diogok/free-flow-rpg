@@ -19,15 +19,19 @@ When in doubt, the difficulty is **9**.
 
 ## Opposed Rolls
 
-When two characters act directly against each other — one attacking while the other defends, a liar trying to deceive an investigator, a thief picking a lock while a guard watches — both roll 2D6 + Skill. The higher total wins. Ties go to the defender.
+When two characters act directly against each other — a liar trying to deceive an investigator, a thief picking a lock while a guard watches, an infiltrator matching a sentry's eye — both roll 2D6 + Skill. The higher total wins. Ties go to the defender.
 
 Use static difficulty as the default. Use opposed rolls when both sides are actively engaged.
+
+**[Attack](moves.md#attack) and [Defend](moves.md#defend) are always opposed** — that's the whole structure of the pair. Whenever harm is on the line, both sides roll.
 
 ## Failure Earns Focus
 
 Whenever you miss a roll, you gain **1 Focus token**. Failure isn't just a setback — it's fuel. The more you push and fall short, the more you accumulate for the moments that truly matter.
 
 This isn't a discrete move; it's a property of the dice. Every miss pays. The cautious player who never fails stays dry; the bold player who pushes their luck stays flush.
+
+**Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus. Combat rolls happen too often for the economy to absorb — a losing defender already takes a Hit, and a missed attacker already failed to land harm. The cost is the outcome.
 
 ## Succeed at a Cost
 

@@ -2,15 +2,18 @@
 
 Moves are the verbs of Three Fold Prism — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
-There are **five Actions** and **five Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
+There are **six Actions** and **six Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
 | [Overcome](#overcome--do-something) — *Do something!* | [Focus](#focus) — *channel a tag* |
+| [Attack](#attack) — *deal a Hit to someone* | [Defend](#defend) — *avoid a Hit coming at you* |
 | [Set Up](#set-up) — *create a Spark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
 | [Declare](#declare) — *make a fact true* | [Help a Friend](#help-a-friend) — *give an ally +1* |
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
+
+**Use a Power is listed as an Action** — that's its default timing — **but Powers whose trigger is reactive** ("When an ally is attacked, I can…") **fire as Reactions** instead. The Power's *when* clause decides which column it lands in on any given occasion.
 
 The two pillars of the economy are still here. **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power. The framing changed; the math is identical.
 
@@ -18,15 +21,25 @@ The two pillars of the economy are still here. **Risks** and **failures** feed y
 
 ## Actions
 
-Actions are what you do when it's your turn to drive the fiction forward. Each one is something *you* choose to do — overcoming an obstacle, setting up an advantage, declaring a fact, volunteering trouble, or firing a Power.
+Actions are what you do when it's your turn to drive the fiction forward. Each one is something *you* choose to do — overcoming an obstacle, attacking a target, setting up an advantage, declaring a fact, volunteering trouble, or firing a Power.
 
 ### Overcome — *Do something!*
 
-The basic move. You try to do something with an uncertain outcome — attack, defend, investigate, sneak, persuade, build, repair, anything. **Roll 2D6 + Skill vs. difficulty.**
+The basic move. You try to do something with an uncertain outcome — investigate, sneak, persuade, climb, build, repair, anything that isn't directly dealing harm. **Roll 2D6 + Skill vs. difficulty.**
 
-If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty.
+If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty. When the thing you're trying to do is *deal a Hit to someone*, use [Attack](#attack) instead.
 
 When you miss, you gain 1 Focus token. The dice always pay for failure — that's not a separate move, it's just how rolls work.
+
+### Attack
+
+You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of Side. **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+
+If you win, the target takes a **Hit** named from the fiction — "Bleeding," "Rattled," "Doubted." If you lose, nothing lands.
+
+**Attacks don't pay Focus on a miss.** Attack and Defend are the only rolls that break the "miss earns 1 Focus" rule — otherwise the economy would flood every time a sword swung. Succeed at a Cost is still available: the GM can offer you the Hit anyway at a price (you take a Hit in return, expose yourself, break your weapon).
+
+Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Spark, a weapon effect. Two 1s is the attack going dramatically wrong.
 
 ### Set Up
 
@@ -61,6 +74,8 @@ Activate one of your Powers. This costs **1 Resource** from the track specified 
 
 Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing tags, declaring, declining Risks); your Resources fuel your specialized abilities.
 
+**Action or Reaction — depends on the Power.** The Power template is *"When I \_\_\_, I can \_\_\_."* The *when* clause is the trigger, and it can be an action you initiate ("When I roar a challenge") or a reaction to something landing on you ("When an ally is attacked"). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's trigger — that's when it goes off.
+
 ---
 
 ## Reactions
@@ -91,6 +106,16 @@ You can focus multiple tags on the same roll, paying 1 Focus token each, mixing 
 **Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice. This keeps the math bounded and the critical table complete.
 
 The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
+
+### Defend
+
+When someone [Attacks](#attack) you, you roll to resist. **Roll 2D6 + Skill** against the attacker's total. Higher wins; ties go to the defender.
+
+Defend is always available — it's not a turn, it's the opposed half of every Attack. PCs and NPCs Defend the same way: both sides roll.
+
+Pick the skill that fits how you're resisting. Dodging a blade uses Athletics or Fight; resisting a manipulation uses Will or Resolve; weathering an insult uses Composure. The skill has to match the fiction of the defense, not the attack.
+
+**Defends don't pay Focus on a miss.** Losing the opposed roll means you take the Hit — that's already the cost. You can focus tags (before or after) like any roll, and Succeed at a Cost is still available: "you deflect the blade, but it bites your shoulder on the way past" (reduced effect at a price).
 
 ### Succeed at a Cost
 

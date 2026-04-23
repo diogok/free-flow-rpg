@@ -2,7 +2,7 @@
 
 These are optional toggles — opt-in tweaks to specific mechanics. Default play uses none of them. Introduce mods at session zero or at any point during a campaign by table consensus.
 
-For a larger opt-in variant that replaces the core roll, Focus, and Powers with polyhedral dice, see [The Full Set](../playing/full-set.md) in Extras.
+For a larger opt-in variant that replaces the core roll, Focus, and Powers with polyhedral dice, see [The Full Set](../extras/full-set.md) in Extras.
 
 ---
 

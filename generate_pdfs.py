@@ -17,6 +17,8 @@ SHEETS = [
     ("reference/player-reference-a4.html", False),
     ("reference/gm-reference-a4.html", False),
     ("reference/character-creation-a4.html", False),
+    ("reference/character-creation-trifold.html", True),
+    ("reference/player-reference-trifold.html", True),
 ]
 
 

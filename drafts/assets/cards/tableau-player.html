@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — Player Tableau</title>
+  <style>
+    /* --- Google Fonts ---------------------------------------- */
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap');
+
+    /* =========================================================
+       Three Fold Prism — Player Tableau (A3 landscape playmat)
+       =========================================================
+       420 x 297 mm. Players place poker cards (63.5 x 88 mm) here.
+
+       Layout — 3 rows of 6 card slots + bottom strip:
+
+         Row 1: Self Fold (3)     |  Bonds Fold (3)
+         Row 2: Edge Fold (3)     |  Powers (3)
+         Row 3: Skills (6 — 2 per Side)
+         Strip: Harm slots (compact) + Focus/Power token trackers
+
+       Width:  6 cards + 5 gaps + sep = 6*63.5 + 5*3.5 + 5 = 403.5mm
+               Fits A3 width (420mm) with 8mm padding each side.
+       Height: 3*88 + labels + header + strip = ~289mm. Fits 297mm.
+       ========================================================= */
+
+    :root {
+      --sans: 'DM Sans', sans-serif;
+      --display: 'Fraunces', serif;
+
+      --facet: #2B5EA7;
+      --phys: #C4572A;
+      --ment: #2B5EA7;
+      --soci: #2D7D4F;
+      --teal: #1B6B6D;
+      --red: #DC2626;
+      --darkred: #991B1B;
+
+      --paper: #FEFCF8;
+      --text: #1a1a1a;
+      --slot-border: #c8c0b4;
+      --label-c: #999;
+      --sublabel-c: #bbb;
+
+      --card-w: 63.5mm;
+      --card-h: 88mm;
+      --sg: 3.5mm;   /* slot gap */
+    }
+
+    /* --- Page ------------------------------------------------ */
+    @page { size: A3 landscape; margin: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--sans);
+      color: var(--text);
+      background: #e8e5e0;
+    }
+
+    .page-label {
+      font-size: 9pt;
+      color: #666;
+      text-align: center;
+      padding: 6mm 0 2mm;
+    }
+
+    @media print {
+      .page-label { display: none; }
+      body { background: #fff; }
+    }
+
+    /* --- Tableau container ----------------------------------- */
+    .tableau {
+      width: 420mm;
+      height: 297mm;
+      background: var(--paper);
+      margin: 0 auto;
+      padding: 2mm 8mm 1mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    @media print { .tableau { margin: 0; box-shadow: none; } }
+    @media screen { .tableau { box-shadow: 0 1px 6px rgba(0,0,0,.15); } }
+
+    /* --- Header ---------------------------------------------- */
+    .t-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1mm;
+      padding-bottom: 1mm;
+      border-bottom: 0.3pt solid #ddd;
+    }
+
+    .t-head__title {
+      font-family: var(--display);
+      font-size: 11pt;
+      font-weight: 600;
+    }
+
+    .t-head__sub {
+      font-size: 7pt;
+      color: var(--label-c);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .t-head__fields {
+      display: flex;
+      align-items: baseline;
+      gap: 2mm;
+    }
+
+    .t-head__fl {
+      font-size: 7pt;
+      color: var(--label-c);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .t-head__fv {
+      width: 42mm;
+      border-bottom: 0.5pt solid #ccc;
+      height: 1em;
+    }
+
+    /* --- Card row --------------------------------------------- */
+    .card-row {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 0;
+    }
+
+    /* --- Zone: 3-card block with label ----------------------- */
+    .zone {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .zone__lbl {
+      font-family: var(--display);
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-variant: small-caps;
+      margin-bottom: 0.5mm;
+      line-height: 1;
+    }
+
+    .zone__lbl--facet { color: var(--facet); }
+    .zone__lbl--phys  { color: var(--phys); }
+    .zone__lbl--red   { color: var(--red); }
+
+    .zone__slots {
+      display: flex;
+      gap: var(--sg);
+    }
+
+    /* --- Separator between zone pairs ------------------------ */
+    .zsep {
+      width: 0;
+      border-left: 0.3pt solid #e0dbd5;
+      margin: 0 2.5mm;
+      align-self: stretch;
+    }
+
+    /* --- Card slot ------------------------------------------- */
+    .slot {
+      width: var(--card-w);
+      height: var(--card-h);
+      border: 0.5pt dashed var(--slot-border);
+      border-radius: 3mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slot__lbl {
+      font-size: 7pt;
+      color: var(--sublabel-c);
+      text-align: center;
+      letter-spacing: 0.04em;
+    }
+
+    .slot--ment  { border-color: rgba(43, 94, 167, 0.3); }
+    .slot--phys  { border-color: rgba(196, 87, 42, 0.3); }
+    .slot--soci  { border-color: rgba(45, 125, 79, 0.3); }
+    .slot--red   { border-color: rgba(220, 38, 38, 0.3); }
+    .slot--dark  { border-color: rgba(153, 27, 27, 0.35); }
+
+    /* --- Side badge under skill slot pairs ------------------- */
+    .side-badge {
+      font-size: 6pt;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-align: center;
+      margin-top: 0;
+      line-height: 1.4;
+    }
+
+    .side-badge--phys { color: var(--phys); }
+    .side-badge--ment { color: var(--ment); }
+    .side-badge--soci { color: var(--soci); }
+
+    /* --- Bottom strip: Harm + Tokens ------------------------- */
+    .strip {
+      display: flex;
+      align-items: center;
+      gap: 6mm;
+      margin-top: 0.5mm;
+      flex: 1;
+    }
+
+    .strip__section {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+    }
+
+    .strip__lbl {
+      font-family: var(--display);
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-variant: small-caps;
+    }
+
+    .strip__lbl--red  { color: var(--red); }
+    .strip__lbl--teal { color: var(--teal); }
+    .strip__lbl--phys { color: var(--phys); }
+
+    /* Compact harm indicators */
+    .harm-pip {
+      width: 11mm;
+      height: 11mm;
+      border: 0.5pt dashed rgba(220, 38, 38, 0.35);
+      border-radius: 2mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5.5pt;
+      color: #d0c8bc;
+    }
+
+    .harm-pip--dark {
+      border-color: rgba(153, 27, 27, 0.4);
+      color: var(--darkred);
+    }
+
+    /* Token circles */
+    .tok-dots { display: flex; gap: 1.5mm; }
+
+    .tok-dot {
+      width: 5.5mm;
+      height: 5.5mm;
+      border: 0.5pt solid var(--slot-border);
+      border-radius: 50%;
+    }
+
+    .tok-dot--teal { border-color: rgba(27, 107, 109, 0.5); }
+    .tok-dot--phys { border-color: rgba(196, 87, 42, 0.5); }
+
+    /* Spacer pushes tokens to right */
+    .strip__spacer { flex: 1; }
+
+    /* --- Skill slot group (2 side-by-side + badge) ----------- */
+    .skill-pair {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .skill-pair__slots {
+      display: flex;
+      gap: var(--sg);
+    }
+  </style>
+</head>
+<body>
+
+<p class="page-label">Player Tableau — Print on A3 landscape</p>
+
+<div class="tableau">
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <div class="t-head">
+    <div>
+      <span class="t-head__title">Three Fold Prism</span>
+      <span class="t-head__sub"> &middot; Player Tableau</span>
+    </div>
+    <div class="t-head__fields">
+      <span class="t-head__fl">Player</span>
+      <span class="t-head__fv"></span>
+      <span class="t-head__fl" style="margin-left:3mm;">Character</span>
+      <span class="t-head__fv"></span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ROW 1 — SELF FOLD (3) | BONDS FOLD (3)
+       ============================================================ -->
+  <div class="card-row">
+    <div class="zone">
+      <div class="zone__lbl zone__lbl--facet">Self Fold</div>
+      <div class="zone__slots">
+        <div class="slot slot--ment"><span class="slot__lbl">Trait</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Role</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Root</span></div>
+      </div>
+    </div>
+    <div class="zsep"></div>
+    <div class="zone">
+      <div class="zone__lbl zone__lbl--facet">Bonds Fold</div>
+      <div class="zone__slots">
+        <div class="slot slot--ment"><span class="slot__lbl">World Bond</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Drive</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Party Bond</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ROW 2 — EDGE FOLD (3) | POWERS (3)
+       ============================================================ -->
+  <div class="card-row">
+    <div class="zone">
+      <div class="zone__lbl zone__lbl--facet">Edge Fold</div>
+      <div class="zone__slots">
+        <div class="slot slot--ment"><span class="slot__lbl">Trouble</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Free</span></div>
+        <div class="slot slot--ment"><span class="slot__lbl">Free</span></div>
+      </div>
+    </div>
+    <div class="zsep"></div>
+    <div class="zone">
+      <div class="zone__lbl zone__lbl--phys">Powers</div>
+      <div class="zone__slots">
+        <div class="slot slot--phys"><span class="slot__lbl">Power 1</span></div>
+        <div class="slot slot--phys"><span class="slot__lbl">Power 2</span></div>
+        <div class="slot slot--phys"><span class="slot__lbl">Power 3</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ROW 3 — SKILLS (6 slots: 2 per Side, grouped)
+       6 active skill cards (3/2/2/1/1/1 array — 6 rated cards).
+       Untrained (+0) skills have no card; gaps show weakness.
+       ============================================================ -->
+  <div class="card-row">
+    <div class="zone" style="flex:1;">
+      <div class="zone__lbl zone__lbl--phys">Skills</div>
+      <div style="display:flex;gap:5mm;">
+        <!-- Physical -->
+        <div class="skill-pair">
+          <div class="skill-pair__slots">
+            <div class="slot slot--phys"><span class="slot__lbl">Skill</span></div>
+            <div class="slot slot--phys"><span class="slot__lbl">Skill</span></div>
+          </div>
+          <div class="side-badge side-badge--phys">Physical</div>
+        </div>
+        <!-- Mental -->
+        <div class="skill-pair">
+          <div class="skill-pair__slots">
+            <div class="slot slot--ment"><span class="slot__lbl">Skill</span></div>
+            <div class="slot slot--ment"><span class="slot__lbl">Skill</span></div>
+          </div>
+          <div class="side-badge side-badge--ment">Mental</div>
+        </div>
+        <!-- Social -->
+        <div class="skill-pair">
+          <div class="skill-pair__slots">
+            <div class="slot slot--soci"><span class="slot__lbl">Skill</span></div>
+            <div class="slot slot--soci"><span class="slot__lbl">Skill</span></div>
+          </div>
+          <div class="side-badge side-badge--soci">Social</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BOTTOM STRIP — Harm slots + Focus/Power token trackers
+       Compact inline layout, not full card height.
+       ============================================================ -->
+  <div class="strip">
+
+    <!-- Harm -->
+    <div class="strip__section">
+      <span class="strip__lbl strip__lbl--red">Hits</span>
+      <div class="harm-pip">1</div>
+      <div class="harm-pip">2</div>
+      <div class="harm-pip">3</div>
+      <div class="harm-pip harm-pip--dark">Burden</div>
+    </div>
+
+    <div class="strip__spacer"></div>
+
+    <!-- Focus tokens -->
+    <div class="strip__section">
+      <span class="strip__lbl strip__lbl--teal">Focus</span>
+      <div class="tok-dots">
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+        <div class="tok-dot tok-dot--teal"></div>
+      </div>
+    </div>
+
+    <!-- Power tokens -->
+    <div class="strip__section">
+      <span class="strip__lbl strip__lbl--phys">Power</span>
+      <div class="tok-dots">
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+        <div class="tok-dot tok-dot--phys"></div>
+      </div>
+    </div>
+
+  </div>
+
+</div><!-- /tableau -->
+
+</body>
+</html>

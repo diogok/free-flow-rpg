@@ -51,7 +51,7 @@ Skills are rated from +0 to +6. Each rating has a name that doubles as a narrati
 
 When you start with Fight at +3 (Expert), write "Fight — Expert +3" on your character sheet. At a milestone, you might upgrade it to "Fight — Master +4."
 
-## Skill Array: 3 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0
+## Skill Array
 
 At character creation, you distribute this array across your sixteen skills — one number to each. No restrictions on which Side gets what; you build the character you want.
 

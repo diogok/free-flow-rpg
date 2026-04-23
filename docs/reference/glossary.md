@@ -27,7 +27,7 @@
 | **Drive** | Bonds Fold. What drives you right now. Can change between sessions. |
 | **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
 | **Free Facet** | Edge Fold (×2). Anything — item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 16 Skills, 3 Powers, the Hit track, and token counts. In the Card Edition, this is a physical spread of cards called a **tableau**. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 16 Skills, 3 Powers, the Hit track, and token counts. |
 
 ---
 
@@ -39,18 +39,20 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers attacking, defending, investigating, sneaking, persuading — anything with uncertain outcome. Missing earns 1 Focus. |
+| **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers investigating, sneaking, persuading, climbing — anything with uncertain outcome that isn't directly dealing harm. Missing earns 1 Focus. |
+| **Attack** | *Action.* Any action whose intent is to deal a Hit — a sword strike, a cutting insult, a spell that burns. Opposed roll: attacker rolls 2D6 + Skill vs. the target's Defend. Higher wins, ties to the defender. On a win, the target takes a Hit. **Missing an Attack grants no Focus.** |
 | **Set Up** | *Action.* Create a Spark (temporary tag). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Declare** | *Action.* Spend a Focus token to state a fact that follows from a tag. If reasonable, it's true. |
 | **Take a Risk** | *Action.* Volunteer a complication tied to one of your tags. Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
-| **Use a Power** | *Action.* Activate a Power. Cost: 1 Resource (from the track specified on the Power). Effect as written. |
+| **Use a Power** | *Action or Reaction.* Activate a Power. Cost: 1 Resource (from the track specified on the Power). Effect as written. Listed as Action by default; Powers with reactive triggers ("When an ally is attacked…") fire as Reactions instead, without costing your turn. |
 
 ### Reactions
 
 | Term | Definition |
 |------|-----------|
 | **Focus** (verb) | *Reaction.* Channel a relevant tag into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble). **After rolling**: add flat +2 (safe). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
-| **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss. |
+| **Defend** | *Reaction.* When someone Attacks you, roll 2D6 + Skill against their total. Higher wins, ties to you. Pick the skill that fits the fiction of the defense. Lose the roll = take the Hit. **Missing a Defend grants no Focus.** |
+| **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss — **except on Attack or Defend misses, which grant no Focus**. |
 | **Help a Friend** | *Reaction.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
 | **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to a tag — a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
 | **Concede** | *Reaction.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no Burden — but the opposition gets what they wanted in this moment. The smart time to Concede is at 3 Hits, before the 4th Hit lands. |
@@ -95,7 +97,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Power** (ability) | A special ability, spell, technique, or gear effect. Template: "When I ___, I can ___." Cost: 1 token from the Power's specified Resource Track. Characters start with 3, max 5. Powers are tags — they can be focused and offered as Risks. |
+| **Power** (ability) | A special ability, spell, technique, or gear effect. Template: "When I \_\_\_, I can \_\_\_." Cost: 1 token from the Power's specified Resource Track. Characters start with 3, max 5. Powers are tags — they can be focused and offered as Risks. |
 | **Power effects** | Common types: +2 to a skill (conditional), swap a skill for another, set up a Spark (auto, no roll), custom. |
 
 ---

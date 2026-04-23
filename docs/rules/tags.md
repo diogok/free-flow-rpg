@@ -6,7 +6,7 @@ A **tag** is anything in the game that can be focused and compelled. Tags are al
 
 - **Facets** — Your nine character identity tags, organized in three Folds.
 - **Hits** — Harm written on your Hit track ("Burned Arms," "Shaken Confidence").
-- **Burden** — A lasting wound that persists between sessions ("Broken Ribs," "Known Liar"). One per character.
+- **Burden** — A lasting wound that persists between sessions ("Broken Ribs," "Known Liar").
 - **Powers** — Your special abilities.
 - **Sparks** — Temporary tags created during play ("Pinned Down," "High Ground").
 - **World tags** — Setting elements created during session zero ("The Blight Is Spreading").

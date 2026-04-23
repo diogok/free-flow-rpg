@@ -24,15 +24,23 @@ Helping is free (no token cost), reliable (no roll to fail), and available to ev
 
 Sparks you create can be focused by **anyone**. When you Set Up a "Pinned Down" Spark, your ally can focus it on their attack for free (first focus), then others can focus it for 1 Focus token each. This is the tactical core of Three Fold Prism — creating opportunities for each other.
 
+## Attack and Defend Are Opposed
+
+Every [Attack](moves.md#attack) is answered by a [Defend](moves.md#defend). Both sides roll 2D6 + Skill; higher total wins, ties go to the defender. This applies symmetrically: PCs attacking NPCs, NPCs attacking PCs, PCs attacking PCs.
+
+Missing an Attack or a Defend does not grant Focus — see [Failure Earns Focus](the-roll.md#failure-earns-focus) for the exception. The Hit landing (or not) is the whole payoff.
+
+Any action whose intent is to deal harm is an Attack, regardless of Side. A sword strike, a cutting insult, a lie that wounds, a spell that burns — all Attacks, all answered by a Defend in the matching fiction.
+
 ## One Roll, One Intent
 
-"I attack three times" is one Overcome roll that resolves the intent "I attack with overwhelming speed." The fiction describes multiple strikes; the dice resolve the outcome once. Narrate what you want to happen, then roll to see if it works.
+"I attack three times" is one Attack roll that resolves the intent "I strike with overwhelming speed." The fiction describes multiple strikes; the dice resolve the outcome once. Narrate what you want to happen, then roll to see if it works.
 
 Every character gets one action per turn. Powers can enhance that action's consequences — deal an extra Hit, affect multiple targets, create a Spark alongside the attack — but the action is still one roll resolving one intent.
 
 If a Power grants extra consequences on that single roll, write it into the effect:
 
-> "When I strike with both blades, I deal an extra Hit on success."
+> "When I strike with both blades, I deal an extra Hit on a successful Attack."
 
 That's one roll with enhanced effect, not two rolls. The extra Hit is part of the Power's cost (1 Resource) and its design.
 

@@ -6,11 +6,11 @@ setup:
 
 # Dev server with auto-reload
 serve: setup
-	uvx --with mkdocs-material --with mkdocs-exporter mkdocs serve --livereload
+	uvx --with mkdocs-material --with mkdocs-static-i18n mkdocs serve --livereload
 
 # Build static site to site/
 build: setup
-	uvx --with mkdocs-material --with mkdocs-exporter mkdocs build
+	uvx --with mkdocs-material --with mkdocs-static-i18n mkdocs build
 
 clean:
 	rm -rf site docs/assets
@@ -24,9 +24,10 @@ pdf-setup:
 	uvx --with playwright playwright install chromium
 
 # Build site AND export per-page PDFs via mkdocs-exporter.
+# Uses mkdocs.pdf.yml (no i18n — mkdocs-exporter conflicts with mkdocs-static-i18n).
 # Requires `make pdf-setup` to have been run once first.
 site-pdfs: setup
-	MKDOCS_EXPORTER_PDF=true uvx --with mkdocs-material --with mkdocs-exporter mkdocs build
+	MKDOCS_EXPORTER_PDF=true uvx --with mkdocs-material --with mkdocs-exporter mkdocs build -f mkdocs.pdf.yml
 
 serve-site:
 	cd site && python3 -m http.server -b 0.0.0.0 8001
