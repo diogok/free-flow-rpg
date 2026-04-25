@@ -1,27 +1,57 @@
 # Sheets & Printables
 
-Everything you need to play Three Fold Prism at the table. Open any sheet in your browser, then print or save as PDF.
+Everything you need to play Three Fold Prism at the table. Download the PDF, print, fold.
 
 ## Character Sheets
 
-[Character Creation](assets/reference/character-creation-a4.html){target=_blank} · [PDF](assets/pdf/character-creation-a4.pdf){target=_blank}
+[Character Sheet · Slim](assets/pdf/character-sheet-slim.pdf){target=_blank}
+:   Single-page A4 portrait. All fields, no rules — the default.
+
+[Character Sheet · Trifold](assets/pdf/character-sheet-trifold.pdf){target=_blank}
+:   A4 landscape, two sides, six panels. Folds into a wallet; unfolds to a full sheet with a quick-reference flap and a portrait box on the cover.
+
+[Character Sheet · Long](assets/pdf/character-sheet-long.pdf){target=_blank}
+:   Two-page A4 portrait *teaching* sheet. Every section carries its own definition and explanation — fill this out and you've learned the rules.
+
+## Character Creation
+
+[Character Creation — A4](assets/pdf/character-creation-a4.pdf){target=_blank}
 :   Step-by-step character-phase guide: 7 Facets (Self → Bonds → Edge), skills array, 3 Powers, tokens. A4 portrait.
 
-[Character Creation — Trifold](assets/reference/character-creation-trifold.html){target=_blank} · [PDF](assets/pdf/character-creation-trifold.pdf){target=_blank}
-:   Same guide reflowed into an A4 landscape trifold — three panels, Self / Bonds + Edge / Mechanics. Print, fold in thirds, hand one to each player at session zero.
+[Character Creation — Trifold](assets/pdf/character-creation-trifold.pdf){target=_blank}
+:   The same guide as a 2-sided A4 landscape trifold, prose-style. Front cover + inner flap carry intro and a worked example ("Sable Wren"); inside spread walks Self / Bonds + Edge / Mechanics. Hand one to each player at session zero.
 
+[Session Zero — GM Trifold](assets/pdf/session-zero-gm-trifold.pdf){target=_blank}
+:   GM-facing script for running session zero. Before-the-session prep, running the World Phase, facilitating the character round-robin, stepping into the First Scene, and a troubleshooting flap.
 
-[Character Sheet](assets/sheets/character-sheet-slim.html){target=_blank} · [PDF](assets/pdf/character-sheet-slim.pdf){target=_blank}
-:   Single-page A4 sheet with all the same fields but no rules boxes.
+[Session One — GM Trifold](assets/pdf/session-one-trifold.pdf){target=_blank}
+:   GM-facing script for the first *play* session. Five scene templates (Easy Win → Stakes Rise → Complication → Fight → Advantage) that surface the core rules in order, plus rule-trigger scripts and an end-of-night checklist.
 
-## Reference
+## Player Reference
 
-[Player Reference](assets/reference/player-reference-a4.html){target=_blank} · [PDF](assets/pdf/player-reference-a4.pdf){target=_blank}
-:   All ten Moves (5 Actions + 5 Reactions), Focus timing, Sparks, Harm & Healing, and economy tips. Lives next to your character sheet.
+[Player Reference — A4](assets/pdf/player-reference-a4.pdf){target=_blank}
+:   All the Moves (6 Actions + 6 Reactions), Focus timing, Sparks, Harm & Healing, economy tips. Sits next to your character sheet.
 
-[Player Reference — Trifold](assets/reference/player-reference-trifold.html){target=_blank} · [PDF](assets/pdf/player-reference-trifold.pdf){target=_blank}
-:   Same reference as an A4 landscape trifold — Roll + Actions / Reactions + Sparks / Harm + Economy. Stands on the table during play.
+[Player Reference — Trifold](assets/pdf/player-reference-trifold.pdf){target=_blank}
+:   A4 landscape trifold, prose-style. Outside: turn flow, glossary, cover. Inside: Roll + Actions / Reactions + Sparks / Harm + Economy.
 
-[GM Reference](assets/reference/gm-reference-a4.html){target=_blank} · [PDF](assets/pdf/gm-reference-a4.pdf){target=_blank}
-:   Difficulty table, Risk guide, NPC building (6 tiers: Mook/Hitter/Tank/Talker/Supporter/Boss), Popcorn Initiative, scene pacing, and session structure. Behind the screen.
+[Tags & Focus — Primer Trifold](assets/pdf/tags-focus-trifold.pdf){target=_blank}
+:   Teaching pamphlet for players new to tag-based narrative RPGs. Worked scene, quick-reference flap, plus inside panels on what a tag is, focusing before/after, and Risks + Sparks.
 
+## GM Reference
+
+[GM Reference — A4](assets/pdf/gm-reference-a4.pdf){target=_blank}
+:   Difficulty table, Risk guide, NPC building (6 tiers: Mook/Hitter/Tank/Talker/Supporter/Boss), Popcorn Initiative, scene pacing, session structure. Behind the screen.
+
+[GM Reference — Trifold](assets/pdf/gm-reference-trifold.pdf){target=_blank}
+:   Same material, A4 landscape 2-sided trifold. Outside: NPC tiers, pacing, cover. Inside: Difficulty / Risk engine / Combat & initiative.
+
+## Genre Kits
+
+### High Fantasy
+
+[Genre Card — A4](assets/pdf/genre-high-fantasy.pdf){target=_blank}
+:   A4 portrait single-page genre card.
+
+[Genre — Trifold](assets/pdf/genre-high-fantasy-trifold.pdf){target=_blank}
+:   A4 landscape 2-sided trifold. Outside: fill-in worldbuilding flap, world seeds, cover. Inside: the 16 skills + Resource Tracks, sample Powers across archetypes and magical flavours, Rituals & Lasting Effects.

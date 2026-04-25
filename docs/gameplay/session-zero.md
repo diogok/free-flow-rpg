@@ -253,7 +253,7 @@ Move to the **World Bond** line (Bonds Fold).
 
 #### What to Wait For
 
-This Facet takes a bit longer. Players are making a choice about how their character fits into the setting.
+Give players room here. They're making a choice about how their character fits into the setting.
 
 #### Tips
 
@@ -379,7 +379,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 #### What to Wait For
 
-This is usually fast — most players know what their character is good at.
+Most players know what their character is good at — let them commit to the array without overthinking it.
 
 #### What to Do
 
@@ -423,7 +423,7 @@ Give some example effects:
 
 #### What to Wait For
 
-Powers take the longest of any step in this Phase. Players want to get these right — let them.
+Players want to get Powers right — let them. This is the step worth lingering on.
 
 > "You have three Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
 

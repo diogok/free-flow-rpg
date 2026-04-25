@@ -13,12 +13,27 @@ PDF_DIR = ASSETS_DIR / "pdf"
 
 # (subdir/html_filename, landscape)
 SHEETS = [
+    # --- Character sheets (portrait slim + trifold + long teaching) ---
     ("sheets/character-sheet-slim.html", False),
+    ("sheets/character-sheet-long.html", False),
+    ("sheets/character-sheet-trifold.html", True),
+    # --- Player reference (A4 portrait + trifold) ---
     ("reference/player-reference-a4.html", False),
+    ("reference/player-reference-trifold.html", True),
+    # --- GM reference (A4 portrait + trifold) ---
     ("reference/gm-reference-a4.html", False),
+    ("reference/gm-reference-trifold.html", True),
+    # --- Character creation (A4 portrait + trifold) ---
     ("reference/character-creation-a4.html", False),
     ("reference/character-creation-trifold.html", True),
-    ("reference/player-reference-trifold.html", True),
+    # --- Session zero & one (GM-facing trifolds) ---
+    ("reference/session-zero-gm-trifold.html", True),
+    ("reference/session-one-trifold.html", True),
+    # --- Tags & Focus primer (trifold) ---
+    ("reference/tags-focus-trifold.html", True),
+    # --- Genre kits ---
+    ("reference/genre-high-fantasy.html", False),
+    ("reference/genre-high-fantasy-trifold.html", True),
 ]
 
 

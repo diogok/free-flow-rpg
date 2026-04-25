@@ -7,130 +7,121 @@
   <link rel="stylesheet" href="../css/common.css">
   <link rel="stylesheet" href="../css/slim.css">
   <link rel="stylesheet" href="../css/print.css">
+  <style>
+    .a4-ref h1 {
+      font-family: var(--display);
+      font-size: 23pt;
+      font-weight: 700;
+      line-height: .88;
+      color: var(--ink);
+      margin: 0 0 1mm;
+    }
+    .a4-ref .eyebrow {
+      font-family: var(--sans);
+      font-size: 8pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      color: var(--slate);
+      margin-bottom: 1mm;
+    }
+    .a4-ref hr {
+      border: none;
+      border-top: .3mm solid var(--ink);
+      margin: 2mm 0 4mm;
+    }
+    .a4-ref.prose p,
+    .a4-ref.prose ul,
+    .a4-ref.prose ol { font-size: 8pt; line-height: 1.55; margin-bottom: 1.6mm; }
+    .a4-ref.prose h2 { font-size: 14pt; margin: 3.5mm 0 1.8mm; }
+    .a4-ref.prose h3 { font-size: 9.5pt; margin: 2.5mm 0 1mm; }
+    .a4-ref .checklist { font-size: 8pt; line-height: 1.7; }
+  </style>
 </head>
 <body style="background:#f0efec;">
 
-<div class="page page--a4 slim-page">
+<div class="page page--a4 slim-page a4-ref prose">
 
-  <!-- Title row -->
-  <div class="slim-info" style="margin-bottom:2mm;">
-    <div style="flex:1;">
-      <span class="section-title" style="font-size:11pt;margin-bottom:0;">Character Creation</span>
-    </div>
-    <div style="flex-shrink:0;">
-      <span style="font-size:6pt;color:var(--light);text-transform:uppercase;letter-spacing:.06em;">Three Fold Prism · Character Phase</span>
-    </div>
-  </div>
+  <div class="eyebrow">Three Fold Prism · Character Phase</div>
+  <h1>Character Creation</h1>
+  <hr>
 
-  <div class="intro-body" style="font-size:6.5pt;margin-bottom:2mm;">
-    The GM has already run the <b>World Phase</b> — genre, 16 skills, 3 World Facets, optional Tone Dial mod. Now each player builds a character. Walk through the Facets one at a time: everyone writes, then reads aloud before moving on. The order walks the character sheet Fold by Fold — Self → Bonds → Edge.
-  </div>
+  <p>The GM has already run the <b>World Phase</b> — genre, sixteen skills, three World Facets, optional Tone Dial. Now each player builds a character. Walk through the Facets one at a time: everyone writes, then reads aloud before moving on. The order walks the sheet Fold by Fold — Self → Bonds → Edge.</p>
 
   <div class="slim-grid" style="grid-template-columns:1fr 1fr;">
 
     <!-- ========================= Left Column ========================= -->
     <div class="slim-col">
 
-      <div class="section-title" style="font-size:9pt;color:var(--ment);">Self Fold — who you are</div>
+      <h2 class="first">Self Fold — who you are</h2>
 
-      <div class="step"><div class="step__num">1</div><div class="step__content"><span class="step__title">Trait</span>One word — an adjective that defines your personality. The word a friend would reach for first. <i>Stubborn · Paranoid · Charming · Reckless · Melancholy · Cunning</i><br><span style="color:var(--light);font-size:6pt;">Tip: traits with a built-in downside play best. "Perfect" is neither a strength nor a weakness.</span></div></div>
+      <h3>1. Trait <span class="h3-sub">one adjective</span></h3>
+      <p>The word a friend would reach for first. <i>Stubborn. Paranoid. Charming. Reckless. Melancholy. Cunning.</i> Tip: traits with a built-in downside play best.</p>
 
-      <div class="step"><div class="step__num">2</div><div class="step__content"><span class="step__title">Role</span>What you <i>do</i> — vocation, calling, function. Establishes your competence. <i>Shield-Bearer · Hacker · Con Artist · Wandering Herbalist · Ship's Engineer · Disgraced Noble</i><br><span style="color:var(--light);font-size:6pt;">Tip: specific beats generic. "Blade Dancer" tells a better story than "Warrior."</span></div></div>
+      <h3>2. Role <span class="h3-sub">what you do</span></h3>
+      <p>Your vocation, calling, or function — the thing that establishes competence. <i>Shield-Bearer. Hacker. Con Artist. Wandering Herbalist. Ship's Engineer.</i> Specific beats generic.</p>
 
-      <div class="step"><div class="step__num">3</div><div class="step__content"><span class="step__title">Root</span>Where you're from or what shaped you. Grounds you in the world the table just built. <i>Of the Thornwall Marches · From the Stacks · Raised by the Iron Covenant · Survivor of the Burning</i><br><span style="color:var(--light);font-size:6pt;">Tip: tie to a World Facet, or deliberately contrast with one.</span></div></div>
+      <h3>3. Root <span class="h3-sub">where you're from</span></h3>
+      <p>A place, people, event, or upbringing that shaped you, grounded in the world the table built. <i>Of the Thornwall Marches. From the Stacks. Survivor of the Burning.</i> Tie to a World Facet, or contrast with one.</p>
 
-      <div class="rules-box" style="margin:1.5mm 0 2mm 0;">
-        <div class="rules-box__title">Read Self Together</div>
-        Your three Self Facets read as a single identity: <i>"Stubborn Shield-Bearer of the Thornwall Marches."</i> But each is a separate tag — focused and Risked independently.
-      </div>
+      <p>Read together: <i>"Stubborn Shield-Bearer of the Thornwall Marches."</i> One identity, three independent tags.</p>
 
-      <div class="section-title" style="font-size:9pt;color:var(--soci);">Bonds Fold — who you're connected to</div>
+      <h2>Bonds Fold — who you're tied to</h2>
 
-      <div class="step"><div class="step__num">4</div><div class="step__content"><span class="step__title">World Bond</span>A person or faction + a feeling. Two parts. Tie to a World Facet if you can. <i>The Iron Covenant : Grudging Respect</i> · <i>Commander Voss : Fear</i> · <i>The Burned Library : Guilt</i><br><span style="color:var(--light);font-size:6pt;">The feeling is what the GM Risks. "The Iron Covenant" is a fact; "Grudging Respect" is a hook.</span></div></div>
+      <h3>4. World Bond <span class="h3-sub">person/faction + feeling</span></h3>
+      <p>Two parts. <i>The Iron Covenant : Grudging Respect. Commander Voss : Fear. The Burned Library : Guilt.</i> The name is the fact; the feeling is the hook the GM Risks.</p>
 
-      <div class="step"><div class="step__num">5</div><div class="step__content"><span class="step__title">Drive</span>What motivates you <i>right now</i>. Not a life purpose — a current goal. Can change between sessions. <i>Find what's killing the farmlands · Get to the orbital station before the corp does · Prove my innocence</i><br><span style="color:var(--light);font-size:6pt;">Tip: specific enough to pursue, broad enough for more than one scene.</span></div></div>
+      <h3>5. Drive <span class="h3-sub">what you want now</span></h3>
+      <p>A current goal, not a life purpose. Specific enough to pursue, broad enough for several scenes. <i>Find what's killing the farmlands. Prove my innocence.</i></p>
 
-      <div class="step"><div class="step__num">6</div><div class="step__content"><span class="step__title">Party Bond</span>Another PC + a feeling. Write this <b>after hearing everyone's Self and Bonds so far</b> — you'll have enough raw material to form a specific connection. <i>Sable : I owe her my life and that terrifies me</i> · <i>Marcus : He reminds me of someone I failed</i><br><span style="color:var(--light);font-size:6pt;">Tension, debt, admiration, unease — all interesting. Doesn't need to be positive.</span></div></div>
+      <h3>6. Party Bond <span class="h3-sub">another PC + feeling</span></h3>
+      <p>Write this <b>after</b> hearing everyone's Self and Bonds so far. Tension, debt, admiration, unease — the bond doesn't have to be positive, only true.</p>
 
-      <div class="section-title" style="font-size:9pt;color:var(--phys);">Edge Fold — what makes you dangerous</div>
+      <h2>Edge Fold — what makes you dangerous</h2>
 
-      <div class="step"><div class="step__num">7</div><div class="step__content"><span class="step__title">Trouble</span>What keeps getting you into problems. <b>Required.</b> The GM's best Risk target. <i>I never leave anyone behind, even when I should · I'll take any bet · The authorities want me dead · I can't resist a mystery</i><br><span style="color:var(--light);font-size:6pt;">Good Trouble has a clear trigger that fires every session. Not "I have a dark past" — "I can't walk away from someone in need."</span></div></div>
+      <h3>7. Trouble <span class="h3-sub">required</span></h3>
+      <p>What keeps getting you into problems. The GM's guaranteed Risk target from the first scene. Good Trouble has a clear trigger that fires every session. Not <i>"a dark past"</i> — <i>"I can't walk away from someone in need."</i></p>
 
-      <div class="rules-box" style="margin-bottom:0;">
-        <div class="rules-box__title">Free Facets &times;2 — leave blank</div>
-        The other two Edge slots stay empty at session zero. Fill them during play when something becomes undeniably true about your character — a signature item, a catchphrase, a secret, a reputation. Seven Facets is a <i>complete</i> starting character; the blanks are room to grow.
-      </div>
+      <h3>Two Free Slots <span class="h3-sub">leave blank</span></h3>
+      <p>Fill them in play when something becomes undeniably true — a signature item, a catchphrase, a reputation. Seven Facets is already a complete starting character.</p>
+
     </div>
 
     <!-- ========================= Right Column ========================= -->
     <div class="slim-col">
 
-      <!-- Skills -->
-      <div class="section-title" style="font-size:9pt;">Skills (Step 8)</div>
+      <h2 class="first">8. Skills</h2>
+      <p>Across the sixteen skills the World Phase set, assign one <b>Expert (+3)</b>, three <b>Practiced (+2)</b>, six <b>Novice (+1)</b>, and six <b>Untrained (+0)</b>. One peak, three strong, six baseline, six gaps.</p>
+      <p>Four Sides, four skills each: <b>Physical</b> (body, weapons, wild), <b>Mental</b> (mind, study, senses), <b>Social</b> (court, crowd, network), <b>Domain</b> (the genre lever).</p>
+      <p>Your +3 echoes your Trait and Role. Spread +1s across Sides so you contribute anywhere; the +0s are where teamwork matters. <b>Skills are not tags</b> — they add numbers, nothing more.</p>
 
-      <div class="step"><div class="step__num">8</div><div class="step__content"><span class="step__title">Rate Each Skill</span>Across your 16 skills, assign one <b>Expert (+3)</b>, three <b>Practiced (+2)</b>, six <b>Novice (+1)</b>, and six <b>Untrained (+0)</b>. One peak, three strong, six baseline, six gaps.</div></div>
+      <h2>9. Powers</h2>
+      <p>Write <b>three Powers</b> on the template <b>"When I ___, I can ___."</b> Each costs <b>1 Resource</b> to activate; note which Resource track each Power uses. Every Power is also a tag — focusable and Riskable. Maximum five; earn more at milestones.</p>
 
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Four Sides</div>
-        <b style="color:var(--phys);">Physical</b> — fighting, moving, enduring.<br>
-        <b style="color:var(--ment);">Mental</b> — knowing, perceiving, creating.<br>
-        <b style="color:var(--soci);">Social</b> — persuading, deceiving, commanding.<br>
-        <b>Domain</b> — genre-specific expertise.
-      </div>
-      <div class="rules-box" style="margin-bottom:0;">
-        <div class="rules-box__title">Tips</div>
-        Your +3 should connect to Trait and Role. Spread +1s across Sides so you can contribute everywhere. Zeros are real gaps — a scholar with Fight +0 is in trouble when the fighting starts. That's what makes teamwork essential. <b>Skills are not tags</b> — they give numbers, nothing more.
-      </div>
+      <h3>Five shapes</h3>
+      <p><b>Boost</b> — add +2 to a skill in a named situation.<br>
+      <b>Swap</b> — use one skill where another would normally apply.<br>
+      <b>Set Up Spark</b> — automatically create a temporary tag.<br>
+      <b>Gear with a trick</b> — a signature item that does something on demand.<br>
+      <b>Custom</b> — anything that fits; talk it over with the GM.</p>
+      <p>Good "When I" triggers are <b>specific enough not to always apply</b> and <b>broad enough to come up regularly</b>. <i>"When I'm in combat"</i> is too broad. <i>"When I defend an ally"</i> is just right.</p>
 
-      <hr class="divider" style="margin:2mm 0;">
+      <h2>10. Tokens</h2>
+      <p>Start with <b>3 Focus</b> — narrative fuel for focusing tags, declaring, declining Risks. Then name <b>three Resource tracks</b> with the GM (e.g. Grit, Insight, Arcana), starting each at <b>2</b> — total 6. Each Power activates from one of these. Focus pays for a Resource one-for-one, never the reverse.</p>
 
-      <!-- Powers -->
-      <div class="section-title" style="font-size:9pt;">Powers (Step 9)</div>
-
-      <div class="step"><div class="step__num">9</div><div class="step__content"><span class="step__title">Write 3 Powers</span>Template: <b>"When I ___, I can ___."</b> Each costs 1 Resource to activate — note which Resource track each Power uses. Each Power is also a tag — focusable and the GM can offer Risks on it. (Max 5 Powers; earn more at milestones.)</div></div>
-
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Power Effects</div>
-        <b>Boost</b>: "When I defend an ally, I get +2 to Fight."<br>
-        <b>Swap</b>: "When I sense magic, I use Arcane instead of Perception."<br>
-        <b>Set Up Spark</b>: "When I suppress with fire, I set up 'Pinned Down' (automatic)."<br>
-        <b>Gear with a trick</b>: "When I strike with my flaming sword, I deal an extra Hit as fire." A magic weapon, warded shield, or featherfall cloak — any piece of gear that does something on demand lives here.<br>
-        <b>Custom</b>: Anything that fits — "When I touch a lock, I can open it without tools." Talk it over with the GM.
-      </div>
-      <div class="rules-box" style="margin-bottom:0;">
-        <div class="rules-box__title">Writing Good Powers</div>
-        The "When I" trigger should be specific enough it doesn't always apply, broad enough it comes up regularly. <i>"When I'm in combat"</i> = too broad. <i>"When I defend an ally"</i> = just right. Powers are Facets — so focusing them (1 Focus for +1D6 or +2) stacks with activating them (1 Resource). Each Power specifies its Resource track at creation.
-      </div>
-
-      <hr class="divider" style="margin:1.5mm 0;">
-
-      <!-- Tokens -->
-      <div class="section-title" style="font-size:9pt;">Tokens (Step 10)</div>
-      <div class="step"><div class="step__num">10</div><div class="step__content"><span class="step__title">Take Focus &amp; Resources</span>On the Focus track, <b>bold the first 3 circles</b> — that's your starting Focus. Then mark <b>3 Resource Tracks</b> — name each with the GM and start each at <b>2</b> (total 6). Focus is narrative fuel (focus tags, declare, decline Risks). Resources fuel your Powers — they're separate currencies on purpose.</div></div>
-
-      <hr class="divider" style="margin:1.5mm 0;">
-
-      <!-- Checklist -->
-      <div class="section-title" style="font-size:9pt;">Ready-to-Play Checklist</div>
+      <h2>Ready to Play</h2>
       <div class="checklist">
-        <div class="check-item"><div class="check-box"></div><div><b>Trait</b> · <b>Role</b> · <b>Root</b> &nbsp;<span style="color:var(--light);">(Self Fold)</span></div></div>
-        <div class="check-item"><div class="check-box"></div><div><b>World Bond</b> · <b>Drive</b> · <b>Party Bond</b> &nbsp;<span style="color:var(--light);">(Bonds Fold)</span></div></div>
-        <div class="check-item"><div class="check-box"></div><div><b>Trouble</b> &nbsp;<span style="color:var(--light);">(Edge Fold; two Free slots blank)</span></div></div>
-        <div class="check-item"><div class="check-box"></div><div><b>Skills rated</b> &nbsp;<span style="color:var(--light);">(1 Expert · 3 Practiced · 6 Novice · 6 Untrained)</span></div></div>
-        <div class="check-item"><div class="check-box"></div><div><b>3 Powers</b> — "When I ___, I can ___" (each with a Resource track noted)</div></div>
-        <div class="check-item"><div class="check-box"></div><div><b>Focus: 3</b> and <b>3 Resource Tracks at 2 each</b> marked</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>Trait · Role · Root</b> (Self Fold)</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>World Bond · Drive · Party Bond</b> (Bonds Fold)</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>Trouble</b> (Edge Fold; two Free slots blank)</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>Skills rated</b> — 1 / 3 / 6 / 6</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>3 Powers</b>, each with a Resource track noted</div></div>
+        <div class="check-item"><div class="check-box"></div><div><b>Focus: 3</b> · 3 Resource Tracks at 2 each</div></div>
       </div>
 
-      <hr class="divider" style="margin:1.5mm 0;">
-
-      <div class="rules-box" style="margin-bottom:0;">
-        <div class="rules-box__title">What's Left Blank</div>
-        <b>Free Facets</b> (&times;2) — fill during play. <b>Extra Powers</b> (up to 5) — earned at milestones. <b>Hit Track</b> — all 3 clear. <b>Items</b> — fill as you go. Seven Facets, sixteen skills, three Powers, and three Resource Tracks is a complete starting character.
-      </div>
     </div>
   </div>
 
-  <div class="footer">Three Fold Prism · Character Creation</div>
 </div>
 
 </body>

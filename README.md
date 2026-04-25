@@ -4,7 +4,7 @@
 
 **Status:** Alpha — pre-playtest. *"Three Fold Prism" is a working title and may change.*
 
-A tabletop RPG system built on the Rule of Threes. Characters are defined by short phrases called **Facets** — things that are always true. Two currencies, sixteen skills, three powers, session zero in thirty minutes.
+A tabletop RPG system built on the Rule of Threes. Characters are defined by short phrases called **Facets** — things that are always true. Two currencies, sixteen skills, three powers, light session zero, rules learned in play.
 
 ## Local Preview
 

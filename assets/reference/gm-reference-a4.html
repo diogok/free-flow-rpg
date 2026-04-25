@@ -7,147 +7,137 @@
   <link rel="stylesheet" href="../css/common.css">
   <link rel="stylesheet" href="../css/slim.css">
   <link rel="stylesheet" href="../css/print.css">
+  <style>
+    .a4-ref h1 {
+      font-family: var(--display);
+      font-size: 23pt;
+      font-weight: 700;
+      line-height: .88;
+      color: var(--ink);
+      margin: 0 0 1mm;
+    }
+    .a4-ref .eyebrow {
+      font-family: var(--sans);
+      font-size: 8pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      color: var(--slate);
+      margin-bottom: 1mm;
+    }
+    .a4-ref hr {
+      border: none;
+      border-top: .3mm solid var(--ink);
+      margin: 2mm 0 4mm;
+    }
+    .a4-ref.prose p,
+    .a4-ref.prose ul,
+    .a4-ref.prose ol { font-size: 8pt; line-height: 1.55; margin-bottom: 1.6mm; }
+    .a4-ref.prose h2 { font-size: 14pt; margin: 3.5mm 0 1.8mm; }
+    .a4-ref.prose h3 { font-size: 9.5pt; margin: 2.5mm 0 1mm; }
+    .a4-ref .data-table { font-size: 7.5pt; margin-bottom: 1.5mm; }
+    .a4-ref .data-table th,
+    .a4-ref .data-table td { padding: 1mm 1.5mm; }
+  </style>
 </head>
 <body style="background:#f0efec;">
 
-<div class="page page--a4 slim-page">
+<div class="page page--a4 slim-page a4-ref prose">
 
-  <!-- Title row -->
-  <div class="slim-info" style="margin-bottom:2mm;">
-    <div style="flex:1;">
-      <span class="section-title" style="font-size:11pt;margin-bottom:0;">GM Reference</span>
-    </div>
-    <div style="flex-shrink:0;">
-      <span style="font-size:6pt;color:var(--light);text-transform:uppercase;letter-spacing:.06em;">Three Fold Prism</span>
-    </div>
-  </div>
+  <div class="eyebrow">Three Fold Prism</div>
+  <h1>GM Reference</h1>
+  <hr>
 
   <div class="slim-grid" style="grid-template-columns:1fr 1fr;">
 
     <!-- ========================= Left Column ========================= -->
     <div class="slim-col">
 
-      <!-- Difficulty -->
-      <div class="section-title" style="font-size:9pt;">Difficulty</div>
-      <table class="data-table" style="margin-bottom:2mm;">
+      <h2 class="first">Difficulty</h2>
+      <table class="data-table">
         <tr><th>TN</th><th>Label</th><th>When to Use</th></tr>
         <tr><td>6</td><td>Easy</td><td>Basic competence handles it; things could go wrong.</td></tr>
         <tr class="highlight"><td>9</td><td>Standard</td><td>Default. Fair challenge for a skilled character.</td></tr>
         <tr><td>12</td><td>Hard</td><td>Needs skill plus a focused tag.</td></tr>
-        <tr><td>15</td><td>Legendary</td><td>Everything has to go right — skill, tags, and luck.</td></tr>
+        <tr><td>15</td><td>Legendary</td><td>Skill, tags, and luck all at once.</td></tr>
       </table>
+      <p><b>Start at 9.</b> Adjust by 3 for circumstance. Reserve 15 for walls. Skilled plus routine equals <b>just say yes</b> — only roll when failure is interesting and outcome is uncertain.</p>
 
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">When NOT to Roll</div>
-        Skilled + routine = <b>just say yes</b>. Only roll when failure is <b>interesting</b> and outcome is <b>uncertain</b>.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">On the Fly</div>
-        <b>Start at 9.</b> Adjust by 3 for circumstances. Reserve 15 for walls.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Opposed Rolls</div>
-        Both roll <b>2D6 + Skill</b>. Higher wins. Ties &rarr; defender. Both can focus tags. <b>Attack vs. Defend is always opposed</b> — PC or NPC attacker, both sides roll.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Succeed at a Cost</div>
-        On any miss, offer success with a price (a Hit, attention, gear damage, complication). Player chooses cost or clean fail. They earn 1 Focus from the miss either way &mdash; <b>except on Attack or Defend misses, which grant no Focus</b>.
-      </div>
-      <div class="gm-box" style="margin-bottom:0;">
-        <div class="gm-box__title">Resolution</div>
-        Default play is binary: <b>succeed</b>, <b>miss</b>, or <b>Succeed at a Cost</b>. Margin tiers (Strong Success, Hard Failure, Big Hit) are an opt-in mod.
-      </div>
+      <h3>Opposed Rolls</h3>
+      <p>Both sides roll <b>2D6 + Skill</b>. Higher wins; ties go to the defender. Either side may focus tags. <b>Attack vs. Defend is always opposed</b>.</p>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h3>Succeed at a Cost</h3>
+      <p>On any miss, offer success with a price — a Hit, attention drawn, gear damaged, a fresh complication. Player chooses cost or clean fail. Either way they earn the miss Focus, except on Attack and Defend.</p>
 
-      <!-- Risks -->
-      <div class="section-title" style="font-size:9pt;">The Risk Engine</div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">How to Frame</div>
-        Name the tag, describe the complication, offer the choice. Aim for <b>2&ndash;3 Risks per player per session</b>. Accept = +1 Focus. Decline = &minus;1 Focus.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Good Risks</div>
-        Create a <b>choice, not punishment</b>. Risks tags they're proud of — Trait and Role produce richer drama than Trouble alone. Also Risk Powers, Hits, the Burden, Scene tags, Sparks.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Player-Suggested Risks</div>
-        Players can point at NPC Facets or each other's tags and suggest a Risk. Run it when it's fun. Same rules — target accepts or declines.
-      </div>
-      <div class="gm-box" style="margin-bottom:0;">
-        <div class="gm-box__title">Reading Focus Levels</div>
-        <b>At 0</b>: they need Risks. Offer more.<br>
-        <b>At 5+</b>: increase pressure. Harder rolls, more enemies.<br>
-        <b>Declining everything</b>: Facets may be too safe. Discuss between sessions.
-      </div>
+      <h3>Resolution</h3>
+      <p>Default is binary: <b>succeed</b>, <b>miss</b>, or <b>Cost</b>. Margin tiers are an opt-in mod.</p>
+
+      <h2>The Risk Engine</h2>
+      <p>Point at a tag, name a complication, offer the choice. Aim for <b>2&ndash;3 accepted Risks per player per session</b>. Always offer, never declare.</p>
+
+      <h3>Good Targets</h3>
+      <p><b>Trouble</b> — pre-built, always ready to fire.<br>
+      <b>Trait, Role, Root</b> — positive truths with a downside.<br>
+      <b>Bonds, Drive</b> — pull loyalties in opposite directions.<br>
+      <b>Hits, Burden</b> — active wounds bite.<br>
+      <b>Powers, Sparks, Scene &amp; World tags</b> — all fair game.</p>
+
+      <h3>Reading Focus Levels</h3>
+      <p><b>At 0–1:</b> they need fuel. Offer Risks, lean on Trouble, let misses land.<br>
+      <b>At 2–4:</b> the default. Keep the give-and-take.<br>
+      <b>At 5+:</b> ease off on Risks; let them spend. Raise pressure if they hoard.</p>
+
     </div>
 
     <!-- ========================= Right Column ========================= -->
     <div class="slim-col">
 
-      <!-- NPCs -->
-      <div class="section-title" style="font-size:9pt;">Building NPCs</div>
-      <table class="data-table" style="margin-bottom:1.5mm;font-size:6pt;">
+      <h2 class="first">Building NPCs</h2>
+      <table class="data-table">
         <tr><th>Type</th><th>Facets</th><th>Skills</th><th>Hits</th><th>Pow</th><th>Foc</th></tr>
-        <tr><td><b>Mook</b></td><td>1</td><td>+2</td><td>1 &rarr; Down</td><td>0</td><td>0</td></tr>
-        <tr><td><b>Hitter</b></td><td>2</td><td>+4/+2</td><td>2 &rarr; Down</td><td>1</td><td>1</td></tr>
+        <tr><td><b>Mook</b></td><td>1</td><td>+2</td><td>1</td><td>0</td><td>0</td></tr>
+        <tr><td><b>Hitter</b></td><td>2</td><td>+4/+2</td><td>2</td><td>1</td><td>1</td></tr>
         <tr><td><b>Tank</b></td><td>2</td><td>+4/+2</td><td>3 + Burden</td><td>1</td><td>1</td></tr>
-        <tr><td><b>Talker</b></td><td>3</td><td>+4/+3</td><td>2 &rarr; Down</td><td>1</td><td>2</td></tr>
-        <tr><td><b>Supporter</b></td><td>2</td><td>+3/+2</td><td>2 &rarr; Down</td><td>1</td><td>1</td></tr>
+        <tr><td><b>Talker</b></td><td>3</td><td>+4/+3</td><td>2</td><td>1</td><td>2</td></tr>
+        <tr><td><b>Supporter</b></td><td>2</td><td>+3/+2</td><td>2</td><td>1</td><td>1</td></tr>
         <tr class="highlight"><td><b>Boss</b></td><td>5</td><td>+5/+4/+3/+2</td><td>3 + Burden</td><td>2</td><td>3</td></tr>
       </table>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Notes by Type</div>
-        <b>Mook</b>: disposable; group into Mobs. <b>Hitter</b>: 1 Power. <b>Tank</b>: gets a Burden slot. <b>Talker</b>: Facet-heavy, socially dangerous. <b>Supporter</b>: Set Up Power for the team. <b>Boss</b>: <b>players&minus;1 actions (min 1; solo +1)</b>; focuses, declares, offers Risks on PCs' tags.
-      </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
-        <div class="gm-box__title">Mobs</div>
-        3+ Mooks as one entity. Skill = +2, then <b>+1 per extra Mook</b>. 3 = +4, 5 = +6, 8 = +9. Each Hit removes one Mook; <b>area effects remove two</b>. Bonus drops as the Mob shrinks.
-      </div>
+      <p><b>Mook:</b> disposable; group into Mobs. <b>Hitter:</b> 1 Power, mini-boss of a scene. <b>Tank:</b> Burden slot, lasts. <b>Talker:</b> Facet-heavy, socially dangerous. <b>Supporter:</b> Set-Up Power for the team. <b>Boss:</b> <b>players&minus;1 actions per round</b> (min 1, solo +1); focuses aggressively, offers Risks on PC tags.</p>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h3>Mobs</h3>
+      <p>3+ Mooks as one entity. Skill = +2, then <b>+1 per extra Mook</b>. 3 = +4, 5 = +6, 8 = +9. Each Hit removes one Mook; <b>area effects remove two</b>. Bonus drops as the Mob shrinks.</p>
 
-      <!-- Combat flow -->
-      <div class="section-title" style="font-size:9pt;">Combat &amp; Pacing</div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Popcorn Initiative</div>
-        GM picks who goes first (fiction decides). <b>After your turn, you pick who goes next</b> — any character who hasn't acted. Last to act picks who starts the next round. No rolls, no fixed order.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Before Each Scene</div>
-        <b>1.</b> What do the PCs want here?<br>
-        <b>2.</b> What's in the way?<br>
-        <b>3.</b> Which Facets can I Risk?<br>
-        End when the central question is resolved. Don't linger.
-      </div>
-      <div class="gm-box" style="margin-bottom:2mm;">
-        <div class="gm-box__title">GM Sparks</div>
-        Environmental Sparks are free: <i>Smoke &amp; Flames</i>, <i>Zero Visibility</i>. NPCs can Set Up too — the free Focus token on the new Spark goes to the next NPC to focus it. NPCs can also <b>remove</b> player Sparks (costs their turn).
-      </div>
+      <h2>Combat &amp; Pacing</h2>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h3>Popcorn Initiative</h3>
+      <p>GM picks who goes first (fiction decides). After your turn, you pick who goes next from anyone who hasn't acted. Last to act picks who opens the next round. No rolls, no fixed order.</p>
 
-      <!-- Session Structure -->
-      <div class="section-title" style="font-size:9pt;">Session Structure</div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">Opening</div>
-        Reset Focus to starting value. Check Facet rewrites. Review Drives. Recap. Drop into first scene.
-      </div>
-      <div class="gm-box" style="margin-bottom:1.5mm;">
-        <div class="gm-box__title">During</div>
-        Alternate player-driven and GM-driven scenes. Aim for a handful of scenes per session. Track Focus: flush = pressure, dry = Risks.
-      </div>
-      <div class="gm-box" style="margin-bottom:0;">
-        <div class="gm-box__title">End-of-Session</div>
-        <b>1. Reset</b> — Focus to starting value. Resource Tracks reset to 2 each.<br>
-        <b>2. Rewrite</b> — each player may rewrite one Facet; fill a Free Facet if one emerged.<br>
-        <b>3. Heal</b> — Hits clear (or per the Tone mod). Heal the Burden if the fiction supports it.<br>
-        <b>4. Milestone?</b> — end of arc. Each player picks: <b>+1 starting Focus</b> or <b>+1 Power</b> (max 5 Powers); then <b>new Power</b> or <b>+1 to a skill</b> (max +6); or <b>+1 starting value to one Resource Track</b>; clear the Burden narratively.
-      </div>
+      <h3>Before Each Scene</h3>
+      <p><b>1.</b> What do the PCs want here?<br>
+      <b>2.</b> What's in the way?<br>
+      <b>3.</b> Which Facets can I Risk?<br>
+      End when the central question is resolved. Don't linger.</p>
+
+      <h3>GM Sparks</h3>
+      <p>Environmental Sparks are free: <i>Smoke &amp; Flames, Zero Visibility</i>. NPCs can Set Up too — the free first focus on the new Spark goes to the next NPC to focus it. NPCs can also <b>remove</b> player Sparks (costs their turn).</p>
+
+      <h2>Session Structure</h2>
+
+      <h3>Opening</h3>
+      <p>Reset Focus to starting value. Offer Facet rewrites. Check Drives. One-line recap, then drop into the first scene.</p>
+
+      <h3>During</h3>
+      <p>Alternate player- and GM-driven scenes. Aim for a handful per session. Track Focus: flush = pressure, dry = Risks.</p>
+
+      <h3>End</h3>
+      <p>Reset Focus and Resource tracks. Each player may rewrite one Facet and fill a Free Facet if one emerged. Hits clear; heal the Burden if the fiction supports it.</p>
+
+      <h3>Milestone <span class="h3-sub">end of arc</span></h3>
+      <p>Each player picks: <b>+1 starting Focus</b> or <b>+1 Power</b> (cap 5); then <b>new Power</b> or <b>+1 to a skill</b> (cap +6); or <b>+1 starting value to a Resource track</b>. Clear the Burden narratively.</p>
+
     </div>
   </div>
 
-  <div class="footer">Three Fold Prism · GM Reference</div>
 </div>
 
 </body>

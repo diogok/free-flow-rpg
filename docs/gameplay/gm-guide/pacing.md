@@ -131,7 +131,7 @@ World tags are not permanent. They are the current state of the world — and th
 
 ### The World Tag Ceremony
 
-Refreshing World tags is lighter than session zero. It takes one scene — ten minutes at the table. Run it at the start of the session that begins a new arc, right before the first scene.
+Refreshing World tags is lighter than session zero. It takes one scene at the table. Run it at the start of the session that begins a new arc, right before the first scene.
 
 1. **Lay out the current World tags.** Look at them together. Ask: "Which of these still have story left in them?" Keep the ones that still generate tension. Replace the ones that don't.
 2. **For each replacement, use the same prompts from session zero.** A new Place Everyone Knows. A new Faction That Matters. A new Threat or Mystery. The table collaborates, same as before.
@@ -195,7 +195,7 @@ A campaign should end when the story is finished, not when the calendar runs out
 
 **You feel it.** GMing intuition is real. When you sit down to prep and the world doesn't excite you anymore, when the NPCs feel like they've said everything they have to say, when the World tags don't generate new ideas — the campaign is done. Trust that feeling.
 
-End the campaign with a final scene that gives every character a moment. Go around the table: "Where is your character now? What do they do after the story ends?" These epilogues take five minutes and they turn a good campaign into one people remember.
+End the campaign with a final scene that gives every character a moment. Go around the table: "Where is your character now? What do they do after the story ends?" These epilogues turn a good campaign into one people remember.
 
 ---
 
@@ -219,7 +219,7 @@ Party Bonds often shift between arcs. The character who started with "Marcus : H
 
 ### New World Tags
 
-If the arc resolved one or more World tags, run the World tag ceremony described above. Keep it to ten minutes. The new tags should build on what came before — the world has history now, and the new tags should reflect it.
+If the arc resolved one or more World tags, run the World tag ceremony described above. Keep it tight. The new tags should build on what came before — the world has history now, and the new tags should reflect it.
 
 ### Drive Check
 
@@ -231,17 +231,17 @@ Check whether any blank Edge Fold slots were filled during the previous arc. If 
 
 ### Player Turnover
 
-Three Fold Prism handles player turnover gracefully. A player who leaves takes their character sheet home. A player who returns brings it back. A new player runs through an abbreviated session zero — twenty minutes to fill in their Facets, assign skills, and write Powers. The existing World tags and current arc give the new character immediate context.
+Three Fold Prism handles player turnover gracefully. A player who leaves takes their character sheet home. A player who returns brings it back. A new player runs through an abbreviated session zero — fill in their Facets, assign skills, and write Powers. The existing World tags and current arc give the new character immediate context.
 
 For open tables where the group changes regularly, keep a brief session log: one sentence per session noting which World tags changed and what major events occurred. When a player returns after missing several sessions, hand them the log and the current World tags. That is usually enough context to jump back in. Facet rewrites between sessions let a returning player update their character to reflect time away — "I've been traveling" or "I heard what happened to the Iron Covenant" — without requiring mechanical changes.
 
 ### The Between-Arc Conversation
 
-Before the first scene of a new arc, take five minutes at the table:
+Before the first scene of a new arc, take a moment at the table:
 
 1. Read the current World tags aloud. Note any that are new or changed.
 2. Go around the table. Each player states their current Drive.
 3. Ask if anyone rewrote a Facet. If so, they read the old version and the new version aloud. This makes character change visible to the whole table.
 4. Place a new Scene Facet. Describe the opening situation. Ask the question.
 
-This ritual takes less than five minutes and it re-grounds the table in the fiction. After a week or two between sessions, players need a moment to remember who their characters are and what the world looks like. The between-arc conversation gives them that moment before the dice start rolling.
+This ritual re-grounds the table in the fiction. After time between sessions, players need a moment to remember who their characters are and what the world looks like. The between-arc conversation gives them that moment before the dice start rolling.

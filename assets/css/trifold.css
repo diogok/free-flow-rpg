@@ -1,8 +1,12 @@
 /* ============================================================
    Three Fold Prism — Trifold Layout
    ============================================================
-   A4 landscape folded into three panels (99mm each).
-   Single-sided reference sheets printed and folded in thirds.
+   A4 landscape folded into three 99mm panels. Single-sided
+   reference sheets printed and folded in thirds.
+
+   Visual style: monochrome, type-driven hierarchy, no panel
+   borders or fills. See /design/visual-style.md.
+
    Depends on common.css for typography and components.
    ============================================================ */
 
@@ -17,7 +21,7 @@
   min-height: 210mm;
   max-height: 210mm;
   background: var(--paper);
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, .4);
   margin: 20px auto;
   overflow: hidden;
 }
@@ -33,452 +37,189 @@
 }
 
 .panel__inner {
-  padding: 5mm 5mm;
+  flex: 1;
   display: flex;
   flex-direction: column;
-  flex: 1;
+  padding: 6mm 5mm;
 }
-
-.panel__inner--compact {
-  padding: 4mm 4mm;
-}
+.panel__inner--compact { padding: 4mm; }
 
 .fold-line {
   width: 0;
-  border-left: .3mm dashed #ccc;
+  border-left: .3mm dashed var(--mist);
   flex-shrink: 0;
 }
 
-/* --- Panel header ------------------------------------------ */
-.panel__header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-bottom: .4mm solid var(--text);
-  padding-bottom: 1.5mm;
-  margin-bottom: 2mm;
-}
-
-.panel__title {
+/* --- Prose typography (book-grade reference style) ---------
+   Sizes mirror the Figma source (Figma px ÷ ~4.2 = print pt).
+   Headings: 88% line-height. Body / fine print: 190%. */
+.trifold h2 {
   font-family: var(--display);
-  font-size: 10pt;
-  font-weight: 800;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  color: var(--teal);
+  font-size: 19pt;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: .88;
+  color: var(--ink);
+  margin: 4.5mm 0 3mm;
 }
+.trifold h2:first-child,
+.trifold h2.first { margin-top: 0; }
 
-.panel__title--plain {
-  color: var(--text);
-}
-
-.panel__meta {
-  font-size: 5.5pt;
-  color: var(--light);
-  text-transform: uppercase;
-  letter-spacing: .06em;
-}
-
-.panel__footer {
-  font-size: 4.5pt;
-  color: var(--light);
-  text-align: center;
-  padding-top: 1.5mm;
-  border-top: .15mm solid #eee;
-  margin-top: auto;
-}
-
-/* --- Readable panel typography overrides ------------------- */
-.trifold .section-title {
-  font-size: 10pt;
-  margin-bottom: 1.8mm;
-}
-
-.trifold .section-title--sub {
-  font-size: 8pt;
-  margin-bottom: 1mm;
-  color: var(--text);
-}
-
-.trifold .rules-box {
-  font-size: 7.5pt;
-  padding: 2mm 2.2mm;
-  line-height: 1.45;
-  margin-bottom: 1.8mm;
-}
-
-.trifold .rules-box__title {
-  font-size: 6.5pt;
-  margin-bottom: 1mm;
-}
-
-.trifold .gm-box {
-  font-size: 7.5pt;
-  padding: 2mm 2.2mm;
-  line-height: 1.45;
-  margin-bottom: 1.8mm;
-}
-
-.trifold .gm-box__title {
-  font-size: 6.5pt;
-  margin-bottom: 1mm;
-}
-
-.trifold .step {
-  gap: 2mm;
-  margin-bottom: 2mm;
-}
-
-.trifold .step__num {
-  width: 5.5mm;
-  height: 5.5mm;
-  font-size: 6.5pt;
-}
-
-.trifold .step__content {
-  font-size: 7.5pt;
-  line-height: 1.5;
-}
-
-.trifold .step__title {
-  font-size: 8pt;
-  margin-bottom: .5mm;
-}
-
-.trifold .checklist {
-  font-size: 7.5pt;
-  line-height: 1.6;
-}
-
-.trifold .check-item {
-  gap: 1.8mm;
-  padding: .6mm 0;
-}
-
-.trifold .check-box {
-  width: 3.2mm;
-  height: 3.2mm;
-  margin-top: .5mm;
-}
-
-.trifold .divider {
-  margin: 2mm 0;
-}
-
-/* --- Section label (lighter than section-title) ------------ */
-.trifold .fold-tag {
+.trifold h3 {
   font-family: var(--display);
+  font-size: 11pt;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: .88;
+  color: var(--ink);
+  margin: 3mm 0 1.6mm;
+}
+.trifold h3:first-child { margin-top: 0; }
+
+.trifold h3 .h3-sub {
+  font-family: var(--sans);
+  font-size: 7.5pt;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--slate);
+}
+
+.trifold p {
   font-size: 9pt;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .05em;
-  margin: 1mm 0 1.5mm;
-  padding-bottom: .8mm;
-  border-bottom: .3mm solid currentColor;
+  line-height: 1.9;
+  color: var(--ink);
+  margin-bottom: 1.5mm;
+  text-align: justify;
+  hyphens: auto;
 }
-
-.fold-tag--self  { color: var(--ment); }
-.fold-tag--bonds { color: var(--soci); }
-.fold-tag--edge  { color: var(--phys); }
-
-/* --- Intro blurb ------------------------------------------- */
-.trifold .panel-intro {
-  font-size: 7.5pt;
-  line-height: 1.55;
-  color: var(--mid);
-  margin-bottom: 2mm;
+.trifold p.lead {
+  color: var(--slate);
+  font-style: italic;
+  text-align: left;
+  hyphens: manual;
 }
+.trifold p b { color: var(--ink); }
 
-.trifold .panel-intro b {
-  color: var(--text);
+.trifold ul,
+.trifold ol {
+  font-size: 9pt;
+  line-height: 1.9;
+  color: var(--ink);
+  margin: 0 0 1.5mm 4mm;
+  padding: 0;
 }
+.trifold li   { margin-bottom: .3mm; }
+.trifold li b { color: var(--ink); }
 
-/* --- Action / Reaction group label ------------------------- */
-.move-group-label {
-  font-family: var(--display);
-  font-size: 7.5pt;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: .08em;
-  margin: 1mm 0 1.2mm;
-  padding-bottom: .7mm;
-  border-bottom: .3mm solid currentColor;
-}
+/* --- Components used inside trifold panels ----------------- */
+.trifold .checklist { font-size: 9pt; line-height: 1.6; }
+.trifold .check-item { gap: 1.8mm; padding: .5mm 0; }
+.trifold .check-box  { width: 3.2mm; height: 3.2mm; margin-top: .5mm; }
 
-.move-group-label--action   { color: var(--phys); }
-.move-group-label--reaction { color: var(--ment); }
+.trifold .divider { margin: 2mm 0; }
 
-/* --- Cover panel ------------------------------------------- */
-.cover-panel {
-  justify-content: space-between;
-  padding: 10mm 7mm 8mm;
-  background: linear-gradient(180deg, #fafafa 0%, #fff 40%);
-  border-left: .8mm solid var(--teal);
-}
+.trifold .data-table { font-size: 7pt; margin-bottom: 2mm; }
+.trifold .data-table th,
+.trifold .data-table td { padding: 1mm 1.5mm; }
 
-.cover-panel__eyebrow {
+/* --- Cover panel (big title, no decoration) ---------------- */
+.cover-eyebrow {
   font-family: var(--sans);
   font-size: 7pt;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: .2em;
-  color: var(--teal);
+  letter-spacing: .22em;
+  color: var(--slate);
   margin-bottom: 3mm;
 }
 
-.cover-panel__title {
+.cover-title {
   font-family: var(--display);
-  font-size: 28pt;
-  font-weight: 800;
-  line-height: .95;
-  letter-spacing: -.01em;
-  color: var(--text);
-  margin-bottom: 4mm;
+  font-size: 23pt;
+  font-weight: 700;
+  line-height: .88;
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0 0 4mm;
+  padding-bottom: 3mm;
+  border-bottom: .4mm solid var(--ink);
 }
+.cover-title--smaller { font-size: 19pt; }
 
-.cover-panel__title em {
-  font-style: italic;
-  font-weight: 400;
-  color: var(--teal);
-}
-
-.cover-panel__tagline {
-  font-family: var(--display);
-  font-size: 11pt;
-  font-style: italic;
-  font-weight: 400;
-  color: var(--mid);
-  line-height: 1.35;
-  margin-bottom: 5mm;
-  padding-bottom: 4mm;
-  border-bottom: .3mm solid var(--faint);
-}
-
-.cover-panel__stats {
-  font-size: 7pt;
-  font-weight: 600;
-  color: var(--text);
-  line-height: 1.7;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
-
-.cover-panel__stats b {
-  color: var(--teal);
-  font-weight: 800;
-}
-
-.cover-panel__preview {
-  margin-top: auto;
-  padding-top: 4mm;
-  border-top: .3mm solid var(--faint);
-  font-size: 7.5pt;
-  color: var(--mid);
-  line-height: 1.55;
-}
-
-.cover-panel__preview b {
-  color: var(--text);
-  display: block;
-  font-family: var(--display);
-  font-size: 8.5pt;
-  margin-bottom: 1.5mm;
-  text-transform: uppercase;
-  letter-spacing: .06em;
-}
-
-.cover-panel__foot {
-  font-size: 6pt;
-  color: var(--light);
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  text-align: center;
-  margin-top: 3mm;
-}
-
-/* --- Worked example box ------------------------------------ */
+/* --- Worked example card (character-creation-trifold) ------ */
 .example-card {
-  border: .4mm solid var(--facet-mid);
-  border-radius: 2.5mm;
-  background: #f8f8fc;
-  padding: 2.5mm 2.8mm;
+  padding: 2mm 0;
   margin-bottom: 2mm;
+  border-top:    .3mm solid var(--ink);
+  border-bottom: .3mm solid var(--ink);
 }
-
 .example-card__name {
   font-family: var(--display);
-  font-size: 11pt;
+  font-size: 13pt;
   font-weight: 700;
-  color: var(--facet);
-  margin-bottom: .8mm;
   line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: .8mm;
 }
-
 .example-card__byline {
-  font-size: 6.5pt;
+  font-size: 7pt;
   font-style: italic;
-  color: var(--light);
-  margin-bottom: 2mm;
+  color: var(--slate);
   text-transform: uppercase;
   letter-spacing: .04em;
+  margin-bottom: 2mm;
 }
 
 .example-row {
   display: flex;
   gap: 2mm;
-  font-size: 7pt;
-  line-height: 1.4;
-  padding: 1mm 0;
-  border-bottom: .15mm dotted var(--faint);
+  font-size: 9pt;
+  line-height: 1.5;
+  padding: .8mm 0;
 }
-
-.example-row:last-child {
-  border-bottom: none;
-}
-
 .example-row__label {
-  font-weight: 700;
-  color: var(--facet);
-  min-width: 16mm;
   flex-shrink: 0;
-  text-transform: uppercase;
-  font-size: 6pt;
-  letter-spacing: .04em;
-  padding-top: .3mm;
-}
-
-.example-row__value {
-  flex: 1;
-  color: var(--text);
-}
-
-.example-row__value i {
-  color: var(--mid);
-}
-
-/* --- Two-economies diagram --------------------------------- */
-.economies {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2mm;
-  margin-bottom: 2mm;
-}
-
-.economy-box {
-  border-radius: 2mm;
-  padding: 2mm 2.2mm;
+  min-width: 16mm;
+  padding-top: .5mm;
   font-size: 7pt;
-  line-height: 1.4;
-}
-
-.economy-box--focus {
-  background: #F6FAFA;
-  border: .3mm solid var(--teal);
-}
-
-.economy-box--resource {
-  background: #FFF8F3;
-  border: .3mm solid #C49A2A;
-}
-
-.economy-box__title {
-  font-family: var(--display);
-  font-size: 8.5pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .04em;
-  margin-bottom: 1mm;
+  color: var(--slate);
 }
+.example-row__value   { flex: 1; color: var(--ink); }
+.example-row__value i { color: var(--slate); }
 
-.economy-box--focus    .economy-box__title { color: var(--teal); }
-.economy-box--resource .economy-box__title { color: #C49A2A; }
-
-.economy-box b {
-  color: var(--text);
-}
-
-/* --- Glossary ---------------------------------------------- */
+/* --- Glossary --------------------------------------------- */
 .glossary {
   font-size: 7pt;
   line-height: 1.45;
-  color: var(--mid);
+  color: var(--slate);
 }
-
 .glossary dt {
-  font-weight: 700;
-  color: var(--text);
   display: inline;
+  font-weight: 700;
+  color: var(--ink);
 }
-
 .glossary dt::after {
   content: " — ";
   color: var(--light);
 }
-
-.glossary dd {
-  display: inline;
-  margin: 0;
-}
-
+.glossary dd { display: inline; margin: 0; }
 .glossary div {
   padding: .8mm 0;
   border-bottom: .15mm dotted var(--faint);
 }
-
-.glossary div:last-child {
-  border-bottom: none;
-}
-
-/* --- Fold-overview list ------------------------------------ */
-.fold-overview {
-  list-style: none;
-  padding: 0;
-  font-size: 7pt;
-  line-height: 1.5;
-}
-
-.fold-overview li {
-  display: flex;
-  align-items: baseline;
-  gap: 2mm;
-  padding: 1.2mm 0;
-  border-bottom: .15mm dotted var(--faint);
-}
-
-.fold-overview li:last-child {
-  border-bottom: none;
-}
-
-.fold-overview__num {
-  font-family: var(--display);
-  font-size: 10pt;
-  font-weight: 700;
-  color: var(--teal);
-  min-width: 5mm;
-  flex-shrink: 0;
-}
-
-.fold-overview__name {
-  font-weight: 700;
-  color: var(--text);
-  min-width: 20mm;
-}
-
-.fold-overview__desc {
-  color: var(--mid);
-  flex: 1;
-}
+.glossary div:last-child { border-bottom: none; }
 
 /* --- Print ------------------------------------------------- */
 @media print {
   .trifold {
-    margin: 0;
     width: 297mm;
     height: 210mm;
+    margin: 0;
     box-shadow: none;
     page-break-after: always;
   }
-  .trifold:last-child {
-    page-break-after: auto;
-  }
+  .trifold:last-child { page-break-after: auto; }
 }

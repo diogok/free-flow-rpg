@@ -15,8 +15,8 @@ All canonical content lives in `docs/`, organized for mkdocs:
 - `docs/extras/` — GM-less play, From Fate, Full Dice Set.
 - `docs/reference/` — Glossary, power catalog, genre table.
 - `docs/genre-kits/high-fantasy/`, `docs/genre-kits/cyberpunk/`, `docs/genre-kits/modern-horror/` — Genre kits.
-- `docs/design/` — Design notes and changelog.
 - `drafts/` — Exploratory work not part of canon (Card Edition, ACG, Lite, GM-less variants, adventures).
+- `design/` — Internal design notes (visual style, decisions, changelog). Not part of the public mkdocs site.
 
 ## Vocabulary (Always Use These)
 
@@ -39,7 +39,7 @@ All canonical content lives in `docs/`, organized for mkdocs:
 2. **Two economies, never one.** Focus (narrative) and Resources (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 3. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 4. **Visible state.** All game state is physically on the table.
-5. **~30 minute session zero.** Don't add complexity to character creation.
+5. **Light session zero.** Don't add complexity to character creation. Avoid quoting precise durations — pacing is table-dependent.
 6. **Universal power template.** "When I ___, I can ___." Don't invent new formats.
 
 ## Before Changing Rules
@@ -64,7 +64,7 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite.css`) live under `drafts/assets/` and are not wired into mkdocs.
 
 **CSS architecture:**
-- `common.css` — Shared variables, typography, colors, base components (DM Sans + Fraunces)
+- `common.css` — Shared variables, typography, colors, base components (Open Sans + Playfair Display, self-hosted from `assets/fonts/`)
 - `print.css` — Print `@media` rules, hides nav
 - `nav.css` — Sticky dark nav bar for multi-view files
 - `trifold.css` — 3-panel A4 landscape layout
@@ -87,7 +87,7 @@ Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite
 - The Choice: Red `#DC2626`
 - Burdens: Dark Red `#991B1B`
 
-**Fonts:** DM Sans (body) + Fraunces (display headings). Lite version uses Alegreya.
+**Fonts:** Open Sans (body) + Playfair Display (display headings). Self-hosted as WOFF2 in `assets/fonts/` (Latin subset). Lite drafts may keep Alegreya.
 
 ## Open Design Questions
 

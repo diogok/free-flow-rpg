@@ -111,4 +111,4 @@ Hits clear at end of scene (or per genre). Each Hit is focusable — your "Burne
 3. Each player writes 6 Facets (Self + Edge).
 4. Take 3 Focus. GM places a Scene Facet. Go.
 
-*Session zero in 15 minutes. Rules learned during play.*
+*Light session zero. Rules learned during play.*

@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Fold Prism — Character Sheet (Trifold)</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/trifold.css">
+  <link rel="stylesheet" href="../css/print.css">
+  <style>
+    /* =========================================================
+       Trifold character sheet — monochrome, panel-local helpers.
+       Reuses common.css / trifold.css for type and layout.
+       ========================================================= */
+
+    body { background: #2a2a2a; }
+
+    .trifold .panel__inner { padding: 5mm 4.5mm; }
+
+    /* Panel header — ink underline, no Side colors */
+    .sheet-panel__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: .4mm solid var(--ink);
+      padding-bottom: 1.2mm;
+      margin-bottom: 2.5mm;
+      color: var(--ink);
+    }
+    .sheet-panel__title {
+      font-family: var(--display);
+      font-size: 13pt;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    .sheet-panel__sub {
+      font-size: 7pt;
+      color: var(--slate);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+    .sheet-panel__head--compact {
+      padding-bottom: .8mm;
+      margin-bottom: 1.5mm;
+    }
+    .sheet-panel__head--compact .sheet-panel__title { font-size: 11pt; }
+
+    /* Identity panel (front cover) */
+    .sheet-cover__eyebrow {
+      font-family: var(--sans);
+      font-size: 8pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      color: var(--slate);
+      margin-bottom: 2mm;
+    }
+
+    /* Compact facet overrides — match slim-sheet tightness */
+    .trifold .facet             { margin-bottom: 2mm; }
+    .trifold .facet:last-child  { margin-bottom: 0; }
+    .trifold .facet-label       { font-size: 7.5pt; color: var(--ink); }
+    .trifold .facet-subtitle    { font-size: 6.5pt; }
+    .trifold .facet-input       { min-height: 6.5mm; }
+    .trifold .facet-input--tall { min-height: 8.5mm; }
+
+    .edge-flag {
+      font-size: 6.5pt;
+      font-weight: 700;
+      color: var(--slate);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-left: 1mm;
+    }
+
+    /* Fold-stack — Self / Bonds / Edge on one panel */
+    .trifold .fold-box--compact {
+      padding: 0 0 2mm;
+      margin-bottom: 2mm;
+      border-bottom: .15mm solid var(--mist);
+    }
+    .trifold .fold-box--compact:last-child { border-bottom: none; }
+    .trifold .fold-box--compact .facet            { margin-bottom: 1.2mm; }
+    .trifold .fold-box--compact .facet:last-child { margin-bottom: 0; }
+    .trifold .fold-box--compact .facet-input { min-height: 5.5mm; }
+    .trifold .fold-box--compact .facet-input--tall { min-height: 6.5mm; }
+    .trifold .fold-box--compact .facet-subtitle { font-size: 6pt; margin-bottom: .2mm; }
+
+    /* Skills panel — two columns of Sides so 16 skills fit */
+    .sheet-skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm 4mm;
+    }
+    .sheet-skills-grid .side { padding: 0; }
+    .sheet-skills-grid .side__title {
+      font-size: 8pt;
+      margin-bottom: 1.5mm;
+      padding-bottom: .8mm;
+    }
+    .sheet-skills-grid .skill-row {
+      padding: .8mm 0;
+      gap: 1.5mm;
+      border-bottom: .15mm solid var(--mist);
+    }
+    .sheet-skills-grid .skill-row:last-child { border-bottom: none; }
+    .sheet-skills-grid .skill-circle {
+      width: 5mm; height: 5mm;
+      border-width: .35mm;
+    }
+    .sheet-skills-grid .skill-input {
+      min-height: 4mm;
+      border-bottom: .25mm solid var(--mist);
+    }
+    .sheet-skills-hint {
+      font-size: 6.5pt;
+      color: var(--slate);
+      font-style: italic;
+      line-height: 1.4;
+      margin-top: 2mm;
+      padding-top: 1.5mm;
+      border-top: .15mm solid var(--mist);
+    }
+    .sheet-skills-hint b { color: var(--ink); font-style: normal; }
+
+    /* Powers — open rows, no boxes */
+    .sheet-power {
+      padding: 1.5mm 0;
+      margin-bottom: 1.5mm;
+      border-top: .25mm solid var(--mist);
+    }
+    .sheet-power:first-of-type { border-top: none; padding-top: 0; }
+    .sheet-power--ghost { border-top-style: dashed; opacity: .6; }
+    .sheet-power__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: .8mm;
+    }
+    .sheet-power__num {
+      font-size: 7pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--slate);
+    }
+    .sheet-power__tag {
+      font-size: 6pt;
+      font-weight: 700;
+      color: var(--slate);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+    .sheet-power__line {
+      display: flex;
+      align-items: baseline;
+      gap: 1.2mm;
+      margin-bottom: .6mm;
+    }
+    .sheet-power__key {
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--slate);
+      min-width: 9mm;
+      white-space: nowrap;
+    }
+    .sheet-power__input {
+      flex: 1;
+      border-bottom: .25mm solid var(--slate);
+      min-height: 8.5mm;
+    }
+    .sheet-power__resource {
+      display: flex;
+      align-items: baseline;
+      gap: 1.2mm;
+      padding-top: .4mm;
+      margin-top: .4mm;
+      border-top: .12mm dashed var(--mist);
+    }
+    .sheet-power__resource .sheet-power__input { min-height: 3.8mm; }
+
+    /* Focus + Resource token tracks */
+    .sheet-tokens { margin-top: 3mm; }
+    .sheet-tokens__title {
+      font-family: var(--display);
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 1mm;
+    }
+    .sheet-tokens__title--resources { margin-top: 2mm; }
+
+    .sheet-focus-track {
+      display: flex;
+      align-items: center;
+      gap: 1mm;
+      flex-wrap: wrap;
+    }
+    .sheet-focus-track .token-dot {
+      width: 4.5mm; height: 4.5mm;
+      border-width: .3mm;
+    }
+    .sheet-focus-track .token-dot--start {
+      border-style: solid;
+      border-width: .5mm;
+    }
+    .sheet-tokens__note {
+      font-size: 6pt;
+      color: var(--slate);
+      margin-top: 1mm;
+    }
+    .sheet-tokens__note b { color: var(--ink); font-style: normal; }
+
+    .sheet-resource-row {
+      display: flex;
+      align-items: center;
+      gap: 1.2mm;
+      margin-bottom: .8mm;
+    }
+    .sheet-resource-row__label {
+      flex: 1;
+      border-bottom: .3mm solid var(--slate);
+      min-height: 6mm;
+      min-width: 30mm;
+    }
+    .sheet-resource-row .token-dot {
+      width: 4.5mm; height: 4.5mm;
+      border-width: .3mm;
+      border-color: var(--slate);
+    }
+    .sheet-resource-row .token-dot--start {
+      border-style: solid;
+      border-width: .5mm;
+    }
+
+    /* Harm panel — open lines, no fill */
+    .sheet-harm {
+      padding: 2mm 0 0;
+      margin-bottom: 2mm;
+      border-top: .3mm solid var(--ink);
+    }
+    .sheet-harm__row {
+      display: flex;
+      align-items: center;
+      gap: 1.5mm;
+      margin-bottom: 1.5mm;
+    }
+    .sheet-harm__num {
+      font-family: var(--display);
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--ink);
+      width: 4mm;
+      flex-shrink: 0;
+      text-align: center;
+    }
+    .sheet-harm__input {
+      flex: 1;
+      border-bottom: .3mm solid var(--slate);
+      min-height: 5mm;
+    }
+    .sheet-fourth {
+      margin-top: 2mm;
+      padding-top: 1.5mm;
+      border-top: .25mm dashed var(--slate);
+    }
+    .sheet-fourth__title {
+      font-family: var(--display);
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      margin-bottom: .8mm;
+    }
+    .sheet-fourth__opts {
+      display: flex;
+      gap: 2.5mm;
+      margin-bottom: 1mm;
+    }
+    .sheet-fourth__opt {
+      flex: 1;
+      font-size: 7pt;
+      color: var(--slate);
+      line-height: 1.5;
+    }
+    .sheet-fourth__opt b { color: var(--ink); }
+    .sheet-fourth__burden {
+      display: flex;
+      align-items: baseline;
+      gap: 1mm;
+      margin-top: .8mm;
+    }
+    .sheet-fourth__burden-label {
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .sheet-fourth__burden-input {
+      flex: 1;
+      border-bottom: .3mm solid var(--slate);
+      min-height: 4.5mm;
+    }
+    .sheet-fourth__warn {
+      font-size: 6.5pt;
+      color: var(--slate);
+      font-style: italic;
+      margin-top: 1mm;
+      text-align: center;
+    }
+
+    /* Quick reference panel (outside flap) — dense prose */
+    .qref h4 {
+      font-family: var(--display);
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0;
+      margin: 3mm 0 1mm;
+    }
+    .qref h4:first-child { margin-top: 0; }
+    .qref p {
+      font-size: 8pt;
+      line-height: 1.55;
+      color: var(--ink);
+      margin-bottom: 1mm;
+    }
+    .qref p b { color: var(--ink); }
+    .qref p i { color: var(--slate); }
+    .qref ul {
+      margin: 0 0 1mm 3mm;
+      padding: 0;
+      font-size: 8pt;
+      line-height: 1.55;
+    }
+    .qref li   { margin-bottom: .3mm; }
+    .qref li b { color: var(--ink); }
+
+    /* Compact moves list */
+    .qref__moves {
+      list-style: none;
+      margin: 0 0 1mm;
+      padding: 0;
+      font-size: 7.5pt;
+      line-height: 1.5;
+    }
+    .qref__moves li {
+      padding: .8mm 0;
+      border-bottom: .12mm solid var(--mist);
+    }
+    .qref__moves li:last-child { border-bottom: none; }
+    .qref__cost {
+      font-size: 6.5pt;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* Cover identity row */
+    .cover-id-row {
+      display: flex;
+      gap: 3mm;
+      margin-bottom: 2mm;
+    }
+    .cover-id-row .facet { flex: 1; margin-bottom: 0; }
+
+    /* Portrait box on cover panel */
+    .sheet-portrait {
+      flex: 1;
+      margin-top: 3mm;
+      border: .3mm dashed var(--mist);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 90mm;
+    }
+    .sheet-portrait__label {
+      font-family: var(--display);
+      font-size: 8pt;
+      color: var(--slate);
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-style: italic;
+    }
+
+    /* Notes panel — full page of lined rows */
+    .sheet-notes {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6mm;
+      padding-top: 1mm;
+    }
+    .sheet-notes__line {
+      border-bottom: .25mm solid var(--mist);
+      min-height: 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- =================================================================
+     OUTSIDE (Page 1): Notes · Quick Reference · Front cover / Identity
+     When folded letter-style: P3 (right) tucks in, P1 (left) wraps on top.
+     So closed: P1 visible front, P2 is the back-cover face, P3 is first
+     to unfold. Quick Reference lives on the back when closed.
+     ================================================================= -->
+<div class="trifold">
+
+  <!-- ================= Panel 1 — Notes (inner flap) ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--tokens">
+        <div class="sheet-panel__title">Notes</div>
+        <div class="sheet-panel__sub">Scene · Session · Clues</div>
+      </div>
+
+      <div class="sheet-notes">
+      </div>
+
+    </div>
+  </div>
+
+  <div class="fold-line"></div>
+
+  <!-- ================= Panel 2 — Quick Reference (back cover when folded) ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--quick">
+        <div class="sheet-panel__title">Quick Reference</div>
+        <div class="sheet-panel__sub">Table Aid</div>
+      </div>
+
+      <div class="qref">
+
+        <h4>The Roll</h4>
+        <p><b>Roll 2D6 + Skill</b> vs difficulty the GM sets.</p>
+        <p><b>Ties</b> go to the defender.</p>
+        <p>On <b>Miss/Fail</b> you gain 1 Focus (except Attack &amp; Defend).</p>
+        <p>Any two 6s is a <b>critical success</b>, something awesome happen.</p>
+        <p>Any two 1s is a <b>critical failure</b>, something terrible happen.</p>
+
+        <h4 class="qref h4--phys">Actions &middot; six moves you initiate</h4>
+        <ul class="qref__moves">
+          <li><b>Overcome</b>: roll 2D6+Skill vs difficulty for any uncertain action.</li>
+          <li><b>Attack</b>: roll vs target's Defend to deal a Hit.</li>
+          <li><b>Set Up</b>: roll or use a Power to create a Spark (a temporary advantage).</li>
+          <li><b>Declare</b>: Spend <span class="qref__cost">1 Focus</span> to state a fact that follows from a tag.</li>
+          <li><b>Take a Risk</b>: Spend <span class="qref__cost">1 Focus</span> to volunteer a complication on one of your tags.</li>
+          <li><b>Use a Power</b>: Spend <span class="qref__cost">Resource or Focus</span> activate a Power.</li>
+        </ul>
+
+        <h4 class="qref h4--ment">Reactions &middot; six moves you respond with</h4>
+        <ul class="qref__moves">
+          <li><b>Focus a tag</b>: Spend <span class="qref__cost">1 Focus</span> <b>before</b> an action to gain +1D6, or <b>after</b> to gain +2. Up to 5D6 total.</li>
+          <li><b>Defend</b>: roll 2D6+Skill to defend from an Attack.</li>
+          <li><b>Succeed at a Cost</b>: after a miss/fail, accept a complication to turn into a success.</li>
+          <li><b>Help a Friend</b>: spend your turn to give +1 on an ally's roll. Up to 3 helpers.</li>
+          <li><b>Accept / Decline a Risk</b>: Accept a complication/risk to gain 1 Focus, or deny by spending 1 Focus.</li>
+          <li><b>Concede</b> — at 1+ Hits, leave the scene: no more Hits, no Burden, opponent wins the scene.</li>
+        </ul>
+
+        <h4 class="qref h4--red">Harm &middot; Sparks &middot; Refresh</h4>
+        <p><b>Harm</b>: After a hit from an Attack, mark the next slot, and name the Hit.</p>
+        <p>Harm marks are also Tags, can be Focus or take risks.</p>
+        <p>Clear 1 harm per scene, if fiction allows it.</p>
+        <p>On 4th Hit you get a Burden <i>or</i> you Concede. If you already carry a Burden, this character is down.</p>
+        <p><b>Sparks:</b> temporary tags anyone can focus — <i>Pinned Down, High Ground</i>. First focus free.</p>
+        <p><b>Each session:</b> Focus resets to at least 3; Resources refresh per genre; Hits clear; Burdens stay.</p>
+
+      </div>
+
+    </div>
+  </div>
+
+  <div class="fold-line"></div>
+
+  <!-- ================= Panel 3 — Front cover: Identity + Portrait ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-cover__eyebrow">Three Fold Prism</div>
+
+      <div class="facet" style="margin-bottom:2mm;">
+        <div class="facet-label facet-label--name">Character Name</div>
+        <div class="facet-input facet-input--name facet-input--tall"></div>
+      </div>
+
+      <div class="cover-id-row">
+        <div class="facet">
+          <div class="facet-label facet-label--secondary">Player</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label facet-label--secondary">Pronouns</div>
+          <div class="facet-input"></div>
+        </div>
+      </div>
+
+      <div class="facet" style="margin-bottom:2mm;">
+        <div class="facet-label facet-label--secondary">Genre / Campaign</div>
+        <div class="facet-input"></div>
+      </div>
+
+      <!-- Portrait area -->
+      <div class="sheet-portrait">
+        <div class="sheet-portrait__label">Portrait</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+<!-- =================================================================
+     INSIDE (Page 2): Bonds + Edge · Skills · Powers + Tokens
+     ================================================================= -->
+<div class="trifold">
+
+  <!-- ================= Panel 4 — Self + Bonds + Edge folds ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--self sheet-panel__head--compact">
+        <div class="sheet-panel__title">Self</div>
+        <div class="sheet-panel__sub">Who you are</div>
+      </div>
+
+      <div class="fold-box fold-box--self fold-box--compact">
+        <div class="facet">
+          <div class="facet-label">Trait</div>
+          <div class="facet-subtitle">one word — personality, temperament</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Role</div>
+          <div class="facet-subtitle">vocation, calling, function</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Root</div>
+          <div class="facet-subtitle">where you're from, what shaped you</div>
+          <div class="facet-input"></div>
+        </div>
+      </div>
+
+      <div class="sheet-panel__head sheet-panel__head--bonds sheet-panel__head--compact">
+        <div class="sheet-panel__title">Bonds</div>
+        <div class="sheet-panel__sub">Who you're tied to</div>
+      </div>
+
+      <div class="fold-box fold-box--bonds fold-box--compact">
+        <div class="facet">
+          <div class="facet-label">World Bond</div>
+          <div class="facet-subtitle">a person or faction you have history with</div>
+          <div class="facet-split">
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle">name / faction</div>
+            </div>
+            <div class="facet-split__colon">:</div>
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle">feeling</div>
+            </div>
+          </div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Drive</div>
+          <div class="facet-subtitle">what pushes you right now — can change between sessions</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Party Bond</div>
+          <div class="facet-subtitle">another PC + a feeling — written last</div>
+          <div class="facet-split">
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle">character</div>
+            </div>
+            <div class="facet-split__colon">:</div>
+            <div class="facet-split__part">
+              <div class="facet-input"></div>
+              <div class="facet-subtitle">feeling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-panel__head sheet-panel__head--edge sheet-panel__head--compact">
+        <div class="sheet-panel__title">Edge</div>
+        <div class="sheet-panel__sub">What makes you dangerous</div>
+      </div>
+
+      <div class="fold-box fold-box--edge fold-box--compact">
+        <div class="facet">
+          <div class="facet-label">Trouble <span class="edge-flag">required</span></div>
+          <div class="facet-subtitle">what keeps getting you into trouble? GM's Risk hook.</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Free Facet <span class="edge-flag edge-flag--later">fill during play</span></div>
+          <div class="facet-subtitle">item · trait · catchphrase · reputation · secret</div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet">
+          <div class="facet-label">Free Facet <span class="edge-flag edge-flag--later">fill during play</span></div>
+          <div class="facet-subtitle">anything that becomes undeniably true about you</div>
+          <div class="facet-input"></div>
+        </div>
+      </div>
+
+      <!-- Focus track — sits with the Folds since Focus fuels them -->
+      <div class="sheet-tokens" style="margin-top:2mm;">
+        <div class="sheet-tokens__title sheet-tokens__title--focus">Focus <span style="color:var(--mid);font-weight:400;font-size:6pt;">· start 3 · max 9</span></div>
+        <div class="sheet-focus-track">
+          <div class="token-dot token-dot--focus token-dot--start"></div>
+          <div class="token-dot token-dot--focus token-dot--start"></div>
+          <div class="token-dot token-dot--focus token-dot--start"></div>
+          <div class="token-dot token-dot--focus"></div>
+          <div class="token-dot token-dot--focus"></div>
+          <div class="token-dot token-dot--focus"></div>
+          <div class="token-dot token-dot--focus"></div>
+          <div class="token-dot token-dot--focus"></div>
+          <div class="token-dot token-dot--focus"></div>
+        </div>
+        <div class="sheet-tokens__note">
+          Bold circles = starting value. Blank circles earned through play.<br />
+          All these are Tags, can use for Focus or taking Risks.<br />
+          These Tags are always true.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="fold-line"></div>
+
+  <!-- ================= Panel 5 — Skills + Harm ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--skills">
+        <div class="sheet-panel__title">Skills</div>
+        <div class="sheet-panel__sub">4 Sides · 4 skills each</div>
+      </div>
+
+      <div class="sheet-skills-grid">
+
+        <div class="side side--physical">
+          <div class="side__title">Physical</div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+        </div>
+
+        <div class="side side--mental">
+          <div class="side__title">Mental</div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+        </div>
+
+        <div class="side side--social">
+          <div class="side__title">Social</div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+        </div>
+
+        <div class="side side--domain">
+          <div class="side__title">Domain</div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div></div>
+        </div>
+
+      </div>
+
+      <div class="sheet-skills-hint">
+        <b>Starting array:</b> one <b>+3</b>, three <b>+2</b>, six <b>+1</b>, six <b>+0</b>.<br />
+        Skills are not tags.
+      </div>
+
+      <div class="sheet-panel__head sheet-panel__head--harm sheet-panel__head--compact" style="margin-top:3mm;">
+        <div class="sheet-panel__title">Harm</div>
+        <div class="sheet-panel__sub">Hits · 4th · Burden</div>
+      </div>
+
+      <div class="sheet-harm">
+        <div class="sheet-harm__row">
+          <div class="sheet-harm__num">1</div>
+          <div class="hit-check hit-check--physical"></div>
+          <div class="sheet-harm__input"></div>
+        </div>
+        <div class="sheet-harm__row">
+          <div class="sheet-harm__num">2</div>
+          <div class="hit-check hit-check--physical"></div>
+          <div class="sheet-harm__input"></div>
+        </div>
+        <div class="sheet-harm__row">
+          <div class="sheet-harm__num">3</div>
+          <div class="hit-check hit-check--physical"></div>
+          <div class="sheet-harm__input"></div>
+        </div>
+
+        <div class="sheet-fourth">
+          <div class="sheet-fourth__title">4th Hit — Choose</div>
+          <div class="sheet-fourth__opts">
+            <div class="sheet-fourth__opt"><b>Burden.</b> Out for the scene. Lasting wound that persists between sessions.</div>
+            <div class="sheet-fourth__opt"><b>Concede.</b> Pull out — no more Hits this scene, no Burden. <i>At least 1 Hit required.</i></div>
+          </div>
+          <div class="sheet-fourth__burden">
+            <div class="sheet-fourth__burden-label">Burden:</div>
+            <div class="sheet-fourth__burden-input"></div>
+          </div>
+          <div class="sheet-fourth__warn">Already carry a Burden? A 4th Hit means the character is lost.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="fold-line"></div>
+
+  <!-- ================= Panel 6 — Powers + Focus + Resources ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--powers">
+        <div class="sheet-panel__title">Powers</div>
+        <div class="sheet-panel__sub">When I ___, I can ___</div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__head">
+          <span class="sheet-power__num">Power 1</span>
+          <span class="sheet-power__tag">Resource cost: _______________</span>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">When I</span><div class="sheet-power__input"></div></div>
+        <div class="sheet-power__line"><span class="sheet-power__key">I can</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__head">
+          <span class="sheet-power__num">Power 2</span>
+          <span class="sheet-power__tag">Resource cost: _______________</span>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">When I</span><div class="sheet-power__input"></div></div>
+        <div class="sheet-power__line"><span class="sheet-power__key">I can</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__head">
+          <span class="sheet-power__num">Power 3</span>
+          <span class="sheet-power__tag">Resource cost: _______________</span>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">When I</span><div class="sheet-power__input"></div></div>
+        <div class="sheet-power__line"><span class="sheet-power__key">I can</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power sheet-power--ghost">
+        <div class="sheet-power__head">
+          <span class="sheet-power__num">Power 4</span>
+          <span class="sheet-power__tag">Resources cost: _______________</span>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">When I</span><div class="sheet-power__input"></div></div>
+        <div class="sheet-power__line"><span class="sheet-power__key">I can</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power sheet-power--ghost">
+        <div class="sheet-power__head">
+          <span class="sheet-power__num">Power 5</span>
+          <span class="sheet-power__tag">Resources cost: _______________</span>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">When I</span><div class="sheet-power__input"></div></div>
+        <div class="sheet-power__line"><span class="sheet-power__key">I can</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <!-- Resource tracks (Focus now lives on the Folds panel) -->
+      <div class="sheet-tokens">
+        <div class="sheet-tokens__title sheet-tokens__title--resources" style="margin-top:0;">Resources <span style="color:var(--mid);font-weight:400;font-size:6pt;">· name each track · start 2 · max 6</span></div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+
+        <div class="sheet-tokens__note">
+          Bold circles = starting values. Blank circles earned through play.<br />
+          Powers are tags.
+          </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -2,9 +2,9 @@
 
 A deep-build alternative that replaces the 2D6 + flat-skill core with step dice and varied dice pools. Under The Full Set, the game uses the full polyhedral set — d4, d6, d8, d10, and d12 — across three dice systems: skill, Focus, and Powers.
 
-**This is an opt-in Mod.** The default rules stay as written. The Full Set is for tables that enjoy polyhedral dice, want richer build choices, and accept a longer session zero (45–60 minutes) in exchange for more tactical depth on every roll.
+**This is an opt-in Mod.** The default rules stay as written. The Full Set is for tables that enjoy polyhedral dice, want richer build choices, and accept a longer session zero in exchange for more tactical depth on every roll.
 
-**Not recommended for:** groups new to the system (learn the default first), or tables wanting the fastest possible setup.
+**Not recommended for:** groups new to the system (learn the default first), or tables wanting the lightest possible setup.
 
 **Pick it as a whole.** The Full Set's pieces depend on each other — swapping in just skill dice without the Focus pool or the extra-die cap breaks the stacking math. Adopt it together or leave it alone.
 

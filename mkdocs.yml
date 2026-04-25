@@ -117,7 +117,4 @@ nav:
     - Glossary: reference/glossary.md
     - Power Catalog: reference/power-catalog.md
     - Genres: reference/genres.md
-  - Design Notes:
-    - Changelog: design/changelog.md
-    - Design Decisions: design/decisions.md
   - Assets: assets.md

@@ -7,147 +7,124 @@
   <link rel="stylesheet" href="../css/common.css">
   <link rel="stylesheet" href="../css/slim.css">
   <link rel="stylesheet" href="../css/print.css">
+  <style>
+    /* Tighter rhythm for the dense single-page reference. */
+    .a4-ref h1 {
+      font-family: var(--display);
+      font-size: 23pt;
+      font-weight: 700;
+      line-height: .88;
+      color: var(--ink);
+      margin: 0 0 1mm;
+    }
+    .a4-ref .eyebrow {
+      font-family: var(--sans);
+      font-size: 8pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      color: var(--slate);
+      margin-bottom: 1mm;
+    }
+    .a4-ref hr {
+      border: none;
+      border-top: .3mm solid var(--ink);
+      margin: 2mm 0 4mm;
+    }
+    /* A4 is denser than a trifold panel — tighten body. */
+    .a4-ref.prose p,
+    .a4-ref.prose ul,
+    .a4-ref.prose ol { font-size: 8pt; line-height: 1.55; margin-bottom: 1.6mm; }
+    .a4-ref.prose h2 { font-size: 14pt; margin: 3.5mm 0 1.8mm; }
+    .a4-ref.prose h3 { font-size: 9.5pt; margin: 2.5mm 0 1mm; }
+  </style>
 </head>
 <body style="background:#f0efec;">
 
-<div class="page page--a4 slim-page">
+<div class="page page--a4 slim-page a4-ref prose">
 
-  <!-- Title row -->
-  <div class="slim-info" style="margin-bottom:2mm;">
-    <div style="flex:1;">
-      <span class="section-title" style="font-size:11pt;margin-bottom:0;">Player Reference</span>
-    </div>
-    <div style="flex-shrink:0;">
-      <span style="font-size:6pt;color:var(--light);text-transform:uppercase;letter-spacing:.06em;">Three Fold Prism</span>
-    </div>
-  </div>
+  <div class="eyebrow">Three Fold Prism</div>
+  <h1>Player Reference</h1>
+  <hr>
 
   <div class="slim-grid" style="grid-template-columns:1fr 1fr;">
 
     <!-- ========================= Left Column ========================= -->
     <div class="slim-col">
 
-      <!-- The Roll -->
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">The Roll</div>
-        <b>Roll 2D6 + Skill</b> against a difficulty set by the GM. Beat the number to succeed. Tie goes to the defender. On any miss, gain <b style="color:var(--teal);">1 Focus</b>.<br>
-        <b>Succeed at a Cost</b>: on a miss, the GM may offer success with a price — accept it or take the clean fail.<br>
-        <b>Critical Success</b>: any two 6s among your dice — narrate a bonus.<br>
-        <b>Critical Failure</b>: any two 1s among your dice — GM escalates.
-      </div>
+      <h2 class="first">The Roll</h2>
+      <p><b>Roll 2D6 + Skill</b> against a difficulty the GM names. Beat the number to succeed. <b>Ties go to the defender.</b> On any miss, gain <b>1 Focus</b> — except on Attack and Defend, which never grant Focus.</p>
+      <p><b>Critical Success</b> — any two 6s in your dice. You succeed and narrate a bonus.<br>
+      <b>Critical Failure</b> — any two 1s. You miss and the GM escalates.<br>
+      Both scale with extra dice — pushing harder is volatile.</p>
+      <p><b>Succeed at a Cost.</b> After a miss, the GM may offer success with a price. Accept it or take the clean fail. You earn the miss Focus either way.</p>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h2>Sparks</h2>
+      <p>Temporary tags on the table — <i>Blinded, High Ground, Smoke Cover</i>. Anyone can use them, allies and enemies alike. Gone when the fiction stops supporting them.</p>
+      <p>Create a Spark with <b>Set Up</b>: a Power makes it automatic, a skill rolls against difficulty. The <b>first focus on a new Spark is free</b>; after that, 1 Focus like any tag.</p>
 
-      <!-- Sparks -->
-      <div class="section-title" style="font-size:9pt;">Sparks</div>
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">What Are Sparks?</div>
-        <b>Temporary tags</b> on the table. Everyone can see and use them — allies and enemies alike.
-      </div>
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">Creating &amp; Using</div>
-        Use <b>Set Up</b>. Power = automatic. Skill = roll against difficulty.<br>
-        Name it vividly: <i>Blinded</i>, <i>Pinned Down</i>, <i>Smoke Cover</i>.<br>
-        <b>Place 1 Focus token on it — first focus free.</b> After that, 1 Focus each. Disappears when fiction no longer supports it.
-      </div>
+      <h2>Harm &amp; Healing</h2>
+      <p>One track, three slots. When you take a Hit, mark the next open slot and write what happened — each Hit is a tag you can focus and the GM can Risk. Hits aren't just physical: <i>Bleeding, Doubted, Heartbroken</i>. The track doesn't care which Side it came from.</p>
+      <p>At the end of every scene, you clear <b>one</b> Hit of your choice.</p>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h3>The 4th Hit</h3>
+      <p>When all three slots are full and another Hit lands, you are <b>out for the scene</b> and take a <b>Burden</b> — a lasting wound that persists between sessions. If you already carry a Burden, a 4th Hit means the character is <b>lost</b>.</p>
+      <p>You can <b>Concede</b> at any Hit count to walk away before the next one lands — no Burden, but the opposition gets what they wanted.</p>
 
-      <!-- Harm -->
-      <div class="section-title" style="font-size:9pt;">Harm &amp; Healing</div>
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">The Hit Track</div>
-        One track of three slots. Mark the next open slot and write what happened — each Hit is a <b>tag</b> that can be focused or offered as a Risk. <b>1 Hit clears per scene</b> (your choice which).<br>
-        Each Hit takes a flavor from the attack: <b style="color:var(--phys);">Physical</b> (wounds), <b style="color:var(--ment);">Mental</b> (fear, deceit), or <b style="color:var(--soci);">Social</b> (humiliation, betrayal). Domain routes to one of these based on fiction.
-      </div>
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">4th Hit — Out + Burden</div>
-        When all three slots are full and another Hit lands, you're <b>out for the scene</b> and take a <b style="color:var(--red);">Burden</b> — a lasting wound that persists between sessions.<br>
-        <b>Already carry a Burden?</b> A 4th Hit means the character is <b>lost</b>.<br>
-        <b style="color:var(--darkred);">Concede</b>: at any Hit count, you can walk away before the next Hit lands. You're gone for the scene, no Burden — but the opposition gets what they wanted.
-      </div>
-      <div class="rules-box" style="margin-bottom:2mm;">
-        <div class="rules-box__title">Healing</div>
-        <b>Healing Power</b> (1 Resource): automatic.<br>
-        <b>Facet + Roll</b> (1 Focus): creative but uncertain.<br>
-        <b>Consumable</b>: one-time, no roll.<br>
-        Self-heal: +2 difficulty + complication.
-      </div>
+      <h3>Healing</h3>
+      <p>Three ways to clear a Hit mid-scene: a <b>Healing Power</b> (1 Resource, automatic); a <b>Facet + Roll</b> (1 Focus, uncertain); or a one-use <b>Consumable</b> (no roll). Self-heal takes +2 difficulty and a complication.</p>
 
-      <hr class="divider" style="margin:1.5mm 0;">
+      <h2>Focus Economy</h2>
+      <p>Focus is your narrative currency: earned from misses, accepted Risks, and the GM's hand. Spent to focus tags, Declare facts, decline Risks, or substitute for a Resource.</p>
+      <p>The track resets each session, so <b>don't hoard it</b>. Two failures pays for +1D6 or +4 on the next roll. Use <b>before</b> for big swings, <b>after</b> for exact saves.</p>
 
-      <!-- Economy Tips -->
-      <div class="section-title" style="font-size:9pt;">Focus Economy</div>
-      <div class="rules-box" style="margin-bottom:0;">
-        <b>Don't hoard Focus.</b> It resets each session. Spend it.<br>
-        <b>Accept Risks.</b> Better scene + fuel.<br>
-        <b>Miss = Focus.</b> Two failures = enough Focus for +1D6 or +4.<br>
-        <b>Focus before on big moments.</b> Save after for exact saves.
-      </div>
     </div>
 
     <!-- ========================= Right Column ========================= -->
     <div class="slim-col">
 
-      <!-- Moves -->
-      <div class="section-title" style="font-size:9pt;">Moves &mdash; Actions &amp; Reactions</div>
-      <div style="font-size:6.5pt;color:var(--light);font-style:italic;margin-bottom:1mm;">6 Actions you initiate &middot; 6 Reactions you respond with.</div>
+      <h2 class="first">Actions</h2>
+      <p class="lead">Six moves you initiate on your turn.</p>
 
-      <div style="font-size:7pt;font-weight:700;color:var(--phys);text-transform:uppercase;letter-spacing:.1mm;margin-bottom:.5mm;">Actions</div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Overcome &mdash; Do something!</div>
-        The default move. When you try to do something with an uncertain outcome — sneak, persuade, investigate, climb — <b>roll 2D6 + Skill</b> against the difficulty. On a miss, you gain 1 Focus. When the intent is to <i>deal a Hit</i>, use Attack instead.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Attack &mdash; Deal a Hit</div>
-        Any action whose intent is to cause harm — a sword strike, a cutting insult, a spell that burns. <b>Roll 2D6 + Skill vs. the target's Defend.</b> Higher wins, ties to the defender. On a win, the target takes a Hit. <b>Missing an Attack does NOT grant Focus.</b>
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Set Up &mdash; Create a Spark</div>
-        Create a temporary tag in the scene — "Blinded," "High Ground," "Smoke Cover." With a Power it's automatic; with a skill, roll against difficulty. <b>The first focus on a new Spark is free.</b>
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Declare &mdash; (1 Focus)</div>
-        Spend 1 Focus to state a fact that follows from one of your tags. "I'm a Herbalist — there's a healing herb growing here." If it reasonably follows, it's true. The GM can negotiate details.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Take a Risk &mdash; (+1 Focus)</div>
-        Volunteer a complication tied to one of your own tags and gain 1 Focus. You're choosing trouble to fuel future actions. The GM runs with whatever you offer.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Use a Power &mdash; (1 Resource)</div>
-        Activate one of your Powers. Spend 1 from the Resource track the Power specifies. The effect happens as written. Focus can substitute for a Resource one for one — never the reverse. <b>A Power with a reactive trigger</b> ("When an ally is attacked...") <b>fires as a Reaction</b> without costing your turn.
-      </div>
+      <h3>Overcome <span class="h3-sub">do something uncertain</span></h3>
+      <p>The default move for any uncertain action without intent to harm — sneak, persuade, climb, pick a lock. <b>Roll 2D6 + Skill</b> against the difficulty. On a miss, gain 1 Focus.</p>
 
-      <div style="font-size:7pt;font-weight:700;color:var(--ment);text-transform:uppercase;letter-spacing:.1mm;margin-bottom:.5mm;">Reactions</div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Focus &mdash; (1 Focus per tag)</div>
-        Channel a relevant tag into a roll. <b>Before</b> rolling: +1D6 (volatile, higher ceiling but more risk). <b>After</b> rolling: flat +2 (safe, guaranteed). You can stack and mix freely, up to a maximum of 5D6.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Defend &mdash; Avoid a Hit</div>
-        When someone Attacks you, <b>roll 2D6 + Skill</b> against their total. Higher wins, ties to you. Pick the skill that fits the defense: dodge with Athletics, resist manipulation with Will, weather an insult with Composure. <b>Missing a Defend does NOT grant Focus</b> — losing means you take the Hit.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Succeed at a Cost</div>
-        After a miss, the GM may offer success with a price — you get what you wanted, but something goes wrong. Accept the cost or take the clean fail. You earn 1 Focus from the miss either way.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Help a Friend &mdash; (your turn)</div>
-        Spend your turn to give an ally <b>+1</b> on their next roll. No roll needed from you. Up to 3 helpers can stack for a maximum of <b>+3</b>.
-      </div>
-      <div class="rules-box" style="margin-bottom:1.5mm;">
-        <div class="rules-box__title">Accept or Decline a Risk &mdash; (&plusmn;1 Focus)</div>
-        The GM offers a complication tied to one of your tags. <b>Accept</b>: the complication happens and you gain 1 Focus. <b>Decline</b>: you push past it but spend 1 Focus.
-      </div>
-      <div class="rules-box" style="margin-bottom:0;">
-        <div class="rules-box__title">Concede &mdash; (1+ Hits)</div>
-        Walk away before taking another Hit. You're gone for the scene, no Burden — but the opposition gets what they wanted. Best used at 3 Hits, before the 4th would break you.
-      </div>
+      <h3>Attack <span class="h3-sub">deal a Hit</span></h3>
+      <p>Any action whose intent is to harm — a strike, a cutting insult, a spell. <b>Roll 2D6 + Skill vs. the target's Defend.</b> Higher wins; ties go to the defender. On a win, the target takes a Hit. Missing an Attack grants no Focus.</p>
+
+      <h3>Set Up <span class="h3-sub">create a Spark</span></h3>
+      <p>Create a temporary tag in the scene. A Power makes this automatic; a skill rolls against difficulty. The <b>first focus</b> on the new Spark is free for you.</p>
+
+      <h3>Declare <span class="h3-sub">1 Focus</span></h3>
+      <p>Spend 1 Focus to state a fact that follows from one of your tags. <i>"I'm a Herbalist — there's a healing herb growing here."</i> If it reasonably follows, it's true.</p>
+
+      <h3>Take a Risk <span class="h3-sub">+1 Focus</span></h3>
+      <p>Volunteer a complication tied to one of your own tags, and gain 1 Focus.</p>
+
+      <h3>Use a Power <span class="h3-sub">1 Resource</span></h3>
+      <p>Activate one of your Powers. Spend 1 from the Resource track the Power specifies; the effect happens as written. Focus substitutes for a Resource one-for-one, never the reverse. A Power with a <b>reactive trigger</b> fires outside your turn without costing it.</p>
+
+      <h2>Reactions</h2>
+      <p class="lead">Six moves you respond with, inside or outside your own turn.</p>
+
+      <h3>Focus <span class="h3-sub">1 Focus per tag</span></h3>
+      <p>Channel a relevant tag into a roll. <b>Before</b>: <b>+1D6</b>, volatile. <b>After</b>: flat <b>+2</b>, safe. Stack and mix freely, up to 5D6 in a pool.</p>
+
+      <h3>Defend <span class="h3-sub">avoid a Hit</span></h3>
+      <p>When someone Attacks, <b>roll 2D6 + Skill</b> against their total. Higher wins; ties to you. Pick the skill that fits your defense. Missing a Defend grants no Focus; losing means you take the Hit.</p>
+
+      <h3>Help a Friend <span class="h3-sub">your turn</span></h3>
+      <p>Spend your turn to give an ally <b>+1</b> on their next roll. No roll needed. Up to three helpers stack for <b>+3</b>.</p>
+
+      <h3>Accept or Decline a Risk <span class="h3-sub">&plusmn;1 Focus</span></h3>
+      <p>The GM offers a complication tied to one of your tags. <b>Accept</b>: complication happens, +1 Focus. <b>Decline</b>: push past, spend 1 Focus.</p>
+
+      <h3>Concede <span class="h3-sub">at 1+ Hits</span></h3>
+      <p>Walk away before another Hit lands. Gone for the scene, no Burden — but the opposition gets what they wanted.</p>
+
     </div>
   </div>
 
-  <div class="footer">Three Fold Prism · Player Reference</div>
 </div>
 
 </body>

@@ -59,7 +59,7 @@
 /* --- Character name field --------------------------------- */
 .facet-label--name {
   font-size: 7.5pt;
-  color: var(--ment);
+  color: var(--ink);
 }
 
 .facet-input--name {
@@ -68,26 +68,19 @@
 
 .facet-label--secondary {
   font-size: 6.5pt;
-  color: var(--mid);
+  color: var(--slate);
 }
 
 /* --- Side title override ---------------------------------- */
 .slim-page .side__title { font-size: 8.5pt; }
 
-/* --- Skill circle colors (inherit from parent Side) ------- */
-.side--physical .skill-circle { border-color: var(--phys); }
-.side--mental   .skill-circle { border-color: var(--ment); }
-.side--social   .skill-circle { border-color: var(--soci); }
-.side--domain   .skill-circle { border-color: var(--domain); }
-
-/* --- Skills grid (2×2, one box for all Sides) ------------- */
+/* --- Skills grid (2×2, one panel for all Sides) ----------- */
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.5mm 3mm;
-  border: .3mm solid var(--faint);
-  border-radius: 2mm;
-  padding: 2mm 2.5mm;
+  padding: 2mm 0 0;
+  border-top: .3mm solid var(--ink);
 }
 
 .skills-grid .side__title {
@@ -101,7 +94,6 @@
 }
 
 /* --- Power overrides -------------------------------------- */
-.slim-page .power-box   { border-color: #C49A2A; }
 .slim-page .power-header {
   display: flex;
   align-items: baseline;
@@ -109,7 +101,7 @@
   margin-bottom: .5mm;
 }
 
-.slim-page .power-label { font-size: 6.5pt; color: #C49A2A; }
+.slim-page .power-label { font-size: 6.5pt; color: var(--slate); }
 
 .slim-page .power-cost-row {
   display: flex;
@@ -119,11 +111,11 @@
 
 .slim-page .power-cost-label {
   font-size: 5.5pt;
-  color: #C49A2A;
+  color: var(--slate);
 }
 
 .slim-page .power-cost-input {
-  border-bottom: .15mm solid #C49A2A;
+  border-bottom: .15mm solid var(--slate);
   min-width: 18mm;
   min-height: 3.5mm;
 }
@@ -136,20 +128,16 @@
 
 .slim-page .power-field-label {
   font-size: 5.5pt;
-  color: #C49A2A;
+  color: var(--slate);
   white-space: nowrap;
   min-width: 9mm;
 }
 
 .slim-page .power-field-input {
   flex: 1;
-  border-bottom: .15mm solid #C49A2A;
+  border-bottom: .15mm solid var(--slate);
   min-height: 5mm;
 }
-.slim-page .power-box   { margin-bottom: 2mm; }
-.slim-page .power-box:last-of-type { margin-bottom: 3mm; }
-.slim-page .token-dot--power       { border-color: #C49A2A; }
-.slim-page .token-number--highlight-power { color: #C49A2A; }
 
 /* --- Token track header ----------------------------------- */
 .token-header {
@@ -162,14 +150,13 @@
 .token-title {
   font-size: 7.5pt;
   font-weight: 700;
+  color: var(--ink);
 }
-
-.token-title--focus { color: var(--teal); }
-.token-title--power { color: #C49A2A; margin-top: 1.5mm; }
+.token-title--power { margin-top: 1.5mm; }
 
 .token-meta {
   font-size: 6pt;
-  color: var(--mid);
+  color: var(--slate);
 }
 
 .token-meta--right { margin-left: auto; }
@@ -181,10 +168,8 @@
 
 /* --- Harm track (single track) ---------------------------- */
 .harm-track {
-  border: .2mm solid var(--phys);
-  border-radius: 1mm;
-  padding: 2mm 2.5mm;
-  background: rgba(196, 87, 42, 0.04);
+  padding: 2mm 0 0;
+  border-top: .3mm solid var(--ink);
 }
 
 .harm-track .hit-row {
@@ -193,13 +178,13 @@
 
 .harm-track .hit-num {
   font-size: 6.5pt;
-  color: var(--mid);
+  color: var(--slate);
   min-width: 16mm;
 }
 
-/* --- Choice area ----------------------------------- */
+/* --- Choice area ------------------------------------------ */
 .choice-area {
-  border-top: .15mm solid #eee;
+  border-top: .15mm solid var(--mist);
   padding-top: 1.5mm;
   margin-top: 1.5mm;
 }
@@ -207,10 +192,10 @@
 .choice-title {
   font-size: 7pt;
   font-weight: 700;
-  color: var(--phys);
+  color: var(--ink);
   margin-bottom: 1mm;
   text-transform: uppercase;
-  letter-spacing: .15mm;
+  letter-spacing: .04em;
 }
 
 .choice-row {
@@ -227,7 +212,7 @@
 
 .choice-or {
   font-size: 5pt;
-  color: var(--light);
+  color: var(--slate);
   font-style: italic;
   text-align: center;
   padding: .5mm 0;
@@ -243,18 +228,20 @@
 .burden-label {
   font-size: 6.5pt;
   font-weight: 700;
-  color: var(--burden, #991B1B);
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .04em;
 }
 
 .burden-input {
   flex: 1;
-  border-bottom: .2mm solid var(--burden, #991B1B);
+  border-bottom: .3mm solid var(--slate);
   min-height: 4.5mm;
 }
 
 .choice-warn {
-  font-size: 5.5pt;
-  color: var(--burden, #991B1B);
+  font-size: 6pt;
+  color: var(--slate);
   font-style: italic;
   margin-top: 1.5mm;
   text-align: center;
@@ -275,7 +262,6 @@
 .slim-page .section-title { margin-bottom: 2mm; }
 .slim-page .token-track    { margin-bottom: .5mm; }
 
-.slim-page .footer { margin-top: 2mm; }
 
 .slim-mb-3 { margin-bottom: 3mm; }
 .slim-mb-4 { margin-bottom: 4mm; }
@@ -290,7 +276,7 @@
 
 .resource-track__name {
   flex: 1;
-  border-bottom: .2mm solid #C49A2A;
+  border-bottom: .3mm solid var(--slate);
   min-height: 4mm;
   min-width: 20mm;
 }
@@ -309,13 +295,13 @@
 
 .power-resource-label {
   font-size: 5.5pt;
-  color: #C49A2A;
+  color: var(--slate);
   white-space: nowrap;
 }
 
 .power-resource-input {
   flex: 1;
-  border-bottom: .15mm solid #C49A2A;
+  border-bottom: .3mm solid var(--slate);
   min-height: 3.5mm;
 }
 
