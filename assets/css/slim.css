@@ -63,7 +63,6 @@
 }
 
 .facet-input--name {
-  border-width: .5mm;
 }
 
 .facet-label--secondary {
@@ -79,8 +78,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.5mm 3mm;
-  padding: 2mm 0 0;
-  border-top: .3mm solid var(--ink);
+  padding: 2mm 0 0;;
 }
 
 .skills-grid .side__title {
@@ -115,7 +113,7 @@
 }
 
 .slim-page .power-cost-input {
-  border-bottom: .15mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-width: 18mm;
   min-height: 3.5mm;
 }
@@ -135,7 +133,7 @@
 
 .slim-page .power-field-input {
   flex: 1;
-  border-bottom: .15mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-height: 5mm;
 }
 
@@ -169,7 +167,6 @@
 /* --- Harm track (single track) ---------------------------- */
 .harm-track {
   padding: 2mm 0 0;
-  border-top: .3mm solid var(--ink);
 }
 
 .harm-track .hit-row {
@@ -184,14 +181,13 @@
 
 /* --- Choice area ------------------------------------------ */
 .choice-area {
-  border-top: .15mm solid var(--mist);
   padding-top: 1.5mm;
   margin-top: 1.5mm;
 }
 
 .choice-title {
   font-size: 7pt;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink);
   margin-bottom: 1mm;
   text-transform: uppercase;
@@ -227,7 +223,7 @@
 
 .burden-label {
   font-size: 6.5pt;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink);
   text-transform: uppercase;
   letter-spacing: .04em;
@@ -235,7 +231,7 @@
 
 .burden-input {
   flex: 1;
-  border-bottom: .3mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-height: 4.5mm;
 }
 
@@ -276,7 +272,7 @@
 
 .resource-track__name {
   flex: 1;
-  border-bottom: .3mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-height: 4mm;
   min-width: 20mm;
 }
@@ -301,7 +297,7 @@
 
 .power-resource-input {
   flex: 1;
-  border-bottom: .3mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-height: 3.5mm;
 }
 

@@ -66,7 +66,7 @@
   --ment:   #2B5EA7; --ment-mid:   #8EADE8;
   --soci:   #2D7D4F; --soci-mid:   #8EE8AD;
   --domain: #7B2D8E; --domain-mid: #C09BCC;
-  --facet:       var(--ment);
+  --facet:       var(--ink);
   --facet-mid:   var(--ment-mid);
   --facet-light: #DFE8F5;
   --teal:    #1B6B6D;
@@ -114,7 +114,6 @@ body {
 .facet-label {
   font-size: 6.5pt;
   font-weight: 700;
-  text-transform: uppercase;
   letter-spacing: .04em;
   color: var(--facet);
   margin-bottom: .5mm;
@@ -128,7 +127,7 @@ body {
 }
 
 .facet-input {
-  border-bottom: .4mm solid var(--ink);
+  border-bottom: .2mm solid var(--ink);
   min-height: 7mm;
   width: 100%;
 }
@@ -153,7 +152,6 @@ body {
 .fold-box {
   padding: 0 0 3mm;
   margin-bottom: 3mm;
-  border-bottom: .3mm solid var(--mist);
 }
 .fold-box--compact { padding-bottom: 2.5mm; margin-bottom: 2.5mm; }
 .fold-box__title {
@@ -176,11 +174,9 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: .06em;
-  text-align: center;
   color: var(--ink);
   margin-bottom: 2mm;
   padding-bottom: 1.5mm;
-  border-bottom: .3mm solid var(--ink);
 }
 
 .side__bottom {
@@ -198,20 +194,20 @@ body {
   align-items: center;
   gap: 1.5mm;
   padding: 1.5mm 0;
-  border-bottom: .15mm solid #eee;
+  border-bottom: .1mm solid #eee;
 }
 .skill-row:last-child { border-bottom: none; }
 
 .skill-circle {
   width: 8mm; height: 8mm;
-  border: .4mm solid var(--ink);
+  border: .1mm solid var(--ink);
   border-radius: 50%;
   flex-shrink: 0;
 }
 .skill-circle--large { width: 9mm; height: 9mm; }
 
 .skill-input {
-  border-bottom: .3mm solid var(--ink);
+  border-bottom: .1mm solid var(--ink);
   min-width: 14mm;
   min-height: 5mm;
   flex: 1;
@@ -229,7 +225,7 @@ body {
 
 .hit-check {
   width: 4.5mm; height: 4.5mm;
-  border: .4mm solid var(--ink);
+  border: .1mm solid var(--ink);
   flex-shrink: 0;
 }
 
@@ -243,7 +239,7 @@ body {
 }
 
 .hit-input {
-  border-bottom: .25mm solid var(--faint);
+  border-bottom: .1mm solid var(--ink);
   min-height: 4.5mm;
   flex: 1;
 }
@@ -256,7 +252,7 @@ body {
 }
 .choice-text {
   font-size: 7pt;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink);
   text-transform: uppercase;
   letter-spacing: .04em;
@@ -276,7 +272,7 @@ body {
   flex-shrink: 0;
 }
 .burden-input {
-  border-bottom: .3mm solid var(--slate);
+  border-bottom: .1mm solid var(--slate);
   min-height: 4.5mm;
   flex: 1;
 }
@@ -311,7 +307,6 @@ body {
 .power-box {
   padding: 2mm 0;
   margin-bottom: 2mm;
-  border-top: .3mm solid var(--mist);
 }
 .power-box--ghost   { border-top-style: dashed; opacity: .4; }
 .power-box--compact { padding: 1.5mm 0; margin-bottom: 1.5mm; }
