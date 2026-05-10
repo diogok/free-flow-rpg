@@ -199,12 +199,12 @@ body {
 .skill-row:last-child { border-bottom: none; }
 
 .skill-circle {
-  width: 8mm; height: 8mm;
-  border: .1mm solid var(--ink);
-  border-radius: 50%;
+  width: 8mm;
+  height: 5mm;
+  border-bottom: .2mm solid var(--ink);
   flex-shrink: 0;
 }
-.skill-circle--large { width: 9mm; height: 9mm; }
+.skill-circle--large { width: 9mm; }
 
 .skill-input {
   border-bottom: .1mm solid var(--ink);
