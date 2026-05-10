@@ -68,13 +68,7 @@
 /* --- Compact facet overrides ------------------------------ */
 .slim-page .facet             { margin-bottom: 2mm; }
 .slim-page .facet:last-child  { margin-bottom: 0; }
-.slim-page .facet-header {
-  display: flex;
-  gap: 1.5mm;
-  align-items: baseline;
-  margin-bottom: .5mm;
-}
-.slim-page .facet-label       { font-size: 7pt; flex-shrink: 0; }
+.slim-page .facet-label       { font-size: 7pt; }
 .slim-page .facet-subtitle    { font-size: 5.5pt; }
 
 .slim-page .fold-box          { background: none; }

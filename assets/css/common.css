@@ -126,6 +126,14 @@ body {
   margin-bottom: .5mm;
 }
 
+.facet-header {
+  display: flex;
+  gap: 1.5mm;
+  align-items: baseline;
+  margin-bottom: .5mm;
+}
+.facet-header .facet-label { flex-shrink: 0; }
+
 .facet-input {
   border-bottom: .2mm solid var(--ink);
   min-height: 7mm;

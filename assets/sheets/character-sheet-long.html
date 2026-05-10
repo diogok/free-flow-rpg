@@ -64,6 +64,12 @@
 
     /* --- Teaching section ------------------------------------ */
     .teach { margin-bottom: 4mm; }
+    .teach + .teach,
+    .skills-side-block + .teach {
+      border-top: .3mm solid var(--ink);
+      padding-top: 3mm;
+      margin-top: 3mm;
+    }
     .teach__title {
       font-family: var(--display);
       font-size: 14pt;
@@ -71,6 +77,14 @@
       letter-spacing: 0;
       color: var(--ink);
       margin-bottom: .8mm;
+    }
+    .teach__title-desc {
+      font-family: var(--sans);
+      font-size: 8pt;
+      font-weight: 400;
+      color: var(--light);
+      letter-spacing: 0;
+      font-style: italic;
     }
     .teach__def {
       font-family: var(--sans);
@@ -97,26 +111,22 @@
     }
     .long-col { display: flex; flex-direction: column; }
 
-    .long-grid--cap {
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 6mm;
-      flex: 1;
-    }
-
     /* --- Skills row (with description) ----------------------- */
     .skill-teach-row {
       display: grid;
-      grid-template-columns: 6mm 22mm 1fr;
-      gap: 1.5mm;
-      align-items: center;
-      padding: .7mm 0;
-      border-bottom: .15mm solid var(--mist);
+      grid-template-columns: 6mm 30mm 1fr;
+      gap: 3mm;
+      align-items: end;
+      padding: 1.5mm 0;
       font-size: 7.5pt;
     }
-    .skill-teach-row:last-child { border-bottom: none; }
     .skill-teach-row .skill-circle {
-      width: 5.5mm; border-bottom-width: .35mm;
+      width: 5.5mm; border-bottom-width: .2mm;
+    }
+    .skill-teach-row__name,
+    .skill-teach-row__desc {
+      border-bottom: .2mm solid var(--ink);
+      min-height: 5mm;
     }
     .skill-teach-row__name {
       font-weight: 700;
@@ -143,17 +153,14 @@
       color: var(--ink);
       padding-bottom: 1mm;
       margin-bottom: 1.5mm;
-      border-bottom: .3mm solid var(--ink);
     }
 
     /* --- Power teaching row (open, no boxes) ----------------- */
     .power-teach {
       padding: 1.5mm 0;
-      margin-bottom: 1.5mm;
-      border-top: .25mm solid var(--mist);
+      margin-bottom: 2mm;
     }
-    .power-teach:first-of-type { border-top: none; padding-top: 0; }
-    .power-teach--ghost { border-top-style: dashed; opacity: .6; }
+    .power-teach--ghost { opacity: .6; }
     .power-teach__head {
       display: flex;
       justify-content: space-between;
@@ -190,24 +197,20 @@
     }
     .power-teach__input {
       flex: 1;
-      border-bottom: .3mm solid var(--slate);
-      min-height: 4mm;
+      border-bottom: .2mm solid var(--ink);
+      min-height: 7mm;
     }
     .power-teach__resource {
       display: flex;
       align-items: baseline;
       gap: 1.5mm;
-      padding-top: .5mm;
       margin-top: .5mm;
-      border-top: .15mm dashed var(--mist);
     }
-    .power-teach__resource .power-teach__input { min-height: 4mm; }
 
     /* --- Token / Resource teach blocks ----------------------- */
     .tokens-block, .resources-block {
       padding: 2mm 0 0;
       margin-bottom: 3mm;
-      border-top: .3mm solid var(--ink);
     }
     .tokens-block__title, .resources-block__title {
       font-family: var(--display);
@@ -245,9 +248,10 @@
       margin-bottom: 1.2mm;
     }
     .long-resource-row__label {
-      flex: 0 0 22mm;
-      border-bottom: .3mm solid var(--slate);
-      min-height: 4mm;
+      flex: 1;
+      border-bottom: .2mm solid var(--ink);
+      min-height: 5mm;
+      min-width: 30mm;
     }
     .long-resource-row__hint {
       font-size: 6.5pt;
@@ -269,7 +273,6 @@
     /* --- Harm block ------------------------------------------ */
     .harm-block {
       padding: 2mm 0 0;
-      border-top: .3mm solid var(--ink);
     }
     .harm-block__row {
       display: flex;
@@ -288,7 +291,7 @@
     }
     .harm-block__input {
       flex: 1;
-      border-bottom: .3mm solid var(--slate);
+      border-bottom: .2mm solid var(--ink);
       min-height: 5mm;
     }
 
@@ -334,7 +337,7 @@
     }
     .fourth-hit__burden-input {
       flex: 1;
-      border-bottom: .3mm solid var(--slate);
+      border-bottom: .2mm solid var(--ink);
       min-height: 4.5mm;
     }
 
@@ -439,7 +442,6 @@
 
   <div class="long-header">
     <div class="long-header__title">Three Fold Prism <span style="font-weight:400;color:var(--mid);">— Character</span></div>
-    <div class="long-header__sub">Page 1 · Identity</div>
   </div>
 
   <!-- Character info -->
@@ -469,26 +471,31 @@
 
       <!-- SELF -->
       <div class="teach">
-        <div class="teach__title teach__title--self">Self Fold</div>
-        <div class="teach__def">Who you are.</div>
+        <div class="teach__title teach__title--self">Self <span class="teach__title-desc">who you are</span></div>
         <div class="teach__body">
           The three Facets that answer <b>who you are</b> before the world acts on you.
           Each is a separate tag you can <b>focus</b> (+1D6 before or +2 after) and the GM can <b>Risk</b>.
         </div>
         <div class="teach-fold teach-fold--self">
           <div class="facet">
-            <div class="facet-label">Trait</div>
-            <div class="facet-subtitle">One word — personality, temperament, quality. e.g. <i>Stubborn · Reckless · Cunning</i></div>
+            <div class="facet-header">
+              <div class="facet-label">Trait</div>
+              <div class="facet-subtitle">One word, personality, temperament, quality. e.g. <i>Stubborn · Reckless · Cunning</i></div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
           <div class="facet">
-            <div class="facet-label">Role</div>
-            <div class="facet-subtitle">What you do — vocation, calling, function. e.g. <i>Shield-Bearer · Hacker · Wandering Herbalist</i></div>
+            <div class="facet-header">
+              <div class="facet-label">Role</div>
+              <div class="facet-subtitle">What you do, vocation, calling, function. e.g. <i>Shield-Bearer · Hacker · Wandering Herbalist</i></div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
           <div class="facet">
-            <div class="facet-label">Root</div>
-            <div class="facet-subtitle">Where you're from / what shaped you. e.g. <i>Of the Thornwall Marches · Raised by the Iron Covenant</i></div>
+            <div class="facet-header">
+              <div class="facet-label">Root</div>
+              <div class="facet-subtitle">Where you're from, what shaped you. e.g. <i>Of the Thornwall Marches · Raised by the Iron Covenant</i></div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
         </div>
@@ -496,16 +503,17 @@
 
       <!-- BONDS -->
       <div class="teach">
-        <div class="teach__title teach__title--bonds">Bonds Fold</div>
-        <div class="teach__def">Who you're connected to.</div>
+        <div class="teach__title teach__title--bonds">Bonds <span class="teach__title-desc">who you're connected to</span></div>
         <div class="teach__body">
           The three Facets that tie you to <b>the world and the party</b>.
           Bonds are hooks the GM pulls on — feelings and drives the story can test.
         </div>
         <div class="teach-fold teach-fold--bonds">
           <div class="facet">
-            <div class="facet-label">World Bond</div>
-            <div class="facet-subtitle">A person or faction + a feeling. Tie to a World Facet if you can.</div>
+            <div class="facet-header">
+              <div class="facet-label">World Bond</div>
+              <div class="facet-subtitle">A person or faction + a feeling. Tie to a World Facet if you can.</div>
+            </div>
             <div class="facet-split">
               <div class="facet-split__part">
                 <div class="facet-input"></div>
@@ -519,13 +527,17 @@
             </div>
           </div>
           <div class="facet">
-            <div class="facet-label">Drive</div>
-            <div class="facet-subtitle">What pushes you right now. A current goal — can change between sessions.</div>
+            <div class="facet-header">
+              <div class="facet-label">Drive</div>
+              <div class="facet-subtitle">What pushes you right now. A current goal, can change between sessions.</div>
+            </div>
             <div class="facet-input"></div>
           </div>
           <div class="facet">
-            <div class="facet-label">Party Bond</div>
-            <div class="facet-subtitle">Another PC + a feeling. Write this last, after hearing the others.</div>
+            <div class="facet-header">
+              <div class="facet-label">Party Bond</div>
+              <div class="facet-subtitle">Another PC + a feeling. Write this last, after hearing the others.</div>
+            </div>
             <div class="facet-split">
               <div class="facet-split__part">
                 <div class="facet-input"></div>
@@ -543,8 +555,7 @@
 
       <!-- EDGE -->
       <div class="teach">
-        <div class="teach__title teach__title--edge">Edge Fold</div>
-        <div class="teach__def">What makes you dangerous — and the blanks that grow with you.</div>
+        <div class="teach__title teach__title--edge">Edge <span class="teach__title-desc">what makes you dangerous</span></div>
         <div class="teach__body">
           <b>Trouble is required</b> — it is the GM's guaranteed Risk hook from session one.
           The two Free Facets stay blank at session zero and are filled <b>during play</b>
@@ -552,18 +563,24 @@
         </div>
         <div class="teach-fold teach-fold--edge">
           <div class="facet">
-            <div class="facet-label">Trouble <span class="teach-fold__edge-required">required</span></div>
-            <div class="facet-subtitle">What keeps getting you into problems? A clear trigger that fires every session.</div>
+            <div class="facet-header">
+              <div class="facet-label">Trouble</div>
+              <div class="facet-subtitle">What keeps getting you into problems? A clear trigger that fires every session.</div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
           <div class="facet">
-            <div class="facet-label">Free Facet <span class="teach-fold__edge-later">fill during play</span></div>
-            <div class="facet-subtitle">Item · signature trait · catchphrase · reputation · secret.</div>
+            <div class="facet-header">
+              <div class="facet-label">Free Facet <span class="teach-fold__edge-later">fill during play</span></div>
+              <div class="facet-subtitle">Item · signature trait · catchphrase · reputation · secret.</div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
           <div class="facet">
-            <div class="facet-label">Free Facet <span class="teach-fold__edge-later">fill during play</span></div>
-            <div class="facet-subtitle">Anything that becomes undeniably true about you.</div>
+            <div class="facet-header">
+              <div class="facet-label">Free Facet <span class="teach-fold__edge-later">fill during play</span></div>
+              <div class="facet-subtitle">Anything that becomes undeniably true about you.</div>
+            </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
         </div>
@@ -571,13 +588,13 @@
 
     </div>
 
-    <!-- ========== Right Column: Tokens + Harm ========== -->
+    <!-- ========== Right Column: Focus ========== -->
     <div class="long-col">
 
       <!-- FOCUS -->
       <div class="teach">
         <div class="teach__title teach__title--tokens">Focus</div>
-        <div class="teach__def">Narrative fuel — start with 3.</div>
+        <div class="teach__def">Narrative fuel, start with 3.</div>
         <div class="teach__body">
           Spend <b>Focus</b> to focus a tag on a roll (+1D6 before or +2 after),
           declare a story detail, or decline a Risk. Gain it by accepting or taking a Risk,
@@ -599,6 +616,132 @@
           <div class="tokens-block__desc" style="margin:2mm 0 0 0;font-size:5.5pt;">
             <b>Bold circles = starting 3.</b> Blank circles earned through play.
           </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ======================================================= -->
+<!-- PAGE 2 — CAPABILITIES                                   -->
+<!-- ======================================================= -->
+<div class="page page--a4 long-page">
+
+  <div class="long-header">
+    <div class="long-header__title">Three Fold Prism <span style="font-weight:400;color:var(--mid);">— Skills &amp; Harm</span></div>
+  </div>
+
+  <!-- Skills intro -->
+  <div class="teach">
+    <div class="teach__title teach__title--skills">Skills</div>
+    <div class="teach__def">Sixteen numbers that say what you've trained in, four per Side.</div>
+    <div class="teach__body">
+      Skills give a <b>numerical bonus</b> to rolls and nothing more — they are <b>not tags</b> and cannot be focused or compelled.
+      Rate them with the array at right: one peak, three strong, six baseline, six gaps. Your Side colours match the skill colours.
+      Write each skill's name and a short note, e.g. <i>Fight, striking in close quarters</i>.
+    </div>
+  </div>
+
+  <div class="long-grid">
+
+    <!-- ========== Left column: 16 skills + harm ========== -->
+    <div class="long-col">
+      <div class="skills-side-block skills-side-block--physical">
+        <div class="skills-side-block__title">Physical <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· body · moving · enduring</span></div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+      </div>
+
+      <div class="skills-side-block skills-side-block--mental">
+        <div class="skills-side-block__title">Mental <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· mind · knowing · perceiving</span></div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+      </div>
+
+      <div class="skills-side-block skills-side-block--social">
+        <div class="skills-side-block__title">Social <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· relationships · persuading · commanding</span></div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+      </div>
+
+      <div class="skills-side-block skills-side-block--domain">
+        <div class="skills-side-block__title">Domain <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· genre-specific expertise</span></div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
+        </div>
+        <div class="skill-teach-row">
+          <div class="skill-circle"></div>
+          <div class="skill-teach-row__name"></div>
+          <div class="skill-teach-row__desc">&nbsp;</div>
         </div>
       </div>
 
@@ -650,133 +793,12 @@
       </div>
 
     </div>
-  </div>
 
-</div>
-
-
-<!-- ======================================================= -->
-<!-- PAGE 2 — CAPABILITIES                                   -->
-<!-- ======================================================= -->
-<div class="page page--a4 long-page">
-
-  <div class="long-header">
-    <div class="long-header__title">Three Fold Prism <span style="font-weight:400;color:var(--mid);">— Capabilities</span></div>
-    <div class="long-header__sub">Page 2 · Skills &amp; Powers</div>
-  </div>
-
-  <!-- Skills intro -->
-  <div class="teach">
-    <div class="teach__title teach__title--skills">Skills</div>
-    <div class="teach__def">Sixteen numbers that say what you've trained in — four per Side.</div>
-    <div class="teach__body">
-      Skills give a <b>numerical bonus</b> to rolls and nothing more — they are <b>not tags</b> and cannot be focused or compelled.
-      Rate them with the array at right: one peak, three strong, six baseline, six gaps. Your Side colours match the skill colours.
-    </div>
-  </div>
-
-  <div class="long-grid--cap">
-
-    <!-- ========== Left column: 16 skills ========== -->
+    <!-- ========== Right column: rating ========== -->
     <div class="long-col">
-      <div class="skills-side-block skills-side-block--physical">
-        <div class="skills-side-block__title">Physical <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· body · moving · enduring</span></div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 1</div>
-          <div class="skill-teach-row__desc">Write the skill name and a short note — e.g. Fight, striking in close quarters.</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 2</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 3</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 4</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-      </div>
-
-      <div class="skills-side-block skills-side-block--mental">
-        <div class="skills-side-block__title">Mental <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· mind · knowing · perceiving</span></div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 1</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 2</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 3</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 4</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-      </div>
-
-      <div class="skills-side-block skills-side-block--social">
-        <div class="skills-side-block__title">Social <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· relationships · persuading · commanding</span></div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 1</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 2</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 3</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 4</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-      </div>
-
-      <div class="skills-side-block skills-side-block--domain">
-        <div class="skills-side-block__title">Domain <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· genre-specific expertise</span></div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 1</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 2</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 3</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-        <div class="skill-teach-row">
-          <div class="skill-circle"></div>
-          <div class="skill-teach-row__name">Skill 4</div>
-          <div class="skill-teach-row__desc">&nbsp;</div>
-        </div>
-      </div>
 
       <!-- How to rate -->
-      <div class="array-card" style="margin-top:3mm;">
+      <div class="array-card" style="margin-top:1mm;">
         <div class="array-card__title">How to Rate</div>
         <div class="array-row">
           <span class="array-row__name">Expert</span>
@@ -804,193 +826,191 @@
         </div>
       </div>
 
-      <!-- Sides legend -->
-      <div class="array-card" style="background:#fff;">
-        <div class="array-card__title">The Four Sides</div>
-        <div class="sides-legend">
-          <div class="sides-legend__cell sides-legend__cell--phys">
-            <b>Physical</b><br>Fight, move, endure. Where the body acts.
-          </div>
-          <div class="sides-legend__cell sides-legend__cell--ment">
-            <b>Mental</b><br>Know, perceive, create. The mind working.
-          </div>
-          <div class="sides-legend__cell sides-legend__cell--soci">
-            <b>Social</b><br>Persuade, deceive, command. Between people.
-          </div>
-          <div class="sides-legend__cell sides-legend__cell--dom">
-            <b>Domain</b><br>Genre-specific expertise — magic, tech, occult.
-          </div>
-        </div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ======================================================= -->
+<!-- PAGE 3 — POWERS & RESOURCES                             -->
+<!-- ======================================================= -->
+<div class="page page--a4 long-page">
+
+  <div class="long-header">
+    <div class="long-header__title">Three Fold Prism <span style="font-weight:400;color:var(--mid);">— Powers &amp; Resources</span></div>
+  </div>
+
+  <div class="long-grid">
+
+    <!-- ========== Left column: Powers ========== -->
+    <div class="long-col">
+
+  <!-- POWERS -->
+  <div class="teach">
+    <div class="teach__title teach__title--powers">Powers</div>
+    <div class="teach__def">Signature abilities. Template: <i>"When I ___, I can ___."</i></div>
+    <div class="teach__body">
+      Each Power costs <b>1 Resource</b> from a track you choose. Powers are also tags —
+      you can focus them. Start with <b>2</b> at session zero; earn the 3rd, 4th and 5th at milestones.
+    </div>
+
+    <div class="array-card" style="margin-bottom:2.5mm;">
+      <div class="array-card__title">Four Power Shapes</div>
+      <div class="shapes-list">
+        <div><b>Boost.</b> When I defend an ally, I get +2 to Fight.</div>
+        <div><b>Swap.</b> When I sense magic, I use Arcane instead of Perception.</div>
+        <div><b>Set Up Spark.</b> When I suppress with fire, I set up "Pinned Down."</div>
+        <div><b>Custom.</b> When I touch a lock, I can open it without tools.</div>
       </div>
     </div>
 
-    <!-- ========== Right column: powers + resources ========== -->
+    <!-- Starting 2 -->
+    <div class="power-teach">
+      <div class="power-teach__head">
+        <span class="power-teach__num">Power 1</span>
+        <span class="power-teach__tag">Starting</span>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">When I</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">I can</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__resource">
+        <span class="power-teach__key">Resource</span>
+        <div class="power-teach__input"></div>
+      </div>
+    </div>
+
+    <div class="power-teach">
+      <div class="power-teach__head">
+        <span class="power-teach__num">Power 2</span>
+        <span class="power-teach__tag">Starting</span>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">When I</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">I can</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__resource">
+        <span class="power-teach__key">Resource</span>
+        <div class="power-teach__input"></div>
+      </div>
+    </div>
+
+    <!-- Milestone 3, 4 & 5 -->
+    <div class="power-teach power-teach--ghost">
+      <div class="power-teach__head">
+        <span class="power-teach__num">Power 3</span>
+        <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">When I</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">I can</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__resource">
+        <span class="power-teach__key">Resource</span>
+        <div class="power-teach__input"></div>
+      </div>
+    </div>
+
+    <div class="power-teach power-teach--ghost">
+      <div class="power-teach__head">
+        <span class="power-teach__num">Power 4</span>
+        <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">When I</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">I can</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__resource">
+        <span class="power-teach__key">Resource</span>
+        <div class="power-teach__input"></div>
+      </div>
+    </div>
+
+    <div class="power-teach power-teach--ghost">
+      <div class="power-teach__head">
+        <span class="power-teach__num">Power 5</span>
+        <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">When I</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__line">
+        <span class="power-teach__key">I can</span>
+        <div class="power-teach__input"></div>
+      </div>
+      <div class="power-teach__resource">
+        <span class="power-teach__key">Resource</span>
+        <div class="power-teach__input"></div>
+      </div>
+    </div>
+  </div>
+
+    </div>
+
+    <!-- ========== Right column: Resources ========== -->
     <div class="long-col">
 
-      <!-- POWERS -->
-      <div class="teach" style="margin-top:1mm;">
-        <div class="teach__title teach__title--powers">Powers</div>
-        <div class="teach__def">Signature abilities. Template: <i>"When I ___, I can ___."</i></div>
-        <div class="teach__body">
-          Each Power costs <b>1 Resource</b> from a track you choose. Powers are also tags —
-          you can focus them. Start with <b>2</b> at session zero; earn the 3rd, 4th and 5th at milestones.
-        </div>
-
-        <div class="array-card" style="margin-bottom:2.5mm;">
-          <div class="array-card__title">Four Power Shapes</div>
-          <div class="shapes-list">
-            <div><b>Boost.</b> When I defend an ally, I get +2 to Fight.</div>
-            <div><b>Swap.</b> When I sense magic, I use Arcane instead of Perception.</div>
-            <div><b>Set Up Spark.</b> When I suppress with fire, I set up "Pinned Down."</div>
-            <div><b>Custom.</b> When I touch a lock, I can open it without tools.</div>
-          </div>
-        </div>
-
-        <!-- Starting 3 -->
-        <div class="power-teach">
-          <div class="power-teach__head">
-            <span class="power-teach__num">Power 1</span>
-            <span class="power-teach__tag">Starting</span>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">When I</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">I can</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__resource">
-            <span class="power-teach__key">Resource</span>
-            <div class="power-teach__input"></div>
-          </div>
-        </div>
-
-        <div class="power-teach">
-          <div class="power-teach__head">
-            <span class="power-teach__num">Power 2</span>
-            <span class="power-teach__tag">Starting</span>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">When I</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">I can</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__resource">
-            <span class="power-teach__key">Resource</span>
-            <div class="power-teach__input"></div>
-          </div>
-        </div>
-
-        <!-- Milestone 3, 4 & 5 -->
-        <div class="power-teach power-teach--ghost">
-          <div class="power-teach__head">
-            <span class="power-teach__num">Power 3</span>
-            <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">When I</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">I can</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__resource">
-            <span class="power-teach__key">Resource</span>
-            <div class="power-teach__input"></div>
-          </div>
-        </div>
-
-        <div class="power-teach power-teach--ghost">
-          <div class="power-teach__head">
-            <span class="power-teach__num">Power 4</span>
-            <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">When I</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">I can</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__resource">
-            <span class="power-teach__key">Resource</span>
-            <div class="power-teach__input"></div>
-          </div>
-        </div>
-
-        <div class="power-teach power-teach--ghost">
-          <div class="power-teach__head">
-            <span class="power-teach__num">Power 5</span>
-            <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">When I</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__line">
-            <span class="power-teach__key">I can</span>
-            <div class="power-teach__input"></div>
-          </div>
-          <div class="power-teach__resource">
-            <span class="power-teach__key">Resource</span>
-            <div class="power-teach__input"></div>
-          </div>
-        </div>
-
+  <!-- RESOURCES -->
+  <div class="teach">
+    <div class="teach__title">Resources</div>
+    <div class="teach__def">Power fuel, three tracks, each starting at 2.</div>
+    <div class="teach__body">
+      Each Power costs <b>1 Resource</b> from the track noted on it.
+      Name <b>three tracks</b> (two are set by the genre; the third is yours to define).
+      Recover <b>1 per scene</b> to any one track.
+    </div>
+    <div class="resources-block">
+      <div class="resources-block__title">Resource Tracks <span style="color:var(--mid);font-weight:400;font-size:6.5pt;">· start 2 each · max 6</span></div>
+      <div class="long-resource-row">
+        <div class="long-resource-row__label"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
       </div>
-
-      <!-- RESOURCES -->
-      <div class="teach">
-        <div class="teach__title">Resources</div>
-        <div class="teach__def">Power fuel — three tracks, each starting at 2.</div>
-        <div class="teach__body">
-          Each Power costs <b>1 Resource</b> from the track noted on it.
-          Name <b>three tracks</b> (two are set by the genre; the third is yours to define).
-          Recover <b>1 per scene</b> to any one track.
-        </div>
-        <div class="resources-block">
-          <div class="resources-block__title">Resource Tracks <span style="color:var(--mid);font-weight:400;font-size:6.5pt;">· start 2 each · max 6</span></div>
-          <div class="long-resource-row">
-            <div class="long-resource-row__label"></div>
-            <div class="long-resource-row__hint">Track 1</div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-          </div>
-          <div class="long-resource-row">
-            <div class="long-resource-row__label"></div>
-            <div class="long-resource-row__hint">Track 2</div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-          </div>
-          <div class="long-resource-row">
-            <div class="long-resource-row__label"></div>
-            <div class="long-resource-row__hint">Your Own</div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot token-dot--start"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-            <div class="token-dot"></div>
-          </div>
-          <div class="tokens-block__desc" style="margin:1.5mm 0 0 0;font-size:5.5pt;">
-            Write each Track's name on the line. <b>Bold circles = starting 2.</b>
-          </div>
-        </div>
+      <div class="long-resource-row">
+        <div class="long-resource-row__label"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
       </div>
+      <div class="long-resource-row">
+        <div class="long-resource-row__label"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+        <div class="token-dot"></div>
+      </div>
+      <div class="tokens-block__desc" style="margin:1.5mm 0 0 0;font-size:5.5pt;">
+        Write each Track's name on the line. <b>Bold circles = starting 2.</b>
+      </div>
+    </div>
+  </div>
 
     </div>
   </div>
