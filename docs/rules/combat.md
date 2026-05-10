@@ -52,6 +52,6 @@ True extra actions in a single turn are extraordinary. They exist only through t
 
 Status effects are tags — [Hits](harm.md#conditions-as-hits) or [Sparks](sparks.md#conditions-as-sparks) — not a separate mechanic.
 
-**The golden rule: Players always act.** Status effects make acting harder, not impossible. A "Stunned" character still takes their turn. A "Blinded" character still acts. The condition Spark can be focused against them and the GM can offer Risks on it, but the player always describes what their character does and rolls if needed.
+**Players always act.** Status effects make acting harder, not impossible. A "Stunned" character still takes their turn. A "Blinded" character still acts. The condition Spark can be focused against them and the GM can offer Risks on it, but the player always describes what their character does and rolls if needed.
 
 NPCs do not share this protection. A Stunned Mook can skip its turn. A Blinded Hitter loses effectiveness. The asymmetry is deliberate: players are protagonists, and protagonists always get to try.

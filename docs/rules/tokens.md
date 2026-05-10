@@ -1,6 +1,9 @@
 # Tokens & Resources
 
-Three Fold Prism uses two kinds of currency. **Focus tokens** fuel narrative moves — focusing tags, declaring facts, and declining Risks. **Resource Tracks** fuel your Powers — specialized abilities, spells, techniques, and gear effects.
+Three Fold Prism uses two kinds of currency.
+
+- **Focus tokens** fuel narrative moves — focusing tags, declaring facts, and declining Risks.
+- **Resource Tracks** fuel your Powers — specialized abilities, spells, techniques, and gear effects.
 
 ## Focus Tokens
 
@@ -14,7 +17,7 @@ Focus is tight at session start — deliberately so. With 9 Facets but only 3 Fo
 
 This means the GM offers Risks constantly, which means Facets matter from the first scene.
 
-The economy self-corrects: a cautious player who never fails and declines every Risk stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in Focus.
+The economy tries to balance itself: a cautious player who never fails and declines every Risk stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in Focus.
 
 ## Resource Tracks
 
@@ -43,6 +46,8 @@ At the start of each scene (fiction permitting), recover **1 Resource to any one
 
 Resource Tracks reset to starting values at the end of each session.
 
+> TODO: This need a dial and mods.
+
 ## Focus as a Substitute for Resources
 
 Because every Power is also a tag, you can spend **Focus in place of a Resource**.
@@ -52,14 +57,6 @@ This represents digging deeper, pushing yourself — using narrative will to fue
 It's never the efficient choice, but when you're out of Resources and the moment demands your signature move, it's there.
 
 Resources cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
-
-## Growth
-
-At milestones, you choose: **+1 starting Focus** OR **+1 to a Resource Track** (any one). Over several milestones, the split tells you who the character has become.
-
-A character with Focus 7 and Resources at 2/2/2 is a narrative powerhouse — focusing and declaring constantly.
-
-A character with Focus 3 and Resources at 4/3/3 is a specialist — firing Powers every scene.
 
 ## Physical Play
 

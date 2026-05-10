@@ -4,7 +4,7 @@ Skills are what your character has trained in. They provide a numerical bonus to
 
 Every character has **sixteen skills**, organized into four Sides of four. All sixteen are defined during the World phase when the table chooses a genre.
 
-There are no fixed "core" skills — every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
+Every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
 ## Four Sides, Four Skills Each
 
@@ -33,7 +33,7 @@ These are suggestions, not prescriptions. The table can mix, rename, or invent s
 
 When you act, you roll the skill that best matches what you're doing. Most of the time this is obvious — swinging a sword is Fight, picking a lock is Stealth or Tech, persuading a guard is Charm or Deception.
 
-When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a boulder isn't exactly Fight or Athletics, but Athletics is closer — roll that." This keeps the game moving without needing a generic fallback stat. If the action is genuinely outside everything your character has trained in, you roll at +0 (Untrained) — but this should be rare, because sixteen skills cover a lot of ground.
+When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a boulder isn't exactly Fight or Athletics, but Athletics is closer — roll that." This keeps the game moving without needing a generic fallback stat. If the action is genuinely outside everything your character has trained in, you roll at +0 (Untrained).
 
 ## Skill Ratings
 

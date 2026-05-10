@@ -13,9 +13,9 @@ There are **six Actions** and **six Reactions**. You don't need to memorize them
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
 
-**Use a Power is listed as an Action** — that's its default timing — **but Powers whose trigger is reactive** ("When an ally is attacked, I can…") **fire as Reactions** instead. The Power's *when* clause decides which column it lands in on any given occasion.
+**Use a Power** is listed as an Action because that's its default timing, but Powers whose trigger is reactive ("When an ally is attacked, I can…") fire as Reactions instead. The Power's *when* clause decides which column it lands in on any given occasion.
 
-The two pillars of the economy are still here. **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power. The framing changed; the math is identical.
+The two pillars of the economy are here: **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power.
 
 ---
 
@@ -103,9 +103,9 @@ You can focus multiple tags on the same roll, paying 1 Focus token each, mixing 
 - 1 before + 1 after: 3D6 + Skill + 2 (mean +5.5)
 - 2 after: 2D6 + Skill + 4 (guaranteed +4)
 
-**Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice. This keeps the math bounded and the critical table complete.
+**Maximum: 5D6** (3 extra dice from before-focuses). You can always add more after-focuses (+2 each) beyond the dice cap, but no roll uses more than 5 physical dice.
 
-The choice between gambling and certainty is the focus mechanic's tactical heart. Before is better on average but risky. After is weaker but safe. Both cost the same.
+The choice between gambling and certainty is the focus mechanic's tactical part. Before is better on average but risky. After is weaker but safe. Both cost the same.
 
 ### Defend
 
@@ -121,7 +121,7 @@ Pick the skill that fits how you're resisting. Dodging a blade uses Athletics or
 
 When you miss a roll, the GM may offer you success with a price — take a Hit, attract attention, damage your gear, create a complication. You decide whether to accept the cost or take the clean failure.
 
-This isn't just a consolation prize — it's a dramatic fork. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+This is a narrative fork. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
 You can refuse. Accept the failure cleanly — you still earn 1 Focus from the miss either way. The choice is yours.
 
@@ -137,19 +137,17 @@ The GM offers a complication tied to one of your tags — a **Risk** on your cha
 
 If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus token**. If you **decline**, you spend **1 Focus token** to push past the complication.
 
-Risks aren't punishments — they're offers. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
+Risks should not be punishments, they work as offers that push the narrative in a new direction. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
 
 Risks can target any tag in play: your Trouble, your Facets, your Hits, your Burden, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where Risks flow naturally from the fiction.
 
 **You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
-> **In other systems**, this kind of GM-offered or player-suggested complication is called a *compel*. Three Fold Prism uses **Risk** — same mechanic, framed as a fork the player can accept or refuse.
-
 ### Concede
 
 When you have at least one Hit, you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits and no Burden. The opposition gets what they wanted in this moment.
 
-Concede is the pressure valve. A 4th Hit means you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding at 3 Hits lets you avoid that. But the cost is real: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
+Concede is the pressure valve. A 4th Hit means you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding at 3 Hits lets you avoid that. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
 
 You can Concede at any Hit count, not just 3. A character at 1 Hit might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
 

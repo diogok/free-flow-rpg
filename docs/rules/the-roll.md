@@ -37,7 +37,7 @@ This isn't a discrete move; it's a property of the dice. Every miss pays. The ca
 
 When you miss a roll, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
 
-This isn't a consolation prize — it's a dramatic choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+This is a narrative choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
 The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
 
@@ -52,6 +52,8 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
 
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
+
+If both Criticals happens, the action is a Success but also has dire consequences.
 
 For tables that want critical thresholds tied to genre tone, see the [Tone Dial](mods.md#tone-dial) mod, which offers Heroic and Hardcore alternatives.
 

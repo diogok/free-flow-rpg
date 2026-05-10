@@ -64,7 +64,7 @@ Rule of thumb: if the gear just *is*, it's a Facet. If it *does* something on de
 
 ## Starting Powers
 
-Characters start with **3 Powers** (maximum **5**, gained through milestones). Each Power specifies which Resource it draws from — write the Resource name on the Power when you create it.
+Characters start with **2 Powers** (maximum **5**, gained through milestones). Each Power specifies which Resource it draws from — write the Resource name on the Power when you create it.
 
 ## Powers Are Tags
 

@@ -6,18 +6,13 @@ Characters get hurt. Three Fold Prism handles harm with one Hit track — three 
 
 Every character has **three Hit slots** plus a single **Burden** slot.
 
-```
-HITS:    [ 1 ] [ 2 ] [ 3 ]   →   4TH HIT: OUT + BURDEN
-BURDEN:  ___
-```
-
 When you take harm, fill the next open Hit slot. Name the Hit on the spot — it's a tag immediately and can be focused or offered as a Risk the same turn it appears.
 
-Harm typically lands when you lose a [Defend](moves.md#defend) roll against someone's [Attack](moves.md#attack) — any Side, physical or otherwise. Hits can also land from Succeed at a Cost, Risks, ongoing conditions, and the fiction itself (a fall, a fire, a betrayal the GM declares). The track doesn't care where the Hit came from.
+Harm typically lands when you lose a [Defend](moves.md#defend) roll against someone's [Attack](moves.md#attack). Hits can also land from Succeed at a Cost, Risks, ongoing conditions, and the fiction itself (a fall, a fire, a betrayal). The track doesn't care where the Hit came from.
 
 ## Clearing Hits
 
-Hits don't vanish between scenes. At the end of each scene, **clear one Hit** (your choice which). The fiction should support it — the adrenaline fades, you catch your breath, someone hands you a bandage. One slot opens up. The rest stay.
+At the end of each scene, **clear one Hit** (your choice which). The fiction should support it — the adrenaline fades, you catch your breath, someone hands you a bandage. One slot opens up. The rest stay.
 
 This means harm accumulates across a session. A character who takes two Hits in scene one and one in scene two is sitting at two Hits going into scene three (cleared one each time). A rough session leaves scars; a lucky one lets the track breathe.
 
@@ -35,7 +30,7 @@ If you **already carry a Burden** when a 4th Hit lands, the character is **lost*
 
 When you have at least one Hit, you can **Concede** before taking another. You pull yourself out — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits and no Burden. The opposition gets what they wanted in this moment.
 
-Concede is a Reaction move. The smart time to use it is at 3 Hits, when the next Hit would break you. But you can Concede at 1 or 2 Hits if the fiction supports it — the diplomat who leaves the negotiation before it turns ugly, the thief who abandons the heist when the alarm sounds.
+Concede is a Reaction move. The common time to use it is at 3 Hits, when the next Hit would break you. But you can Concede at 1 or 2 Hits if the fiction supports it — the diplomat who leaves the negotiation before it turns ugly, the thief who abandons the heist when the alarm sounds.
 
 ## Hits Are Tags
 
@@ -71,7 +66,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **A consumable**: Potions, medkits, stims, a favor owed. Using one clears a Hit without a roll or cost — but the item is used up.
 
-**Self-healing** is possible but significantly harder. The difficulty is **+2 higher** than it would be for an ally, and success creates a complication. Self-healing is a desperate act, not an efficient one.
+**Self-healing** is possible but significantly harder. The difficulty is **+3 higher** than it would be for an ally, and success creates a complication. Self-healing is a desperate act, not an efficient one.
 
 ## Hits Outside Combat
 
@@ -94,8 +89,6 @@ Conditions as Hits work identically to any other Hit — they count toward the 4
 
 For temporary conditions that don't fill the Hit track (Stunned, Blinded, Frightened), see [Conditions as Sparks](sparks.md#conditions-as-sparks).
 
-## Sides Live in Skills, Not Tracks
-
-Three Fold Prism organizes its skills by **Side** — Physical, Mental, Social, and Domain — and the Side a Hit comes from informs how it gets named and which Risks it fuels. But all Hits land on the same single track. Domain skills route harm to Physical, Mental, or Social based on the fiction.
+## Side Tracks
 
 If your table wants three independent harm tracks (one per Side, each with its own Burden), turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod.
