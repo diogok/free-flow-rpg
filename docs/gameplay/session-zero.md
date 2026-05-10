@@ -365,7 +365,7 @@ EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 
 ## Character Phase — The Powers
 
-**Goal**: Assign skills, write three Powers, take tokens.
+**Goal**: Assign skills, write two Powers, take tokens.
 
 ### Step 1: Assign Skills
 
@@ -417,15 +417,13 @@ Give some example effects:
 >
 > "**Set up a Spark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Spark.' No roll needed — the Spark just happens. First focus is free for anyone."
 >
-> "**Gear with a trick**: 'When I strike with my flaming sword, I can deal an extra Physical Hit as fire.' A magic weapon, a warded shield, a featherfall cloak — if a piece of your gear *does* something special on demand, it lives here and costs 1 Resource to fire."
->
-> "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character. Discuss it with me."
+> "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character — including signature gear that does something on demand, like a flaming sword or featherfall cloak. Discuss it with me."
 
 #### What to Wait For
 
 Players want to get Powers right — let them. This is the step worth lingering on.
 
-> "You have three Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
+> "You have two Powers. Think about what your character does that nobody else can. What's your signature move? What's your trick? What's the thing you do when things get serious?"
 
 #### Tips
 
@@ -457,12 +455,12 @@ SELF FOLD:   [Trait]       [Role]        [Root]
 BONDS FOLD:  [World Bond]  [Drive]       [Party Bond]
 EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
 SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  [+0]  [+0]  [+0]
-POWERS:      [Power 1]     [Power 2]     [Power 3]
+POWERS:      [Power 1]     [Power 2]
 
 Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 ```
 
-Seven Facets, sixteen skills, three Powers, plus tokens. This is a complete starting character.
+Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starting character.
 
 ### Transition
 
@@ -480,7 +478,7 @@ Seven Facets, sixteen skills, three Powers, plus tokens. This is a complete star
 | World — The Rules | Explain the core roll |
 | World — The World | Pick genre, name 16 skills, set tone, create 3 World tags |
 | Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
-| Character — The Powers | Assign skill array, write 3 Powers, name Resource Tracks, take tokens |
+| Character — The Powers | Assign skill array, write 2 Powers, name Resource Tracks, take tokens |
 
 When the table is ready to play, continue with **[Session One](session-one.md)** — it picks up at the opening scene and carries teaching through the rest of play.
 
@@ -492,7 +490,7 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 
-**The blanks are a feature.** Two blank Edge Fold slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, sixteen skills, and three Powers is a full starting character. The blanks are room to grow.
+**The blanks are a feature.** Two blank Edge Fold slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, sixteen skills, and two Powers is a full starting character. The blanks are room to grow.
 
 **Offer Risks early, offer Risks often.** The Focus economy depends on Risks (other systems call them compels). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on the Scene tag. Every Risk is an offer: "Something interesting happens, and you get paid."
 

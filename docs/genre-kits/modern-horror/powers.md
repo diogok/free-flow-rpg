@@ -90,7 +90,7 @@ Powers for four archetypes. Each follows the "When I \_\_\_, I can \_\_\_" templ
 
 ## Mixing Archetypes
 
-These archetypes are starting points, not cages. A character can take Powers from multiple archetypes -- a journalist might take Connected the Dots (Investigator), Something Is Wrong Here (Empath), and Refuse to Break (Survivor). The three Powers you choose define your character's approach to the horror.
+These archetypes are starting points, not cages. A character can take Powers from multiple archetypes -- a journalist might take Connected the Dots (Investigator) and Something Is Wrong Here (Empath). The two Powers you choose define your character's approach to the horror.
 
 When designing custom Powers for this genre, keep the tone in mind:
 

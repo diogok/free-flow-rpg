@@ -59,7 +59,7 @@ Array: **+3 · +2 · +2 · +2 · +1 · +1 · +1 · +1 · +1 · +1 · +0 · +0 ·
 
 ### Powers
 
-Start with **3 Powers** (max **5**), each following the template: **"When I \_\_\_, I can \_\_\_."**
+Start with **2 Powers** (max **5**), each following the template: **"When I \_\_\_, I can \_\_\_."**
 
 Activating a Power costs **1 Resource** from the track it specifies. Powers ARE tags — they can be focused and the GM can offer Risks on them, and the Focus cost stacks with the Power cost on the same activation.
 

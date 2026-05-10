@@ -12,7 +12,7 @@ A **Power** is a special ability, spell, technique, or piece of signature gear t
 
 The first blank is the **trigger** — the fictional situation that must be true before the Power fires. The second blank is the **effect** — what mechanically happens.
 
-**Cost.** Activating a Power costs **1 Resource**. Characters start with 3 Power and 2 resources in each resource track. Choosing *which* Power matters right now is a core tactical decision.
+**Cost.** Activating a Power costs **1 Resource**. Characters start with 2 Powers and 2 Resources in each Resource track. Choosing *which* Power matters right now is a core tactical decision.
 
 **Powers are Facets.** Every Power is also a Facet, which means two things:
 
@@ -21,7 +21,7 @@ The first blank is the **trigger** — the fictional situation that must be true
 
 **Focus as Power substitute.** Because Powers are Facets, you can spend Focus in place of Power at a 1:1 rate. This is the emergency play — when you're out of Power but the moment demands your signature move.
 
-**Starting Powers.** Every character begins with 3 Powers, each written on the character sheet. At Major Milestones, you can gain new Powers (or improve a skill instead). Over time, your Power set grows to define your character's mechanical identity.
+**Starting Powers.** Every character begins with 2 Powers, each written on the character sheet. At Major Milestones, you can gain new Powers (or improve a skill instead), up to a max of 5. Over time, your Power set grows to define your character's mechanical identity.
 
 ---
 
@@ -413,22 +413,21 @@ When you write a Power, consider the downside angle. The GM will compel it, and 
 
 If you can't imagine a good compel for your Power, it might be too mechanical. The best Powers have clear fictional hooks that the GM can grab.
 
-### Diversify Your Three Starting Powers
+### Diversify Your Two Starting Powers
 
-Three starting Powers should cover different situations. Don't stack all three on combat — you'll shine in fights and have nothing when the scene shifts to exploration or social encounters.
+Two starting Powers should cover different situations. Don't stack both on combat — you'll shine in fights and have nothing when the scene shifts to exploration or social encounters.
 
-A well-rounded starting set:
+A well-rounded starting pair:
 
-- **One combat Power:** Shield Wall, Backstab, Arcane Bolt, or similar
-- **One exploration or utility Power:** Arcane Sight, Vanish, Lockpick, Pathfinder, or similar
-- **One social or support Power:** Inspiring Ballad, Diplomat's Tongue, Soothing Words, or similar
+- **One signature Power for your strongest scene** (combat defense, social leverage, arcane investigation — whatever fits your Trait and Role)
+- **One off-axis Power for the scenes you'd otherwise sit out** — utility, support, mobility, information
 
-Alternatively, lean into your archetype but keep variety:
+Examples:
 
-- A frontline warrior might take Shield Wall (combat defense), Battle Cry (combat/social via Spark), and Second Wind (combat self-healing)
-- This character has three combat Powers, but they do *different things* — defend, debuff, heal
+- A frontline warrior takes Shield Wall (combat defense) and Soothing Words (mental healing for downtime) — combat presence plus a reason to matter when the fighting stops.
+- A scholar takes Arcane Sight (exploration/investigation) and Diplomat's Tongue (social) — covers the two scenes they'd usually be best in.
 
-The worst starting set is three Powers that all do the same thing in the same situation. Three "+2 to Fight" Powers in slightly different combat triggers isn't three choices — it's one choice with extra steps.
+The worst starting pair is two Powers that do the same thing in the same situation. Two "+2 to Fight" Powers in slightly different combat triggers isn't two choices — it's one choice with extra steps. You'll earn more Powers at milestones; lean into variety from the start.
 
 ---
 
@@ -573,7 +572,7 @@ At a **Major Milestone**, you may combine two existing Powers into one. The comb
 Why combine? Three reasons:
 
 1. **Action economy.** A combined Power fires both effects in one action instead of two. When time is tight, doing two things at once is worth the extra Power.
-2. **Slot efficiency.** You only have 3 Power slots (plus more from milestones). Combining two Powers into one frees a slot for a brand-new ability, expanding your total capabilities.
+2. **Slot efficiency.** You only have 2 starting Power slots (with more earned at milestones, up to 5). Combining two Powers into one frees a slot for a brand-new ability, expanding your total capabilities.
 3. **Signature evolution.** A combined Power tells a story about who your character has become. The abilities that merged are the ones you used together so often they fused into a single technique.
 
 ---

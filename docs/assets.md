@@ -16,7 +16,7 @@ Everything you need to play Three Fold Prism at the table. Download the PDF, pri
 ## Character Creation
 
 [Character Creation — A4](assets/pdf/character-creation-a4.pdf){target=_blank}
-:   Step-by-step character-phase guide: 7 Facets (Self → Bonds → Edge), skills array, 3 Powers, tokens. A4 portrait.
+:   Step-by-step character-phase guide: 7 Facets (Self → Bonds → Edge), skills array, 2 Powers, tokens. A4 portrait.
 
 [Character Creation — Trifold](assets/pdf/character-creation-trifold.pdf){target=_blank}
 :   The same guide as a 2-sided A4 landscape trifold, prose-style. Front cover + inner flap carry intro and a worked example ("Sable Wren"); inside spread walks Self / Bonds + Edge / Mechanics. Hand one to each player at session zero.

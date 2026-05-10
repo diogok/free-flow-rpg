@@ -78,7 +78,7 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 - Distribute skill array: 3 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0
 - Name Resource Tracks: **Nerve** · **Supplies** · *player names the third*
-- Write 3 Powers (use archetypes in this kit or invent your own) — each Power specifies which Resource it spends
+- Write 2 Powers (use archetypes in this kit or invent your own) — each Power specifies which Resource it spends
 - Take 3 Focus tokens and 2 tokens per Resource Track (6 total)
 - Remind players: Powers in this genre feel different. They're not heroic abilities. They're the things people do when they're pushed past their limits.
 

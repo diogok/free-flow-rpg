@@ -46,7 +46,7 @@ Characters start hungry. Focus 3 with 9 Facets means players can focus three tim
 
 Skills are modest. A +3 against difficulty 9 succeeds about 72% of the time, which feels like competence under pressure but not certainty. Players lean on each other — the character with Charm +3 handles negotiations while the character with Fight +0 stays quiet or causes problems.
 
-Powers fire sparingly. Three Power with three Powers means each Power fires once before recovery. Players choose which Power matters right now, not whether to use Powers at all.
+Powers fire sparingly. With two Powers and only 2 Resources in each track, every Power activation feels like a real choice. Players decide which Power matters right now, not whether to use Powers at all.
 
 At this stage, the economy does most of your work. Offer Risks generously. Let failures accumulate Focus. Watch Facets generate stories organically. Don't worry about escalation — the characters are still figuring out who they are.
 

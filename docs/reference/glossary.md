@@ -27,7 +27,7 @@
 | **Drive** | Bonds Fold. What drives you right now. Can change between sessions. |
 | **Trouble** | Edge Fold. What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
 | **Free Facet** | Edge Fold (×2). Anything — item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 16 Skills, 3 Powers, the Hit track, and token counts. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Edge slots), 16 Skills, 2 Powers (max 5), the Hit track, and token counts. |
 
 ---
 
