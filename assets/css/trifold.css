@@ -60,7 +60,7 @@
   letter-spacing: 0;
   line-height: .88;
   color: var(--ink);
-  margin: 4.5mm 0 3mm;
+  margin: 4.5mm 0 4mm;
 }
 .trifold h2:first-child,
 .trifold h2.first { margin-top: 0; }
@@ -72,7 +72,7 @@
   letter-spacing: 0;
   line-height: .88;
   color: var(--ink);
-  margin: 3mm 0 1.6mm;
+  margin: 4mm 0 3mm;
 }
 .trifold h3:first-child { margin-top: 0; }
 
@@ -88,7 +88,7 @@
   font-size: 9pt;
   line-height: 1.9;
   color: var(--ink);
-  margin-bottom: 1.5mm;
+  margin-bottom: 3.5mm;
   text-align: justify;
   hyphens: auto;
 }
