@@ -27,7 +27,7 @@
 /* --- Two-column main grid --------------------------------- */
 .slim-grid {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
+  grid-template-columns: 1.45fr 1fr;
   gap: 5mm;
   flex: 1;
 }
@@ -64,6 +64,13 @@
   text-transform: none;
   font-style: italic;
 }
+.slim-page .section-title {
+  text-align: center;
+}
+.slim-page .section-title .section-title__desc {
+  display: block;
+  margin-top: .5mm;
+}
 
 /* --- Compact facet overrides ------------------------------ */
 .slim-page .facet             { margin-bottom: 2mm; }
@@ -76,6 +83,13 @@
 .slim-page .facet-input--tall { min-height: 8mm; }
 
 .slim-page .facet-split .facet-subtitle { font-size: 5pt; }
+
+.slim-page .facet-row {
+  display: flex;
+  gap: 2.5mm;
+  margin-bottom: 3mm;
+}
+.slim-page .facet-row .facet { flex: 1; margin-bottom: 0; }
 
 /* --- Character name field --------------------------------- */
 .facet-label--name {
@@ -94,11 +108,11 @@
 /* --- Side title override ---------------------------------- */
 .slim-page .side__title { font-size: 8.5pt; }
 
-/* --- Skills grid (2×2, one panel for all Sides) ----------- */
+/* --- Skills grid (single column, all Sides stacked) ------- */
 .skills-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5mm 3mm;
+  grid-template-columns: 1fr;
+  gap: 1.5mm;
   padding: 2mm 0 0;;
 }
 
@@ -110,6 +124,7 @@
 
 .skills-grid .skill-row {
   padding: 1mm 0;
+  flex-direction: row-reverse;
 }
 
 /* --- Power overrides -------------------------------------- */
@@ -136,7 +151,8 @@
 .slim-page .power-cost-input {
   border-bottom: .1mm solid var(--slate);
   min-width: 18mm;
-  min-height: 3.5mm;
+  min-height: 7mm;
+  align-self: stretch;
 }
 .slim-page .power-field-row {
   display: flex;
