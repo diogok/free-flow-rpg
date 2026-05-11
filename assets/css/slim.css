@@ -294,7 +294,11 @@
 /* --- Section spacing -------------------------------------- */
 .slim-page .section-title { margin-bottom: 2mm; }
 .slim-page .slim-powers-title,
-.slim-page .slim-resources-title { margin-top: 4mm; }
+.slim-page .slim-resources-title,
+.slim-page .slim-focus-title,
+.slim-page .slim-harm-title { margin-top: 4mm; }
+
+.slim-page .resource-track--focus { justify-content: center; }
 .slim-page .token-track    { margin-bottom: .5mm; }
 
 
