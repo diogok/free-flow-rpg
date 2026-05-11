@@ -42,6 +42,8 @@
     .sheet-panel__head--compact {
       padding-bottom: .8mm;
       margin-bottom: 1.5mm;
+      border-bottom-width: .15mm;
+      border-bottom-color: var(--mist);
     }
     .sheet-panel__head--compact .sheet-panel__title { font-size: 11pt; }
 
@@ -77,9 +79,7 @@
     .trifold .fold-box--compact {
       padding: 0 0 2mm;
       margin-bottom: 2mm;
-      border-bottom: .15mm solid var(--mist);
     }
-    .trifold .fold-box--compact:last-child { border-bottom: none; }
     .trifold .fold-box--compact .facet            { margin-bottom: 1.2mm; }
     .trifold .fold-box--compact .facet:last-child { margin-bottom: 0; }
     .trifold .fold-box--compact .facet-input { min-height: 5.5mm; }
@@ -99,11 +99,15 @@
       padding-bottom: .8mm;
     }
     .sheet-skills-grid .skill-row {
-      padding: .8mm 0;
+      padding: .8mm 0 0;
+      margin-bottom: 1mm;
       gap: 1.5mm;
       border-bottom: .15mm solid var(--mist);
     }
-    .sheet-skills-grid .skill-row:last-child { border-bottom: none; }
+    .sheet-skills-grid .skill-row:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
     .sheet-skills-grid .skill-circle {
       width: 5mm;
       border-bottom-width: .35mm;
@@ -118,19 +122,15 @@
       font-style: italic;
       line-height: 1.4;
       margin-top: 2mm;
-      padding-top: 1.5mm;
-      border-top: .15mm solid var(--mist);
     }
     .sheet-skills-hint b { color: var(--ink); font-style: normal; }
 
     /* Powers — open rows, no boxes */
     .sheet-power {
       padding: 1.5mm 0;
-      margin-bottom: 1.5mm;
-      border-top: .25mm solid var(--mist);
+      margin-bottom: 2mm;
     }
-    .sheet-power:first-of-type { border-top: none; padding-top: 0; }
-    .sheet-power--ghost { border-top-style: dashed; opacity: .6; }
+    .sheet-power--ghost { opacity: .6; }
     .sheet-power__head {
       display: flex;
       justify-content: space-between;
@@ -173,9 +173,7 @@
       display: flex;
       align-items: baseline;
       gap: 1.2mm;
-      padding-top: .4mm;
       margin-top: .4mm;
-      border-top: .12mm dashed var(--mist);
     }
     .sheet-power__resource .sheet-power__input { min-height: 3.8mm; }
 
@@ -237,7 +235,6 @@
     .sheet-harm {
       padding: 2mm 0 0;
       margin-bottom: 2mm;
-      border-top: .3mm solid var(--ink);
     }
     .sheet-harm__row {
       display: flex;
@@ -262,7 +259,6 @@
     .sheet-fourth {
       margin-top: 2mm;
       padding-top: 1.5mm;
-      border-top: .25mm dashed var(--slate);
     }
     .sheet-fourth__title {
       font-family: var(--display);
@@ -318,7 +314,7 @@
       font-weight: 700;
       color: var(--ink);
       letter-spacing: 0;
-      margin: 3mm 0 1mm;
+      margin: 4mm 0 2mm;
     }
     .qref h4:first-child { margin-top: 0; }
     .qref p {
@@ -343,14 +339,12 @@
       list-style: none;
       margin: 0 0 1mm;
       padding: 0;
-      font-size: 7.5pt;
-      line-height: 1.5;
+      font-size: 8pt;
+      line-height: 1.55;
     }
     .qref__moves li {
       padding: .8mm 0;
-      border-bottom: .12mm solid var(--mist);
     }
-    .qref__moves li:last-child { border-bottom: none; }
     .qref__cost {
       font-size: 6.5pt;
       font-weight: 700;
@@ -427,7 +421,7 @@
         <p>Two 6s is a critical success, something awesome happens.</p>
         <p>Two 1s is a critical failure, something terrible happens.</p>
 
-        <h4 class="qref h4--phys">Actions &middot; moves you initiate</h4>
+        <h4>Actions &middot; moves you initiate</h4>
         <ul class="qref__moves">
           <li><b>Overcome</b>: Roll 2D6 + Skill vs difficulty for any uncertain action.</li>
           <li><b>Attack</b>: Roll vs the target's Defend to deal a Hit.</li>
@@ -437,7 +431,7 @@
           <li><b>Use a Power</b>: Spend <span class="qref__cost">1 Resource or Focus</span> to activate a Power.</li>
         </ul>
 
-        <h4 class="qref h4--ment">Reactions &middot; moves you respond with</h4>
+        <h4>Reactions &middot; moves you respond with</h4>
         <ul class="qref__moves">
           <li><b>Focus a tag</b>: Spend <span class="qref__cost">1 Focus</span> before a roll for +1D6, or after for +2. Up to 5D6 total.</li>
           <li><b>Defend</b>: Roll 2D6 + Skill against an Attack.</li>
@@ -469,20 +463,20 @@
         <p><b>Facets</b>, <b>Hits</b> (when named), <b>Sparks</b>, and <b>Powers</b> are tags. Skills are not tags.</p>
         <p>Focus a tag for <b>+1D6 before</b> a roll, or <b>+2 after</b>. The GM can <b>Risk</b> any of your tags.</p>
 
-        <h4 class="qref h4--phys">Tokens</h4>
+        <h4>Tokens</h4>
         <p><b>Focus</b>: spend 1 to focus a tag, declare a fact, or decline a Risk. Gain 1 by accepting or taking a Risk, or by missing a roll.</p>
         <p><b>Resources</b>: spend 1 from a track to activate a Power. Recover 1 per scene to any one track. Focus can pay for a Resource one-for-one.</p>
 
-        <h4 class="qref h4--red">Harm &middot; Sparks</h4>
+        <h4>Harm &middot; Sparks</h4>
         <p>Take a Hit and fill the next slot, naming it from the fiction. Hits are tags too.</p>
         <p>Clear 1 Hit per scene if the fiction allows.</p>
         <p>On the 4th Hit, choose <b>Burden</b> or <b>Concede</b>. If you already carry a Burden, the character is lost.</p>
         <p><b>Sparks</b>: temporary tags anyone can focus once for free. <i>Pinned Down, High Ground.</i></p>
 
-        <h4 class="qref h4--ment">Each Session</h4>
+        <h4>Each Session</h4>
         <p>Focus resets to at least 3. Resources refresh per genre. All Hits clear. Burdens stay.</p>
 
-        <h4 class="qref h4--ment">Growth</h4>
+        <h4>Growth</h4>
         <p>Earn growth at milestones: a new Power (3rd–5th), a Skill step (up to <b>+6 Mythic</b>), or fill a Free Edge slot when something becomes undeniably true.</p>
 
       </div>
