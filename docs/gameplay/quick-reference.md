@@ -12,7 +12,7 @@
 Filled during the World phase of [session zero](session-zero.md). Write everything where everyone can see it.
 
 - **Genre** — name and tone
-- **16 Skills** — 4 Physical · 4 Mental · 4 Social · 4 Domain
+- **16 Skills** — 4 Physical · 4 Mental · 4 Social · 4 Special
 - **3 World Facets**:
     - A Place Everyone Knows
     - A Faction That Matters
@@ -61,9 +61,11 @@ Array: **+3 · +2 · +2 · +2 · +1 · +1 · +1 · +1 · +1 · +1 · +0 · +0 ·
 
 ### Powers
 
-Start with **2 Powers** (max **5**), each following the template: **"When I \_\_\_, I can \_\_\_."**
+Start with **2 Powers** (max **5**). Each Power has three parts: a **name**, a **Resource cost** (usually 1 from a specified track), and an **effect**.
 
-Activating a Power costs **1 Resource** from the track it specifies. Powers are focusable — they can be focused and the GM can offer Risks on them, and the Focus cost stacks with the Power cost on the same activation.
+Effects fit four loose patterns: +2 to a skill in a situation, swap one skill for another, set up a Mark automatically, or custom. Tighter limitations (e.g. "from hiding," "only with this gear") can trade for a stronger effect — discuss with the GM.
+
+Powers are focusable: they can be focused, the GM can offer Risks on them, and the Focus cost stacks with the Resource cost on the same activation.
 
 ### Starting Tokens
 
@@ -116,7 +118,7 @@ Same cost, same token. Both asymmetric by design.
 
 **Stacking**: mix before and after freely, 1 Focus token each. Max **5D6** (3 before-focuses); after-focuses are unlimited (+2 each).
 
-**Substitute**: 1 Focus token can replace 1 Resource to activate a Power. *Not* the reverse.
+**Two separate economies**: Focus does **not** substitute for Resources, and Resources do not substitute for Focus. A Power with an empty track can't fire.
 
 **Reset**: Focus tokens return to your starting value at the end of each session.
 

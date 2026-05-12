@@ -8,7 +8,7 @@ Play is character sheet + dice + tokens. The system supports a story told in pro
 
 Card-based variants (Card Edition, Adventure Card Game, Lite) are exploratory drafts living under `drafts/` and are not part of the canonical system.
 
-> **Rename complete.** The system was renamed from "Three Fold Prism" to "Free Flow RPG" (working title, revisitable) with a major vocabulary refactor (see table below). Use the new vocabulary below when editing. CSS class names (`.side--*`) still reference old vocab — they're deferred to a separate CSS rename pass.
+> **Rename complete.** The system was renamed from "Three Fold Prism" to "Free Flow RPG" (working title, revisitable) with a major vocabulary refactor (see table below). Use the new vocabulary below when editing.
 
 ## Canonical Files (Read These First)
 
@@ -48,11 +48,11 @@ Trait + Vocation + Origin compose as a sentence: "Stubborn Shield-Bearer of the 
 | Mark (temporary, focusable; an advantage or disadvantage tag in play) | ~~Spark, Advantage, Edge~~ |
 | Focus (noun: narrative currency; verb: channel a Facet) | ~~AP, EP, Fate Points, Invoke~~ |
 | Press (verb: GM activates a Facet against the player; player takes Focus or pays Focus to refuse) | ~~Compel~~ |
-| Power (ability: "When I ___, I can ___"; currency for activating Powers) | ~~Stunt, PP, Power Points~~ |
+| Power (ability: **name + Resource cost + effect**; activated by spending a Resource) | ~~Stunt, PP, Power Points~~ |
 | Hit (harm tag, written) | ~~Condition~~ |
 | Burden (deeper harm tag, written) | ~~Consequence~~ |
 | (no umbrella term for focusable things — refer to Facets, Marks, Hits, Burdens by name) | ~~Tag~~ |
-| (no umbrella term for the four areas — refer to Physical, Mental, Social, Domain directly) | ~~Side, Pillar~~ |
+| (no umbrella term for the four areas — refer to Physical, Mental, Social, Special directly) | ~~Side, Pillar, Domain~~ |
 | (no section/grouping names for Facets) | ~~Fold, Self Fold, Bonds Fold, Edge Fold~~ |
 
 ## Design Rules
@@ -62,7 +62,8 @@ Trait + Vocation + Origin compose as a sentence: "Stubborn Shield-Bearer of the 
 3. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 4. **Visible state.** All game state is physically on the table.
 5. **Light session zero.** Don't add complexity to character creation. Avoid quoting precise durations — pacing is table-dependent.
-6. **Universal power template.** "When I ___, I can ___." Don't invent new formats.
+6. **Power shape.** Name + Resource cost + effect — that's it. Limitations on when a Power applies can trade for a stronger effect (GM-negotiated). No fill-in-the-blank template.
+7. **Focus and Resources don't exchange.** Two economies, separately tracked, separately spent. Don't write substitution rules in either direction.
 
 ## Before Changing Rules
 
@@ -86,16 +87,20 @@ HTML files organized by type. No build step. External dependency: Google Fonts o
 Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite.css`) live under `drafts/assets/` and are not wired into mkdocs.
 
 **CSS architecture:**
-- `common.css` — Shared variables, typography, colors, base components (Open Sans + Playfair Display, self-hosted from `assets/fonts/`)
+- `common.css` — Shared variables, typography, colors, base components (Open Sans + Playfair Display, self-hosted from `assets/fonts/`). Sets default body bg to `#f0efec`; add `class="dark-bg"` on body for trifold dark `#2a2a2a`.
 - `print.css` — Print `@media` rules, hides nav
 - `nav.css` — Sticky dark nav bar for multi-view files
-- `trifold.css` — 3-panel A4 landscape layout
+- `trifold.css` — 3-panel A4 landscape layout + `.prose` margin deltas for trifold panels (trifold HTML wrappers carry `class="trifold prose"`)
 - `slim.css` — Slim single-page A4 character sheet
+- `long.css` — Multi-page A4 long-form teaching character sheet
+- `trifold-sheet.css` — Foldable character sheet (trifold) panel components
+- `a4-ref.css` — Single-page A4 references (player / GM / character creation)
+- `session-one.css` — Session-one GM blueprint trifold
 - `site-pdf.css` — mkdocs-exporter PDF overrides
 
 **Class naming convention** (documented in `common.css` header):
 - `.facet`, `.facet-label`, `.facet-input` — form field blocks
-- `.side--physical`, `.side--mental`, `.side--social`, `.side--domain` — modifiers for the four areas (Physical/Mental/Social/Domain). The "Side" vocabulary term is killed but CSS class names persist until a separate CSS rename pass.
+- `.area--physical`, `.area--mental`, `.area--social`, `.area--special` — modifiers for the four areas. (`.skills-area-block--*` is the long-sheet variant.)
 - `.hit-*`, `.skill-*`, `.token-*`, `.power-*` — prefixed by system concept
 - `.rules-box`, `.rules-box__title` — reference text blocks
 - BEM-like: `block--modifier` or `block__element`
@@ -104,7 +109,7 @@ Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite
 - Physical / Skills & Powers: Burnt Orange `#C4572A`
 - Mental / Trait, Vocation, Origin: Deep Blue `#2B5EA7`
 - Social / World Tie, Party Tie: Forest Green `#2D7D4F`
-- Domain: Purple `#7B2D8E`
+- Special: Purple `#7B2D8E`
 - Moves / Marks: Deep Teal `#1B6B6D`
 - The Choice: Red `#DC2626`
 - Burdens: Dark Red `#991B1B`

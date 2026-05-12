@@ -8,9 +8,9 @@ Every skill is specific to the setting, which means the entire skill list reinfo
 
 ## Four Areas, Four Skills Each
 
-The four areas — **Physical**, **Mental**, **Social**, and **Domain** — organize your skills by the kind of action they represent. Each area gets four skills that cover the major things characters do in that space.
+The four areas — **Physical**, **Mental**, **Social**, and **Special** — organize your skills by the kind of action they represent. Each area gets four skills that cover the major things characters do in that space.
 
-Physical, Mental, and Social cover universal human capabilities — body, mind, and relationships. **Domain** is the genre lever: the skills that make this world different from ours. In a High Fantasy game, Domain holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Domain is the most genre-specific area, and the one that changes most between settings.
+Physical, Mental, and Social cover universal human capabilities — body, mind, and relationships. **Special** is the genre lever: the skills that make this world different from ours. In a High Fantasy game, Special holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Special is the most genre-specific area, and the one that changes most between settings.
 
 The area tells you what kind of fiction the skill lives in. The skill tells you *how* your character does it — the specific training, technique, or experience they bring.
 
@@ -18,7 +18,7 @@ Two characters can both be "Physical" types but play completely differently. In 
 
 ## Example Skill Sets by Genre
 
-| Genre | Physical | Mental | Social | Domain |
+| Genre | Physical | Mental | Social | Special |
 |-------|----------|--------|--------|--------|
 | High Fantasy | Fight<br /> Athletics<br /> Stealth<br /> Endurance | Lore<br /> Perception<br /> Medicine<br /> Investigation | Charm<br /> Command<br /> Insight<br /> Contacts | Arcane<br /> Faith<br /> Nature<br /> Craft |
 | Cyberpunk | Fight<br /> Reflex<br /> Stealth<br /> Endurance | Analysis<br /> Medicine<br /> Awareness<br /> Investigation | Streetwise<br /> Deception<br /> Influence<br /> Contacts | Netrunning<br /> Tech<br /> Cybernetics<br /> Surveillance |

@@ -46,7 +46,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | **Set Up** | *Action.* Create a Mark (temporary, focusable). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Declare** | *Action.* Spend a Focus token to state a fact that follows from one of your Facets or another focusable element. If reasonable, it's true. |
 | **Take a Risk** | *Action.* Volunteer a complication tied to one of your Facets (or other focusable element). Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
-| **Use a Power** | *Action or Reaction.* Activate a Power. Cost: 1 Resource (from the track specified on the Power). Effect as written. Listed as Action by default; Powers with reactive triggers ("When an ally is attacked…") fire as Reactions instead, without costing your turn. |
+| **Use a Power** | *Action or Reaction.* Activate a Power. Cost: 1 Resource (from the track specified on the Power). Effect as written. Listed as Action by default; Powers with reactive effects (e.g. *redirect a Hit from an adjacent ally*) fire as Reactions instead, without costing your turn. |
 
 ### Reactions
 
@@ -74,7 +74,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 |------|-----------|
 | **Focus token** | Narrative currency. Spend to focus Facets (or other focusable elements), declare facts, and decline Risks. Gain from accepting Risks, taking Risks, and missing rolls. Start 3, max 9. Resets to starting value each session. |
 | **Resource Track** | Currency for activating Powers. Three named tracks per character: two set by genre, one chosen by the player. Each track starts at 2. Recover 1 to any single track per scene. Resets each session. Powers each specify which track they draw from. |
-| **Focus substitution** | A Focus token can substitute for a Resource Track token at 1:1 (dig deeper to fuel a Power). Resource Track tokens cannot substitute for Focus tokens. |
+| **Two economies** | Focus and Resources are separate currencies and do **not** substitute for each other. A Power with an empty track cannot fire; narrative will doesn't refill it. |
 
 ---
 
@@ -83,7 +83,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet** — cannot be focused or pressed. |
-| **Physical / Mental / Social / Domain** | The four areas Skills fall into. Each area has four skills. Domain skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area also has its own harm track. |
+| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area also has its own harm track. |
 | **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
@@ -99,8 +99,8 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Power** (ability) | A special ability, spell, technique, or gear effect. Template: "When I \_\_\_, I can \_\_\_." Cost: 1 token from the Power's specified Resource Track. Characters start with 3, max 5. Powers can be focused and offered as Risks. |
-| **Power effects** | Common types: +2 to a skill (conditional), swap a skill for another, set up a Mark (auto, no roll), custom. |
+| **Power** (ability) | A special ability, spell, technique, or gear effect. Three parts: a **name**, a **Resource cost** (usually 1 from a specified track), and an **effect**. Characters start with 2, max 5. Powers are focusable and pressable. |
+| **Power effects** | Common patterns: +2 to a skill (conditional), swap a skill for another, set up a Mark (auto, no roll), custom. Limitations on when a Power applies can trade for a stronger effect — negotiated with the GM. |
 
 ---
 
@@ -177,4 +177,3 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
 | **Surge** | Opt-in extra Action. Cost: 2 Resources + 1 Hit. Once per scene. See [mod](../rules/mods.md#surge). |
-| **Advanced Magic** | Opt-in mod adding Rituals (Challenge Stack spellcasting) and Overcasting (push a Power beyond its effect for extra cost). See [mod](../rules/mods.md#advanced-magic). |

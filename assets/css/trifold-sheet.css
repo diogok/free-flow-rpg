@@ -1,0 +1,393 @@
+/* ============================================================
+   Free Flow RPG — Trifold Character Sheet
+   ============================================================
+   Sheet-specific layout for the foldable character sheet.
+   Reuses common.css and trifold.css for type and layout.
+   ============================================================ */
+
+.trifold .panel__inner { padding: 5mm 4.5mm; }
+
+/* Panel header — ink underline, no area colors */
+.sheet-panel__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: .4mm solid var(--ink);
+  padding-bottom: 1.2mm;
+  margin-bottom: 2.5mm;
+  color: var(--ink);
+}
+.sheet-panel__title {
+  font-family: var(--display);
+  font-size: 13pt;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.sheet-panel__sub {
+  font-size: 7pt;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.sheet-panel__head--compact {
+  padding-bottom: .8mm;
+  margin-bottom: 1.5mm;
+  border-bottom-width: .15mm;
+  border-bottom-color: var(--mist);
+}
+.sheet-panel__head--compact .sheet-panel__title { font-size: 11pt; }
+.sheet-panel__head--spaced { margin-top: 3mm; }
+
+/* Identity panel (front cover) */
+.sheet-cover__eyebrow {
+  font-family: var(--sans);
+  font-size: 8pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  color: var(--slate);
+  margin-bottom: 2mm;
+}
+
+/* Compact facet overrides — match slim-sheet tightness */
+.trifold .facet             { margin-bottom: 2mm; }
+.trifold .facet:last-child  { margin-bottom: 0; }
+.trifold .facet-label       { font-size: 7.5pt; color: var(--ink); }
+.trifold .facet-subtitle    { font-size: 6.5pt; }
+.trifold .facet-input       { min-height: 6.5mm; }
+.trifold .facet-input--tall { min-height: 8.5mm; }
+
+.edge-flag {
+  font-size: 6.5pt;
+  font-weight: 700;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin-left: 1mm;
+}
+
+/* Facets list — all 9 in one compact container */
+.trifold .fold-box--compact {
+  padding: 0 0 2mm;
+  margin-bottom: 2mm;
+}
+.trifold .fold-box--compact .facet            { margin-bottom: 1.2mm; }
+.trifold .fold-box--compact .facet:last-child { margin-bottom: 0; }
+.trifold .fold-box--compact .facet-input { min-height: 5.5mm; }
+.trifold .fold-box--compact .facet-input--tall { min-height: 6.5mm; }
+.trifold .fold-box--compact .facet-subtitle { font-size: 6pt; margin-bottom: .2mm; }
+
+/* Skills panel — two columns so 16 skills fit */
+.sheet-skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm 4mm;
+}
+.sheet-skills-grid .area { padding: 0; }
+.sheet-skills-grid .area__title {
+  font-size: 8pt;
+  margin-bottom: 1.5mm;
+  padding-bottom: .8mm;
+}
+.sheet-skills-grid .skill-row {
+  padding: .8mm 0 0;
+  margin-bottom: 1mm;
+  gap: 1.5mm;
+  border-bottom: .15mm solid var(--mist);
+}
+.sheet-skills-grid .skill-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+.sheet-skills-grid .skill-circle {
+  width: 5mm;
+  border-bottom-width: .35mm;
+}
+.sheet-skills-grid .skill-input {
+  min-height: 4mm;
+  border-bottom: .25mm solid var(--mist);
+}
+.sheet-skills-hint {
+  font-size: 6.5pt;
+  color: var(--slate);
+  font-style: italic;
+  line-height: 1.4;
+  margin-top: 2mm;
+}
+.sheet-skills-hint b { color: var(--ink); font-style: normal; }
+
+/* Powers — open rows, no boxes */
+.sheet-power {
+  padding: 1.5mm 0;
+  margin-bottom: 2mm;
+}
+.sheet-power--ghost { opacity: .6; }
+.sheet-power__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: .8mm;
+}
+.sheet-power__num {
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--slate);
+}
+.sheet-power__tag {
+  font-size: 6pt;
+  font-weight: 700;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.sheet-power__line {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2mm;
+  margin-bottom: .6mm;
+}
+.sheet-power__key {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--slate);
+  min-width: 9mm;
+  white-space: nowrap;
+}
+.sheet-power__input {
+  flex: 1;
+  border-bottom: .25mm solid var(--slate);
+  min-height: 8.5mm;
+}
+.sheet-power__resource {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2mm;
+  margin-top: .4mm;
+}
+.sheet-power__resource .sheet-power__input { min-height: 3.8mm; }
+
+/* Focus + Resource token tracks */
+.sheet-tokens { margin-top: 3mm; }
+.sheet-tokens--tight { margin-top: 2mm; }
+.sheet-tokens__title {
+  font-family: var(--display);
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 1mm;
+}
+.sheet-tokens__title--resources { margin-top: 2mm; }
+.sheet-tokens__title--first { margin-top: 0; }
+.sheet-tokens__title-sub {
+  color: var(--mid);
+  font-weight: 400;
+  font-size: 6pt;
+}
+
+.sheet-focus-track {
+  display: flex;
+  align-items: center;
+  gap: 1mm;
+  flex-wrap: wrap;
+}
+.sheet-focus-track .token-dot {
+  width: 4.5mm; height: 4.5mm;
+  border-width: .3mm;
+}
+.sheet-focus-track .token-dot--start {
+  border-style: solid;
+  border-width: .5mm;
+}
+.sheet-tokens__note {
+  font-size: 6pt;
+  color: var(--slate);
+  margin-top: 1mm;
+}
+.sheet-tokens__note b { color: var(--ink); font-style: normal; }
+
+.sheet-resource-row {
+  display: flex;
+  align-items: center;
+  gap: 1.2mm;
+  margin-bottom: .8mm;
+}
+.sheet-resource-row__label {
+  flex: 1;
+  border-bottom: .3mm solid var(--slate);
+  min-height: 6mm;
+  min-width: 30mm;
+}
+.sheet-resource-row .token-dot {
+  width: 4.5mm; height: 4.5mm;
+  border-width: .3mm;
+  border-color: var(--slate);
+}
+.sheet-resource-row .token-dot--start {
+  border-style: solid;
+  border-width: .5mm;
+}
+
+/* Harm panel — open lines, no fill */
+.sheet-harm {
+  padding: 2mm 0 0;
+  margin-bottom: 2mm;
+}
+.sheet-harm__row {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  margin-bottom: 1.5mm;
+}
+.sheet-harm__num {
+  font-family: var(--display);
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--ink);
+  width: 4mm;
+  flex-shrink: 0;
+  text-align: center;
+}
+.sheet-harm__input {
+  flex: 1;
+  border-bottom: .3mm solid var(--slate);
+  min-height: 5mm;
+}
+.sheet-fourth {
+  margin-top: 2mm;
+  padding-top: 1.5mm;
+}
+.sheet-fourth__title {
+  font-family: var(--display);
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin-bottom: .8mm;
+}
+.sheet-fourth__opts {
+  display: flex;
+  gap: 2.5mm;
+  margin-bottom: 1mm;
+}
+.sheet-fourth__opt {
+  flex: 1;
+  font-size: 7pt;
+  color: var(--slate);
+  line-height: 1.5;
+}
+.sheet-fourth__opt b { color: var(--ink); }
+.sheet-fourth__burden {
+  display: flex;
+  align-items: baseline;
+  gap: 1mm;
+  margin-top: .8mm;
+}
+.sheet-fourth__burden-label {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.sheet-fourth__burden-input {
+  flex: 1;
+  border-bottom: .3mm solid var(--slate);
+  min-height: 4.5mm;
+}
+.sheet-fourth__warn {
+  font-size: 6.5pt;
+  color: var(--slate);
+  font-style: italic;
+  margin-top: 1mm;
+  text-align: center;
+}
+
+/* Quick reference panel (outside flap) — dense prose */
+.qref h4 {
+  font-family: var(--display);
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0;
+  margin: 4mm 0 2mm;
+}
+.qref h4:first-child { margin-top: 0; }
+.qref p {
+  font-size: 8pt;
+  line-height: 1.55;
+  color: var(--ink);
+  margin-bottom: 1mm;
+}
+.qref p b { color: var(--ink); }
+.qref p i { color: var(--slate); }
+.qref ul {
+  margin: 0 0 1mm 3mm;
+  padding: 0;
+  font-size: 8pt;
+  line-height: 1.55;
+}
+.qref li   { margin-bottom: .3mm; }
+.qref li b { color: var(--ink); }
+
+/* Compact moves list */
+.qref__moves {
+  list-style: none;
+  margin: 0 0 1mm;
+  padding: 0;
+  font-size: 8pt;
+  line-height: 1.55;
+}
+.qref__moves li {
+  padding: .8mm 0;
+}
+.qref__cost {
+  font-size: 6.5pt;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Cover identity row */
+.cover-id-row {
+  display: flex;
+  gap: 3mm;
+  margin-bottom: 2mm;
+}
+.cover-id-row .facet { flex: 1; margin-bottom: 0; }
+
+/* Portrait box on cover panel */
+.sheet-portrait {
+  flex: 1;
+  margin-top: 3mm;
+  border: .3mm dashed var(--mist);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90mm;
+}
+.sheet-portrait__label {
+  font-family: var(--display);
+  font-size: 8pt;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-style: italic;
+}
+
+/* Notes panel — full page of lined rows */
+.sheet-notes {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6mm;
+  padding-top: 1mm;
+}
+.sheet-notes__line {
+  border-bottom: .25mm solid var(--mist);
+  min-height: 0;
+}

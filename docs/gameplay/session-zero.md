@@ -107,16 +107,16 @@ Common patterns:
 Once a genre is chosen, note the following where everyone can see them:
 
 - The genre name
-- The sixteen skills (four Physical, four Mental, four Social, four Domain)
+- The sixteen skills (four Physical, four Mental, four Social, four Special)
 - The tone
 
 Read the skills aloud as you write them.
 
-> "Our Physical skills are \_\_\_, \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Domain: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Sixteen skills total. Every roll you make will use one of these."
+> "Our Physical skills are \_\_\_, \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Special: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Sixteen skills total. Every roll you make will use one of these."
 
 #### Tips
 
-- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per area (Physical, Mental, Social, Domain), sixteen total.
+- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per area (Physical, Mental, Social, Special), sixteen total.
 - Default play uses **Standard** tone — Hits clear one per scene, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
@@ -391,7 +391,7 @@ Once a player has assigned their numbers, have them write each skill and its rat
 
 #### Tips
 
-- Players sometimes want to put all their high skills in one Side. That's a valid character choice, but warn them: "If all your high skills are Physical, you'll struggle in Mental and Social situations. That can be fun if you lean into it."
+- Players sometimes want to put all their high skills in one area. That's a valid character choice, but warn them: "If all your high skills are Physical, you'll struggle in Mental and Social situations. That can be fun if you lean into it."
 - The +0 gaps are important for table dynamics. If nobody has high Social skills, social encounters will require creative Facet use and teamwork. That's a feature, not a problem.
 - Remind players: "This is your starting array. At milestones, you can increase a skill by +1. Your character will grow."
 
@@ -401,23 +401,23 @@ Have each player find the Powers section on their character sheet.
 
 #### What to Say
 
-> "Powers are your special abilities — the things only your character can do. Each Power follows one template:"
+> "Powers are your special abilities — the things only your character can do. Each Power has three parts: a **name**, a **Resource cost**, and an **effect**."
 >
-> "'When I \_\_\_, I can \_\_\_.'"
->
-> "The first blank is the trigger — when does this Power activate? The second blank is the effect — what happens? Each one costs 1 Resource from a specific track. You'll write which Resource it uses on the Power."
+> "Costs are 1 Resource from a specific track — you'll write which track on the Power. The effect is what happens when you spend that Resource."
 
 Give some example effects:
 
-> "Here are some example effects:"
+> "Most effects fit one of four patterns:"
 >
-> "**+2 to a skill**: 'When I defend an ally next to me, I get +2 to Fight.' A conditional bonus."
+> "**+2 to a skill** in a situation: *Shield Wall (1 Stamina) — +2 to Fight when defending an ally adjacent to me.* A conditional bonus."
 >
-> "**Swap a skill**: 'When I sense magic, I use Arcane instead of Perception.' Apply your strong skill where a weak one normally goes."
+> "**Swap a skill**: *Arcane Sight (1 Mana) — use Arcane instead of Perception to sense magic.* Apply your strong skill where a weak one normally goes."
 >
-> "**Set up a Mark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Mark.' No roll needed — the Mark just happens. First focus is free for anyone."
+> "**Set up a Mark automatically**: *Suppressing Fire (1 Ammo) — set up a 'Pinned Down' Mark on a target.* No roll needed. First focus on the Mark is free for anyone."
 >
-> "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character — including signature gear that does something on demand, like a flaming sword or featherfall cloak. Discuss it with me."
+> "**Custom**: *Lockpick (1 Stamina) — open any mechanical lock without tools or a roll.* Anything that makes sense for your character — including signature gear that does something on demand. Discuss it with me."
+
+> "If you want a bigger effect, you can write in a tighter limitation. *Backstab (1 Stamina) — when attacking from hiding, deal an extra Physical Hit and set up an 'Opening' Mark.* The narrow trigger pays for the stronger payoff. We'll talk about scope together."
 
 #### What to Wait For
 
@@ -427,10 +427,10 @@ Players want to get Powers right — let them. This is the step worth lingering 
 
 #### Tips
 
-- The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
-- Powers are also Facets. Mention this:
-  > "Your Powers are Facets, which means two things. One, the GM can offer a Risk on them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
-- If a player is stuck, suggest they look at their Trait, Vocation, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
+- If the Power has a limitation, make it specific enough to not apply to every roll, but broad enough to come up regularly. "When fighting" is no limitation at all. "When fighting left-handed at dawn" never comes up. "When defending an ally" is the sweet spot — situational but choosable.
+- Powers are focusable. Mention this:
+  > "Your Powers are focusable, which means two things. One, the GM can offer a Risk on them — your 'Shield Wall' means you're so focused on defense that you might miss a flanker. Two, you can focus them like any focusable — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
+- If a player is stuck, suggest they look at their Trait, Vocation, and skills. A Stubborn Shield-Bearer with Fight +3 might write *Bracing Stance (1 Stamina) — +2 to resist being pushed or moved when feet are planted.* Powers should feel like extensions of who the character already is.
 - **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills — don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play — focusable and pressable, but no activated effect. Only gear with an activated special effect — a flaming sword, a warding shield, a featherfall cloak — goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
@@ -444,7 +444,7 @@ Players want to get Powers right — let them. This is the step worth lingering 
 >
 > "Resources fuel your Powers. Each Power draws from a specific Resource Track — Mana, Stamina, or whatever your genre named them. You recover 1 Resource per scene to any track."
 >
-> "They're separate currencies on purpose. Focus is about who you are. Power is about what you can do."
+> "They're separate currencies on purpose, and they don't substitute for each other. Focus is about who you are; Resources are what you can do. If a Power's track is empty, that Power can't fire — you have to wait to recover."
 
 #### Character Sheet Check
 

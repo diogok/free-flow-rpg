@@ -9,7 +9,7 @@
 
    Naming (BEM-like):
    - block__element, block--modifier
-   - .facet-, .skill-, .hit-, .token-, .power-, .side- prefixes
+   - .facet-, .skill-, .hit-, .token-, .power-, .area- prefixes
    ============================================================ */
 
 /* Local fonts. Variable WOFF2 files cover the full weight range
@@ -53,25 +53,13 @@
   --mist:   #bfbfbf;
   --paper:  #fafaf7;
 
-  /* Aliases for the legacy class API. New work should prefer the
-     ink/slate/mist/paper names above. */
-  --text:  var(--ink);
+  /* Aliases kept for legacy class rules below. */
   --mid:   var(--slate);
   --light: #999;
   --faint: #ddd;
 
-  /* Side colors — only used by assets not yet ported to monochrome.
-     Keep until every asset has been restyled, then delete. */
-  --phys:   #C4572A; --phys-mid:   #E8A88E;
-  --ment:   #2B5EA7; --ment-mid:   #8EADE8;
-  --soci:   #2D7D4F; --soci-mid:   #8EE8AD;
-  --domain: #7B2D8E; --domain-mid: #C09BCC;
-  --facet:       var(--ink);
-  --facet-mid:   var(--ment-mid);
-  --facet-light: #DFE8F5;
-  --teal:    #1B6B6D;
-  --red:     #DC2626;
-  --darkred: #991B1B;
+  /* Only accent still in use: teal step bullets and active nav button. */
+  --teal: #1B6B6D;
 
   --sans:    'Open Sans', sans-serif;
   --display: 'Playfair Display', serif;
@@ -82,7 +70,9 @@
 body {
   font-family: var(--sans);
   color: var(--ink);
+  background: #f0efec;
 }
+body.dark-bg { background: #2a2a2a; }
 
 /* --- Page -------------------------------------------------- */
 .page {
@@ -104,9 +94,7 @@ body {
   color: var(--ink);
   margin-bottom: 1mm;
 }
-.section-title--small  { font-size: 9pt; }
-.section-title--medium { font-size: 10pt; }
-.section-title--large  { font-size: 12pt; }
+.section-title--large { font-size: 12pt; }
 
 /* --- Facet (form field) ------------------------------------ */
 .facet { margin-bottom: 3.5mm; }
@@ -115,7 +103,7 @@ body {
   font-size: 6.5pt;
   font-weight: 700;
   letter-spacing: .04em;
-  color: var(--facet);
+  color: var(--ink);
   margin-bottom: .5mm;
 }
 
@@ -139,8 +127,7 @@ body {
   min-height: 7mm;
   width: 100%;
 }
-.facet-input--medium { min-height: 9mm; }
-.facet-input--tall   { min-height: 10mm; }
+.facet-input--tall { min-height: 10mm; }
 
 .facet-split {
   display: flex;
@@ -161,7 +148,6 @@ body {
   padding: 0 0 3mm;
   margin-bottom: 3mm;
 }
-.fold-box--compact { padding-bottom: 2.5mm; margin-bottom: 2.5mm; }
 .fold-box__title {
   font-family: var(--display);
   font-size: 9pt;
@@ -170,13 +156,13 @@ body {
   margin-bottom: 1.8mm;
 }
 
-/* --- Side columns ------------------------------------------ */
-.side {
+/* --- Area columns ------------------------------------------ */
+.area {
   padding: 0;
   flex: 1;
 }
 
-.side__title {
+.area__title {
   font-family: var(--display);
   font-size: 9pt;
   font-weight: 700;
@@ -187,7 +173,7 @@ body {
   padding-bottom: 1.5mm;
 }
 
-.side__bottom {
+.area__bottom {
   display: flex;
   align-items: center;
   gap: 1.5mm;
@@ -252,25 +238,7 @@ body {
   flex: 1;
 }
 
-/* --- 4th Hit row (Concede / Burden) ------------------------ */
-.choice-mark {
-  width: 4.5mm; height: 4.5mm;
-  border: .5mm solid var(--ink);
-  flex-shrink: 0;
-}
-.choice-text {
-  font-size: 7pt;
-  font-weight: 400;
-  color: var(--ink);
-  text-transform: uppercase;
-  letter-spacing: .04em;
-  flex-shrink: 0;
-}
-.burden-sep {
-  font-size: 7pt;
-  color: var(--mist);
-  flex-shrink: 0;
-}
+/* --- 4th Hit row (Burden) ---------------------------------- */
 .burden-label {
   font-size: 7pt;
   font-weight: 700;
@@ -298,8 +266,6 @@ body {
   border-radius: 50%;
   flex-shrink: 0;
 }
-.token-dot--large { width: 8mm; height: 8mm; }
-.token-dot--small { width: 6mm; height: 6mm; }
 
 .token-number {
   width: 7mm;
@@ -307,17 +273,12 @@ body {
   font-size: 6pt;
   color: var(--slate);
 }
-.token-number--large           { width: 8mm; font-size: 6.5pt; }
-.token-number--highlight-focus,
-.token-number--highlight-power { color: var(--ink); font-weight: 700; }
 
 /* --- Power boxes ------------------------------------------- */
 .power-box {
   padding: 2mm 0;
   margin-bottom: 2mm;
 }
-.power-box--ghost   { border-top-style: dashed; opacity: .4; }
-.power-box--compact { padding: 1.5mm 0; margin-bottom: 1.5mm; }
 
 .power-label {
   font-size: 7pt;

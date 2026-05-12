@@ -7,38 +7,9 @@
   <link rel="stylesheet" href="../css/common.css">
   <link rel="stylesheet" href="../css/slim.css">
   <link rel="stylesheet" href="../css/print.css">
-  <style>
-    .a4-ref h1 {
-      font-family: var(--display);
-      font-size: 23pt;
-      font-weight: 700;
-      line-height: .88;
-      color: var(--ink);
-      margin: 0 0 1mm;
-    }
-    .a4-ref .eyebrow {
-      font-family: var(--sans);
-      font-size: 8pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: .22em;
-      color: var(--slate);
-      margin-bottom: 1mm;
-    }
-    .a4-ref hr {
-      border: none;
-      border-top: .3mm solid var(--ink);
-      margin: 2mm 0 4mm;
-    }
-    .a4-ref.prose p,
-    .a4-ref.prose ul,
-    .a4-ref.prose ol { font-size: 8pt; line-height: 1.55; margin-bottom: 1.6mm; }
-    .a4-ref.prose h2 { font-size: 14pt; margin: 3.5mm 0 1.8mm; }
-    .a4-ref.prose h3 { font-size: 9.5pt; margin: 2.5mm 0 1mm; }
-    .a4-ref .checklist { font-size: 8pt; line-height: 1.7; }
-  </style>
+  <link rel="stylesheet" href="../css/a4-ref.css">
 </head>
-<body style="background:#f0efec;">
+<body>
 
 <div class="page page--a4 slim-page a4-ref prose">
 
@@ -46,7 +17,7 @@
   <h1>Character Creation</h1>
   <hr>
 
-  <div class="slim-grid" style="grid-template-columns:1fr 1fr;">
+  <div class="slim-grid slim-grid--2col">
 
     <!-- ========================= Left Column ========================= -->
     <div class="slim-col">
@@ -54,19 +25,19 @@
 
       <p>Free Flow RPG is a cinematic RPG about proactive, capable and unique characters having adventures.</p>
 
-      <p>A character has <b>Facets</b>. These are true facts that compose the core of your character, split in three folds: Self, Bonds and Edge. They are short phrases, up to five words each.</p>
+      <p>A character has <b>Facets</b>: nine short phrases (up to five words each) that are always true about you. Start with seven; the last two fill during play.</p>
 
       <p>A character also has <b>Skills</b>, these show which areas they are known well, what is their focus and what are their limitations.</p>
 
-      <p>They also have <b>Powers</b>, which are unique habilities or equipements that are situational, limited and spend resource to use, but grant bonuses or have unique effects.</p>
+      <p>They also have <b>Powers</b>, which are unique abilities or equipment that are situational, limited and spend resource to use, but grant bonuses or have unique effects.</p>
 
-      <p>Each character also have <b>Tokens</b>, <b>Focus</b> for actvating Facets and <b>Resources</b> for powers.
+      <p>Each character also have <b>Tokens</b>, <b>Focus</b> for activating Facets and <b>Resources</b> for powers.
 
       <p>Character building is part of World Building and is also a collaborative activity. </p>
-      
+
       <p>The characters are supposed to be somewhat experienced adventurers that already know and worked with each other.</p>
 
-      <h2>Self: who you are</h2>
+      <h2>The 9 Facets</h2>
 
       <p><b>Trait</b>: One adjective. A single word, the one a friend would reach for first when describing you. <i>Stubborn. Paranoid. Charming. Reckless. Melancholy. Cunning.</i></p>
 
@@ -74,20 +45,13 @@
 
       <p><b>Origin</b>: Where you come from. A place, people, event, or upbringing that shaped you, grounded in the world the table just built. <i>Of the Thornwall Marches. From the Stacks. Raised by the Iron Covenant. Survivor of the Burning.</i></p>
 
-      <h3>A single sentence</h3>
+      <p>Trait, Vocation and Origin read together as a single line of identity: <i>"Stubborn Shield-Bearer of the Thornwall Marches."</i> Mechanically each is its own tag, focused and Risked on its own.</p>
 
-      <p>Your three Self Facets read as a single identity: <i>"Stubborn Shield-Bearer of the Thornwall Marches."</i></p>
-
-      <p>But mechanically each is a separate tag, focused and Risked on its own.</p><p>The line is for the fiction; the slots are for the dice.</p>
-
-      <h2>Bonds: your relations</h2>
-
-      <p><b>World Tie</b>: a person or faction and a feeling. This is a person, faction or other aspect of this world you have a strong relation to, and what that relation or feeling is.
+      <p><b>World Tie</b>: a person or faction and a feeling. Someone or something in the world you have a strong relation to, and how that relation feels.</p>
 
       <p><b>Drive</b>: What you want now. Your current goal. It can change between sessions. Specific enough to pursue, broad enough to drive more than one scene.</p>
 
-      <p><b>Party Tie</b>: Another player charater and a feeling. Write this <b>after</b> hearing everyone's Self and Bonds so far.</p>
-      <p>Tension, debt, admiration, unease — all interesting. The bond doesn't have to be positive, only true.</p>
+      <p><b>Party Tie</b>: Another player character and a feeling. Write this <b>after</b> hearing the others' Facets so far. Tension, debt, admiration, unease — all interesting. The Tie doesn't have to be positive, only true.</p>
 
 
     </div>
@@ -95,25 +59,25 @@
     <!-- ========================= Right Column ========================= -->
     <div class="slim-col">
 
-      <h2 class="first">Edges: what else is there</h2>
+      <h2 class="first">The 9 Facets, continued</h2>
 
       <p><b>Trouble</b>: What keeps getting you into problems. Every sheet needs one, it's the guaranteed Risk target from the first scene. <i>I never leave anyone behind. I'll take any bet. The authorities want me dead. I can't resist a mystery.</i></p>
       <p>A good Trouble has a clear trigger that fires every session. Not <i>"I have a dark past"</i>, but <i>"I can't walk away from someone in need."</i></p>
 
-      <p><b>Two Free Slots</b>: Leave blank for now. The other two Edge slots stay empty at session zero.</p>
+      <p><b>Two Free Facets</b>: Leave blank for now. The last two slots stay empty at session zero.</p>
       <p>Fill them during play when something becomes undeniably true about your character, a signature item, a catchphrase, a secret, a reputation. Seven Facets is already a complete starting character.</p>
 
 <h2 >Know each other</h2>
 
       <h3>Read aloud</h3>
-      <p>After each Fold, every player reads what they wrote out loud, to the table. It's how the party learns each other, and how the GM finds hooks to pull on. Don't skip it, even if it feels awkward the first round.</p>
+      <p>As each player finishes their Facets, they read what they wrote out loud to the table. It's how the party learns each other, and how the GM finds hooks to pull on. Don't skip it, even if it feels awkward the first round.</p>
 
       <h3>Lean on the World</h3>
-      <p>The three <b>World Facets</b> the GM set in the World Phase are fair game. Tie your Origin to one. Make a Bond out of another. Or deliberately contrast. The best PCs are already braided into the world by the end of session zero.</p>
+      <p>The three <b>World Facets</b> the GM set in the World Phase are fair game. Tie your Origin to one. Make a World Tie out of another. Or deliberately contrast. The best PCs are already braided into the world by the end of session zero.</p>
 
       <h2>Skills</h2>
       <p>Across the skills set, assign one <b>Expert (+3)</b>, three <b>Practiced (+2)</b>, six <b>Novice (+1)</b>, and six <b>Untrained (+0)</b>.</p>
-      <p>The sixteen skills are split across the <b>four Sides</b>, with four skills per Side: <b>Physical</b>, <b>Mental</b>, <b>Social</b>, <b>Domain</b>.</p>
+      <p>The sixteen skills are grouped into four areas of four skills each: <b>Physical</b>, <b>Mental</b>, <b>Social</b>, and <b>Special</b>.</p>
 
       <h2>Powers</h2>
       <p>Write <b>two Powers</b> on the template <b>"When I ___, I can ___."</b> Each costs <b>1 Resource</b> to activate.<p>

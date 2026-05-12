@@ -13,7 +13,7 @@ There are **six Actions** and **six Reactions**. You don't need to memorize them
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
 
-**Use a Power** is listed as an Action because that's its default timing, but Powers whose trigger is reactive ("When an ally is attacked, I can…") fire as Reactions instead. The Power's *when* clause decides which column it lands in on any given occasion.
+**Use a Power** is listed as an Action because that's its default timing, but Powers whose effect is reactive (e.g. *Interpose: redirect a Hit from an adjacent ally to me*) fire as Reactions instead. The Power's effect text decides which column it lands in on any given occasion.
 
 The two pillars of the economy are here: **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power.
 
@@ -33,7 +33,7 @@ When you miss, you gain 1 Focus token. The dice always pay for failure — that'
 
 ### Attack
 
-You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Domain). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Special). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
 If you win, the target takes a **Hit** named from the fiction — "Bleeding," "Rattled," "Doubted." If you lose, nothing lands.
 
@@ -70,11 +70,11 @@ The GM can veto a risk that doesn't actually make things harder. "I take a risk 
 
 ### Use a Power
 
-Activate one of your Powers. This costs **1 Resource** from the track specified on the Power. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Mark," "swap Arcane for Perception when sensing enchantments."
+Activate one of your Powers. This costs **1 Resource** from the track specified on the Power. The effect is whatever the Power says — *"+2 to Fight when defending an ally," "set up a Pinned Down Mark," "use Arcane instead of Perception when sensing enchantments."*
 
-Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Facets, declaring, declining Risks); your Resources fuel your specialized abilities.
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Facets, declaring, declining Risks); your Resources fuel your specialized abilities. **The two economies do not exchange** — Focus cannot pay for a Power, and Resources cannot pay for a Focus. If a Power's track is empty, the Power cannot fire.
 
-**Action or Reaction — depends on the Power.** The Power template is *"When I \_\_\_, I can \_\_\_."* The *when* clause is the trigger, and it can be an action you initiate ("When I roar a challenge") or a reaction to something landing on you ("When an ally is attacked"). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's trigger — that's when it goes off.
+**Action or Reaction — depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a Hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect — that's when it goes off.
 
 ---
 

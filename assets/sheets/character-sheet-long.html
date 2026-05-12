@@ -6,513 +6,8 @@
   <title>Free Flow RPG — Character Sheet (Long)</title>
   <link rel="stylesheet" href="../css/common.css">
   <link rel="stylesheet" href="../css/slim.css">
+  <link rel="stylesheet" href="../css/long.css">
   <link rel="stylesheet" href="../css/print.css">
-  <style>
-    /* ===== Long sheet — monochrome, page-level layout ===== */
-    @page { size: A4 portrait; margin: 0; }
-
-    body { background: #f0efec; }
-
-    .long-page {
-      padding: 10mm 12mm;
-      margin: 20px auto;
-      display: flex;
-      flex-direction: column;
-    }
-
-    @media print {
-      .long-page {
-        margin: 0;
-        width: 210mm;
-        height: 297mm;
-        overflow: hidden;
-      }
-    }
-
-    /* --- Sheet header ---------------------------------------- */
-    .long-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-bottom: .4mm solid var(--ink);
-      padding-bottom: 2mm;
-      margin-bottom: 4mm;
-    }
-    .long-header__title {
-      font-family: var(--display);
-      font-size: 17pt;
-      font-weight: 700;
-      letter-spacing: 0;
-      color: var(--ink);
-    }
-    .long-header__sub {
-      font-size: 8pt;
-      font-weight: 600;
-      color: var(--slate);
-      text-transform: uppercase;
-      letter-spacing: .08em;
-    }
-
-    /* --- Identity row ---------------------------------------- */
-    .long-id {
-      display: flex;
-      gap: 5mm;
-      margin-bottom: 5mm;
-    }
-    .long-id__name  { flex: 2.2; }
-    .long-id__field { flex: 1; }
-
-    /* --- Teaching section ------------------------------------ */
-    .teach { margin-bottom: 4mm; }
-    .teach + .teach,
-    .skills-side-block + .teach,
-    .long-grid + .teach,
-    .teach + .long-grid {
-      border-top: .3mm solid var(--ink);
-      padding-top: 3mm;
-      margin-top: 3mm;
-    }
-    .teach__title {
-      font-family: var(--display);
-      font-size: 14pt;
-      font-weight: 700;
-      letter-spacing: 0;
-      color: var(--ink);
-      margin-bottom: .8mm;
-    }
-    .teach__title-desc {
-      font-family: var(--sans);
-      font-size: 8pt;
-      font-weight: 400;
-      color: var(--light);
-      letter-spacing: 0;
-      font-style: italic;
-    }
-    .teach__def {
-      font-family: var(--sans);
-      font-size: 9pt;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 1mm;
-    }
-    .teach__body {
-      font-size: 8pt;
-      line-height: 1.55;
-      color: var(--slate);
-      font-style: italic;
-      margin-bottom: 2.5mm;
-    }
-    .teach__body b { color: var(--ink); font-style: normal; }
-
-    .teach__phase {
-      font-style: normal;
-      margin-bottom: 1.5mm;
-    }
-    .teach__phase:last-child { margin-bottom: 0; }
-    .teach__phase-label {
-      font-family: var(--display);
-      font-weight: 700;
-      color: var(--ink);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      font-size: 7.5pt;
-      margin-right: 1mm;
-    }
-
-    .play-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      font-size: 8pt;
-      line-height: 1.55;
-      color: var(--ink);
-    }
-    .play-list li {
-      padding: 1mm 0;
-      border-bottom: .12mm solid var(--mist);
-    }
-    .play-list li:last-child { border-bottom: none; }
-    .play-list b { color: var(--ink); }
-    .play-list i { color: var(--slate); font-style: italic; }
-
-    /* --- Tutorial column (right col on pages 1-3) ------------ */
-    .tutorial {
-      font-size: 8pt;
-      line-height: 1.55;
-      color: var(--ink);
-    }
-    .tutorial p { margin: 0 0 1.5mm 0; }
-    .tutorial p b { color: var(--ink); }
-    .tutorial p i { color: var(--slate); }
-    .tutorial__lead {
-      font-size: 8.5pt;
-      margin-bottom: 2.5mm;
-    }
-    .tutorial h3 {
-      font-family: var(--display);
-      font-size: 12pt;
-      font-weight: 700;
-      margin: 0 0 1.5mm;
-      color: var(--ink);
-    }
-    .tutorial h3 + p { margin-top: 0; }
-    .tutorial h3 .tutorial__desc {
-      font-family: var(--sans);
-      font-size: 7.5pt;
-      font-weight: 400;
-      color: var(--light);
-      font-style: italic;
-      letter-spacing: 0;
-    }
-    .tutorial h4 {
-      font-family: var(--display);
-      font-size: 10pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      margin: 3mm 0 1.5mm;
-      padding-top: 2mm;
-      border-top: .2mm solid var(--ink);
-      color: var(--ink);
-    }
-    .tutorial ul {
-      margin: 0 0 2mm 4mm;
-      padding: 0;
-    }
-    .tutorial li { margin-bottom: .8mm; }
-    .tutorial li b { color: var(--ink); }
-
-    /* --- Two-column body ------------------------------------- */
-    .long-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 6mm;
-      flex: 1;
-    }
-    .long-grid--even { grid-template-columns: 1fr 1fr; }
-    .long-col { display: flex; flex-direction: column; }
-
-    /* --- Skills row (with description) ----------------------- */
-    .skill-teach-row {
-      display: grid;
-      grid-template-columns: 6mm 30mm 1fr;
-      gap: 3mm;
-      align-items: end;
-      padding: 1.5mm 0;
-      font-size: 7.5pt;
-    }
-    .skill-teach-row .skill-circle {
-      width: 5.5mm; border-bottom-width: .2mm;
-    }
-    .skill-teach-row__name,
-    .skill-teach-row__desc {
-      border-bottom: .2mm solid var(--ink);
-      min-height: 5mm;
-    }
-    .skill-teach-row__name {
-      font-weight: 700;
-      color: var(--ink);
-      font-size: 8pt;
-    }
-    .skill-teach-row__desc {
-      font-size: 7pt;
-      color: var(--slate);
-      line-height: 1.45;
-    }
-
-    .skills-side-block {
-      padding: 0 0 2mm;
-      margin-bottom: 2mm;
-    }
-    .skills-side-block:last-child { margin-bottom: 0; }
-    .skills-side-block__title {
-      font-family: var(--display);
-      font-size: 10pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      color: var(--ink);
-      padding-bottom: 1mm;
-      margin-bottom: 1.5mm;
-    }
-
-    /* --- Power teaching row (open, no boxes) ----------------- */
-    .power-teach {
-      padding: 1.5mm 0;
-      margin-bottom: 2mm;
-    }
-    .power-teach--ghost { opacity: .6; }
-    .power-teach__head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 1mm;
-    }
-    .power-teach__num {
-      font-size: 7.5pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      color: var(--slate);
-    }
-    .power-teach__tag {
-      font-size: 6.5pt;
-      font-weight: 700;
-      color: var(--slate);
-      text-transform: uppercase;
-      letter-spacing: .06em;
-    }
-    .power-teach__tag--earned { font-style: italic; }
-    .power-teach__line {
-      display: flex;
-      align-items: baseline;
-      gap: 1.5mm;
-      margin-bottom: .5mm;
-    }
-    .power-teach__key {
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--slate);
-      min-width: 11mm;
-      white-space: nowrap;
-    }
-    .power-teach__input {
-      flex: 1;
-      border-bottom: .2mm solid var(--ink);
-      min-height: 7mm;
-    }
-    .power-teach__resource {
-      display: flex;
-      align-items: baseline;
-      gap: 1.5mm;
-      margin-top: .5mm;
-    }
-
-    /* --- Token / Resource teach blocks ----------------------- */
-    .tokens-block, .resources-block {
-      padding: 2mm 0 0;
-      margin-bottom: 3mm;
-    }
-    .tokens-block__title, .resources-block__title {
-      font-family: var(--display);
-      font-size: 11pt;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 1mm;
-    }
-    .tokens-block__desc, .resources-block__desc {
-      font-size: 7.5pt;
-      color: var(--slate);
-      line-height: 1.5;
-      margin-bottom: 2mm;
-    }
-    .tokens-block__desc b, .resources-block__desc b { color: var(--ink); }
-
-    .long-track {
-      display: flex;
-      align-items: center;
-      gap: 1.2mm;
-      flex-wrap: wrap;
-    }
-    .long-track .token-dot {
-      width: 5mm; height: 5mm; border-width: .3mm;
-    }
-    .long-track .token-dot--start {
-      border-style: solid;
-      border-width: .5mm;
-    }
-
-    .long-resource-row {
-      display: flex;
-      align-items: center;
-      gap: 1.5mm;
-      margin-bottom: 1.2mm;
-    }
-    .long-resource-row__label {
-      flex: 1;
-      border-bottom: .2mm solid var(--ink);
-      min-height: 5mm;
-      min-width: 30mm;
-    }
-    .long-resource-row__hint {
-      font-size: 6.5pt;
-      color: var(--slate);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-      flex: 0 0 13mm;
-    }
-    .long-resource-row .token-dot {
-      width: 5mm; height: 5mm; border-width: .3mm;
-      border-color: var(--slate);
-    }
-    .long-resource-row .token-dot--start {
-      border-style: solid;
-      border-width: .5mm;
-    }
-
-    /* --- Harm block ------------------------------------------ */
-    .harm-block {
-      padding: 2mm 0 0;
-    }
-    .harm-block__row {
-      display: flex;
-      align-items: center;
-      gap: 1.5mm;
-      margin-bottom: 1.5mm;
-    }
-    .harm-block__num {
-      font-family: var(--display);
-      font-size: 11pt;
-      font-weight: 700;
-      color: var(--ink);
-      width: 5mm;
-      flex-shrink: 0;
-      text-align: center;
-    }
-    .harm-block__input {
-      flex: 1;
-      border-bottom: .2mm solid var(--ink);
-      min-height: 5mm;
-    }
-
-    .fourth-hit {
-      margin-top: 2mm;
-      padding-top: 2mm;
-      border-top: .25mm dashed var(--slate);
-    }
-    .fourth-hit__title {
-      font-family: var(--display);
-      font-size: 9pt;
-      font-weight: 700;
-      color: var(--ink);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      margin-bottom: 1mm;
-    }
-    .fourth-hit__choice {
-      display: flex;
-      gap: 3mm;
-      align-items: flex-start;
-      margin-top: 1mm;
-    }
-    .fourth-hit__opt {
-      flex: 1;
-      font-size: 7pt;
-      color: var(--slate);
-      line-height: 1.5;
-    }
-    .fourth-hit__opt b { color: var(--ink); }
-    .fourth-hit__burden {
-      display: flex;
-      align-items: baseline;
-      gap: 1.2mm;
-      margin-top: 1mm;
-    }
-    .fourth-hit__burden-label {
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--ink);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-    }
-    .fourth-hit__burden-input {
-      flex: 1;
-      border-bottom: .2mm solid var(--ink);
-      min-height: 4.5mm;
-    }
-
-    /* --- Fold box (teach variant) ---------------------------- */
-    .teach-fold {
-      padding: 0 0 2.5mm;
-      margin-bottom: 3mm;
-      border-bottom: .15mm solid var(--mist);
-    }
-    .teach-fold:last-child { border-bottom: none; }
-    .teach-fold .facet { margin-bottom: 2.5mm; }
-    .teach-fold .facet:last-child { margin-bottom: 0; }
-    .teach-fold .facet-label { font-size: 7.5pt; color: var(--ink); }
-    .teach-fold .facet-subtitle { font-size: 6.5pt; }
-    .teach-fold .facet-input { min-height: 7mm; }
-
-    .teach-fold__edge-required,
-    .teach-fold__edge-later {
-      font-size: 6.5pt;
-      font-weight: 700;
-      color: var(--slate);
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      margin-left: 1mm;
-    }
-
-    /* --- Sides legend ---------------------------------------- */
-    .sides-legend {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2mm;
-      margin-top: 1mm;
-    }
-    .sides-legend__cell {
-      border-left: .4mm solid var(--ink);
-      padding: 1mm 2mm;
-      font-size: 7pt;
-      line-height: 1.5;
-      color: var(--slate);
-    }
-    .sides-legend__cell b {
-      font-size: 7.5pt;
-      color: var(--ink);
-    }
-
-    /* --- Skill array card ------------------------------------ */
-    .array-card {
-      padding: 2mm 0 0;
-      margin-bottom: 2mm;
-      border-top: .3mm solid var(--ink);
-    }
-    .array-card__title {
-      font-family: var(--display);
-      font-size: 9pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      color: var(--ink);
-      margin-bottom: 1mm;
-    }
-    .array-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7.5pt;
-      padding: .8mm 0;
-      border-bottom: .15mm solid var(--mist);
-    }
-    .array-row:last-child { border-bottom: none; }
-    .array-row__name  { font-weight: 700; color: var(--ink); }
-    .array-row__count { color: var(--slate); }
-    .array-row__bonus {
-      font-weight: 700;
-      color: var(--ink);
-      min-width: 10mm;
-      text-align: right;
-    }
-
-    /* --- Powers legend --------------------------------------- */
-    .shapes-list {
-      font-size: 7.5pt;
-      color: var(--slate);
-      line-height: 1.5;
-    }
-    .shapes-list b {
-      color: var(--ink);
-      font-size: 8pt;
-    }
-    .shapes-list div {
-      padding: .5mm 0;
-      border-bottom: .12mm solid var(--mist);
-    }
-    .shapes-list div:last-child { border-bottom: none; }
-  </style>
 </head>
 <body>
 
@@ -522,7 +17,7 @@
 <div class="page page--a4 long-page">
 
   <div class="long-header">
-    <div class="long-header__title">Free Flow RPG <span style="font-weight:400;color:var(--mid);">— Character</span></div>
+    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— Character</span></div>
   </div>
 
   <!-- Character info -->
@@ -539,7 +34,7 @@
       <div class="facet-label facet-label--secondary">Genre / Campaign</div>
       <div class="facet-input"></div>
     </div>
-    <div class="long-id__field" style="flex:.7;">
+    <div class="long-id__field long-id__field--narrow">
       <div class="facet-label facet-label--secondary">Pronouns</div>
       <div class="facet-input"></div>
     </div>
@@ -547,13 +42,13 @@
 
   <div class="long-grid">
 
-    <!-- ========== Col 1 — Fillable: Folds + Focus ========== -->
+    <!-- ========== Col 1 — Fillable: Facets + Focus ========== -->
     <div class="long-col">
 
-      <!-- SELF -->
+      <!-- FACETS -->
       <div class="teach">
-        <div class="teach__title teach__title--self">Self <span class="teach__title-desc">who you are</span></div>
-        <div class="teach-fold teach-fold--self">
+        <div class="teach__title">Facets <span class="teach__title-desc">who you are, who you're tied to, what makes you dangerous</span></div>
+        <div class="teach-fold">
           <div class="facet">
             <div class="facet-header">
               <div class="facet-label">Trait</div>
@@ -575,13 +70,6 @@
             </div>
             <div class="facet-input facet-input--tall"></div>
           </div>
-        </div>
-      </div>
-
-      <!-- BONDS -->
-      <div class="teach">
-        <div class="teach__title teach__title--bonds">Bonds <span class="teach__title-desc">who you're connected to</span></div>
-        <div class="teach-fold teach-fold--bonds">
           <div class="facet">
             <div class="facet-header">
               <div class="facet-label">World Tie</div>
@@ -623,13 +111,6 @@
               </div>
             </div>
           </div>
-        </div>
-      </div>
-
-      <!-- EDGE -->
-      <div class="teach">
-        <div class="teach__title teach__title--edge">Edge <span class="teach__title-desc">what makes you dangerous</span></div>
-        <div class="teach-fold teach-fold--edge">
           <div class="facet">
             <div class="facet-header">
               <div class="facet-label">Trouble</div>
@@ -656,7 +137,7 @@
 
       <!-- FOCUS -->
       <div class="teach">
-        <div class="teach__title teach__title--tokens">Focus <span class="teach__title-desc">narrative fuel · start 3 · max 9</span></div>
+        <div class="teach__title">Focus <span class="teach__title-desc">narrative fuel · start 3 · max 9</span></div>
         <div class="tokens-block">
           <div class="long-track">
             <div class="token-dot token-dot--focus token-dot--start"></div>
@@ -669,7 +150,7 @@
             <div class="token-dot token-dot--focus"></div>
             <div class="token-dot token-dot--focus"></div>
           </div>
-          <div class="tokens-block__desc" style="margin:1.5mm 0 0 0;font-size:5.5pt;">
+          <div class="tokens-block__desc tokens-block__desc--small">
             <b>Bold circles = starting 3.</b> Blank circles earned through play.
           </div>
         </div>
@@ -682,19 +163,19 @@
       <div class="tutorial">
 
         <h3>Facets <span class="tutorial__desc">your character's defining truths</span></h3>
-        <p class="tutorial__lead">Your character is built from <b>seven Facets</b>: short phrases that are true about you. Each Facet is <b>focusable</b> — you can focus it on a roll, the GM can Risk it, and Hits and Marks are focusable too.</p>
+        <p class="tutorial__lead">Your character is built from <b>nine Facets</b> (start with seven, grow to nine): short phrases that are true about you. Each Facet is <b>focusable</b> — you can focus it on a roll, the GM can Risk it, and Hits and Marks are focusable too.</p>
 
-        <p><b>Self</b> answers who you are: <i>Trait</i>, <i>Vocation</i>, <i>Origin</i>. Read together they form a single line of identity.</p>
-        <p><b>Bonds</b> tie you to the world and the party: a <i>World Tie</i>, a <i>Drive</i> that can change between sessions, and a <i>Party Tie</i> written last.</p>
-        <p><b>Edge</b> is what makes you dangerous. <i>Trouble</i> is the GM's guaranteed Risk hook. Two <i>Free</i> slots stay blank, filled during play.</p>
+        <p><i>Trait</i>, <i>Vocation</i>, and <i>Origin</i> answer who you are; read together they form a single line of identity.</p>
+        <p><i>World Tie</i>, <i>Drive</i>, and <i>Party Tie</i> connect you to the world and the party. The Drive can change between sessions; the Party Tie is written last.</p>
+        <p><i>Trouble</i> is the GM's guaranteed Risk hook. Two <i>Free Facets</i> stay blank at session zero and fill during play.</p>
 
-        <h3 style="margin-top:3mm;">Focus <span class="tutorial__desc">narrative fuel</span></h3>
+        <h3 class="spaced">Focus <span class="tutorial__desc">narrative fuel</span></h3>
         <p>Focus is the currency that makes your Facets do work. Spend it to push, declare, or refuse. Earn it when you give the story room to bite.</p>
 
         <h4>Setup</h4>
         <ul>
-          <li>Pick three Self Facets and three Bonds.</li>
-          <li>Write your Trouble; leave the two Free slots blank.</li>
+          <li>Write your first seven Facets: Trait, Vocation, Origin, World Tie, Drive, Party Tie, and Trouble.</li>
+          <li>Leave the two Free Facets blank for now.</li>
           <li>Start Focus at <b>3</b>.</li>
         </ul>
 
@@ -720,16 +201,16 @@
 <div class="page page--a4 long-page">
 
   <div class="long-header">
-    <div class="long-header__title">Free Flow RPG <span style="font-weight:400;color:var(--mid);">— Skills &amp; Harm</span></div>
+    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— Skills &amp; Harm</span></div>
   </div>
 
   <div class="long-grid">
 
     <!-- ========== Col 1 — Fillable: Skills + Harm ========== -->
     <div class="long-col">
-      <div class="teach__title teach__title--skills" style="margin-bottom:2mm;">Skills <span class="teach__title-desc">what you are trained at</span></div>
-      <div class="skills-side-block skills-side-block--physical">
-        <div class="skills-side-block__title">Physical <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· body · moving · enduring</span></div>
+      <div class="teach__title">Skills <span class="teach__title-desc">what you are trained at</span></div>
+      <div class="skills-area-block skills-area-block--physical">
+        <div class="skills-area-block__title">Physical <span class="skills-area-block__sub">· body · moving · enduring</span></div>
         <div class="skill-teach-row">
           <div class="skill-circle"></div>
           <div class="skill-teach-row__name"></div>
@@ -752,8 +233,8 @@
         </div>
       </div>
 
-      <div class="skills-side-block skills-side-block--mental">
-        <div class="skills-side-block__title">Mental <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· mind · knowing · perceiving</span></div>
+      <div class="skills-area-block skills-area-block--mental">
+        <div class="skills-area-block__title">Mental <span class="skills-area-block__sub">· mind · knowing · perceiving</span></div>
         <div class="skill-teach-row">
           <div class="skill-circle"></div>
           <div class="skill-teach-row__name"></div>
@@ -776,8 +257,8 @@
         </div>
       </div>
 
-      <div class="skills-side-block skills-side-block--social">
-        <div class="skills-side-block__title">Social <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· relationships · persuading · commanding</span></div>
+      <div class="skills-area-block skills-area-block--social">
+        <div class="skills-area-block__title">Social <span class="skills-area-block__sub">· relationships · persuading · commanding</span></div>
         <div class="skill-teach-row">
           <div class="skill-circle"></div>
           <div class="skill-teach-row__name"></div>
@@ -800,8 +281,8 @@
         </div>
       </div>
 
-      <div class="skills-side-block skills-side-block--domain">
-        <div class="skills-side-block__title">Domain <span style="font-size:5.5pt;color:var(--mid);letter-spacing:.04em;">· genre-specific expertise</span></div>
+      <div class="skills-area-block skills-area-block--special">
+        <div class="skills-area-block__title">Special <span class="skills-area-block__sub">· genre-specific expertise</span></div>
         <div class="skill-teach-row">
           <div class="skill-circle"></div>
           <div class="skill-teach-row__name"></div>
@@ -826,22 +307,22 @@
 
       <!-- HARM -->
       <div class="teach">
-        <div class="teach__title teach__title--harm">Harm <span class="teach__title-desc">hits and conditions you take</span></div>
+        <div class="teach__title">Harm <span class="teach__title-desc">Hits and Burdens you take</span></div>
 
         <div class="harm-block">
           <div class="harm-block__row">
             <div class="harm-block__num">1</div>
-            <div class="hit-check hit-check--physical"></div>
+            <div class="hit-check"></div>
             <div class="harm-block__input"></div>
           </div>
           <div class="harm-block__row">
             <div class="harm-block__num">2</div>
-            <div class="hit-check hit-check--physical"></div>
+            <div class="hit-check"></div>
             <div class="harm-block__input"></div>
           </div>
           <div class="harm-block__row">
             <div class="harm-block__num">3</div>
-            <div class="hit-check hit-check--physical"></div>
+            <div class="hit-check"></div>
             <div class="harm-block__input"></div>
           </div>
 
@@ -853,14 +334,14 @@
               </div>
               <div class="fourth-hit__opt">
                 <b>Concede.</b> Pull yourself out — retreat, surrender, walk away. No further Hits this scene, no Burden.
-                <span style="color:var(--light);">Must have at least 1 Hit already.</span>
+                <span class="fourth-hit__opt-note">Must have at least 1 Hit already.</span>
               </div>
             </div>
             <div class="fourth-hit__burden">
               <div class="fourth-hit__burden-label">Burden:</div>
               <div class="fourth-hit__burden-input"></div>
             </div>
-            <div style="font-size:6.5pt;color:var(--slate);font-style:italic;margin-top:1.5mm;text-align:center;">
+            <div class="fourth-hit__warn">
               If you already carry a Burden, a 4th Hit means the character is lost.
             </div>
           </div>
@@ -874,7 +355,7 @@
       <div class="tutorial">
 
         <h3>Skills <span class="tutorial__desc">what you are trained at</span></h3>
-        <p>Sixteen Skills say what you've trained in: <b>four per Side</b> — Physical, Mental, Social, Domain. Each has a number from <b>+0</b> to <b>+3</b>.</p>
+        <p>Sixteen Skills say what you've trained in: <b>four per area</b> — Physical, Mental, Social, Special. Each has a number from <b>+0</b> to <b>+3</b>.</p>
         <p>Skills are <b>not Facets</b>. They give a flat bonus on rolls and nothing more — no focus, no Risks.</p>
 
         <h4>Setup</h4>
@@ -890,7 +371,7 @@
           <li>Miss a roll and gain 1 Focus (except Attack &amp; Defend).</li>
         </ul>
 
-        <h3 style="margin-top:3mm;">Harm <span class="tutorial__desc">three Hits and a choice</span></h3>
+        <h3 class="spaced">Harm <span class="tutorial__desc">three Hits and a choice</span></h3>
         <p>You can take <b>three Hits</b> before things turn dire. Each Hit is focusable — name it from the fiction (<i>Bleeding</i>, <i>Cracked Ribs</i>, <i>Shaken</i>) and it can be focused or Risked like any other Facet.</p>
         <p>On the <b>4th Hit</b> you must choose: take a <b>Burden</b> (a lasting wound that persists between sessions) or <b>Concede</b> the scene. If you already carry a Burden, a 4th Hit means the character is lost.</p>
 
@@ -919,7 +400,7 @@
 <div class="page page--a4 long-page">
 
   <div class="long-header">
-    <div class="long-header__title">Free Flow RPG <span style="font-weight:400;color:var(--mid);">— Powers &amp; Resources</span></div>
+    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— Powers &amp; Resources</span></div>
   </div>
 
   <div class="long-grid">
@@ -929,7 +410,7 @@
 
   <!-- POWERS -->
   <div class="teach">
-    <div class="teach__title teach__title--powers">Powers <span class="teach__title-desc">"When I ___, I can ___"</span></div>
+    <div class="teach__title">Powers <span class="teach__title-desc">"When I ___, I can ___"</span></div>
 
     <!-- Starting 2 -->
     <div class="power-teach">
@@ -1060,7 +541,7 @@
         <div class="token-dot"></div>
         <div class="token-dot"></div>
       </div>
-      <div class="tokens-block__desc" style="margin:1.5mm 0 0 0;font-size:5.5pt;">
+      <div class="tokens-block__desc tokens-block__desc--small">
         Write each Track's name on the line. <b>Bold circles = starting 2.</b>
       </div>
     </div>
@@ -1077,7 +558,7 @@
         <p>Powers are also <b>focusable</b> — you can focus them on rolls, and the GM can Risk them.</p>
         <p>Triggers should be <b>specific enough</b> that the Power doesn't always apply, and <b>broad enough</b> to come up regularly.</p>
 
-        <div class="array-card" style="margin-top:2mm;">
+        <div class="array-card array-card--spaced">
           <div class="array-card__title">Four Power Shapes</div>
           <div class="shapes-list">
             <div><b>Boost.</b> Add to a roll in a named situation. <i>When I defend an ally, I get +2 to Fight.</i></div>
@@ -1087,7 +568,7 @@
           </div>
         </div>
 
-        <h3 style="margin-top:3mm;">Resources <span class="tutorial__desc">the fuel that activates Powers</span></h3>
+        <h3 class="spaced">Resources <span class="tutorial__desc">the fuel that activates Powers</span></h3>
         <p>You name <b>three Resource tracks</b>: two are set by the genre, the third is yours to define (mana, ammo, charges, gold, social capital — whatever fits). Each starts at <b>2</b>; max 6.</p>
         <p>Focus can pay for a Resource one-for-one when you don't have any. Resources cannot pay for Focus.</p>
 
@@ -1119,7 +600,7 @@
 <div class="page page--a4 long-page">
 
   <div class="long-header">
-    <div class="long-header__title">Free Flow RPG <span style="font-weight:400;color:var(--mid);">— In Play</span></div>
+    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— In Play</span></div>
   </div>
 
   <div class="long-grid long-grid--even">
@@ -1223,7 +704,7 @@
           <li>The GM names <b>milestones</b> at meaningful story turns.</li>
           <li>Earn your <b>3rd, 4th, and 5th Power</b> at milestones.</li>
           <li>Improve a Skill by one step at a milestone, up to <b>+6 (Mythic)</b> at higher tiers.</li>
-          <li>Free Edge slots fill in during play whenever something becomes undeniably true about you.</li>
+          <li>Free Facets fill in during play whenever something becomes undeniably true about you.</li>
         </ul>
       </div>
 
