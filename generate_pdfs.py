@@ -30,11 +30,6 @@ SHEETS = [
     # --- Session zero & one (GM-facing trifolds) ---
     ("reference/session-zero-gm-trifold.html", True),
     ("reference/session-one-trifold.html", True),
-    # --- Tags & Focus primer (trifold) ---
-    ("reference/tags-focus-trifold.html", True),
-    # --- Genre kits ---
-    ("reference/genre-high-fantasy.html", False),
-    ("reference/genre-high-fantasy-trifold.html", True),
 ]
 
 

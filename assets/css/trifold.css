@@ -42,7 +42,6 @@
   flex-direction: column;
   padding: 6mm 5mm;
 }
-.panel__inner--compact { padding: 4mm; }
 
 .fold-line {
   width: 0;
@@ -50,66 +49,16 @@
   flex-shrink: 0;
 }
 
-/* --- Prose typography (book-grade reference style) ---------
-   Sizes mirror the Figma source (Figma px ÷ ~4.2 = print pt).
-   Headings: 88% line-height. Body / fine print: 190%. */
-.trifold h2 {
-  font-family: var(--display);
-  font-size: 19pt;
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: .88;
-  color: var(--ink);
-  margin: 4.5mm 0 4mm;
-}
-.trifold h2:first-child,
-.trifold h2.first { margin-top: 0; }
-
-.trifold h3 {
-  font-family: var(--display);
-  font-size: 11pt;
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: .88;
-  color: var(--ink);
-  margin: 4mm 0 3mm;
-}
-.trifold h3:first-child { margin-top: 0; }
-
-.trifold h3 .h3-sub {
-  font-family: var(--sans);
-  font-size: 7.5pt;
-  font-style: italic;
-  font-weight: 400;
-  color: var(--slate);
-}
-
-.trifold p {
-  font-size: 9pt;
-  line-height: 1.9;
-  color: var(--ink);
-  margin-bottom: 3.5mm;
-  text-align: justify;
-  hyphens: auto;
-}
-.trifold p.lead {
-  color: var(--slate);
-  font-style: italic;
-  text-align: left;
-  hyphens: manual;
-}
-.trifold p b { color: var(--ink); }
-
-.trifold ul,
-.trifold ol {
-  font-size: 9pt;
-  line-height: 1.9;
-  color: var(--ink);
-  margin: 0 0 1.5mm 4mm;
-  padding: 0;
-}
-.trifold li   { margin-bottom: .3mm; }
-.trifold li b { color: var(--ink); }
+/* --- Trifold typography deltas -----------------------------
+   Base typography comes from .prose (common.css). Trifold panels
+   need slightly looser h2/h3/p spacing for the bookwise reference
+   look. Wrapper carries both classes: <div class="trifold prose">. */
+.trifold.prose h2,
+.trifold .prose h2 { margin: 4.5mm 0 4mm; }
+.trifold.prose h3,
+.trifold .prose h3 { margin: 4mm 0 3mm; }
+.trifold.prose p,
+.trifold .prose p  { margin-bottom: 3.5mm; }
 
 /* --- Components used inside trifold panels ----------------- */
 .trifold .checklist { font-size: 9pt; line-height: 1.6; }
@@ -144,7 +93,6 @@
   padding-bottom: 3mm;
   border-bottom: .4mm solid var(--ink);
 }
-.cover-title--smaller { font-size: 19pt; }
 
 /* --- Worked example card (character-creation-trifold) ------ */
 .example-card {

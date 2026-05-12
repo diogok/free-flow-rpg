@@ -35,9 +35,6 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 [Player Reference — Trifold](assets/pdf/player-reference-trifold.pdf){target=_blank}
 :   A4 landscape trifold, prose-style. Outside: turn flow, glossary, cover. Inside: Roll + Actions / Reactions + Marks / Harm + Economy.
 
-[Focus & Press — Primer Trifold](assets/pdf/tags-focus-trifold.pdf){target=_blank}
-:   Teaching pamphlet for players new to Facet-based narrative RPGs. Worked scene, quick-reference flap, plus inside panels on what a Facet is, focusing before/after, and Risks + Marks.
-
 ## GM Reference
 
 [GM Reference — A4](assets/pdf/gm-reference-a4.pdf){target=_blank}
@@ -48,13 +45,3 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 
 [GM NPC Reference — A4](assets/pdf/gm-npc-reference-a4.pdf){target=_blank}
 :   One A4 dedicated to NPCs. Six boxes — one per template (Mook with Mob note, Hitter, Tank, Talker, Supporter, Boss) — with stats, role notes, examples, plus Boss action scaling, lair, and weakness guidance.
-
-## Genre Kits
-
-### High Fantasy
-
-[Genre Card — A4](assets/pdf/genre-high-fantasy.pdf){target=_blank}
-:   A4 portrait single-page genre card.
-
-[Genre — Trifold](assets/pdf/genre-high-fantasy-trifold.pdf){target=_blank}
-:   A4 landscape 2-sided trifold. Outside: fill-in worldbuilding flap, world seeds, cover. Inside: the 16 skills + Resource Tracks, sample Powers across archetypes and magical flavours, Rituals & Lasting Effects.
