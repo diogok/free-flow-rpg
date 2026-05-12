@@ -23,6 +23,7 @@ SHEETS = [
     # --- GM reference (A4 portrait + trifold) ---
     ("reference/gm-reference-a4.html", False),
     ("reference/gm-reference-trifold.html", True),
+    ("reference/gm-npc-reference-a4.html", False),
     # --- Character creation (A4 portrait + trifold) ---
     ("reference/character-creation-a4.html", False),
     ("reference/character-creation-trifold.html", True),

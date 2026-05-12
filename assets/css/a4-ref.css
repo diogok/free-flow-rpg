@@ -1,0 +1,117 @@
+/* ============================================================
+   Free Flow RPG — A4 single-page reference sheets
+   ============================================================
+   Shared by all single-page A4 references (player, GM, character
+   creation). Tighter rhythm than trifold panels because A4 is
+   denser. Depends on common.css + slim.css.
+   ============================================================ */
+
+.a4-ref h1 {
+  font-family: var(--display);
+  font-size: 23pt;
+  font-weight: 700;
+  line-height: .88;
+  color: var(--ink);
+  margin: 0 0 1mm;
+}
+.a4-ref .eyebrow {
+  font-family: var(--sans);
+  font-size: 8pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  color: var(--slate);
+  margin-bottom: 1mm;
+}
+.a4-ref hr {
+  border: none;
+  border-top: .3mm solid var(--ink);
+  margin: 2mm 0 4mm;
+}
+
+.a4-ref.prose p,
+.a4-ref.prose ul,
+.a4-ref.prose ol { font-size: 8pt; line-height: 1.55; margin-bottom: 1.6mm; }
+.a4-ref.prose h2 { font-size: 14pt; margin: 3.5mm 0 1.8mm; }
+.a4-ref.prose h3 { font-size: 9.5pt; margin: 2.5mm 0 1mm; }
+
+.a4-ref .checklist { font-size: 8pt; line-height: 1.7; }
+.a4-ref .data-table { font-size: 7.5pt; margin-bottom: 1.5mm; }
+.a4-ref .data-table th,
+.a4-ref .data-table td { padding: 1mm 1.5mm; }
+
+/* --- NPC template grid (gm-npc-reference-a4) --------------- */
+.a4-ref .npc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+  margin-top: 2mm;
+}
+
+.a4-ref .npc-box {
+  border: .3mm solid var(--ink);
+  padding: 2.5mm 3mm 2mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.a4-ref .npc-box--boss {
+  grid-column: 1 / -1;
+}
+
+.a4-ref .npc-box--note {
+  background: #f8f8f6;
+  border-style: dashed;
+  border-color: var(--mist);
+}
+
+.a4-ref .npc-box__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2mm;
+  margin-bottom: 1mm;
+  flex-wrap: wrap;
+}
+
+.a4-ref .npc-box h3,
+.a4-ref .npc-box__name {
+  margin: 0;
+}
+
+.a4-ref .npc-box__stats {
+  font-family: var(--sans);
+  font-size: 7pt;
+  color: var(--slate);
+  letter-spacing: .01em;
+  white-space: nowrap;
+}
+.a4-ref .npc-box__stats b { color: var(--ink); font-weight: 700; }
+
+.a4-ref .npc-box p {
+  font-size: 7.5pt;
+  line-height: 1.5;
+  margin-bottom: 1.2mm;
+  text-align: left;
+}
+
+.a4-ref .npc-box__examples {
+  margin-top: auto;
+  font-size: 7pt;
+  color: var(--slate);
+}
+.a4-ref .npc-box__examples b { color: var(--ink); }
+
+.a4-ref .npc-box__cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+}
+
+.a4-ref .npc-box .data-table {
+  font-size: 7pt;
+  margin-top: .5mm;
+  margin-bottom: 0;
+}
+.a4-ref .npc-box .data-table th,
+.a4-ref .npc-box .data-table td { padding: .6mm 1.5mm; }

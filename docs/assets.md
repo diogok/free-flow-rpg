@@ -46,6 +46,9 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 [GM Reference — Trifold](assets/pdf/gm-reference-trifold.pdf){target=_blank}
 :   Same material, A4 landscape 2-sided trifold. Outside: NPC tiers, pacing, cover. Inside: Difficulty / Risk engine / Combat & initiative.
 
+[GM NPC Reference — A4](assets/pdf/gm-npc-reference-a4.pdf){target=_blank}
+:   One A4 dedicated to NPCs. Six boxes — one per template (Mook with Mob note, Hitter, Tank, Talker, Supporter, Boss) — with stats, role notes, examples, plus Boss action scaling, lair, and weakness guidance.
+
 ## Genre Kits
 
 ### High Fantasy
