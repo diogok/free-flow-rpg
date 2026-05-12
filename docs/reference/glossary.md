@@ -8,7 +8,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Focusable** | Anything that can be focused and pressed (offered as a Risk). There is no umbrella noun — **Facets**, **Marks**, **Hits**, **Burdens**, and **Powers** are each focusable in their own right. Skills, tokens, and moves are not. |
+| **Focusable** | Anything that can be focused and pressed (offered as a Risk). There is no umbrella noun — **Facets**, **Marks**, **Conditions**, **Burdens**, and **Powers** are each focusable in their own right. Skills, tokens, Hits, and moves are not. |
 
 ---
 
@@ -27,7 +27,7 @@ A character has **nine Facets** (no sections, no groupings). Each Facet is indep
 | **Drive** | What pulls you forward right now. Can change between sessions. |
 | **Trouble** | What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
 | **Free Facet** | ×2 — anything: item, trait, catchphrase, reputation, secret. Can be filled during play. |
-| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Free Facet slots), 16 Skills, 2 Powers (max 5), the Hit track, and token counts. |
+| **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Free Facet slots), 16 Skills, 2 Powers (max 5), Hit slots (3 to 6), three Condition lines, the Burden slot, and token counts. |
 
 The three identity Facets (**Trait + Vocation + Origin**) compose as a sentence: "Stubborn Shield-Bearer of the Thornwall Marches."
 
@@ -42,7 +42,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers investigating, sneaking, persuading, climbing — anything with uncertain outcome that isn't directly dealing harm. Missing earns 1 Focus. |
-| **Attack** | *Action.* Any action whose intent is to deal a Hit — a sword strike, a cutting insult, a spell that burns. Opposed roll: attacker rolls 2D6 + Skill vs. the target's Defend. Higher wins, ties to the defender. On a win, the target takes a Hit. **Missing an Attack grants no Focus.** |
+| **Attack** | *Action.* Any action whose intent is to deal harm — a sword strike, a cutting insult, a spell that burns. Opposed roll: attacker rolls 2D6 + Skill vs. the target's Defend. Higher wins, ties to the defender. On a win, the target fills a Hit slot; when the fiction calls for it, write a Condition too. **Missing an Attack grants no Focus.** |
 | **Set Up** | *Action.* Create a Mark (temporary, focusable). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Declare** | *Action.* Spend a Focus token to state a fact that follows from one of your Facets or another focusable element. If reasonable, it's true. |
 | **Take a Risk** | *Action.* Volunteer a complication tied to one of your Facets (or other focusable element). Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
@@ -53,11 +53,11 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Focus** (verb) | *Reaction.* Channel a relevant Facet (or other focusable element) into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble). **After rolling**: add flat +2 (safe). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
-| **Defend** | *Reaction.* When someone Attacks you, roll 2D6 + Skill against their total. Higher wins, ties to you. Pick the skill that fits the fiction of the defense. Lose the roll = take the Hit. **Missing a Defend grants no Focus.** |
+| **Defend** | *Reaction.* When someone Attacks you, roll 2D6 + Skill against their total. Higher wins, ties to you. Pick the skill that fits the fiction of the defense. Lose the roll = fill a Hit slot (and possibly take a Condition). **Missing a Defend grants no Focus.** |
 | **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss — **except on Attack or Defend misses, which grant no Focus**. |
 | **Help a Friend** | *Reaction.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
 | **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to one of your Facets (or other focusable element) — a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
-| **Concede** | *Reaction.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no Burden — but the opposition gets what they wanted in this moment. The smart time to Concede is at 3 Hits, before the 4th Hit lands. |
+| **Concede** | *Reaction.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no new Conditions, no Burden — but the opposition gets what they wanted in this moment. The smart time to Concede is when your Hits are full and the next would force a Burden. |
 
 ### Risk (umbrella concept)
 
@@ -83,7 +83,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet** — cannot be focused or pressed. |
-| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area also has its own harm track. |
+| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area also has its own Hit slots, Conditions, and Burden. |
 | **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
@@ -110,7 +110,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 |------|-----------|
 | **Mark** | A temporary, focusable element created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it — allies or enemies. Disappears when fiction no longer supports it. |
 | **Persistent Mark** | A Mark that lasts until a specific removal condition is met. Used for summons, sustained effects, and environmental features. Follows all normal Mark rules. |
-| **Condition Mark** | A temporary status effect written as a Mark: Stunned, Blinded, Frightened, etc. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
+| **Condition Mark** | A status effect written as a Mark on an NPC at the table: Stunned, Blinded, Frightened, etc. The same effect on a PC goes on a [Condition](#harm) line on their sheet. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
 | **Hazard Clock** | A countdown (ticks once per round) representing an escalating environmental threat. At the threshold, the hazard triggers. A Scene Mark. Players can Overcome to delay it, Set Up to mitigate it, or Declare to find an escape. |
 | **Scene Mark** | A Mark placed by the GM at the start of a scene. "Moonless Night." "Narrow Catwalks." Works like a player Mark but isn't created by player action. |
 | **World Mark** | A focusable element about the setting, created during session zero. A place, a faction, or a threat. Active for the whole campaign. |
@@ -121,11 +121,12 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Hit** | Harm that fills a slot in the Hit track. Written as a short description — becomes focusable immediately. Three slots; clear 1 per scene. Default: one shared track. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area (Physical/Mental/Social) has its own. |
-| **The 4th Hit** | Triggered when a 4th Hit would land (all three slots full). You're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions. If you already carry a Burden, the character is **lost**. |
-| **Concede** | *Reaction move.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no Burden — but the opposition gets what they wanted in this moment. |
-| **Burden** | A lasting wound that persists between sessions. One per character. Focusable — can be focused and offered as a Risk. Clears through fiction. If a 4th Hit would land while you already carry the Burden, the character is **lost**. |
-| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character with the Burden faces a 4th Hit. The system's last resort. |
+| **Hit** | A counter showing how close you are to going down. **3 starting slots**, growth up to **6**. Fill a slot when harm lands. Clear 1 per scene at scene end. Not focusable, not written — pure wear, like Focus tokens. Default: one shared counter. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area (Physical/Mental/Social) has its own. |
+| **Condition** | A temporary named state afflicting a character: "Bleeding," "Stunned," "Doubted." Three lines on the sheet. Focusable — anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, or scene end depending on type. Written when harm has something nameable; not every Hit produces one. |
+| **Burden Trigger** | Triggered when all Hit slots are full and another Hit would land. You're **out for the scene** and take a **Burden** — a lasting named wound that persists between sessions. If you already carry a Burden when another Hit would land, the character is **lost**. |
+| **Concede** | *Reaction move.* Walk away from a scene before taking another Hit (requires 1+ Hits). You're gone for the rest of the scene — no further Hits, no new Conditions, no Burden — but the opposition gets what they wanted in this moment. |
+| **Burden** | A lasting, named wound that persists between sessions. One per character. Focusable — can be focused and offered as a Risk. Clears through fiction. If another Hit would land while you already carry the Burden, the character is **lost**. |
+| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character carrying a Burden would take another Hit. The system's last resort. |
 
 ---
 
@@ -147,7 +148,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 |------|-----------|
 | **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World Marks), **Character** (Facets filled one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
-| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus or +1 to a Resource Track (max 5). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden. |
+| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus (max 9), +1 to a Resource Track (max 5), or +1 Hit slot (max 6). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden. |
 | **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |
 
 ---
@@ -173,7 +174,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and critical failure; **Hardcore** makes everything stickier and pushes critical success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
-| **Three Sides of Harm** | Restores the older split-track model: each area (Physical/Mental/Social) gets its own Hit slots, its own Burden, and its own 4th Hit trigger. See [mod](../rules/mods.md#three-sides-of-harm). |
+| **Three Sides of Harm** | Splits harm by area: each of Physical/Mental/Social gets its own Hit slots, Conditions, and Burden. Burden triggers per area. See [mod](../rules/mods.md#three-sides-of-harm). |
 | **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
 | **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
 | **Surge** | Opt-in extra Action. Cost: 2 Resources + 1 Hit. Once per scene. See [mod](../rules/mods.md#surge). |

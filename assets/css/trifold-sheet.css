@@ -249,6 +249,27 @@
   flex-shrink: 0;
   text-align: center;
 }
+.sheet-harm__label {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  width: 12mm;
+  flex-shrink: 0;
+}
+.sheet-harm__hits {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  padding: 1mm 0;
+}
+.sheet-harm__hint {
+  font-size: 5.5pt;
+  color: var(--slate);
+  font-style: italic;
+  margin: .5mm 0 2mm 0;
+}
 .sheet-harm__input {
   flex: 1;
   border-bottom: .3mm solid var(--slate);

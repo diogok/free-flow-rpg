@@ -378,6 +378,15 @@
   flex-shrink: 0;
   text-align: center;
 }
+.harm-block__label {
+  font-size: 7pt;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  width: 12mm;
+  flex-shrink: 0;
+}
 .harm-block__input {
   flex: 1;
   border-bottom: .2mm solid var(--ink);

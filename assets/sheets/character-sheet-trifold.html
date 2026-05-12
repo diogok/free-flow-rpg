@@ -38,7 +38,7 @@
         <h4>Actions &middot; moves you initiate</h4>
         <ul class="qref__moves">
           <li><b>Overcome</b>: Roll 2D6 + Skill vs difficulty for any uncertain action.</li>
-          <li><b>Attack</b>: Roll vs the target's Defend to deal a Hit.</li>
+          <li><b>Attack</b>: Roll vs the target's Defend to land a Hit (write a Condition too when the fiction names one).</li>
           <li><b>Set Up</b>: Roll or use a Power to create a Mark, a temporary focusable phrase.</li>
           <li><b>Declare</b>: Spend <span class="qref__cost">1 Focus</span> to state a fact that follows from a Facet.</li>
           <li><b>Take a Risk</b>: Spend <span class="qref__cost">1 Focus</span> to volunteer a complication on one of your Facets.</li>
@@ -52,7 +52,7 @@
           <li><b>Succeed at a Cost</b>: After a miss, accept a complication to turn it into a success.</li>
           <li><b>Help a Friend</b>: Spend your turn to give an ally +1. Up to 3 helpers.</li>
           <li><b>Accept or Decline a Risk</b>: Accept to gain 1 Focus, or spend 1 Focus to decline.</li>
-          <li><b>Concede</b>: At 1 or more Hits, leave the scene. No more Hits, no Burden.</li>
+          <li><b>Concede</b>: At 1+ Hits, leave the scene. No more Hits, no new Conditions, no Burden.</li>
         </ul>
 
       </div>
@@ -74,7 +74,7 @@
       <div class="qref">
 
         <h4>Tags</h4>
-        <p><b>Facets</b>, <b>Hits</b> (when named), <b>Marks</b>, and <b>Powers</b> are all focusable. Skills are not.</p>
+        <p><b>Facets</b>, <b>Conditions</b>, <b>Burden</b>, <b>Marks</b>, and <b>Powers</b> are all focusable. Skills and Hits are not — Hits are a counter.</p>
         <p>Focus a Facet for <b>+1D6 before</b> a roll, or <b>+2 after</b>. The GM can <b>Risk</b> any of your Facets.</p>
 
         <h4>Tokens</h4>
@@ -82,13 +82,14 @@
         <p><b>Resources</b>: spend 1 from a track to activate a Power. Recover 1 per scene to any one track. Focus and Resources are separate currencies and do not substitute.</p>
 
         <h4>Harm &middot; Marks</h4>
-        <p>Take a Hit and fill the next slot, naming it from the fiction. Hits are focusable too.</p>
-        <p>Clear 1 Hit per scene if the fiction allows.</p>
-        <p>On the 4th Hit, choose <b>Burden</b> or <b>Concede</b>. If you already carry a Burden, the character is lost.</p>
+        <p>Take a Hit and fill the next slot. Hits are a counter — 3 starting slots, up to 6.</p>
+        <p>When the fiction names the harm — <i>Bleeding, Rattled, Doubted</i> — write a <b>Condition</b> on one of the three lines. Conditions are focusable.</p>
+        <p>All Hits full + another → take a <b>Burden</b>, out for the scene. Already carrying a Burden? Lost. Or <b>Concede</b> early to avoid the Burden.</p>
+        <p>Clear 1 Hit per scene end. Conditions clear through fiction or healing.</p>
         <p><b>Marks</b>: temporary focusable phrases anyone can focus once for free. <i>Pinned Down, High Ground.</i></p>
 
         <h4>Each Session</h4>
-        <p>Focus resets to at least 3. Resources refresh per genre. All Hits clear. Burdens stay.</p>
+        <p>Focus resets to at least 3. Resources refresh per genre. Remaining Hits clear; Conditions clear unless the fiction insists. Burdens stay.</p>
 
         <h4>Growth</h4>
         <p>Earn growth at milestones: a new Power (3rd–5th), a Skill step (up to <b>+6 Mythic</b>), or fill a Free Edge slot when something becomes undeniably true.</p>
@@ -316,37 +317,45 @@
 
       <div class="sheet-panel__head sheet-panel__head--harm sheet-panel__head--compact sheet-panel__head--spaced">
         <div class="sheet-panel__title">Harm</div>
-        <div class="sheet-panel__sub">Hits · 4th · Burden</div>
+        <div class="sheet-panel__sub">Hits · Conditions · Burden</div>
       </div>
 
       <div class="sheet-harm">
-        <div class="sheet-harm__row">
-          <div class="sheet-harm__num">1</div>
+        <div class="sheet-harm__hits">
+          <div class="sheet-harm__label">Hits</div>
           <div class="hit-check"></div>
+          <div class="hit-check"></div>
+          <div class="hit-check"></div>
+          <div class="hit-check hit-check--growth"></div>
+          <div class="hit-check hit-check--growth"></div>
+          <div class="hit-check hit-check--growth"></div>
+        </div>
+        <div class="sheet-harm__hint">Bold = starting 3. Faded earned through play (max 6).</div>
+
+        <div class="sheet-harm__row">
+          <div class="sheet-harm__label">Cond.</div>
           <div class="sheet-harm__input"></div>
         </div>
         <div class="sheet-harm__row">
-          <div class="sheet-harm__num">2</div>
-          <div class="hit-check"></div>
+          <div class="sheet-harm__label">&nbsp;</div>
           <div class="sheet-harm__input"></div>
         </div>
         <div class="sheet-harm__row">
-          <div class="sheet-harm__num">3</div>
-          <div class="hit-check"></div>
+          <div class="sheet-harm__label">&nbsp;</div>
           <div class="sheet-harm__input"></div>
         </div>
 
         <div class="sheet-fourth">
-          <div class="sheet-fourth__title">4th Hit — Choose</div>
+          <div class="sheet-fourth__title">When Hits Are Full</div>
           <div class="sheet-fourth__opts">
             <div class="sheet-fourth__opt"><b>Burden.</b> Out for the scene. Lasting wound that persists between sessions.</div>
-            <div class="sheet-fourth__opt"><b>Concede.</b> Pull out — no more Hits this scene, no Burden. <i>At least 1 Hit required.</i></div>
+            <div class="sheet-fourth__opt"><b>Concede.</b> Pull out — no more Hits, no new Conditions, no Burden. <i>At least 1 Hit required.</i></div>
           </div>
           <div class="sheet-fourth__burden">
             <div class="sheet-fourth__burden-label">Burden:</div>
             <div class="sheet-fourth__burden-input"></div>
           </div>
-          <div class="sheet-fourth__warn">Already carry a Burden? A 4th Hit means the character is lost.</div>
+          <div class="sheet-fourth__warn">Already carry a Burden? Another Hit means the character is lost.</div>
         </div>
       </div>
 
