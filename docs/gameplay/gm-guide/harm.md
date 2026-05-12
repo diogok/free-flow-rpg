@@ -2,7 +2,7 @@
 
 ## The Default: One Track
 
-Three Fold Prism's default harm system is a single Hit track of three slots plus one Burden slot. Every character has the same shape:
+Free Flow RPG's default harm system is a single Hit track of three slots plus one Burden slot. Every character has the same shape:
 
 ```
 HITS:    [ 1 ] [ 2 ] [ 3 ]   →   4TH HIT: OUT + BURDEN
@@ -13,13 +13,13 @@ When a character takes harm, fill the next open slot. Name the Hit on the spot. 
 
 At the end of each scene, **one Hit clears** (the player's choice). The rest stay. Harm accumulates across a session — a rough stretch leaves the character carrying wounds into the next scene. Healing Powers, Facets, and consumables can clear additional Hits mid-scene.
 
-The Sides (Physical, Mental, Social, Domain) still organize your skills and inform how a Hit gets named, but they're not separate tracks unless your table opted into the [Three Sides of Harm](../../rules/mods.md#three-sides-of-harm) mod. Domain skills route harm to Physical, Mental, or Social based on the fiction.
+The areas (Physical, Mental, Social, Domain) still organize your skills and inform how a Hit gets named, but they're not separate tracks unless your table opted into the [Three areas of Harm](../../rules/mods.md#three-sides-of-harm) mod. Domain skills route harm to Physical, Mental, or Social based on the fiction.
 
 ---
 
 ## When to Inflict Physical vs. Mental vs. Social Harm
 
-The Side flavors the Hit; the slot is the same. Pick the Side that fits the source.
+The area flavors the Hit; the slot is the same. Pick the area that fits the source.
 
 **Physical harm**: Injury, exhaustion, poison, environmental damage. Use when the body is being hurt.
 
@@ -59,7 +59,7 @@ Concede is the player's escape hatch. At any point with 1 or more Hits, a player
 
 ## Making the Burden Meaningful
 
-The Burden isn't just a mechanical penalty — it's a tag, which means it's always true. "Broken Arm" doesn't just sit on the character sheet. It means you can't climb easily, you struggle to hold a shield, and the pain keeps you up at night.
+The Burden isn't just a mechanical penalty — it's focusable, and always true. "Broken Arm" doesn't just sit on the character sheet. It means you can't climb easily, you struggle to hold a shield, and the pain keeps you up at night.
 
 **Work the Burden into the fiction.** Reference it when it's relevant. When the character with "Chronic Pain" tries to sprint, mention the pain flaring up — even if you're not offering a Risk on it. The Burden exists in every scene, not just when it's mechanically convenient.
 
@@ -79,7 +79,7 @@ When you describe a non-physical Hit, name it from the fiction:
 - A character sees something that breaks their understanding of the world → "Shaken" hits the track.
 - The character is lied to and believes it → "Deceived" hits the track.
 
-These work like sword wounds. They're tags. They count toward the 4th Hit. They can be focused. The GM can offer Risks on them. The system doesn't care that nothing physical happened — harm is harm.
+These work like sword wounds. They're focusable. They count toward the 4th Hit. They can be focused. The GM can offer Risks on them. The system doesn't care that nothing physical happened — harm is harm.
 
 ---
 

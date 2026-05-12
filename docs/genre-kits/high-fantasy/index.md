@@ -1,7 +1,7 @@
 # High Fantasy Genre Kit
 
 > *Swords, sorcery, divine power, and untamed wilds.*
-> *The bridge for D&D players stepping into Three Fold Prism.*
+> *The bridge for D&D players stepping into Free Flow RPG.*
 
 ---
 
@@ -48,8 +48,8 @@ See the [full skill descriptions](skills.md) for what each skill covers.
    - Create 3 World Facets: one Place, one Faction, one Threat
 
 2. **Character Phase — The Characters**
-   - Deal Facets in order: Trait, Role, Root, World Bond, Drive, Trouble, Party Bond
-   - 7 Facets written, 2 Free Edge slots left blank
+   - Deal Facets in order: Trait, Vocation, Origin, World Tie, Drive, Trouble, Party Tie
+   - 7 Facets written, 2 Free Facet slots left blank
 
 3. **Character Phase — The Powers**
    - Distribute skill array: 3 / 2 / 2 / 2 / 1 / 1 / 1 / 1 / 1 / 1 / 0 / 0 / 0 / 0 / 0 / 0

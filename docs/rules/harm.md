@@ -1,12 +1,12 @@
 # Harm
 
-Characters get hurt. Three Fold Prism handles harm with one Hit track — three slots deep — and a single Burden slot for lasting damage.
+Characters get hurt. Free Flow RPG handles harm with one Hit track — three slots deep — and a single Burden slot for lasting damage.
 
 ## The Hit Track
 
 Every character has **three Hit slots** plus a single **Burden** slot.
 
-When you take harm, fill the next open Hit slot. Name the Hit on the spot — it's a tag immediately and can be focused or offered as a Risk the same turn it appears.
+When you take harm, fill the next open Hit slot. Name the Hit on the spot — it's focusable immediately and can be focused or offered as a Risk the same turn it appears.
 
 Harm typically lands when you lose a [Defend](moves.md#defend) roll against someone's [Attack](moves.md#attack). Hits can also land from Succeed at a Cost, Risks, ongoing conditions, and the fiction itself (a fall, a fire, a betrayal). The track doesn't care where the Hit came from.
 
@@ -32,9 +32,9 @@ When you have at least one Hit, you can **Concede** before taking another. You p
 
 Concede is a Reaction move. The common time to use it is at 3 Hits, when the next Hit would break you. But you can Concede at 1 or 2 Hits if the fiction supports it — the diplomat who leaves the negotiation before it turns ugly, the thief who abandons the heist when the alarm sounds.
 
-## Hits Are Tags
+## Hits Are Focusable
 
-Every Hit you take is a tag. It's always true, it can be focused for +1D6 / +2 on a relevant roll, and the GM can offer it as a Risk.
+Every Hit you take is focusable. It's always true, it can be focused for +1D6 / +2 on a relevant roll, and the GM can offer it as a Risk.
 
 **Hit examples**
 
@@ -46,7 +46,7 @@ Hits aren't just physical health — they're whatever harm just landed. A betray
 
 ## The Burden
 
-A Burden is the lasting wound — what stays after the session ends. The Burden is a tag. It's always true. The GM can offer Risks on it. You can focus it when the wound's history helps.
+A Burden is the lasting wound — what stays after the session ends. The Burden is focusable. It's always true. The GM can offer Risks on it. You can focus it when the wound's history helps.
 
 You only get one Burden slot. If you already have a Burden, the next time a 4th Hit would land, the character is lost instead.
 
@@ -62,7 +62,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **A healing Power**: "When I treat wounds, I can clear one Hit on an ally." Cost: 1 Resource. Automatic success. This is the healer role — a deliberate character build choice.
 
-**A justified Facet + roll**: If your Role or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus token to focus the Facet, roll the relevant skill vs. difficulty. Success clears one Hit.
+**A justified Facet + roll**: If your Vocation or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus token to focus the Facet, roll the relevant skill vs. difficulty. Success clears one Hit.
 
 **A consumable**: Potions, medkits, stims, a favor owed. Using one clears a Hit without a roll or cost — but the item is used up.
 
@@ -73,7 +73,7 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 Hits happen in any scene, not just fights. A sword wound in combat and a betrayal at a dinner party are both harm, and both go on the track.
 
 - **Poisoned** (physical, exploration): Ongoing. "If you don't find an antidote by tomorrow, take another Hit."
-- **Deceived** (mental, social scene): "You believe the vizier is your ally." A tag that can be focused against you.
+- **Deceived** (mental, social scene): "You believe the vizier is your ally." Focusable against you.
 - **Blackmailed** (social, between scenes): "The guild knows your secret."
 - **Heartbroken** (mental, roleplay): A betrayal, a loss. No combat involved.
 
@@ -81,14 +81,14 @@ Hits happen in any scene, not just fights. A sword wound in combat and a betraya
 
 Some conditions persist and worsen over time. These go on the Hit track.
 
-**Poisoned**, **Burned**, **Cursed**, **Infected**, **Hexed** — ongoing conditions where the harm compounds if left untreated. Write them as Hits. They fill a slot, they are tags, and they follow all Hit rules.
+**Poisoned**, **Burned**, **Cursed**, **Infected**, **Hexed** — ongoing conditions where the harm compounds if left untreated. Write them as Hits. They fill a slot, they are focusable, and they follow all Hit rules.
 
 **Escalation.** When a condition would worsen over time, use this pattern: "If untreated by the end of the next scene, take another Hit." This creates urgency without adding a separate tracking mechanic. The Poisoned Hit sits on the track, the clock is ticking, and the player decides how to spend their next scene.
 
-Conditions as Hits work identically to any other Hit — they count toward the 4th Hit, they clear normally (one per scene end, or via healing), and they are tags the GM can offer Risks on. "Your Hit says Poisoned. The antidote vendor wants something in return. That's a Risk on your condition."
+Conditions as Hits work identically to any other Hit — they count toward the 4th Hit, they clear normally (one per scene end, or via healing), and they are focusable elements the GM can offer Risks on. "Your Hit says Poisoned. The antidote vendor wants something in return. That's a Risk on your condition."
 
-For temporary conditions that don't fill the Hit track (Stunned, Blinded, Frightened), see [Conditions as Sparks](sparks.md#conditions-as-sparks).
+For temporary conditions that don't fill the Hit track (Stunned, Blinded, Frightened), see [Conditions as Marks](marks.md#conditions-as-marks).
 
-## Side Tracks
+## Per-Area Tracks
 
-If your table wants three independent harm tracks (one per Side, each with its own Burden), turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod.
+If your table wants three independent harm tracks (one per area — Physical, Mental, Social — each with its own Burden), turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod.

@@ -1,7 +1,7 @@
-site_name: Three Fold Prism - RPG
+site_name: Free Flow RPG
 site_description: "2D6 · Fiction First — A genre-agnostic tabletop RPG"
 copyright: >
-  Three Fold Prism © 2026 by Diogo Souza da Silva —
+  Free Flow RPG © 2026 by Diogo Souza da Silva —
   licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 
 theme:
@@ -61,13 +61,13 @@ nav:
   - Home: index.md
   - Rules:
     - Rolls: rules/the-roll.md
-    - Tags: rules/tags.md
+    - Focus & Press: rules/tags.md
     - Facets: rules/facets.md
     - Moves: rules/moves.md
     - Tokens: rules/tokens.md
     - Skills: rules/skills.md
     - Powers: rules/powers.md
-    - Sparks: rules/sparks.md
+    - Marks: rules/marks.md
     - Harm: rules/harm.md
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
@@ -83,7 +83,7 @@ nav:
       - NPCs: gameplay/gm-guide/npcs.md
       - Combat: gameplay/gm-guide/combat.md
       - Harm & Healing: gameplay/gm-guide/harm.md
-      - Sparks & Scenes: gameplay/gm-guide/sparks.md
+      - Marks & Scenes: gameplay/gm-guide/marks.md
       - Advanced Topics: gameplay/gm-guide/advanced.md
       - Campaign Pacing: gameplay/gm-guide/pacing.md
       - Social & Mental Encounters: gameplay/gm-guide/social-mental.md

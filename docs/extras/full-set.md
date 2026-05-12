@@ -8,7 +8,7 @@ A deep-build alternative that replaces the 2D6 + flat-skill core with step dice 
 
 **Pick it as a whole.** The Full Set's pieces depend on each other — swapping in just skill dice without the Focus pool or the extra-die cap breaks the stacking math. Adopt it together or leave it alone.
 
-Everything else — Facets, Folds, Sides, harm tracks, Hits, Burdens, Sparks, the moves grid, milestones, and growth structure — is **unchanged**. The Full Set swaps the dice layer; the identity, fiction, and narrative structure stay the same.
+Everything else — Facets, the four areas (Physical/Mental/Social/Domain), harm tracks, Hits, Burdens, Marks, the moves grid, milestones, and growth structure — is **unchanged**. The Full Set swaps the dice layer; the identity, fiction, and narrative structure stay the same.
 
 ---
 
@@ -38,17 +38,17 @@ Skills are rated by **die size**, not by a flat bonus. Replace the `+0 to +5` la
 
 Replace Focus tokens with a **Focus dice pool** — a growing and shrinking pile of varied dice that sits next to your sheet.
 
-**Earning.** When you'd gain a Focus token under the default rules ([Accept a Risk](../rules/moves.md#accept-or-decline-a-risk), [Take a Risk](../rules/moves.md#take-a-risk), miss a roll), you gain a **Focus die** instead. The die size is set by the **tag category** in play:
+**Earning.** When you'd gain a Focus token under the default rules ([Accept a Risk](../rules/moves.md#accept-or-decline-a-risk), [Take a Risk](../rules/moves.md#take-a-risk), miss a roll), you gain a **Focus die** instead. The die size is set by the **category** of focusable element in play:
 
-| Tag Category | Focus Die |
+| Category | Focus Die |
 |---|:---:|
-| Scene tag, Spark | **d4** |
-| Drive, Free Facet, Party Bond | **d6** |
-| Trait, Role, Root, World Bond | **d8** |
+| Scene Mark, Mark | **d4** |
+| Drive, Free Facet, Party Tie | **d6** |
+| Trait, Vocation, Origin, World Tie | **d8** |
 | Hit | **d10** |
 | Trouble, Burden | **d12** |
 
-Small dice are cheap and frequent — scene tags fire constantly. Big dice are heavy and rare — a d12 only comes from accepting a Trouble or Burden compel, the game's biggest narrative pushes. Your pool *shows* which tags have been firing. Players will start hunting for Trouble compels, because their Trouble puts a d12 on the table.
+Small dice are cheap and frequent — Scene Marks fire constantly. Big dice are heavy and rare — a d12 only comes from accepting a Trouble or Burden press, the game's biggest narrative pushes. Your pool *shows* which Facets have been firing. Players will start hunting for Trouble presses, because their Trouble puts a d12 on the table.
 
 **Pool.** Starts at **3× d6** (matching the default "3 Focus tokens" start). Maximum **9 dice** of any mix.
 
@@ -58,7 +58,7 @@ Small dice are cheap and frequent — scene tags fire constantly. Big dice are h
 
 - **Focus Before** — Spend one die from your pool and add it to the roll as an extra die. **Maximum one Focus Before per roll.**
 - **Focus After** — Spend any die for **+2 flat**. Unchanged from the default, any number per roll.
-- **Refuse a compel** — Spend any die.
+- **Refuse a press** — Spend any die.
 - **Declare a story detail** — Spend any die.
 
 ---
@@ -98,7 +98,7 @@ A Master Arcanist (d12 Arcane) casting Arcane Bolt (d10 Reach) rolls **2d12 + 1d
 
 The die size gates effect strength. Upgrading the die grows the Power without changing its shape.
 
-| Die | Heal (clear Hit severity) | Set Up (Spark duration) | Skill Swap |
+| Die | Heal (clear Hit severity) | Set Up (Mark duration) | Skill Swap |
 |:---:|---|---|---|
 | d6 | Minor | One exchange | One roll |
 | d8 | Moderate | Until end of scene | One scene |
@@ -180,7 +180,7 @@ The Tone Dial's **harm-and-healing axis** (Hit clearing, Burden pace, mid-scene 
 
 ## A Play Moment
 
-*Aldric is an Expert Fighter (d10 Fight) defending the Duke's witness. He has Shield Wall (d10 Edge Power) and a Focus pool containing 1× d4, 1× d8, and 1× d12 — the d12 earned two scenes ago when he accepted a Trouble compel.*
+*Aldric is an Expert Fighter (d10 Fight) defending the Duke's witness. He has Shield Wall (d10 Edge Power) and a Focus pool containing 1× d4, 1× d8, and 1× d12 — the d12 earned two scenes ago when he accepted a Trouble press.*
 
 The bandit lunges at the scholar. Aldric intercepts.
 
@@ -188,13 +188,13 @@ The bandit lunges at the scholar. Aldric intercepts.
 
 He activates Shield Wall (spends the d10 from his Power pool). Edge Power — swap one Fight die for the Power die. His roll becomes **1d10 (Fight) + 1d10 (Shield Wall)** against the bandit's attack difficulty of 9.
 
-The GM offers a compel: *"The scholar is the Duke's only witness — your Trouble says you never leave a witness behind. You could push harder."*
+The GM offers a press: *"The scholar is the Duke's only witness — your Trouble says you never leave a witness behind. You could push harder."*
 
-Aldric wants to — but the one-extra-die cap means he can't stack a Focus Before on top of Shield Wall (that slot is used). He accepts the compel anyway (gaining a new d12 to his pool for later) and plans to spend his existing d12 as Focus After.
+Aldric wants to — but the one-extra-die cap means he can't stack a Focus Before on top of Shield Wall (that slot is used). He accepts the press anyway (gaining a new d12 to his pool for later) and plans to spend his existing d12 as Focus After.
 
 He rolls: 1d10 shows a 7, the Shield Wall d10 shows a 7. **Doubles.** Total 14, already beats the difficulty — and doubles + success = **Critical Success.** He spends the d12 as Focus After anyway for the flat +2, bringing the total to 16, and narrates the scholar dragged clean to safety while the bandit's blade catches empty air.
 
-Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent* (returns next scene), and his old Focus pool down by the d12 but up a fresh d12 from the compel. His defining moment spent one big die and earned another — the pool shape shifted but didn't shrink.
+Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent* (returns next scene), and his old Focus pool down by the d12 but up a fresh d12 from the press. His defining moment spent one big die and earned another — the pool shape shifted but didn't shrink.
 
 ---
 
@@ -212,4 +212,4 @@ Next turn, Aldric has: skill dice refreshed (they always do), Shield Wall *spent
 | Critical: any two 6s / two 1s | Any doubles, direction from success/failure |
 | Tone Dial critical thresholds | Tone Dial critical directions |
 
-Everything else is unchanged. Facets, Folds, Sides, moves, harm, Sparks, growth structure, session zero, genre kits — all the rest of the game works exactly as written in the default rules.
+Everything else is unchanged. Facets, the four areas (Physical/Mental/Social/Domain), moves, harm, Marks, growth structure, session zero, genre kits — all the rest of the game works exactly as written in the default rules.

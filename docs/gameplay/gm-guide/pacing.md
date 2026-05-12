@@ -14,7 +14,7 @@ You know an arc is ending when the table exhales. The Threat is resolved. The my
 
 A single question, raised and answered in one sitting. The heist. The trial. The dungeon. The negotiation that decides the war.
 
-One-shots work best when the premise is clear from the opening scene. Start with the characters already in motion — no slow buildup. Use the World tags from session zero as-is. A one-shot rarely needs more than one Scene tag change per scene. The economy barely gets to breathe: players start at 3 Focus, earn a few from accepted Risks and failures, and spend them on the climactic roll. That tight economy is a feature — every Focus spent feels like it matters.
+One-shots work best when the premise is clear from the opening scene. Start with the characters already in motion — no slow buildup. Use the World Facets from session zero as-is. A one-shot rarely needs more than one Scene Mark change per scene. The economy barely gets to breathe: players start at 3 Focus, earn a few from accepted Risks and failures, and spend them on the climactic roll. That tight economy is a feature — every Focus spent feels like it matters.
 
 One-shot arcs don't award Major Milestones. They're self-contained. If you run a series of one-shots with the same characters, treat every 3-4 one-shots as an arc for milestone purposes.
 
@@ -74,7 +74,7 @@ Risks become more interesting at this stage because characters have the Focus to
 
 ## The Power Ceiling
 
-Three Fold Prism has a hard ceiling. Focus caps at 9. Power caps at 9. Skills cap at +6. These caps are structural — the system is built around them.
+Free Flow RPG has a hard ceiling. Focus caps at 9. Power caps at 9. Skills cap at +6. These caps are structural — the system is built around them.
 
 ### The Math
 
@@ -86,7 +86,7 @@ A character at maximum investment in a single roll:
 
 At 5D6 + 6, difficulty 15 (Legendary) becomes routine. The character has exceeded the difficulty table. No number you set will challenge them on a raw roll in their specialty.
 
-This is the system telling you it is at capacity. The dice have done their job — they created uncertainty for twelve or more sessions, and now the character has grown past uncertainty in their area of mastery. Respect that. A Mythic swordfighter should not be rolling to hit a guard. A Mythic diplomat should not be rolling to convince a merchant. Their Facets and skills grant them automatic success in their domain, just as a starting character's Role grants them narrative permission for basic tasks.
+This is the system telling you it is at capacity. The dice have done their job — they created uncertainty for twelve or more sessions, and now the character has grown past uncertainty in their area of mastery. Respect that. A Mythic swordfighter should not be rolling to hit a guard. A Mythic diplomat should not be rolling to convince a merchant. Their Facets and skills grant them automatic success in their domain, just as a starting character's Vocation grants them narrative permission for basic tasks.
 
 ### Where Tension Lives at the Ceiling
 
@@ -100,7 +100,7 @@ When the dice stop providing challenge, tension comes from:
 
 **Risks on power.** A character with Focus 9 can decline any Risk — but they only decline Risks that don't interest them. Offer Risks that are genuinely tempting. "Your Trouble is 'I never leave anyone behind.' The person calling for help is the one who betrayed you last arc. Do you go?"
 
-**The world pushes back.** Powerful characters attract powerful enemies. Not mechanically stronger enemies (don't just add +5 to NPC skills) — fictionally powerful ones. A Boss who can't be fought because killing them triggers a war. A rival who exploits the character's Burden. An enemy who targets the character's Bonds instead of the character.
+**The world pushes back.** Powerful characters attract powerful enemies. Not mechanically stronger enemies (don't just add +5 to NPC skills) — fictionally powerful ones. A Boss who can't be fought because killing them triggers a war. A rival who exploits the character's Burden. An enemy who targets the character's Ties instead of the character.
 
 ### Signs of Endgame
 
@@ -109,7 +109,7 @@ Watch for these:
 - **Multiple characters have Focus 7+ or Power 7+.** The economy is flush. Scarcity — the engine of early play — is gone.
 - **Two or more skills at +5 on the same character.** Mastery in one domain is a story. Mastery in two means the character is approaching legend.
 - **Players stop accepting Risks.** Not because you are offering bad ones, but because they can afford to decline. The give-and-take that drives early play has shifted to take-and-take.
-- **The World tags feel small.** The Threat was defeated. The Faction is an ally. The Place is their home now. The world the characters started in has been outgrown.
+- **The World Facets feel small.** The Threat was defeated. The Faction is an ally. The Place is their home now. The world the characters started in has been outgrown.
 
 When you see three or more of these signs, the campaign is ready for its final arc. Don't fight it. Run toward the ending.
 
@@ -117,7 +117,7 @@ When you see three or more of these signs, the campaign is ready for its final a
 
 ## Re-World-Building
 
-World tags are not permanent. They are the current state of the world — and the world changes.
+World Facets are not permanent. They are the current state of the world — and the world changes.
 
 ### Signs the World Tags Are Exhausted
 
@@ -127,13 +127,13 @@ World tags are not permanent. They are the current state of the world — and th
 
 **The Place is known.** "The Burned Library" has been visited, explored, and its secrets uncovered. It no longer generates new scenes or new tensions.
 
-**The Risks dry up.** If you look at the World tags and can't find a Risk to offer on any of them, they are spent. World tags should be as workable as character Facets. When they stop generating complications, replace them.
+**The Risks dry up.** If you look at the World Facets and can't find a Risk to offer on any of them, they are spent. World Facets should be as workable as character Facets. When they stop generating complications, replace them.
 
 ### The World Tag Ceremony
 
-Refreshing World tags is lighter than session zero. It takes one scene at the table. Run it at the start of the session that begins a new arc, right before the first scene.
+Refreshing World Facets is lighter than session zero. It takes one scene at the table. Run it at the start of the session that begins a new arc, right before the first scene.
 
-1. **Lay out the current World tags.** Look at them together. Ask: "Which of these still have story left in them?" Keep the ones that still generate tension. Replace the ones that don't.
+1. **Lay out the current World Facets.** Look at them together. Ask: "Which of these still have story left in them?" Keep the ones that still generate tension. Replace the ones that don't.
 2. **For each replacement, use the same prompts from session zero.** A new Place Everyone Knows. A new Faction That Matters. A new Threat or Mystery. The table collaborates, same as before.
 3. **Write the new tags where everyone can see them.** The world has shifted. The characters are in a different story now.
 
@@ -143,7 +143,7 @@ You don't have to replace all three. If the Faction still has legs but the Threa
 
 Drives are designed to change between sessions. When the world shifts, Drives should shift with it. The character whose Drive was "Find what's killing the farmlands" has a resolved Drive once the Blight is stopped. They need a new one: "Rebuild what the Blight destroyed." "Find who profited from the Blight." "Leave the farmlands and never look back."
 
-After a World tag ceremony, go around the table and ask each player: "Does your Drive still fit? If not, what does your character want now?" Most players will know immediately. The ones who don't are often the ones whose characters are in the most interesting place — between stories, uncertain, searching for direction. That uncertainty is itself a playable Drive: "Figure out what comes next."
+After a World Facet ceremony, go around the table and ask each player: "Does your Drive still fit? If not, what does your character want now?" Most players will know immediately. The ones who don't are often the ones whose characters are in the most interesting place — between stories, uncertain, searching for direction. That uncertainty is itself a playable Drive: "Figure out what comes next."
 
 ### Facet Rewrites as Growth
 
@@ -175,11 +175,11 @@ The rhythm of a Heroic campaign is: intense scene, full recovery, intense scene,
 
 Some genre conventions align naturally with campaign length:
 
-**High Fantasy and Space Opera** favor longer campaigns with the Heroic Tone mod. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World tags between them, and let the characters accumulate power until the fiction demands a final confrontation.
+**High Fantasy and Space Opera** favor longer campaigns with the Heroic Tone mod. Characters are meant to grow into legends. The world is big enough to sustain multiple arcs. Run 3-5 arcs, refresh the World Facets between them, and let the characters accumulate power until the fiction demands a final confrontation.
 
 **Horror and Survival** favor short campaigns with the Hardcore Tone mod. The genre depends on vulnerability. Once characters have Focus 7 and Power 7, they are not vulnerable anymore — they are superheroes in a horror movie. Run one tight arc, maybe two. End the campaign before the characters outgrow the fear.
 
-**Mystery and Noir** favor medium campaigns with the default Standard tone. Each arc is a case. Between cases, the characters' Drives change, the World tags shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
+**Mystery and Noir** favor medium campaigns with the default Standard tone. Each arc is a case. Between cases, the characters' Drives change, the World Facets shift, and the recurring NPCs evolve. Social and Mental Hits carry meaningful weight — a character's reputation and sanity erode over time. Two or three arcs gives enough room for the detective to become jaded, the informant to become unreliable, and the city to get worse.
 
 **One-Shot Genres** (heists, tournament arcs, bottle episodes) don't need campaigns at all. Run a one-shot arc, award no milestone, and either continue with the same characters into a new one-shot or start fresh.
 
@@ -193,7 +193,7 @@ A campaign should end when the story is finished, not when the calendar runs out
 
 **The players are talking about what's next.** When conversations shift from "What should we do about the Iron Covenant?" to "What would you play in our next campaign?" — the table has moved on emotionally. Follow them.
 
-**You feel it.** GMing intuition is real. When you sit down to prep and the world doesn't excite you anymore, when the NPCs feel like they've said everything they have to say, when the World tags don't generate new ideas — the campaign is done. Trust that feeling.
+**You feel it.** GMing intuition is real. When you sit down to prep and the world doesn't excite you anymore, when the NPCs feel like they've said everything they have to say, when the World Facets don't generate new ideas — the campaign is done. Trust that feeling.
 
 End the campaign with a final scene that gives every character a moment. Go around the table: "Where is your character now? What do they do after the story ends?" These epilogues turn a good campaign into one people remember.
 
@@ -215,31 +215,31 @@ Between arcs is the natural time for Facet rewrites. The character just finished
 
 Ask directly: "Your Trait is Stubborn. After everything that happened this arc, is that still true? Or has it changed?" Some players will keep their Facets exactly as they are — that is its own statement about the character. Others will make changes that reflect the arc's events. Both are right.
 
-Party Bonds often shift between arcs. The character who started with "Marcus : He reminds me of someone I failed" might now have "Marcus : He's nothing like who I thought he was." Encourage players to update their Party Bonds to reflect what actually happened at the table, not what they imagined during session zero.
+Party Ties often shift between arcs. The character who started with "Marcus : He reminds me of someone I failed" might now have "Marcus : He's nothing like who I thought he was." Encourage players to update their Party Ties to reflect what actually happened at the table, not what they imagined during session zero.
 
 ### New World Tags
 
-If the arc resolved one or more World tags, run the World tag ceremony described above. Keep it tight. The new tags should build on what came before — the world has history now, and the new tags should reflect it.
+If the arc resolved one or more World Facets, run the World Facet ceremony described above. Keep it tight. The new tags should build on what came before — the world has history now, and the new tags should reflect it.
 
 ### Drive Check
 
 Every character should have a current Drive heading into the new arc. If a player's Drive was resolved by the previous arc, they need a new one. If their Drive was not resolved, ask whether it is still active or whether the character has moved on. Unresolved Drives that the player no longer cares about should be replaced — a Drive that does not motivate the player will not motivate the character.
 
-### Edge Fold Slots
+### Free Facet Slots
 
-Check whether any blank Edge Fold slots were filled during the previous arc. If both are filled, the character is complete at 9 Facets. If one or both are still blank, that is fine — some characters take longer to reveal themselves.
+Check whether any blank Free Facet slots were filled during the previous arc. If both are filled, the character is complete at 9 Facets. If one or both are still blank, that is fine — some characters take longer to reveal themselves.
 
 ### Player Turnover
 
-Three Fold Prism handles player turnover gracefully. A player who leaves takes their character sheet home. A player who returns brings it back. A new player runs through an abbreviated session zero — fill in their Facets, assign skills, and write Powers. The existing World tags and current arc give the new character immediate context.
+Free Flow RPG handles player turnover gracefully. A player who leaves takes their character sheet home. A player who returns brings it back. A new player runs through an abbreviated session zero — fill in their Facets, assign skills, and write Powers. The existing World Facets and current arc give the new character immediate context.
 
-For open tables where the group changes regularly, keep a brief session log: one sentence per session noting which World tags changed and what major events occurred. When a player returns after missing several sessions, hand them the log and the current World tags. That is usually enough context to jump back in. Facet rewrites between sessions let a returning player update their character to reflect time away — "I've been traveling" or "I heard what happened to the Iron Covenant" — without requiring mechanical changes.
+For open tables where the group changes regularly, keep a brief session log: one sentence per session noting which World Facets changed and what major events occurred. When a player returns after missing several sessions, hand them the log and the current World Facets. That is usually enough context to jump back in. Facet rewrites between sessions let a returning player update their character to reflect time away — "I've been traveling" or "I heard what happened to the Iron Covenant" — without requiring mechanical changes.
 
 ### The Between-Arc Conversation
 
 Before the first scene of a new arc, take a moment at the table:
 
-1. Read the current World tags aloud. Note any that are new or changed.
+1. Read the current World Facets aloud. Note any that are new or changed.
 2. Go around the table. Each player states their current Drive.
 3. Ask if anyone rewrote a Facet. If so, they read the old version and the new version aloud. This makes character change visible to the whole table.
 4. Place a new Scene Facet. Describe the opening situation. Ask the question.

@@ -4,7 +4,7 @@
 
 Before the first punch is thrown:
 
-1. **Establish Scene tags.** Every combat scene needs at least one Scene tag. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." Write it where everyone can see it. The Scene tag makes the environment a participant in the fight, not just a backdrop — players can focus it, and you can offer Risks on it.
+1. **Establish Scene Marks.** Every combat scene needs at least one Scene Mark. "Crowded Marketplace." "Burning Building." "Waist-Deep Floodwater." Write it where everyone can see it. The Scene Mark makes the environment a participant in the fight, not just a backdrop — players can focus it, and you can offer Risks on it.
 2. **Establish positioning.** You don't need a grid, but everyone should know roughly where they are. "The Mooks are blocking the door. The Boss is on the balcony. The Supporter is behind the pillar." This gives players tactical context for their decisions.
 3. **Decide who goes first.** Popcorn initiative starts with the GM picking who acts first based on the fiction. Who started this? Who was ready? If the players ambushed the NPCs, a player goes first. If the NPCs kicked in the door, an NPC goes first.
 
@@ -14,7 +14,7 @@ Before the first punch is thrown:
 
 After your turn, you pick who goes next. This is a real tactical decision, and it takes a session or two for players to internalize it.
 
-**Set up, then hand off.** If you just created a "Pinned Down" Spark, hand initiative to the ally with the highest combat skill so they can focus it on their attack (first focus is free).
+**Set up, then hand off.** If you just created a "Pinned Down" Mark, hand initiative to the ally with the highest combat skill so they can focus it on their attack (first focus is free).
 
 **Deny the enemy.** If a dangerous NPC hasn't acted yet, hand initiative to an ally who can neutralize them — pin them down, disarm them, or force them to react.
 
@@ -28,7 +28,7 @@ After your turn, you pick who goes next. This is a real tactical decision, and i
 
 Static fights are boring. After two rounds of "I attack, they attack," the scene dies. Keep things moving:
 
-**Shift the Scene tag.** The "Crowded Marketplace" becomes "Panicking Crowd" when the fighting starts. The "Burning Building" becomes "Collapsing Burning Building" after three rounds. Cross out the old one, write the new one. The environment isn't static, and the players need to adapt.
+**Shift the Scene Mark.** The "Crowded Marketplace" becomes "Panicking Crowd" when the fighting starts. The "Burning Building" becomes "Collapsing Burning Building" after three rounds. Cross out the old one, write the new one. The environment isn't static, and the players need to adapt.
 
 **Introduce new elements.** Reinforcements arrive. The floor gives way. A civilian runs into the crossfire. A door that was locked swings open. New elements force new decisions.
 
@@ -59,19 +59,19 @@ The environment is not passive. In dynamic scenes — collapsing buildings, risi
 
 A Hazard Clock is a countdown that ticks once per round. Write the clock where everyone can see it: "Flood: 0 / 4." Each round, advance it by one. At the threshold (tick 4 in this example), the hazard triggers: everyone in the area takes a Hit, the exit is blocked, the building collapses, or the scene ends.
 
-Hazard Clocks are Scene tags. They can be focused ("The rising water gives me cover") and the GM can offer Risks on them ("The Flood is at 3. Your escape route is narrowing. Accept the Risk?").
+Hazard Clocks are Scene Marks. They can be focused ("The rising water gives me cover") and the GM can offer Risks on them ("The Flood is at 3. Your escape route is narrowing. Accept the Risk?").
 
 Players can interact with Hazard Clocks:
 
 - **Overcome**: "I brace the support beam to slow the collapse." Success delays the clock by one tick.
-- **Set Up**: "I find a secondary exit." Creates a Spark the party can use when the clock triggers.
-- **Declare**: "My Root is 'Grew Up in the Mines' — I know these tunnels have drainage channels." Spend 1 Focus; if reasonable, it's true.
+- **Set Up**: "I find a secondary exit." Creates a Mark the party can use when the clock triggers.
+- **Declare**: "My Origin is 'Grew Up in the Mines' — I know these tunnels have drainage channels." Spend 1 Focus; if reasonable, it's true.
 
 ### Escalating Scene Tags
 
-The environment "acts" by the GM changing Scene tags at dramatic moments. "Burning Building" becomes "Collapsing Burning Building." "Narrow Catwalks" becomes "Catwalks Over a Widening Chasm." Cross out the old tag, write the new one.
+The environment "acts" by the GM changing Scene Marks at dramatic moments. "Burning Building" becomes "Collapsing Burning Building." "Narrow Catwalks" becomes "Catwalks Over a Widening Chasm." Cross out the old tag, write the new one.
 
-Escalation can be tied to the Hazard Clock ("at tick 2, the Scene tag worsens") or to events in the fiction (a spell goes wrong, a support collapses, an NPC triggers a trap).
+Escalation can be tied to the Hazard Clock ("at tick 2, the Scene Mark worsens") or to events in the fiction (a spell goes wrong, a support collapses, an NPC triggers a trap).
 
 ### Environment as a Source of Harm
 

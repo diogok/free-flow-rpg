@@ -1,6 +1,6 @@
 # Visual Style — Printable Assets
 
-The official look for Three Fold Prism printables. Reference: the Fate Condensed trifold (Evil Hat / community).
+The official look for Free Flow RPG printables. Reference: the Fate Condensed trifold (Evil Hat / community).
 
 The aim is a printer-friendly, book-grade page where structure is carried by **type and whitespace**, never by boxes, fills, or color. Anyone with a black-and-white laser printer should get a result that looks intentional.
 

@@ -11,7 +11,7 @@
 
 The horror is real. It's getting worse. And nobody believes them.
 
-Modern Horror in Three Fold Prism isn't about monsters jumping out of the dark. It's about the slow realization that something is wrong -- in a house, in a town, in a person -- and the dawning understanding that knowing the truth is not the same as being able to do anything about it. The characters aren't warriors. They don't have spells. They have flashlights, determination, and each other.
+Modern Horror in Free Flow RPG isn't about monsters jumping out of the dark. It's about the slow realization that something is wrong -- in a house, in a town, in a person -- and the dawning understanding that knowing the truth is not the same as being able to do anything about it. The characters aren't warriors. They don't have spells. They have flashlights, determination, and each other.
 
 **Tone**: Creepy, Paranoid, Tense
 
@@ -21,13 +21,13 @@ Modern Horror in Three Fold Prism isn't about monsters jumping out of the dark. 
 
 ## How This Changes the Game
 
-If you've played Three Fold Prism with the High Fantasy kit, forget what you know about the economy. The Hardcore Tone mod combines sticky wounds and dangerous focusing into a fundamentally different experience.
+If you've played Free Flow RPG with the High Fantasy kit, forget what you know about the economy. The Hardcore Tone mod combines sticky wounds and dangerous focusing into a fundamentally different experience.
 
 **Every Hit matters.** Under default Standard tone (and especially under [Heroic Tone](../../rules/mods.md#heroic-tone)), Hits clear at the end of a scene. Under Hardcore, only Slot 1 clears on its own. A character who takes two Hits in a fight is carrying the second one into the next scene, and the next, until someone treats it. Three Hits and the next one means the 4th Hit -- and under Hardcore, the Burden you take might never go away.
 
 **Focusing before a roll is a genuine risk.** At 3D6 (one before-focus), you have a 7.4% chance of critical failure but only a 0.46% chance of critical success. At 4D6, it's 13.2% critical failure versus 0.08% critical success. Spending Focus before a roll is a desperate act, not a tactical advantage. After-focuses (+2, no critical risk) are safer but more expensive over time. This creates real tension around every Focus decision.
 
-**Powers are desperate measures.** A Power that clears a Hit isn't a tactical cooldown -- it's the difference between walking away and not walking away. A Power that creates a Spark isn't setting up a combo -- it's the only thing keeping the group alive. Spend Resources carefully. You recover 1 per scene, and scenes in horror tend to be long.
+**Powers are desperate measures.** A Power that clears a Hit isn't a tactical cooldown -- it's the difference between walking away and not walking away. A Power that creates a Mark isn't setting up a combo -- it's the only thing keeping the group alive. Spend Resources carefully. You recover 1 per scene, and scenes in horror tend to be long.
 
 **Combat is a last resort.** Characters in this genre are not fighters. Fight +3 is expert-level, and that represents a retired cop's training -- not a warrior's. Most characters will have Fight +0 or +1. When violence happens, it's ugly, fast, and someone gets hurt. Run. Hide. Outsmart. Fight only when there's no other option.
 
@@ -68,11 +68,11 @@ See the [full skill descriptions](skills.md) for what each skill covers.
 
 ### 2. Character Phase -- The Characters
 
-- Deal Facets in order: Trait, Role, Root, World Bond, Drive, Trouble, Party Bond
-- 7 Facets written, 2 Free Edge slots left blank
+- Deal Facets in order: Trait, Vocation, Origin, World Tie, Drive, Trouble, Party Tie
+- 7 Facets written, 2 Free Facet slots left blank
 - Troubles should be personal, not supernatural. Alcoholism, grief, guilt, obsession. The horror is external; the Trouble is internal.
 - Drives should be investigative: "Find out what happened to..." "Prove that..." "Understand why..."
-- Party Bonds should explain why these people are together despite being ordinary people in an extraordinary situation.
+- Party Ties should explain why these people are together despite being ordinary people in an extraordinary situation.
 
 ### 3. Character Phase -- The Powers
 

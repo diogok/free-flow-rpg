@@ -1,6 +1,6 @@
 # Session One
 
-> How to teach Three Fold Prism as you play it.
+> How to teach Free Flow RPG as you play it.
 > Session zero builds the world and characters; this guide picks up at "What do you do?" and carries the teaching through the rest of play.
 
 ---
@@ -13,15 +13,15 @@ Your job now is to start a scene and ask a question.
 
 ### What to Do
 
-1. Establish a **Scene tag**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
-2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Bond.
+1. Establish a **Scene Mark**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
+2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Tie.
 3. Ask the question.
 
 ### What to Say
 
-Write the Scene tag and describe the scene. Here's an example structure:
+Write the Scene Mark and describe the scene. Here's an example structure:
 
-> "The scene is [Scene tag — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
+> "The scene is [Scene Mark — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
 
 Then turn to the players:
 
@@ -78,7 +78,7 @@ Look at the characters' Troubles. Find one that fires naturally in the current s
 
 > "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from deeper in the ruins — but the rest of the group is heading the other way. That's a Risk on your Trouble. Accept and you go in alone — gain 1 Focus. Decline and you push past the instinct — spend 1 Focus."
 
-**Teaches:** Risks (other systems call them compels). Accept/decline. The full Focus loop (earn from failure, earn from Risks, spend on Focus).
+**Teaches:** Risks (in other systems, the GM *compels* a tag). Accept/decline. The full Focus loop (earn from failure, earn from Risks, spend on Focus).
 
 **Why this matters:** The Risk is the engine of the game. If players see it as punishment, they'll resist. If they see it as "I get paid for making my character's life interesting," they'll lean in. Frame the first Risk as an exciting story fork, not a tax.
 
@@ -90,25 +90,25 @@ Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Hit each)
 
 When a character takes harm:
 
-> "You take a Hit. Write it on your sheet — Scratched, Winded, whatever fits the fiction. This Hit is a tag now. It's always true. I can offer Risks on it, and you can Focus it."
+> "You take a Hit. Write it on your sheet — Scratched, Winded, whatever fits the fiction. The Hit is focusable now. It's always true. I can offer Risks on it, and you can Focus it."
 
 When a player wants to assist:
 
 > "That's Help a Friend. Spend your turn — no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
 
-**Teaches:** Hits as tags. The single harm track. Help a Friend reaction.
+**Teaches:** Hits are focusable. The single harm track. Help a Friend reaction.
 
 ### Scene 5: The Advantage (Optional)
 
-**Goal:** Set Up. Sparks.
+**Goal:** Set Up. Marks.
 
-If the opportunity arises — terrain to exploit, a trap to prepare, a distraction to create — introduce Set Up and Sparks.
+If the opportunity arises — terrain to exploit, a trap to prepare, a distraction to create — introduce Set Up and Marks.
 
-> "You want to kick the table into him? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Pinned Behind Cover' Spark." Write it where everyone can see it. "The first time anyone Focuses this Spark, it's free. After that, 1 Focus like anything else."
+> "You want to kick the table into him? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Pinned Behind Cover' Mark." Write it where everyone can see it. "The first time anyone Focuses this Mark, it's free. After that, 1 Focus like anything else."
 
-If no player initiates this naturally, have an NPC do it — an enemy sets up an advantage, and the players see how Sparks work from the other side.
+If no player initiates this naturally, have an NPC do it — an enemy sets up an advantage, and the players see how Marks work from the other side.
 
-**Teaches:** Set Up action. Sparks as temporary tags. Free first Focus.
+**Teaches:** Set Up action. Marks as temporary focusable elements. Free first Focus.
 
 ---
 
@@ -129,10 +129,10 @@ The blueprint above engineers the right scenes. This reference is what to say th
 > "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token — you go in. Decline it and spend 1 Focus token — you push past the instinct. What do you do?"
 
 **The first Hit** — A player takes harm.
-> "You take a Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. This is now a tag. It's always true. You can focus it, and I can offer Risks on it."
+> "You take a Hit. Write it on your sheet — Scratched, Winded, Bruised, whatever fits. It's now focusable. It's always true. You can focus it, and I can offer Risks on it."
 
-**The first Spark** — A player tries to create an advantage.
-> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Spark." Write it where everyone can see it. "The first time anyone focuses this Spark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
+**The first Mark** — A player tries to create an advantage.
+> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Mark." Write it where everyone can see it. "The first time anyone focuses this Mark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
 
 **The first Power use** — A player activates a Power.
 > "Spend 1 Resource from the track your Power specifies. Your Power fires. Read the effect — that's what happens."
@@ -150,7 +150,7 @@ Track which actions you've introduced during the first session. Don't force all 
 □ Accept a Risk      — Someone accepted or declined a Risk
 □ Hit                — Someone took harm and wrote a Hit on their sheet
 □ Help a Friend      — Someone spent their turn to help an ally
-□ Set Up / Spark     — Someone created a temporary advantage (optional session 1)
+□ Set Up / Mark     — Someone created a temporary advantage (optional session 1)
 □ Use a Power        — Someone activated a Power (optional session 1)
 ```
 
@@ -165,9 +165,9 @@ Track which actions you've introduced during the first session. Don't force all 
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on your own tag): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
+> Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Facets): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
 
-**"What are the blank Edge slots for?"**
+**"What are the blank Free Facet slots for?"**
 > When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
 
 **"What happens when I run out of Focus?"**
@@ -186,6 +186,6 @@ By the end of the first session, players should understand the core loop without
 - Facets are always true and fuel the economy
 - Failure is a resource, not just a setback
 - Risks are story offers, not penalties
-- Hits are tags — harm is fiction
+- Hits are focusable — harm is fiction
 
 Everything else — Declare, Take a Risk, the 4th Hit, Concede, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.

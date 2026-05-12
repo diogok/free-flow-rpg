@@ -7,7 +7,7 @@
 - Optionally rewrite one Facet.
 - Clear remaining Hits (or per the [Tone Dial mod](mods.md#tone-dial), if your table opted in).
 - Heal the Burden if the fiction supports it.
-- Fill an empty Edge Fold slot if something emerged during play.
+- Fill an empty Free Facet slot if something emerged during play.
 
 ## Major Milestone (End of Arc)
 

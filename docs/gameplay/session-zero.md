@@ -16,7 +16,7 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 - [ ] **Focus tokens** — coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
 - [ ] **Resource tokens** — a visually distinct second type. Three colors or shapes if possible (one per Resource Track). At least 6 per player, plus extras
 - [ ] **Pencils** — one per player
-- [ ] **Scratch paper or index cards** — for World tags, Scene tags, and Sparks during play
+- [ ] **Scratch paper or index cards** — for World Facets, Scene Marks, and Marks during play
 - [ ] **This script** — or your own notes from it
 
 ---
@@ -29,7 +29,7 @@ Before you start the Phases, take a moment for a brief safety and consent check.
 
 **Concept** — What is this game about?
 
-> "Three Fold Prism is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. I'll walk you through the rules as we go — you don't need to read anything in advance."
+> "Free Flow RPG is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. I'll walk you through the rules as we go — you don't need to read anything in advance."
 
 **Aim** — What kind of experience are we going for?
 
@@ -53,7 +53,7 @@ Give everyone a moment to speak. If your group uses safety tools like the X-Card
 
 ### What to Say
 
-> "Welcome to Three Fold Prism. We're going to build a world, create characters, and start playing."
+> "Welcome to Free Flow RPG. We're going to build a world, create characters, and start playing."
 >
 > "I'll introduce the rules one at a time as we go. You don't need to read a rulebook or memorize anything. You'll learn by doing."
 
@@ -116,13 +116,13 @@ Read the skills aloud as you write them.
 
 #### Tips
 
-- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per Side, sixteen total.
+- If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per area (Physical, Mental, Social, Domain), sixteen total.
 - Default play uses **Standard** tone — Hits clear one per scene, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
 ### Step 2: Create the World Facets
 
-Prepare three index cards, sticky notes, or a shared space to write the World tags.
+Prepare three index cards, sticky notes, or a shared space to write the World Facets.
 
 #### What to Say
 
@@ -145,7 +145,7 @@ Same process. Let the table talk, then capture the answer.
 - World Facets don't need to be perfect. They're seeds, not blueprints. You'll develop them during play.
 - If a player is quiet, ask them directly: "What do you think? What would make this world feel real?"
 - Write the World Facets in clear, short phrases. "The Blight Is Spreading" is better than "There's a mysterious agricultural disease affecting the eastern provinces."
-- These World Facets will tie into the characters' World Bonds in the next Phase. Keep them visible.
+- These World Facets will tie into the characters' World Ties in the next Phase. Keep them visible.
 
 ### Transition
 
@@ -157,17 +157,17 @@ Same process. Let the table talk, then capture the answer.
 
 **Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Edge slots.
 
-This is the heart of session zero. The order is deliberate: each Facet builds on the last, and the Party Bond comes at the end of the Bonds Fold — after everyone has shared Trait, Role, Root, World Bond, and Drive — so players have enough to connect to before the Edge Fold's Trouble.
+This is the heart of session zero. The order is deliberate: each Facet builds on the last, and Party Tie comes near the end — after everyone has shared Trait, Vocation, Origin, World Tie, and Drive — so players have enough to connect to before Trouble.
 
-**Order**: Trait, Role, Root, World Bond, Drive, Party Bond, Trouble. This walks down the character sheet Fold-by-Fold (Self → Bonds → Edge).
+**Order**: Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble. This walks down the character sheet, identity first (Trait + Vocation + Origin), then connections (World Tie, Drive, Party Tie), then the hook (Trouble).
 
 ### Ground Rules
 
 > "I'm going to walk you through your Facets one at a time. I'll tell you what each one is, you'll write it on your character sheet, then read it aloud to the table. Everyone shares before we move on. This is how we learn about each other's characters."
 
-### Self: Trait
+### Trait
 
-Have each player find the **Trait** line on their character sheet (Self Fold).
+Have each player find the **Trait** line on their character sheet.
 
 #### What to Say
 
@@ -193,17 +193,17 @@ Once everyone has written, go around the table:
 - If someone picks a purely positive word like "Brave" or "Kind," don't correct them — the GM can offer Risks that turn bravery into recklessness and kindness into vulnerability.
 - Celebrate each Trait briefly. "Oh, Paranoid — I can already see the Risks I'll be offering." This sets the tone that Risks are fun, not punishment.
 
-### Self: Role
+### Vocation
 
-Move to the **Role** line on the character sheet (Self Fold).
+Move to the **Vocation** line on the character sheet.
 
 #### What to Say
 
-> "Your Role is what you do — your vocation, calling, or function. Not a class or a category, but something specific to your character."
+> "Your Vocation is what you do — your vocation, calling, or function. Not a class or a category, but something specific to your character."
 >
 > "Examples: Shield-Bearer. Hacker. Con Artist. Wandering Herbalist. Ship's Engineer. Disgraced Noble."
 >
-> "Your Role says something about your competence. If your Role is Hacker, nobody questions whether you know your way around a network."
+> "Your Vocation says something about your competence. If your Vocation is Hacker, nobody questions whether you know your way around a network."
 
 #### What to Wait For
 
@@ -213,39 +213,39 @@ Same rhythm. Write, then share aloud. Together with the Trait, characters start 
 
 #### Tips
 
-- Roles should feel specific. "Warrior" works but "Shield-Bearer" or "Blade Dancer" tells a better story.
-- If two players pick similar Roles, that's fine — or even great. Two healers who disagree on methods is a story.
+- Vocations should feel specific. "Warrior" works but "Shield-Bearer" or "Blade Dancer" tells a better story.
+- If two players pick similar Vocations, that's fine — or even great. Two healers who disagree on methods is a story.
 
-### Self: Root
+### Origin
 
-Move to the **Root** line (Self Fold).
+Move to the **Origin** line.
 
 #### What to Say
 
-> "Your Root is where you come from or what shaped you. It grounds you in the world we just built."
+> "Your Origin is where you come from or what shaped you. It grounds you in the world we just built."
 >
 > "Examples: Of the Thornwall Marches. From the Stacks. Raised by the Iron Covenant. Survivor of the Burning."
 >
-> "Look at the World Facets on the table. Your Root can connect to them — or deliberately contrast with them. Maybe you're from the Place Everyone Knows. Maybe you're from somewhere nobody's heard of."
+> "Look at the World Facets on the table. Your Origin can connect to them — or deliberately contrast with them. Maybe you're from the Place Everyone Knows. Maybe you're from somewhere nobody's heard of."
 
 #### What to Wait For
 
-Sharing Roots often sparks conversation. Players start connecting their backstories. Encourage it, but keep it brief — the other Facets will do more work soon.
+Sharing Origins often sparks conversation. Players start connecting their backstories. Encourage it, but keep it brief — the other Facets will do more work soon.
 
 #### Tips
 
-- The Self Fold now reads as a single identity: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
-  > "Notice how your three Self Fold Facets read together like a title. But each one is separate — each one can be focused independently, and the GM can offer a Risk on each one separately."
+- Your three identity Facets now read as a single phrase: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
+  > "Notice how Trait, Vocation, and Origin read together like a title. But each one is separate — each can be focused independently, and the GM can offer a Risk on each one separately."
 - This is a good moment to briefly reinforce what Facets do:
-  > "Remember: Facets are always true. If your Root says you're from the Thornwall Marches, that's a fact — people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
+  > "Remember: Facets are always true. If your Origin says you're from the Thornwall Marches, that's a fact — people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
 
-### Bonds: World
+### World Tie
 
-Move to the **World Bond** line (Bonds Fold).
+Move to the **World Tie** line.
 
 #### What to Say
 
-> "Now we're moving to the Bonds Fold — your connections. Your World Bond ties you to someone or something in the world. Look at the World Facets we created: the place, the faction, the threat. Pick one, or pick something else that exists in this world."
+> "Now your connections. Your World Tie ties you to someone or something in the world. Look at the World Facets we created: the place, the faction, the threat. Pick one, or pick something else that exists in this world."
 >
 > "Write it as a name or faction, then a feeling. Two parts."
 >
@@ -257,13 +257,13 @@ Give players room here. They're making a choice about how their character fits i
 
 #### Tips
 
-- Encourage connections to the World Facets the group just created. If someone writes a World Bond to the Faction That Matters, that faction is immediately more real.
+- Encourage connections to the World Facets the group just created. If someone writes a World Tie to the Faction That Matters, that faction is immediately more real.
 - The "feeling" half is the important part for play. It's what the GM offers Risks on. "The Iron Covenant" is a fact. "Grudging Respect" is a story hook.
-- If a player creates a new NPC or faction for their World Bond, write it down. You just got free world-building.
+- If a player creates a new NPC or faction for their World Tie, write it down. You just got free world-building.
 
-### Bonds: Drive
+### Drive
 
-Move to the **Drive** line (Bonds Fold).
+Move to the **Drive** line.
 
 #### What to Say
 
@@ -283,13 +283,13 @@ Drives often align with or respond to the World Facets. If the Threat is "The Bl
 - If a Drive is too vague ("Be a hero"), nudge toward specificity: "A hero how? What does that look like? What's the first step?"
 - If a Drive is too narrow ("Buy a new sword"), it might resolve in one scene. Suggest something with more legs.
 
-### Bonds: Party
+### Party Tie
 
-This closes out the Bonds Fold. Now move to the **Party Bond** line.
+Now move to the **Party Tie** line.
 
 #### What to Say
 
-> "Your Party Bond connects you to another player's character. Look around the table. You've heard everyone's Trait, Role, Root, World Bond, and Drive. You know who these people are — now pick one and tell us how your character feels about them."
+> "Your Party Tie connects you to another player's character. Look around the table. You've heard everyone's Trait, Vocation, Origin, World Tie, and Drive. You know who these people are — now pick one and tell us how your character feels about them."
 >
 > "Write their name and one feeling. Two parts."
 >
@@ -305,18 +305,18 @@ This is often the most fun step. Players laugh, point at each other, negotiate. 
 
 #### Tips
 
-- Party Bonds create instant PC-to-PC dynamics. The first scene of play will feel richer because of them.
+- Party Ties create instant PC-to-PC dynamics. The first scene of play will feel richer because of them.
 - If two players bond to each other, that's great — a mutual connection is twice as useful.
 - If one player character has no bonds pointing at them, gently suggest someone redirect. Everyone should be connected.
 - **Connections form a web, not a list.** The strongest tables have bonds that reference each other's Traits and Troubles: "Marcus : He reminds me of someone I failed" uses the other character's identity as raw material. If three players form a triangle (A→B, B→C, C→A), every scene has at least one bond in play. Encourage players to look at what's already been written and build their bond from it.
 
-### Edge: Trouble
+### Trouble
 
-Move to the **Trouble** line (Edge Fold). This is the last Facet of session zero — the other two Edge slots stay blank for play.
+Move to the **Trouble** line. This is the last Facet of session zero — the two Free Facet slots stay blank for play.
 
 #### What to Say
 
-> "Now for the Edge Fold. Your Trouble is what keeps getting you into problems. It's the thing about you that makes life harder — and the game more interesting. It's also the last thing you'll write today — the other two Edge slots you'll fill during play."
+> "Now for Trouble. It's what keeps getting you into problems — the thing about you that makes life harder, and the game more interesting. It's also the last thing you'll write today — the two Free Facet slots fill during play."
 >
 > "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
 >
@@ -331,15 +331,15 @@ Some players write Trouble easily — they already know their character's flaw. 
 #### Tips
 
 - Good Troubles have a clear trigger. "I have a dark past" is hard to use. "I can't walk away from someone in need" fires every session.
-- Trouble is the only Edge Fold Facet required at session zero. Emphasize this — the other two slots are intentionally blank.
+- Trouble is the only required emergent-side Facet at session zero. Emphasize this — the two Free Facet slots are intentionally blank.
 
 ### The Blank Slots
 
-Point out the two **Free Facet** lines on the character sheet (Edge Fold).
+Point out the two **Free Facet** lines on the character sheet.
 
 #### What to Say
 
-> "These last two spots in your Edge Fold stay blank for now. These are your Free Facet slots. During play, when you discover something about your character — a signature item, a catchphrase, a secret, a reputation — you write it here and it's immediately a Facet."
+> "These last two Facet spots stay blank for now. These are your Free Facet slots. During play, when you discover something about your character — a signature item, a catchphrase, a secret, a reputation — you write it here and it's immediately a Facet."
 >
 > "Don't worry about your character being 'incomplete.' Seven Facets is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
 
@@ -349,12 +349,12 @@ Point out the two **Free Facet** lines on the character sheet (Edge Fold).
 
 ### Character Sheet Check
 
-At this point, each player's character sheet should have nine Facets arranged in three Folds:
+At this point, each player's character sheet should have seven Facets written and two blank Free Facet slots:
 
 ```
-SELF FOLD:   [Trait]       [Role]        [Root]
-BONDS FOLD:  [World Bond]  [Drive]       [Party Bond]
-EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
+IDENTITY:     [Trait]       [Vocation]      [Origin]
+CONNECTIONS:  [World Tie]   [Drive]         [Party Tie]
+EMERGENT:     [Trouble]     [___blank___]   [___blank___]
 ```
 
 ### Transition
@@ -415,7 +415,7 @@ Give some example effects:
 >
 > "**Swap a skill**: 'When I sense magic, I use Arcane instead of Perception.' Apply your strong skill where a weak one normally goes."
 >
-> "**Set up a Spark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Spark.' No roll needed — the Spark just happens. First focus is free for anyone."
+> "**Set up a Mark automatically**: 'When I pin them down with suppressing fire, I set up a Pinned Down Mark.' No roll needed — the Mark just happens. First focus is free for anyone."
 >
 > "**Custom**: 'When I touch a lock, I can open it without tools.' Anything that makes sense for your character — including signature gear that does something on demand, like a flaming sword or featherfall cloak. Discuss it with me."
 
@@ -430,8 +430,8 @@ Players want to get Powers right — let them. This is the step worth lingering 
 - The trigger should be specific enough to not apply to every roll, but broad enough to come up regularly. "When I fight" is too broad. "When I fight left-handed at dawn" is too narrow. "When I defend an ally" is just right.
 - Powers are also Facets. Mention this:
   > "Your Powers are Facets, which means two things. One, the GM can offer a Risk on them — your 'Shield Wall' Power means you're so focused on defense that you might miss a flanker. Two, you can focus them like any Facet — spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
-- If a player is stuck, suggest they look at their Trait, Role, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
-- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Role and skills — don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play — focusable and compellable, but no activated effect. Only gear with an activated special effect — a flaming sword, a warding shield, a featherfall cloak — goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
+- If a player is stuck, suggest they look at their Trait, Vocation, and skills. A Stubborn Shield-Bearer with Fight +3 might have "When I plant my feet and refuse to move, I get +2 to resist being pushed or moved." Powers should feel like extensions of who the character already is.
+- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills — don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play — focusable and pressable, but no activated effect. Only gear with an activated special effect — a flaming sword, a warding shield, a featherfall cloak — goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
 ### Step 3: Take Tokens
@@ -451,11 +451,11 @@ Players want to get Powers right — let them. This is the step worth lingering 
 Each player's character sheet should now be complete:
 
 ```
-SELF FOLD:   [Trait]       [Role]        [Root]
-BONDS FOLD:  [World Bond]  [Drive]       [Party Bond]
-EDGE FOLD:   [Trouble]     [___blank___] [___blank___]
-SKILLS:      [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  [+0]  [+0]  [+0]
-POWERS:      [Power 1]     [Power 2]
+IDENTITY:     [Trait]       [Vocation]      [Origin]
+CONNECTIONS:  [World Tie]   [Drive]         [Party Tie]
+EMERGENT:     [Trouble]     [___blank___]   [___blank___]
+SKILLS:       [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  [+0]  [+0]  [+0]
+POWERS:       [Power 1]     [Power 2]
 
 Focus: ooo (3 tokens)    Power: ooo (3 tokens)
 ```
@@ -476,8 +476,8 @@ Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starti
 |-------|--------------|
 | CATS | Safety, consent, expectations |
 | World — The Rules | Explain the core roll |
-| World — The World | Pick genre, name 16 skills, set tone, create 3 World tags |
-| Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Edge slots |
+| World — The World | Pick genre, name 16 skills, set tone, create 3 World Facets |
+| Character — The Characters | Guide 7 Facets one at a time, leave 2 blank Free Facet slots |
 | Character — The Powers | Assign skill array, write 2 Powers, name Resource Tracks, take tokens |
 
 When the table is ready to play, continue with **[Session One](session-one.md)** — it picks up at the opening scene and carries teaching through the rest of play.
@@ -490,12 +490,12 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system — they just don't realize they learned it.
 
-**The blanks are a feature.** Two blank Edge Fold slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, sixteen skills, and two Powers is a full starting character. The blanks are room to grow.
+**The blanks are a feature.** Two blank Free Facet slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, sixteen skills, and two Powers is a full starting character. The blanks are room to grow.
 
-**Offer Risks early, offer Risks often.** The Focus economy depends on Risks (other systems call them compels). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on the Scene tag. Every Risk is an offer: "Something interesting happens, and you get paid."
+**Offer Risks early, offer Risks often.** The Focus economy depends on Risks (in other systems, the GM *compels* a tag). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on a Scene Mark. Every Risk is an offer: "Something interesting happens, and you get paid."
 
-**Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Bond of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
+**Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Tie of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
 
-**The Party Bond closes out the Bonds Fold.** By the time players write it, they've heard everyone's Trait, Role, Root, World Bond, and Drive — enough raw material to form a specific connection rather than a generic one. ("Marcus : He reminds me of someone I failed.") Then Trouble lands in the Edge Fold and the sheet is done.
+**The Party Tie closes out the connection block.** By the time players write it, they've heard everyone's Trait, Vocation, Origin, World Tie, and Drive — enough raw material to form a specific connection rather than a generic one. ("Marcus : He reminds me of someone I failed.") Then Trouble lands and the sheet is done.
 
 **Have fun.** Session zero is collaborative creation. The table is building something together. If people are laughing, arguing about the world, and getting excited about their characters, you're doing it right. The rules will come. The story will come. Start with the people.

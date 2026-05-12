@@ -1,18 +1,18 @@
 # Social & Mental Encounters
 
-> The game has four Sides of skills and three flavors of harm. Use them all.
+> The game has four areas of skills and three flavors of harm. Use them all.
 
 ---
 
 ## Why This Matters
 
-Three Fold Prism has four Sides -- Physical, Mental, Social, Domain -- and a single Hit track of three slots. Every Hit gets named for the kind of harm it was: a sword wound writes "Bleeding," a psychic assault writes "Shaken," a public humiliation writes "Doubted." The Side tells you how the harm lands, even though all Hits share the same track. If you only deal Physical harm, you're leaving most of the fiction untouched.
+Free Flow RPG has four areas -- Physical, Mental, Social, Domain -- and a single Hit track of three slots. Every Hit gets named for the kind of harm it was: a sword wound writes "Bleeding," a psychic assault writes "Shaken," a public humiliation writes "Doubted." The area tells you how the harm lands, even though all Hits share the same track. If you only deal Physical harm, you're leaving most of the fiction untouched.
 
 Worse, characters with Social and Mental skills feel irrelevant. The diplomat who took Charm +4 and Deception +3 never gets to shine if every threat is a sword. The investigator who built around Perception and Lore watches the fighters roll while they wait for a clue to show up.
 
 A Talker NPC is mechanically as dangerous as a Hitter. Three Facets, +4/+3, 2 Focus -- they're focusing almost every Social roll. They offer Risks on player Facets. They deal Social Hits that fill the same track as Physical ones. A merchant prince who publicly humiliates a character can push them toward the 4th Hit just as surely as an assassin with a knife.
 
-Use all four Sides. That's what they're for.
+Use all four areas. That's what they're for.
 
 ---
 
@@ -53,25 +53,25 @@ Social Hits describe what happened to the character's standing, composure, or re
 | Caught in a public lie | "Exposed" | Risk it when credibility matters. Focus it when the character has nothing left to lose. |
 | Lost a debate in front of a crowd | "Dismissed" | Risk it when the character tries to speak up. Focus it when proving the crowd wrong. |
 
-### Social Sparks
+### Social Marks
 
-Sparks in social scenes work exactly like Sparks in combat -- temporary tags that anyone can focus (first focus free, then 1 Focus each).
+Marks in social scenes work exactly like Marks in combat -- temporary tags that anyone can focus (first focus free, then 1 Focus each).
 
-Good social Sparks: "Flustered," "Impressed," "Off-Balance," "The Crowd Is On Your Side," "Caught in a Contradiction," "Charmed," "Rattled," "Speechless," "Building Momentum."
+Good social Marks: "Flustered," "Impressed," "Off-Balance," "The Crowd Is On Your area," "Caught in a Contradiction," "Charmed," "Rattled," "Speechless," "Building Momentum."
 
-Create social Sparks with Set Up actions. A character who successfully sizes up the Talker before the negotiation begins might create a "I Know Their Weakness" Spark. An ally who makes a well-timed joke might create "The Room Is Laughing" for the diplomat to focus.
+Create social Marks with Set Up actions. A character who successfully sizes up the Talker before the negotiation begins might create a "I Know Their Weakness" Mark. An ally who makes a well-timed joke might create "The Room Is Laughing" for the diplomat to focus.
 
-### Scene Tags for Social Scenes
+### Scene Marks for Social Scenes
 
-Social scenes need Scene tags just as much as combat does. The environment of a social encounter shapes it.
+Social scenes need Scene Marks just as much as combat does. The environment of a social encounter shapes it.
 
-| Setting | Scene Tag | How It Plays |
+| Setting | Scene Mark | How It Plays |
 |---------|-----------|-------------|
 | Throne room | "All Eyes on the Newcomer" | Risk it for performance anxiety. Focus it for dramatic presence. |
 | Royal court | "The King Is Watching" | Risk it for high stakes. Focus it for an appeal to authority. |
-| Packed ballroom | "Crowded Ballroom" | Focus it to disappear into the crowd. Compel it for unwanted eavesdroppers. |
-| Private meeting | "Private Chamber -- No Witnesses" | Focus it for speaking freely. Compel it for no one to hear you scream. |
-| Seedy tavern | "Nobody Here Wants Trouble" | Focus it to keep things civil. Compel it when the mood shifts. |
+| Packed ballroom | "Crowded Ballroom" | Focus it to disappear into the crowd. Press it for unwanted eavesdroppers. |
+| Private meeting | "Private Chamber -- No Witnesses" | Focus it for speaking freely. Press it for no one to hear you scream. |
+| Seedy tavern | "Nobody Here Wants Trouble" | Focus it to keep things civil. Press it when the mood shifts. |
 | Open market | "A Hundred Ears" | Risk it for secrets being overheard. Focus it to spread a rumor fast. |
 
 ### Example: Negotiation with a Talker
@@ -79,7 +79,7 @@ Social scenes need Scene tags just as much as combat does. The environment of a 
 **Setup.** The party needs trade rights through the Gilded Straits. They're meeting Merchant Prince Casimir -- a Talker NPC (3 Facets: "Silver Tongue," "Knows Your Price," "The Straits Are Mine"; +4 Charm, +3 Deception; 1 Power; 2 Focus).
 
 
-The GM places a Scene tag: **"His Palace, His Rules."**
+The GM places a Scene Mark: **"His Palace, His Rules."**
 
 **Opening.** The diplomat, Sable (Charm +3, Trait: "Disarming Honesty"), makes her case. She rolls 2D6 + 3 vs. difficulty 9. She gets a 10 -- success. The merchant prince listens, nods, and names a price that's too high.
 
@@ -87,9 +87,9 @@ The GM places a Scene tag: **"His Palace, His Rules."**
 
 **The Social Hit.** Sable pushes back on the price. She rolls again -- 2D6 + 3 vs. difficulty 9. She gets a 7. Failure. Casimir smiles and says, "You come to my home, eat my food, and insult me with this offer?" His words carry weight. The courtiers murmur. Sable takes a Social Hit: **"Outmaneuvered."**
 
-**Focusing a Spark.** Kael's wager creates chaos -- he wins the bet, and the court erupts in surprised laughter. The GM allows this as a Spark: **"The Prince Lost a Bet."** Sable focuses it on her next roll (free first focus): "While Casimir is off-balance from losing to Kael, I press the real terms." She rolls 2D6 + 3 + 1D6 (focus) vs. 9. She gets a 14 -- a clean success with five points to spare. Casimir, rattled by the laughter, agrees to terms better than the party hoped for.
+**Focusing a Mark.** Kael's wager creates chaos -- he wins the bet, and the court erupts in surprised laughter. The GM allows this as a Mark: **"The Prince Lost a Bet."** Sable focuses it on her next roll (free first focus): "While Casimir is off-balance from losing to Kael, I press the real terms." She rolls 2D6 + 3 + 1D6 (focus) vs. 9. She gets a 14 -- a clean success with five points to spare. Casimir, rattled by the laughter, agrees to terms better than the party hoped for.
 
-**Focus flow.** Kael earned 1 Focus from the Risk on his Trouble. Sable spent nothing on the Spark focus (first use is free). The merchant prince spent 1 Focus focusing "Silver Tongue" on his winning roll against Sable. The economy moved. The scene felt like a fight -- because it was one.
+**Focus flow.** Kael earned 1 Focus from the Risk on his Trouble. Sable spent nothing on the Mark focus (first use is free). The merchant prince spent 1 Focus focusing "Silver Tongue" on his winning roll against Sable. The economy moved. The scene felt like a fight -- because it was one.
 
 ---
 
@@ -125,44 +125,44 @@ This is one of the most powerful tools in the GM's kit. A character with the Hit
 
 **Offer a Risk on the deception later.** "Your Hit says you trust the Vizier. He's asking you to open the gate. Every instinct says to obey your trusted advisor. Accept the Risk?" This is devastating because the player chose to trust -- or rather, the player's character was forced to trust by a lie they couldn't detect. The Risk gives the player agency over the consequences.
 
-**Uncovering deception clears the Hit.** When the character learns the truth, the "Deceived" Hit clears. But the fallout might create a new Hit -- "Betrayed" on the Social Side, or "I Was a Fool" on the Mental Side. One truth revealed can cascade into new harm.
+**Uncovering deception clears the Hit.** When the character learns the truth, the "Deceived" Hit clears. But the fallout might create a new Hit -- "Betrayed" on the Social area, or "I Was a Fool" on the Mental area. One truth revealed can cascade into new harm.
 
-### Mental Sparks
+### Mental Marks
 
-Mental Sparks reflect the state of a character's mind or the group's understanding of a situation.
+Mental Marks reflect the state of a character's mind or the group's understanding of a situation.
 
-Good mental Sparks: "The Pieces Are Falling Into Place," "Distracted," "On Edge," "I've Seen This Pattern Before," "Hyper-Focused," "Dread," "A Theory Takes Shape," "Clarity."
+Good mental Marks: "The Pieces Are Falling Into Place," "Distracted," "On Edge," "I've Seen This Pattern Before," "Hyper-Focused," "Dread," "A Theory Takes Shape," "Clarity."
 
-These work like any Spark. "The Pieces Are Falling Into Place" can be focused on an Investigation roll (the first clue helps interpret the second). "Distracted" can be focused against a character by an NPC (they're not paying attention, exploit it). "On Edge" can be focused by the character for heightened awareness or have a Risk offered on it for paranoid overreaction.
+These work like any Mark. "The Pieces Are Falling Into Place" can be focused on an Investigation roll (the first clue helps interpret the second). "Distracted" can be focused against a character by an NPC (they're not paying attention, exploit it). "On Edge" can be focused by the character for heightened awareness or have a Risk offered on it for paranoid overreaction.
 
-### Scene Tags for Mental Scenes
+### Scene Marks for Mental Scenes
 
-Mental encounters are driven by atmosphere. Scene tags set the mood and give everyone something to interact with.
+Mental encounters are driven by atmosphere. Scene Marks set the mood and give everyone something to interact with.
 
-| Setting | Scene Tag | How It Plays |
+| Setting | Scene Mark | How It Plays |
 |---------|-----------|-------------|
-| Crime scene | "Something Is Wrong Here" | Focus it to justify a hunch. Compel it for creeping unease. |
-| Empty hallway | "The Silence Is Deafening" | Focus it to hear the faintest sound. Compel it for nerves fraying. |
-| Flickering power | "Flickering Lights" | Focus it for glimpses of movement. Compel it for disorientation. |
-| Strange environment | "The Smell of Ozone" | Focus it to identify the source. Compel it for nausea or headaches. |
-| Ancient library | "Dust on Everything" | Focus it to see what's been recently disturbed. Compel it for deteriorating documents. |
-| Ritual site | "The Air Hums with Power" | Focus it for magical sensitivity. Compel it for interference with concentration. |
+| Crime scene | "Something Is Wrong Here" | Focus it to justify a hunch. Press it for creeping unease. |
+| Empty hallway | "The Silence Is Deafening" | Focus it to hear the faintest sound. Press it for nerves fraying. |
+| Flickering power | "Flickering Lights" | Focus it for glimpses of movement. Press it for disorientation. |
+| Strange environment | "The Smell of Ozone" | Focus it to identify the source. Press it for nausea or headaches. |
+| Ancient library | "Dust on Everything" | Focus it to see what's been recently disturbed. Press it for deteriorating documents. |
+| Ritual site | "The Air Hums with Power" | Focus it for magical sensitivity. Press it for interference with concentration. |
 
 ### Example: Horror Investigation
 
-**Setup.** The party enters an abandoned mining outpost. Two miners were found dead with expressions of absolute terror on their faces. The GM places a Scene tag: **"Something Is Wrong Here."**
+**Setup.** The party enters an abandoned mining outpost. Two miners were found dead with expressions of absolute terror on their faces. The GM places a Scene Mark: **"Something Is Wrong Here."**
 
 **Perception.** Ren (Perception +3) surveys the scene. She rolls 2D6 + 3 vs. 9. She gets an 11. The GM describes: "The bodies are untouched -- no wounds, no poison, no sign of struggle. But the mirrors in the barracks are all shattered. Every single one. And the glass is on the wrong side -- they were broken from inside the mirror."
 
 **The Mental Hit.** Ren looks into a shard of mirror glass. She sees her own reflection -- but it blinks a half-second late. That's not a roll. That's the horror happening. Ren takes a Mental Hit: **"I Saw It Move."**
 
-**The Declare.** Voss (Lore +3, Root: "Scholar of Forgotten Things") spends 1 Focus to Declare: "My Root is Scholar of Forgotten Things. I've read about this -- mirror-bound entities from the Second Silence. There's a record of how to contain them." The GM accepts the Declare. Voss now knows the entity is real and has a starting point for dealing with it. The Declare doesn't solve the problem, but it establishes a fictional truth the party can act on.
+**The Declare.** Voss (Lore +3, Origin: "Scholar of Forgotten Things") spends 1 Focus to Declare: "My Origin is Scholar of Forgotten Things. I've read about this -- mirror-bound entities from the Second Silence. There's a record of how to contain them." The GM accepts the Declare. Voss now knows the entity is real and has a starting point for dealing with it. The Declare doesn't solve the problem, but it establishes a fictional truth the party can act on.
 
-**Building tension.** The GM creates a Spark: **"It Knows We're Here."** The lights in the barracks flicker. Footsteps echo from the sealed mine shaft -- footsteps that match the rhythm of Ren's own stride. The Spark is on the table. The entity can focus it. The players can focus it. The dread is shared.
+**Building tension.** The GM creates a Mark: **"It Knows We're Here."** The lights in the barracks flicker. Footsteps echo from the sealed mine shaft -- footsteps that match the rhythm of Ren's own stride. The Mark is on the table. The entity can focus it. The players can focus it. The dread is shared.
 
 **Escalation.** Voss investigates the foreman's journal (Investigation +2, vs. 9). He rolls a 7 -- failure. The GM doesn't stall the scene: "You find the journal. The last entry describes 'the other shift' -- miners who appear in the mirrors and work alongside the real crew. The foreman thought it was amusing until one of the mirror-miners stepped out." Voss gains 1 Focus for the failure. The information is incomplete -- he doesn't know how the entity is bound or how to stop it -- but the story moves forward.
 
-The scene is now loaded: a Mental Hit on Ren, a declared clue from Voss, a Spark the entity controls, and a Scene tag everyone can interact with. No swords drawn. No Physical harm. Pure Mental tension.
+The scene is now loaded: a Mental Hit on Ren, a declared clue from Voss, a Mark the entity controls, and a Scene Mark everyone can interact with. No swords drawn. No Physical harm. Pure Mental tension.
 
 ---
 
@@ -180,7 +180,7 @@ The party's ally is accused of treason. The characters must defend them before t
 | 2 | Withstand cross-examination. The Crown's advocate is sharp and knows your weaknesses. | Command or Resolve | 9 |
 | 3 | Deliver the closing argument. The court is watching. This is your last chance to sway them. | Charm or Command | 12 |
 
-The difficulty 12 closing argument is deliberate -- the final stage should be the hardest. A character who focused earlier Sparks ("The Evidence Is Compelling," created in Stage 1) can bring them to bear here.
+The difficulty 12 closing argument is deliberate -- the final stage should be the hardest. A character who focused earlier Marks ("The Evidence Is Pressling," created in Stage 1) can bring them to bear here.
 
 Social Hits from failure: "Credibility Questioned" (Stage 1), "Rattled Under Pressure" (Stage 2), "The Court Has Doubts" (Stage 3).
 
@@ -208,16 +208,16 @@ The party attempts a dangerous magical ritual to seal a breach between worlds.
 | 2 | Maintain concentration. The breach fights back. Whispers claw at your focus. The ground shakes. | Arcane or Resolve | 12 |
 | 3 | Direct the energy. The seal is forming, but it needs to be guided into place. Force of will. | Arcane or Faith | 9 |
 
-Stage 2 is the crisis point at difficulty 12 -- the breach resists, and maintaining concentration while reality warps around you is genuinely hard. Mental Hits from failure here are brutal: "The Whispers Won't Stop," "I Saw What's on the Other Side."
+Stage 2 is the crisis point at difficulty 12 -- the breach resists, and maintaining concentration while reality warps around you is genuinely hard. Mental Hits from failure here are brutal: "The Whispers Won't Stop," "I Saw What's on the Other area."
 
 If the party succeeds at a cost, the seal holds -- but something came through before it closed. Or the ritual left a mark on the caster: a Mental Burden, "Touched by the Void."
 
 ---
 
-## Mixing Sides in a Single Scene
+## Mixing areas in a Single Scene
 
-The most memorable encounters cross Sides. A fight in a throne room might deal Physical Hits from the guards and Social Hits from the king's condemnation. A horror investigation might deal Mental Hits from the revelations and Physical Hits from the collapsing building.
+The most memorable encounters cross areas. A fight in a throne room might deal Physical Hits from the guards and Social Hits from the king's condemnation. A horror investigation might deal Mental Hits from the revelations and Physical Hits from the collapsing building.
 
-When you mix Sides, track harm on the correct Side for each source. A character can be one Hit away from the 4th Hit on Mental, fresh on Physical, and carrying a Social Hit from last session -- all at the same time. This is the system working as intended. Three independent harm tracks mean three independent pressure points.
+When you mix areas, track harm on the correct area for each source. A character can be one Hit away from the 4th Hit on Mental, fresh on Physical, and carrying a Social Hit from last session -- all at the same time. This is the system working as intended. Three independent harm tracks mean three independent pressure points.
 
 The Talker who fights alongside a Hitter is a terrifying combination. The Hitter deals Physical Hits. The Talker deals Social Hits. The party has to defend on two fronts with different skills. That's a fight worth remembering.

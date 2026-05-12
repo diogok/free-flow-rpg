@@ -40,16 +40,16 @@ Combat is a last resort. When it happens, it's terrifying. Characters are fragil
 
 ## Three Sides of Harm
 
-By default, harm fills a single track of three Hits and one Burden. This mod splits it into three independent harm tracks — one for each Side (Physical, Mental, Social).
+By default, harm fills a single track of three Hits and one Burden. This mod splits it into three independent harm tracks — one for each area: **Physical**, **Mental**, **Social**.
 
-- Each Side has its own Hit slots (split the five across three Sides as your table prefers — e.g., 2/2/1 or 3/3/3).
-- Each Side has its own Burden slot, so up to three Burdens total.
-- The 4th Hit triggers per Side: a 4th Hit on Mental triggers it for Mental specifically; Physical and Social are untouched.
-- Going **out** in a Side means losing that Side's capabilities while keeping the other two — a Physical-out character can still talk and think; a Social-out character can still fight; a Mental-out character can still throw a punch.
+- Each area has its own Hit slots (split the five across the three areas as your table prefers — e.g., 2/2/1 or 3/3/3).
+- Each area has its own Burden slot, so up to three Burdens total.
+- The 4th Hit triggers per area: a 4th Hit on Mental triggers it for Mental specifically; Physical and Social are untouched.
+- Going **out** in an area means losing that area's capabilities while keeping the other two — a Physical-out character can still talk and think; a Social-out character can still fight; a Mental-out character can still throw a punch.
 
-This mod adds tracking and creates richer asymmetric situations. Pick it for tables that want each Side to be its own pressure point — the diplomat who's mentally sharp but socially ruined; the warrior who's bleeding but fierce.
+This mod adds tracking and creates richer asymmetric situations. Pick it for tables that want each area to be its own pressure point — the diplomat who's mentally sharp but socially ruined; the warrior who's bleeding but fierce.
 
-The Sides themselves still exist in default play: they organize the sixteen skills, they describe what kind of harm a Hit is (Bleeding vs. Doubted), and they shape compels. This mod is what changes when *tracking* harm by Side rather than pooling it.
+The areas themselves still exist in default play: they organize the sixteen skills, they describe what kind of harm a Hit is (Bleeding vs. Doubted), and they shape Presses. This mod is what changes when *tracking* harm by area rather than pooling it.
 
 ---
 
@@ -111,8 +111,8 @@ Rituals cost 1 Resource per stage. Assistants can contribute their own Resources
 A caster can push a Power beyond its written effect by accepting additional cost:
 
 - Spend **1 extra Resource** beyond the Power's normal cost.
-- The GM imposes a complication: a Hit, a scene-long negative Spark ("Arcane Backlash"), or a narrative consequence (the magic attracts attention, the environment is damaged).
+- The GM imposes a complication: a Hit, a scene-long negative Mark ("Arcane Backlash"), or a narrative consequence (the magic attracts attention, the environment is damaged).
 
-The enhanced effect should be negotiated at the table. Reasonable enhancements: the Power affects an additional target, the duration extends to the full scene, the effect is stronger (an extra Hit of damage, a Spark that is harder to remove). Unreasonable enhancements: effects that bypass entire encounters or negate a Boss's abilities outright.
+The enhanced effect should be negotiated at the table. Reasonable enhancements: the Power affects an additional target, the duration extends to the full scene, the effect is stronger (an extra Hit of damage, a Mark that is harder to remove). Unreasonable enhancements: effects that bypass entire encounters or negate a Boss's abilities outright.
 
 Overcasting is always a negotiation, not an automatic upgrade. The GM sets the complication to match the scope of the enhancement.

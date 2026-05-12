@@ -1,6 +1,6 @@
 # World Facet Seeds
 
-During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. These are tags -- always true, focusable, and the GM can offer Risks on them. Write them where everyone can see them, reminding everyone what the world looks like.
+During the World phase, the table creates three World Facets: a Place, a Faction, and a Threat. They're always true, focusable, and the GM can offer Risks on them. Write them where everyone can see them, reminding everyone what the world looks like.
 
 Below are three complete sets, each evoking a different flavor of modern horror. Pick a set, mix and match between sets, or use them as starting points and change everything. The horror should feel specific to your table.
 
@@ -26,10 +26,10 @@ Below are three complete sets, each evoking a different flavor of modern horror.
 
 ### Threat
 
-**The Trees Are Growing Back** -- The old-growth forest outside Ridgeline was clear-cut in the 1960s. It grew back in ten years. It was cleared again in 1978. It grew back in three. Nobody has tried since. The tree line has been advancing toward town at approximately four inches per year for the past decade. Last month, it moved six feet overnight. Root systems have been found under the foundations of houses on the eastern edge of town. The roots go deeper than any arborist can explain. Whatever is in the forest is patient. It has been patient for a very long time. And it's done waiting.
+**The Trees Are Growing Back** -- The old-growth forest outside Ridgeline was clear-cut in the 1960s. It grew back in ten years. It was cleared again in 1978. It grew back in three. Nobody has tried since. The tree line has been advancing toward town at approximately four inches per year for the past decade. Last month, it moved six feet overnight. Origin systems have been found under the foundations of houses on the eastern edge of town. The roots go deeper than any arborist can explain. Whatever is in the forest is patient. It has been patient for a very long time. And it's done waiting.
 
 *Focus it for: the forest as shelter or cover, ancient knowledge preserved in the growth rings, following root systems to find hidden spaces underground.*
-*Risk it for: the forest doesn't want you to leave -- paths close behind you, landmarks shift. Root systems damage equipment or block exits. A character who sleeps near the tree line dreams of being underground, and the dream feels less like a dream each time.*
+*Risk it for: the forest doesn't want you to leave -- paths close behind you, landmarks shift. Origin systems damage equipment or block exits. A character who sleeps near the tree line dreams of being underground, and the dream feels less like a dream each time.*
 
 ---
 

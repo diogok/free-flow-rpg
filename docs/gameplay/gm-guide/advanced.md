@@ -8,7 +8,7 @@ The Power template is "When I \_\_\_, I can \_\_\_." That's broad by design. Whe
 
 **Is the trigger specific enough?** It should come up regularly but not every roll. "When I fight" is too broad — it applies to every combat roll. "When I defend an ally adjacent to me" is good — it's specific but common. "When I fight left-handed at dawn" is too narrow — it will almost never trigger.
 
-**Is the effect comparable to the standard options?** The benchmarks are: +2 to a skill, swap a skill, or automatically create a Spark. A custom effect should be roughly as powerful as these. "When I touch a lock, I can open it without tools" is perfect — it's a specific, useful ability that bypasses a roll in a narrow circumstance. "When I look at someone, I can read all their thoughts" is too strong — it bypasses entire social encounters.
+**Is the effect comparable to the standard options?** The benchmarks are: +2 to a skill, swap a skill, or automatically create a Mark. A custom effect should be roughly as powerful as these. "When I touch a lock, I can open it without tools" is perfect — it's a specific, useful ability that bypasses a roll in a narrow circumstance. "When I look at someone, I can read all their thoughts" is too strong — it bypasses entire social encounters.
 
 When in doubt, say yes and adjust later. Powers can be rewritten between sessions. It's better to let a player try something fun and dial it back than to reject ideas at the table.
 
@@ -18,13 +18,13 @@ Powers create two kinds of impact, and the distinction matters.
 
 **Narrative permission**: The Power's existence means the character can do something others can't, even without spending Power. A character with a "When I speak to animals, they understand me" Power can always attempt to communicate with animals. The Power grants the permission; the Power buys the guaranteed success.
 
-**Mechanical effect**: The +2, the skill swap, the automatic Spark — these are what the Power buys. Without spending Power, the Power still grants narrative permission (you can try to speak to animals with a normal roll), but the mechanical bonus requires activation.
+**Mechanical effect**: The +2, the skill swap, the automatic Mark — these are what the Power buys. Without spending Power, the Power still grants narrative permission (you can try to speak to animals with a normal roll), but the mechanical bonus requires activation.
 
 This distinction matters because players sometimes ask "Can I do the thing my Power does, but without spending Power?" The answer is usually yes, but they roll normally without the bonus. The Power makes it automatic or enhanced. The Facet makes it possible.
 
 ### Focus-for-Power Substitution
 
-Every Power is a Facet, and Focus can substitute for Power at a 1:1 rate. This means a player can always fire a Power, even when out of Power, by spending Focus instead.
+Every Power is focusable, and Focus can substitute for Power at a 1:1 rate. This means a player can always fire a Power, even when out of Power, by spending Focus instead.
 
 This substitution should feel dramatic, not routine. When a player spends Focus to fuel a Power, narrate it as digging deeper, pushing past their limits, drawing on willpower instead of training. "You're out of Power. Your Shield Wall should be spent. But you grit your teeth, plant your feet, and the wall holds — pure stubbornness." That's Focus (narrative willpower) replacing Power (mechanical ability).
 
@@ -83,7 +83,7 @@ Each character gets three things:
 Several optional toggles can adjust the game's feel. They're all opt-in tweaks, decided at session zero or any point during a campaign. See the [full Mods page](../../rules/mods.md) for details.
 
 - **Tone Dial** (Heroic / Hardcore alternatives to Standard): the table picks a Tone if the genre wants something other than the default. Heroic softens healing and critical failures; Hardcore makes wounds stick and pushes critical success to all 6s.
-- **Three Sides of Harm**: restores three independent harm tracks (one per Side) instead of the single default track. Adds tracking and asymmetric pressure points.
+- **Three areas of Harm**: restores three independent harm tracks (one per area) instead of the single default track. Adds tracking and asymmetric pressure points.
 - **Success and Failure Tiers**: adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm) on top of the basic resolution.
 - **Safe Focus**: Focus After grants +3 instead of +2. Shifts the game toward tactical certainty.
 - **Genre Resource Tracks**: split Power into three named tracks (Mana / Stamina / Gold). Each starts at 2. Specific Powers draw from specific tracks.
@@ -104,7 +104,7 @@ Point this out to players. "You've taken Focus twice in a row. You're becoming m
 
 ### CATS Framework
 
-Three Fold Prism uses the CATS framework (Concept, Aim, Tone, Subject Matter) during session zero to establish expectations and safety. The [session zero script](../session-zero.md) covers CATS in detail.
+Free Flow RPG uses the CATS framework (Concept, Aim, Tone, Subject Matter) during session zero to establish expectations and safety. The [session zero script](../session-zero.md) covers CATS in detail.
 
 In brief:
 
@@ -121,15 +121,15 @@ If your table uses safety tools during play, integrate them naturally:
 - **Rewind** ("Can we rewind?"): Go back to before the uncomfortable moment. Replay it differently.
 - **Fast-forward** ("Can we skip ahead?"): The scene is heading somewhere nobody wants to go. Jump to the next scene.
 
-These aren't part of the Three Fold Prism rules — they're table tools that work alongside any system. Mention them during session zero. Having the language available means people will use it when they need it.
+These aren't part of the Free Flow RPG rules — they're table tools that work alongside any system. Mention them during session zero. Having the language available means people will use it when they need it.
 
 ### Open Table Policy
 
-Some groups don't have the same players every session. Three Fold Prism supports this by design:
+Some groups don't have the same players every session. Free Flow RPG supports this by design:
 
 - Characters are self-contained on a single sheet. A player who misses a session takes their sheet home.
 - Session-end resets (Focus and Power return to starting values) mean no one is disadvantaged by missing a session.
-- World tags and Scene tags are shared knowledge — a returning player can review them and know where the story is.
+- World Facets and Scene Marks are shared knowledge — a returning player can review them and know where the story is.
 - Facet rewriting between sessions lets a player update their character to reflect what happened while they were away.
 
 For open tables, keep a brief log of World Facet changes and major events. A sentence per session is enough.
@@ -168,9 +168,9 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The symptom**: Players treat Facets as mechanical bonuses they activate, not as truths about their character. The game feels like a bonus-stacking exercise.
 
-**The cause**: You're not reinforcing narrative permission. When a player's Role is "Hacker," they don't need to roll to use a terminal. When their Root is "From the Floating Markets," they know the merchants and the trade routes. Facets grant permission by existing.
+**The cause**: You're not reinforcing narrative permission. When a player's Vocation is "Hacker," they don't need to roll to use a terminal. When their Origin is "From the Floating Markets," they know the merchants and the trade routes. Facets grant permission by existing.
 
-**The fix**: When a Facet is relevant, say so before any dice hit the table. "Your Root is 'From the Floating Markets' — you've been here before. You know where the back entrance is. No roll needed." This teaches players that Facets are story tools, not just bonus generators.
+**The fix**: When a Facet is relevant, say so before any dice hit the table. "Your Origin is 'From the Floating Markets' — you've been here before. You know where the back entrance is. No roll needed." This teaches players that Facets are story tools, not just bonus generators.
 
 ### Not Using Scene Facets
 
@@ -178,15 +178,15 @@ These are the mistakes that trip up new GMs most often. If your game feels off, 
 
 **The cause**: You're not placing Scene Facets, or you're placing them and forgetting they exist.
 
-**The fix**: Every scene gets at least one Scene tag. In combat, write it where everyone can see it. Reference it in your descriptions. Offer Risks on it. When a player looks for an opportunity, point them at the Scene tag. "The Scene tag is 'Narrow Catwalks.' What does that mean for your plan?"
+**The fix**: Every scene gets at least one Scene Mark. In combat, write it where everyone can see it. Reference it in your descriptions. Offer Risks on it. When a player looks for an opportunity, point them at the Scene Mark. "The Scene Mark is 'Narrow Catwalks.' What does that mean for your plan?"
 
 ### Treating Combat as the Only Source of Hits
 
-**The symptom**: Players only take Hits when swords are swinging. Social and Mental Sides are untouched.
+**The symptom**: Players only take Hits when swords are swinging. Social and Mental areas are untouched.
 
 **The cause**: You're not inflicting harm outside of combat. A cutting insult is a Social Hit. A terrifying revelation is a Mental Hit. A public betrayal is a Social Hit. Harm happens in every kind of scene, not just fights.
 
-**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — write "Humiliated" on the sheet. When a player learns something horrifying, that's a Mental Hit — write "Shaken" on the sheet. Apply Hits wherever the fiction supports them, across all four Sides.
+**The fix**: When an NPC insults a character and the character fails to respond, that's a Social Hit — write "Humiliated" on the sheet. When a player learns something horrifying, that's a Mental Hit — write "Shaken" on the sheet. Apply Hits wherever the fiction supports them, across all four areas.
 
 ---
 
@@ -198,7 +198,7 @@ Use this at the start and end of each session.
 
 - [ ] Review each PC's sheet: Facets, Hits, Burden, Focus, Power
 - [ ] Note which Facets you want to target for Risks this session
-- [ ] Prepare 1–2 Scene tags for your opening scene
+- [ ] Prepare 1–2 Scene Marks for your opening scene
 - [ ] Check what Hits carried over from last scene (per the default rules or your chosen Tone mod)
 - [ ] Have at least one NPC statted out if you expect conflict
 
@@ -208,5 +208,5 @@ Use this at the start and end of each session.
 - [ ] Reset Power to starting values
 - [ ] Clear residual Hits per default rules (or your Tone mod)
 - [ ] Allow one Facet rewrite per character
-- [ ] Allow Edge Fold slots to be filled if something emerged
+- [ ] Allow Free Facet slots to be filled if something emerged
 - [ ] Ask: is this the end of an arc? If so, award a Major Milestone

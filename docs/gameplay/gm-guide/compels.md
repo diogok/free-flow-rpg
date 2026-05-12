@@ -1,6 +1,6 @@
-# The Risk Engine
+# The Risk Engine (Press)
 
-This is the most important section in this guide. Risks (other systems call them compels) are the heart of GMing Three Fold Prism. If you do nothing else well, do this well.
+This is the most important section in this guide. Risks (in other systems, the GM *compels* a tag) are the heart of GMing Free Flow RPG. When the GM activates a Facet to offer a Risk, that act is called a **Press**. If you do nothing else well, do this well.
 
 ---
 
@@ -10,7 +10,7 @@ A Risk is an offer. You point to a Facet and say: "This truth about your charact
 
 Risks are not punishments. They are not "gotcha" moments. They are the GM saying: "Your character is interesting, and interesting people have complicated lives. Here's a complication. Do you want it?"
 
-> **Risk vs. Compel.** "Risk" is the player-facing word in Three Fold Prism. "Compel" is the legacy term you'll see in other indie systems and in some older notes here. Same mechanic. Use whichever word your table understands faster.
+> **Risk vs. Press vs. Compel.** "Risk" is the noun (the complication offered). "Press" is the verb (the GM activates a Facet against the player). "Compel" is the legacy term you'll see in Fate and other indie systems — same mechanic as Press. Use whichever word your table understands faster.
 
 ## Why Risks Matter
 
@@ -25,15 +25,15 @@ The Focus economy starts at 3 but the character has 7–9 Facets they want to fo
 **But any Facet works.** The key is finding the angle where a positive truth creates a negative outcome:
 
 - **Trait**: "Your Trait is Stubborn. The negotiator is offering a reasonable deal, but accepting it means admitting you were wrong. Your stubbornness flares up. Do you dig in?"
-- **Role**: "You're a Shield-Bearer. You see the flanking attack developing, and every instinct tells you to hold the line — but holding the line means you can't reach the person who needs you on the other side of the room."
-- **Root**: "You're from the Thornwall Marches. The stranger across the table has a Thornwall accent. You feel the pull of home — and all the things you left behind there."
-- **World Bond**: "Your World Bond is 'The Iron Covenant : Grudging Respect.' A Covenant officer asks you for a favor. Saying no strains a relationship you need. Saying yes puts the party in a bad spot."
+- **Vocation**: "You're a Shield-Bearer. You see the flanking attack developing, and every instinct tells you to hold the line — but holding the line means you can't reach the person who needs you on the other side of the room."
+- **Origin**: "You're from the Thornwall Marches. The stranger across the table has a Thornwall accent. You feel the pull of home — and all the things you left behind there."
+- **World Tie**: "Your World Tie is 'The Iron Covenant : Grudging Respect.' A Covenant officer asks you for a favor. Saying no strains a relationship you need. Saying yes puts the party in a bad spot."
 - **Drive**: "Your Drive is to find what's killing the farmlands. The party wants to head east, but the clue you just found points west. Your Drive pulls you away from your friends."
-- **Party Bond**: "Your Party Bond says 'Sable : I owe her my life and that terrifies me.' Sable just asked you to trust her. The debt screams yes. Your pride screams no."
+- **Party Tie**: "Your Party Tie says 'Sable : I owe her my life and that terrifies me.' Sable just asked you to trust her. The debt screams yes. Your pride screams no."
 
-## Offering Risks on Hits, the Burden, Powers, and Scene/World Tags
+## Offering Risks on Hits, the Burden, Powers, and Scene Marks / World Facets
 
-These are tags too. Don't forget them.
+These are focusable too. Don't forget them.
 
 **Hits**: "You have a Hit — 'Burned Arms.' You're trying to climb the wall, but your burned arms scream every time you grip the stone. That's a Risk."
 
@@ -41,9 +41,9 @@ These are tags too. Don't forget them.
 
 **Powers**: "Your Power is 'Shield Wall.' You're so trained to hold a defensive line that you freeze when the right move is to charge. Your Power is working against you."
 
-**Scene tags**: "The Scene tag is 'Narrow Catwalks.' You want to flank, but the catwalks mean there's only one way forward. That's a Risk on the environment — accept it, or spend Focus to find a creative way around."
+**Scene Marks**: "The Scene Mark is 'Narrow Catwalks.' You want to flank, but the catwalks mean there's only one way forward. That's a Risk on the environment — accept it, or spend Focus to find a creative way around."
 
-**World tags**: "The World tag is 'The Blight Is Spreading.' The food at this inn tastes wrong. Slightly bitter. Nobody else has mentioned it, but your character notices. That's a World tag Risk — the Blight is here."
+**World Facets**: "The World Facet is 'The Blight Is Spreading.' The food at this inn tastes wrong. Slightly bitter. Nobody else has mentioned it, but your character notices. That's a World Facet Risk — the Blight is here."
 
 ## Framing Risks as Offers
 
@@ -78,7 +78,7 @@ Watch the Focus tokens on the table.
 **Trait — "Paranoid"**
 "The new NPC seems helpful. Too helpful. Your Paranoia tells you something is off — and whether or not you're right, you're about to make this interaction much harder by showing your suspicion."
 
-**Root — "Survivor of the Burning"**
+**Origin — "Survivor of the Burning"**
 "The tavern fireplace flares when someone throws a new log on. It's nothing. But the sudden heat and the smell of smoke hit you all at once. For a moment, you're back there."
 
 **Hit — "Shaken Confidence"**
@@ -87,5 +87,5 @@ Watch the Focus tokens on the table.
 **Burden — "Known Liar"**
 "You're telling the truth this time. But the Burden says you're a Known Liar. The guard has heard your name. He doesn't believe a word."
 
-**Scene tag — "Moonless Night"**
-"You want to signal the ship from the cliff. But the Scene tag is 'Moonless Night.' Your signal lamp might not carry far enough — or it might be seen by the wrong people."
+**Scene Mark — "Moonless Night"**
+"You want to signal the ship from the cliff. But the Scene Mark is 'Moonless Night.' Your signal lamp might not carry far enough — or it might be seen by the wrong people."

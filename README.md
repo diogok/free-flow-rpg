@@ -1,8 +1,8 @@
-# Three Fold Prism RPG
+# Free Flow RPG
 
 > *2D6 · Fiction First · Genre-Agnostic*
 
-**Status:** Alpha — pre-playtest. *"Three Fold Prism" is a working title and may change.*
+**Status:** Alpha — pre-playtest. *"Free Flow RPG" is a working title and may change.*
 
 A tabletop RPG system built on the Rule of Threes. Characters are defined by short phrases called **Facets** — things that are always true. Two currencies, sixteen skills, three powers, light session zero, rules learned in play.
 
@@ -26,13 +26,13 @@ Opens the full docs site at `localhost:8000`. Prebuilt printables (character she
 
 ## Feedback
 
-Three Fold Prism is in alpha and actively looking for playtest reports, rough edges, and confused readers. If you've run a session, read the rules, or printed a sheet — reach out to the author (Diogo Souza da Silva). Open an issue if this repo is on a forge you can reach, or email directly.
+Free Flow RPG is in alpha and actively looking for playtest reports, rough edges, and confused readers. If you've run a session, read the rules, or printed a sheet — reach out to the author (Diogo Souza da Silva). Open an issue if this repo is on a forge you can reach, or email directly.
 
 ## Inspirations
 
 Built on the shoulders of [Fate Core](https://www.evilhat.com/home/fate-core/), [Freeform Universal](https://www.perilplanet.com/freeform-universal/), [Legend in the Mist](https://cityofmist.co/), and [Daggerheart](https://www.daggerheart.com/).
 
-Fate, Daggerheart, Legend in the Mist, and Freeform Universal are trademarks of their respective publishers. Three Fold Prism is an independent work, not affiliated with or endorsed by any of them.
+Fate, Daggerheart, Legend in the Mist, and Freeform Universal are trademarks of their respective publishers. Free Flow RPG is an independent work, not affiliated with or endorsed by any of them.
 
 ## Credits
 
@@ -44,11 +44,11 @@ The ideas and mechanics are mine, or adapted from the games above — I consider
 
 ## License
 
-Three Fold Prism © 2026 by Diogo Souza da Silva is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt freely, with attribution. See [LICENSE](LICENSE).
+Free Flow RPG © 2026 by Diogo Souza da Silva is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt freely, with attribution. See [LICENSE](LICENSE).
 
 Suggested attribution:
 
 ```
-"Three Fold Prism" by Diogo Souza da Silva, licensed under CC BY 4.0.
+"Free Flow RPG" by Diogo Souza da Silva, licensed under CC BY 4.0.
 https://creativecommons.org/licenses/by/4.0/
 ```

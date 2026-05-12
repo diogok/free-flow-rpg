@@ -1,16 +1,20 @@
-# Three Fold Prism — Project Guide
+# Free Flow RPG — Project Guide
 
 ## What This Is
 
-Three Fold Prism is a traditional tabletop RPG system. This project contains the canonical rules, design rationale, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
+Free Flow RPG is a traditional tabletop RPG system. This project contains the canonical rules, design rationale, and printable HTML sheets. It grew out of years of Fate house rules into a distinct system.
 
-Play is character sheet + dice + tokens. Card-based variants (Card Edition, Adventure Card Game, Lite) are exploratory drafts living under `drafts/` and are not part of the canonical system.
+Play is character sheet + dice + tokens. The system supports a story told in prose at the table — fast and flowing, with mechanics in service of fiction.
+
+Card-based variants (Card Edition, Adventure Card Game, Lite) are exploratory drafts living under `drafts/` and are not part of the canonical system.
+
+> **Rename complete.** The system was renamed from "Three Fold Prism" to "Free Flow RPG" (working title, revisitable) with a major vocabulary refactor (see table below). Use the new vocabulary below when editing. CSS class names (`.side--*`) still reference old vocab — they're deferred to a separate CSS rename pass.
 
 ## Canonical Files (Read These First)
 
 All canonical content lives in `docs/`, organized for mkdocs:
 
-- `docs/rules/` — Core rules, split by topic (moves, tokens, harm, powers, skills, tags, sparks, combat, NPCs, growth, mods).
+- `docs/rules/` — Core rules, split by topic (moves, tokens, harm, powers, skills, facets, marks, combat, NPCs, growth, mods). Filenames may still reflect old vocab during the rename.
 - `docs/gameplay/` — Session zero/one scripts, quick reference, GM guide.
 - `docs/extras/` — GM-less play, From Fate, Full Dice Set.
 - `docs/reference/` — Glossary, power catalog, genre table.
@@ -20,22 +24,40 @@ All canonical content lives in `docs/`, organized for mkdocs:
 
 ## Vocabulary (Always Use These)
 
+**The 9 Facets** (flat list — no sections, no Folds):
+
+- **Trait** — adjective for personality ("Stubborn")
+- **Vocation** — what you do ("Shield-Bearer")
+- **Origin** — where you're from / what shaped you ("of the Marches")
+- **World Tie** — a person or faction in the world and how you feel about them
+- **Party Tie** — another PC and how you feel about them
+- **Drive** — what you're currently chasing (can change between sessions)
+- **Trouble** — what keeps getting you into trouble (required at session zero)
+- **Free Facet ×2** — anything; fills during play, growing 7 → 9 Facets
+
+Trait + Vocation + Origin compose as a sentence: "Stubborn Shield-Bearer of the Thornwall Marches."
+
+**Term table:**
+
 | Use | Not |
 |-----|-----|
-| Tag (umbrella: anything that can be focused/compelled) | — |
-| Facet (character identity tag) | ~~Aspect~~ |
-| Fold (Self, Bonds, Edge) | — |
-| Side (Physical, Mental, Social, Domain) | ~~Pillar~~ |
-| Spark (temporary tag) | ~~Advantage, Edge~~ |
-| Focus (noun: currency) | ~~AP, EP, Fate Points~~ |
-| Focus (verb: channel a tag) | ~~Invoke~~ |
+| Facet (a short phrase, always true about the character) | ~~Aspect, Tag~~ |
+| Vocation (Facet — what you do) | ~~Role~~ |
+| Origin (Facet — where you're from) | ~~Root~~ |
+| World Tie / Party Tie (Facets) | ~~World Bond / Party Bond~~ |
+| Mark (temporary, focusable; an advantage or disadvantage tag in play) | ~~Spark, Advantage, Edge~~ |
+| Focus (noun: narrative currency; verb: channel a Facet) | ~~AP, EP, Fate Points, Invoke~~ |
+| Press (verb: GM activates a Facet against the player; player takes Focus or pays Focus to refuse) | ~~Compel~~ |
 | Power (ability: "When I ___, I can ___"; currency for activating Powers) | ~~Stunt, PP, Power Points~~ |
-| Hit (tag once written) | ~~Condition~~ |
-| Burden (tag once written) | ~~Consequence~~ |
+| Hit (harm tag, written) | ~~Condition~~ |
+| Burden (deeper harm tag, written) | ~~Consequence~~ |
+| (no umbrella term for focusable things — refer to Facets, Marks, Hits, Burdens by name) | ~~Tag~~ |
+| (no umbrella term for the four areas — refer to Physical, Mental, Social, Domain directly) | ~~Side, Pillar~~ |
+| (no section/grouping names for Facets) | ~~Fold, Self Fold, Bonds Fold, Edge Fold~~ |
 
 ## Design Rules
 
-1. **Fiction first.** Tags are always true regardless of mechanics.
+1. **Fiction first.** Facets, Marks, Hits, and Burdens are always true regardless of mechanics.
 2. **Two economies, never one.** Focus (narrative) and Resources (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 3. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 4. **Visible state.** All game state is physically on the table.
@@ -50,7 +72,7 @@ Specific things not to touch without careful consideration:
 - **Focus before/after asymmetry**: Before (+1D6, risky gamble) vs After (+2, safe save). Same cost. Deliberate design.
 - **Critical scaling with extra dice**: Focusing increases both critical success and critical failure chance. This is intentional — pushing harder is volatile.
 - **Trouble required at session zero**: The GM needs at least one guaranteed Risk hook per character from the start.
-- **Skills are NOT tags**: They give numerical bonuses only. No focusing or compelling skills. This prevents double-dipping.
+- **Skills are NOT Facets**: They give numerical bonuses only. No focusing or pressing skills. This prevents double-dipping.
 
 ## Printable Assets (`assets/`)
 
@@ -73,17 +95,17 @@ Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite
 
 **Class naming convention** (documented in `common.css` header):
 - `.facet`, `.facet-label`, `.facet-input` — form field blocks
-- `.side--physical`, `.side--mental`, `.side--social`, `.side--domain` — Side modifiers
+- `.side--physical`, `.side--mental`, `.side--social`, `.side--domain` — modifiers for the four areas (Physical/Mental/Social/Domain). The "Side" vocabulary term is killed but CSS class names persist until a separate CSS rename pass.
 - `.hit-*`, `.skill-*`, `.token-*`, `.power-*` — prefixed by system concept
 - `.rules-box`, `.rules-box__title` — reference text blocks
 - BEM-like: `block--modifier` or `block__element`
 
 **Color system:**
 - Physical / Skills & Powers: Burnt Orange `#C4572A`
-- Mental / Character Facets: Deep Blue `#2B5EA7`
-- Social / World Facets: Forest Green `#2D7D4F`
+- Mental / Trait, Vocation, Origin: Deep Blue `#2B5EA7`
+- Social / World Tie, Party Tie: Forest Green `#2D7D4F`
 - Domain: Purple `#7B2D8E`
-- Moves / Sparks: Deep Teal `#1B6B6D`
+- Moves / Marks: Deep Teal `#1B6B6D`
 - The Choice: Red `#DC2626`
 - Burdens: Dark Red `#991B1B`
 

@@ -1,6 +1,6 @@
 # Quick Reference
 
-> One-page rules lookup for Three Fold Prism at the table.
+> One-page rules lookup for Free Flow RPG at the table.
 >
 > **World** and **Characters** are reminders of what gets filled in pre-game.
 > **Gameplay** is the rules lookup for during play.
@@ -13,7 +13,7 @@ Filled during the World phase of [session zero](session-zero.md). Write everythi
 
 - **Genre** — name and tone
 - **16 Skills** — 4 Physical · 4 Mental · 4 Social · 4 Domain
-- **3 World tags**:
+- **3 World Facets**:
     - A Place Everyone Knows
     - A Faction That Matters
     - A Threat or Mystery
@@ -24,22 +24,24 @@ Filled during the World phase of [session zero](session-zero.md). Write everythi
 
 ## Characters
 
-Each player builds their character during the Character phase of [session zero](session-zero.md). Seven Facets at session zero; two blanks fill during play. Sixteen skills across four Sides.
+Each player builds their character during the Character phase of [session zero](session-zero.md). Seven Facets at session zero; two Free Facets fill during play. Sixteen skills across four areas.
 
-### 9 Facets in 3 Folds
+### 9 Facets
 
-| Fold | Facet | What It Is |
-|------|-------|------------|
-| **Self** | Trait | One-word personality adjective |
-| | Role | Vocation or function |
-| | Root | Where you're from / what shaped you |
-| **Bonds** | World Bond | Name or Faction : Feeling |
-| | Drive | What you want right now (can change between sessions) |
-| | Party Bond | Another PC : Feeling — **fill after the rest of Bonds** |
-| **Edge** | Trouble | **Required.** The compel hook |
-| | Free Facet ×2 | Blank at session zero — fill during play |
+| Facet | What It Is |
+|-------|------------|
+| **Trait** | One-word personality adjective |
+| **Vocation** | What you do |
+| **Origin** | Where you're from / what shaped you |
+| **World Tie** | Name or Faction : Feeling |
+| **Drive** | What pulls you forward right now (can change between sessions) |
+| **Party Tie** | Another PC : Feeling — **fill after everything else but Trouble** |
+| **Trouble** | **Required.** The Risk hook |
+| **Free Facet ×2** | Blank at session zero — fill during play |
 
-Every Facet is a **tag** — always true, focusable, can be offered as a Risk.
+Every Facet is **always true**, focusable, and pressable (the GM can offer Risks on it).
+
+The first three (Trait + Vocation + Origin) compose as a sentence: "Stubborn Shield-Bearer of the Marches."
 
 ### Skills
 
@@ -55,13 +57,13 @@ Array: **+3 · +2 · +2 · +2 · +1 · +1 · +1 · +1 · +1 · +1 · +0 · +0 ·
 | +1 | Novice |
 | +0 | Untrained |
 
-*Skills give a numerical bonus only. **Skills are NOT tags** — no focusing, no compelling.*
+*Skills give a numerical bonus only. **Skills are NOT Facets** — no focusing, no pressing.*
 
 ### Powers
 
 Start with **2 Powers** (max **5**), each following the template: **"When I \_\_\_, I can \_\_\_."**
 
-Activating a Power costs **1 Resource** from the track it specifies. Powers ARE tags — they can be focused and the GM can offer Risks on them, and the Focus cost stacks with the Power cost on the same activation.
+Activating a Power costs **1 Resource** from the track it specifies. Powers are focusable — they can be focused and the GM can offer Risks on them, and the Focus cost stacks with the Power cost on the same activation.
 
 ### Starting Tokens
 
@@ -88,7 +90,7 @@ Three named tracks replace Power Tokens. Each starts at **2** (total 6).
 |:---:|---|---|
 | 6 | Easy | Basic competence; things could still go wrong |
 | **9** | **Standard** | **Default for most rolls** |
-| 12 | Hard | Requires skill + a focused tag |
+| 12 | Hard | Requires skill + a focused Facet |
 | 15 | Legendary | Everything must go right |
 
 - **Miss any roll** → gain **1 Focus token**
@@ -104,7 +106,7 @@ Three named tracks replace Power Tokens. Each starts at **2** (total 6).
 
 | Start | Max | Gain | Spend |
 |:---:|:---:|---|---|
-| 3 | 9 | Miss a roll <br /> Accept a Risk <br /> Take a Risk | Focus a tag <br /> Declare <br /> Decline a Risk |
+| 3 | 9 | Miss a roll <br /> Accept a Risk <br /> Take a Risk | Focus a Facet <br /> Declare <br /> Decline a Risk |
 
 **Focus Before** the roll → **+1D6** (roll 3D6+Skill — gamble: bigger ceiling, more critical risk).
 
@@ -124,23 +126,23 @@ Five Actions you initiate. Five Reactions you do in response. Listed from the pl
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
-| **Overcome** — *Do something!* Roll 2D6 + Skill vs. difficulty. | **Focus** *(1 Focus)* — channel a tag. Before: +1D6. After: +2. |
-| **Set Up** — create a Spark. Power = auto; skill = roll. First focus free. | **Succeed at a Cost** — when you miss, take success with a price (or refuse). |
-| **Declare** *(1 Focus)* — make a fact true from a tag. | **Help a Friend** — spend your turn → +1 to an ally's next roll. Max **+3**. |
-| **Take a Risk** — volunteer a complication on your own tag → **+1 Focus**. | **Accept or Decline a Risk** — GM offers a complication on a tag. Accept → **+1 Focus**. Decline → **−1 Focus**. |
+| **Overcome** — *Do something!* Roll 2D6 + Skill vs. difficulty. | **Focus** *(1 Focus)* — channel a Facet. Before: +1D6. After: +2. |
+| **Set Up** — create a Mark. Power = auto; skill = roll. First focus free. | **Succeed at a Cost** — when you miss, take success with a price (or refuse). |
+| **Declare** *(1 Focus)* — make a fact true from a Facet. | **Help a Friend** — spend your turn → +1 to an ally's next roll. Max **+3**. |
+| **Take a Risk** — volunteer a complication on one of your own Facets → **+1 Focus**. | **Accept or Decline a Risk** — GM offers a complication on a Facet. Accept → **+1 Focus**. Decline → **−1 Focus**. |
 | **Use a Power** *(1 Resource)* — effect is whatever the Power says. | **Concede** — at 1+ Hits, walk away from the scene. No Burden, but the opposition wins. |
 
-### Tags
+### Focusable Elements
 
-**Always true.** Any tag in play can be focused by anyone — yours, allies', enemies'.
+**Always true.** Anything focusable can be focused by anyone — yours, allies', enemies'.
 
-**Types**: Facets · Hits · Burden · Powers · Sparks · World tags · Scene tags.
+**Types**: Facets · Hits · Burden · Powers · Marks · World Facets · Scene Marks.
 
-### Sparks
+### Marks
 
-Temporary tags created by Set Up. Write where everyone can see them. **Place 1 Focus token on the Spark** — the first focus is free for whoever claims it. After that, 1 Focus per use, ally or enemy. Sparks disappear when the fiction no longer supports them.
+Temporary focusable phrases created by Set Up. Write where everyone can see them. **Place 1 Focus token on the Mark** — the first focus is free for whoever claims it. After that, 1 Focus per use, ally or enemy. Marks disappear when the fiction no longer supports them.
 
-**Scene tags** are GM-declared environmental tags (not Sparks) but behave the same — always true, focusable, compellable.
+**Scene Marks** are GM-declared environmental phrases placed at scene start — always true, focusable, pressable.
 
 ### Harm — One Track, Three Hits
 
@@ -149,12 +151,12 @@ HITS:    [ 1 ]  [ 2 ]  [ 3 ]   →   4TH HIT: OUT + BURDEN
 BURDEN:  ___
 ```
 
-- **Take a Hit** → fill the next open slot and name it. The Hit is now a tag (focusable, compellable).
+- **Take a Hit** → fill the next open slot and name it. The Hit is now focusable (and pressable).
 - **4th Hit** → you're **out for the scene** and take a **Burden** — a lasting wound that persists between sessions.
 - **Already carry the Burden?** → the character is **lost**. Last resort.
 - **Concede** *(Reaction)* → at 1+ Hits, walk away before taking another. No Burden, but the opposition wins this moment.
 
-*Three independent harm tracks (one per Side) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
+*Three independent harm tracks (one per area — Physical, Mental, Social) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
 
 ### Healing
 
@@ -174,7 +176,11 @@ BURDEN:  ___
 
 **Help a Friend** — spend your turn to give an ally **+1** to their next roll. No roll, no token cost. Up to three characters can Help the same ally for a max of **+3**.
 
-**Set Up for the team** — a Spark you create can be focused by anyone. First focus is free; that's the tactical core of teamwork.
+**Set Up for the team** — a Mark you create can be focused by anyone. First focus is free; that's the tactical core of teamwork.
+
+### Status Effects
+
+**Players always act.** Status effects (Stunned, Blinded, Poisoned, etc.) are focusable — [Hits](../rules/harm.md#conditions-as-hits) or [Marks](../rules/marks.md#conditions-as-marks) — not a skip-your-turn mechanic. They make acting harder, not impossible. NPCs can be removed from play by conditions; players cannot.
 
 ### NPC Stats
 
@@ -188,10 +194,6 @@ BURDEN:  ___
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1; solo +1)** |
 
 **Mob** — 3+ Mooks as one entity. Base skill **+2, +1 per extra Mook** beyond the first. Each Hit removes one Mook (area effects remove two); bonus drops as the Mob shrinks.
-
-### Status Effects
-
-**Players always act.** Status effects (Stunned, Blinded, Poisoned, etc.) are tags — [Hits](../rules/harm.md#conditions-as-hits) or [Sparks](../rules/sparks.md#conditions-as-sparks) — not a skip-your-turn mechanic. They make acting harder, not impossible. NPCs can be removed from play by conditions; players cannot.
 
 ### Milestones
 

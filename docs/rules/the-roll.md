@@ -12,8 +12,8 @@ Walking across a room doesn't need a roll — it just happens. An impossible fea
 |--------|------|-------------|
 | 6 | Easy | Anyone with basic competence handles this, but things could go wrong |
 | **9** | **Standard** | **The default. Use this for most rolls.** |
-| 12 | Hard | Requires skill plus a focused tag on top |
-| 15 | Legendary | Everything has to go right — skill, tags, and luck |
+| 12 | Hard | Requires skill plus a focused Facet on top |
+| 15 | Legendary | Everything has to go right — skill, Facets, and luck |
 
 When in doubt, the difficulty is **9**.
 
@@ -47,7 +47,7 @@ A clean failure still earns you the Focus from the miss. Succeeding at a cost do
 
 Criticals trigger when specific dice combinations appear — regardless of the total.
 
-**Any two 6s** — Critical Success. Something exceptional happens beyond simple success. The player narrates a bonus: extra information, a dramatic flourish, an unexpected Spark. The best possible outcome.
+**Any two 6s** — Critical Success. Something exceptional happens beyond simple success. The player narrates a bonus: extra information, a dramatic flourish, an unexpected Mark. The best possible outcome.
 
 **Any two 1s** — Critical Failure. Something goes dramatically wrong beyond simple failure. The GM escalates: a weapon breaks, an alarm triggers, a secret slips out, the situation worsens in a way nobody expected.
 

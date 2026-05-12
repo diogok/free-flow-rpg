@@ -1,6 +1,6 @@
 # Running the Game
 
-> Practical advice for running Three Fold Prism.
+> Practical advice for running Free Flow RPG.
 > Read the system reference first. This guide assumes you know the rules and focuses on how to use them well.
 
 ---
@@ -26,7 +26,7 @@ You are not the enemy. You are not trying to kill the characters. You are the wo
 Every scene needs four things:
 
 1. **A location.** Where are we? Ground it in a specific place, not a vague space.
-2. **A Scene tag.** Write it where everyone can see it. "Rain-Soaked Docks at Midnight." "The Senate Chamber, All Eyes on You." "Collapsing Mine Shaft." This is a tag — it's always true, it can be focused, and you can offer Risks on it.
+2. **A Scene Mark.** Write it where everyone can see it. "Rain-Soaked Docks at Midnight." "The Senate Chamber, All Eyes on You." "Collapsing Mine Shaft." It's always true, focusable, and you can offer Risks on it.
 3. **Stakes.** What's at risk? What happens if the players do nothing? If there's nothing at stake, it's not a scene — it's a transition. Summarize the transition and move on.
 4. **The question.** "What do you do?" This is the most powerful sentence in the game. Ask it and shut up. Let the players drive.
 

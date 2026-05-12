@@ -1,4 +1,4 @@
-# Three Fold Prism — Power Catalog
+# Free Flow RPG — Power Catalog
 
 > *A genre-agnostic reference for building, categorizing, and combining Powers.*
 
@@ -14,12 +14,12 @@ The first blank is the **trigger** — the fictional situation that must be true
 
 **Cost.** Activating a Power costs **1 Resource**. Characters start with 2 Powers and 2 Resources in each Resource track. Choosing *which* Power matters right now is a core tactical decision.
 
-**Powers are Facets.** Every Power is also a Facet, which means two things:
+**Powers are focusable.** Every Power can be focused and pressed, the same way Facets are:
 
 - **Focusable.** You can spend Focus to focus a Power the same way you focus any Facet — +1D6 before or +2 after the roll. This is separate from the 1 Resource activation cost and can stack with it.
-- **Compellable.** The GM can compel your Power. "Your Shield Wall — you're so focused on defending that you don't see the flanker." Accept for 1 Focus token, or refuse and spend 1 Focus token. Every Power you take is a compel target you hand the GM.
+- **Pressable.** The GM can Press your Power. "Your Shield Wall — you're so focused on defending that you don't see the flanker." Accept for 1 Focus token, or refuse and spend 1 Focus token. Every Power you take is a Press target you hand the GM.
 
-**Focus as Power substitute.** Because Powers are Facets, you can spend Focus in place of Power at a 1:1 rate. This is the emergency play — when you're out of Power but the moment demands your signature move.
+**Focus as Power substitute.** Because Powers are focusable, you can spend Focus in place of Power at a 1:1 rate. This is the emergency play — when you're out of Power but the moment demands your signature move.
 
 **Starting Powers.** Every character begins with 2 Powers, each written on the character sheet. At Major Milestones, you can gain new Powers (or improve a skill instead), up to a max of 5. Over time, your Power set grows to define your character's mechanical identity.
 
@@ -67,7 +67,7 @@ The +2 is significant on a 2D6 curve. Combined with a Facet focus (+1D6 before o
 
 7. **Overcharged Thrusters** — "When I push the engines past the redline in a chase, I get +2 to Piloting."
    *Type: Skill Bonus. Shines in: Exploration / Combat (vehicular). Genre: Space Opera.*
-   The reckless burn that pulls away from pursuit. Great compel material — overcharged engines have a way of catching fire.
+   The reckless burn that pulls away from pursuit. Great press material — overcharged engines have a way of catching fire.
 
 8. **Silver Tongue** — "When I spin a lie on the spot, I get +2 to Charm to deceive."
    *Type: Skill Bonus. Shines in: Social. Genre: Fantasy / Genre-neutral.*
@@ -159,70 +159,70 @@ Skill Swaps are the most flexible Power type. They don't add a bonus — they re
 
 ---
 
-### Spark Creation (Automatic Set Up)
+### Mark Creation (Automatic Set Up)
 
-**Pattern:** "When I [action], I set up a '[Name]' Spark [on target]."
+**Pattern:** "When I [action], I set up a '[Name]' Mark [on target]."
 
-**When to use:** The support Power. When you activate a Spark Creation Power, you place a new Spark on the table — no roll required. This creates a tactical opportunity that the entire table can leverage.
+**When to use:** The support Power. When you activate a Mark Creation Power, you place a new Mark on the table — no roll required. This creates a tactical opportunity that the entire table can leverage.
 
-**How Sparks work as a reminder:**
-- The **first focus of a Spark is free** — no Focus cost.
+**How Marks work as a reminder:**
+- The **first focus of a Mark is free** — no Focus cost.
 - After that first use, each focus costs **1 Focus token**.
-- **Anyone at the table can focus a Spark** — allies or enemies.
-- Sparks disappear when the fiction no longer supports them.
+- **Anyone at the table can focus a Mark** — allies or enemies.
+- Marks disappear when the fiction no longer supports them.
 
-This means a single Spark Creation Power generates value for the whole party. You spend 1 Resource, and every ally gains access to a free +1D6 or +2 on a relevant action. In a party of four, that's potentially four free focuses from a single Power activation.
+This means a single Mark Creation Power generates value for the whole party. You spend 1 Resource, and every ally gains access to a free +1D6 or +2 on a relevant action. In a party of four, that's potentially four free focuses from a single Power activation.
 
-**Anyone can try to create a Spark** by rolling a relevant skill vs. GM difficulty. The Power removes the roll, making it automatic. Having the Power means your setup always works; not having it means you have to earn it with dice.
+**Anyone can try to create a Mark** by rolling a relevant skill vs. GM difficulty. The Power removes the roll, making it automatic. Having the Power means your setup always works; not having it means you have to earn it with dice.
 
 **Examples:**
 
-1. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
-   *Type: Spark. Shines in: Combat / Exploration. Genre: Fantasy.*
+1. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Mark on myself or an ally."
+   *Type: Mark. Shines in: Combat / Exploration. Genre: Fantasy.*
    The magical shield. Anyone can focus it — the warded character gets the first focus free, turning a hit into a near-miss.
 
-2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
-   *Type: Spark. Shines in: Combat / Social. Genre: Fantasy / Genre-neutral.*
-   Intimidation as a weapon. The Spark sits on the enemy — anyone attacking them can focus it.
+2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Mark on one enemy."
+   *Type: Mark. Shines in: Combat / Social. Genre: Fantasy / Genre-neutral.*
+   Intimidation as a weapon. The Mark sits on the enemy — anyone attacking them can focus it.
 
-3. **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Spark on all allies."
-   *Type: Spark. Shines in: Combat / Social / Exploration. Genre: Fantasy / Genre-neutral.*
-   A Spark that covers the whole party — each ally's first focus on it is free. Powerful in a drawn-out fight or a tense negotiation.
+3. **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Mark on all allies."
+   *Type: Mark. Shines in: Combat / Social / Exploration. Genre: Fantasy / Genre-neutral.*
+   A Mark that covers the whole party — each ally's first focus on it is free. Powerful in a drawn-out fight or a tense negotiation.
 
-4. **Hunter's Mark** — "When I mark a quarry, I set up a 'Marked Prey' Spark on one enemy."
-   *Type: Spark. Shines in: Combat / Exploration. Genre: Fantasy / Genre-neutral.*
-   You study your target — their gait, habits, weaknesses. The Spark stays as long as you can see them.
+4. **Hunter's Mark** — "When I mark a quarry, I set up a 'Marked Prey' Mark on one enemy."
+   *Type: Mark. Shines in: Combat / Exploration. Genre: Fantasy / Genre-neutral.*
+   You study your target — their gait, habits, weaknesses. The Mark stays as long as you can see them.
 
-5. **Cutting Words** — "When I mock or distract an enemy, I set up a 'Flustered' Spark on them."
-   *Type: Spark. Shines in: Combat / Social. Genre: Fantasy / Genre-neutral.*
+5. **Cutting Words** — "When I mock or distract an enemy, I set up a 'Flustered' Mark on them."
+   *Type: Mark. Shines in: Combat / Social. Genre: Fantasy / Genre-neutral.*
    A precise insult, a distracting quip, a cruel observation that gets under their skin.
 
-6. **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Spark on myself."
-   *Type: Spark. Shines in: Combat / Exploration / Social. Genre: Fantasy / Genre-neutral.*
-   You disappear. Not literally invisible — just suddenly not where anyone was looking. The Hidden Spark fuels a devastating surprise on your next action.
+6. **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Mark on myself."
+   *Type: Mark. Shines in: Combat / Exploration / Social. Genre: Fantasy / Genre-neutral.*
+   You disappear. Not literally invisible — just suddenly not where anyone was looking. The Hidden Mark fuels a devastating surprise on your next action.
 
-7. **Smoke Screen** — "When I deploy a smoke grenade or flash charge, I set up an 'Obscured' Spark covering the area."
-   *Type: Spark. Shines in: Combat. Genre: Cyberpunk / Near-future.*
-   Visibility drops. Anyone inside the Spark can focus it for defense; anyone attacking through it is at a disadvantage. Enemies can focus it too — smoke works both ways.
+7. **Smoke Screen** — "When I deploy a smoke grenade or flash charge, I set up an 'Obscured' Mark covering the area."
+   *Type: Mark. Shines in: Combat. Genre: Cyberpunk / Near-future.*
+   Visibility drops. Anyone inside the Mark can focus it for defense; anyone attacking through it is at a disadvantage. Enemies can focus it too — smoke works both ways.
 
-8. **Sensor Lock** — "When I paint a target with my ship's targeting array, I set up a 'Locked On' Spark on one enemy vessel."
-   *Type: Spark. Shines in: Combat (vehicular). Genre: Space Opera.*
-   The computer tracks them. Every gunner on your ship can focus the Spark. First shot is free, then 1 Focus token each.
+8. **Sensor Lock** — "When I paint a target with my ship's targeting array, I set up a 'Locked On' Mark on one enemy vessel."
+   *Type: Mark. Shines in: Combat (vehicular). Genre: Space Opera.*
+   The computer tracks them. Every gunner on your ship can focus the Mark. First shot is free, then 1 Focus token each.
 
-9. **Unnerving Presence** — "When I let the darkness inside me show, I set up a 'Something Is Wrong Here' Spark on myself."
-   *Type: Spark. Shines in: Social / Combat. Genre: Horror.*
-   The room goes quiet. People step back. Monsters hesitate. You can focus it yourself for intimidation, but enemies might compel it — whatever's inside you, it's hungry.
+9. **Unnerving Presence** — "When I let the darkness inside me show, I set up a 'Something Is Wrong Here' Mark on myself."
+   *Type: Mark. Shines in: Social / Combat. Genre: Horror.*
+   The room goes quiet. People step back. Monsters hesitate. You can focus it yourself for intimidation, but enemies might press it — whatever's inside you, it's hungry.
 
-10. **Consecrate Ground** — "When I sanctify an area through prayer, I set up a 'Hallowed Ground' Spark covering the space."
-    *Type: Spark. Shines in: Exploration / Combat. Genre: Fantasy.*
-    Anyone defending on it can focus the Spark. Undead and fiends on hallowed ground can be compelled by it. Powerful for holdout scenarios and last stands.
+10. **Consecrate Ground** — "When I sanctify an area through prayer, I set up a 'Hallowed Ground' Mark covering the space."
+    *Type: Mark. Shines in: Exploration / Combat. Genre: Fantasy.*
+    Anyone defending on it can focus the Mark. Undead and fiends on hallowed ground can be pressed by it. Powerful for holdout scenarios and last stands.
 
-11. **Weapon Mastery** — "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Spark."
-    *Type: Spark. Shines in: Combat. Genre: Fantasy / Genre-neutral.*
+11. **Weapon Mastery** — "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Mark."
+    *Type: Mark. Shines in: Combat. Genre: Fantasy / Genre-neutral.*
     A feint, a parry that reveals a gap, a calculated retreat that draws them out. Any ally can capitalize on it.
 
-12. **Propaganda Broadcast** — "When I hijack a public communication channel, I set up a 'The People Have Heard' Spark across the area."
-    *Type: Spark. Shines in: Social. Genre: Cyberpunk / Space Opera.*
+12. **Propaganda Broadcast** — "When I hijack a public communication channel, I set up a 'The People Have Heard' Mark across the area."
+    *Type: Mark. Shines in: Social. Genre: Cyberpunk / Space Opera.*
     The message is out. Allies can focus it for social leverage; enemies can focus it to twist the narrative. Information warfare.
 
 ---
@@ -267,7 +267,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 6. **Oath of Sacrifice** — "When I take a blow meant for an ally, I can redirect a Hit from them to myself."
    *Type: Custom (Defense). Shines in: Combat. Genre: Fantasy / Genre-neutral.*
-   The paladin's signature. An ally takes a Hit — you spend 1 Resource and take it instead. Works on any Side: Physical blows, Mental burdens, Social fallout.
+   The paladin's signature. An ally takes a Hit — you spend 1 Resource and take it instead. Works on any kind of harm: Physical blows, Mental burdens, Social fallout.
 
 7. **Ablative Plating** — "When my armor takes a critical impact, I can negate one Physical Hit but destroy one piece of equipment."
    *Type: Custom (Defense). Shines in: Combat. Genre: Space Opera / Cyberpunk.*
@@ -311,9 +311,9 @@ Custom effects generally produce results that fall into one of the following sub
     *Type: Custom (Information). Shines in: Exploration. Genre: Horror / Near-future / Genre-neutral.*
     The blood spatter angle, the fibers on the windowsill, the absence where something should be. You see what others overlook.
 
-15. **Lorekeeper's Recall** — "When I consult my arcane memory, I set up a 'The Texts Mentioned This' Spark."
-    *Type: Spark (also serves an Information role). Shines in: Exploration / Social. Genre: Fantasy.*
-    You remember a relevant passage, ancient map, or historical precedent. Creates a Spark anyone can focus.
+15. **Lorekeeper's Recall** — "When I consult my arcane memory, I set up a 'The Texts Mentioned This' Mark."
+    *Type: Mark (also serves an Information role). Shines in: Exploration / Social. Genre: Fantasy.*
+    You remember a relevant passage, ancient map, or historical precedent. Creates a Mark anyone can focus.
 
 ---
 
@@ -330,7 +330,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 18. **Diplomatic Immunity** — "When I invoke my ambassadorial status, I cannot be arrested or detained by signatory governments."
     *Type: Custom (Narrative). Shines in: Social. Genre: Space Opera / Near-future.*
-    A narrative permission that creates fictional safety — and a rich compel target. "Your immunity protects you, but it also draws attention..."
+    A narrative permission that creates fictional safety — and a rich press target. "Your immunity protects you, but it also draws attention..."
 
 19. **Ghost in the Machine** — "When I enter a public network, I can erase all digital traces of my presence from the past hour."
     *Type: Custom (Narrative). Shines in: Exploration. Genre: Cyberpunk.*
@@ -351,11 +351,11 @@ Custom effects generally produce results that fall into one of the following sub
 
 22. **Frag Out** — "When I throw an explosive into a group of enemies, I can harm all of them in the blast radius."
     *Type: Custom (Area). Shines in: Combat. Genre: Near-future / Cyberpunk / Genre-neutral.*
-    The grenade does the work. Effective against clustered enemies and Mobs. Collateral damage is a real concern — and a rich compel source.
+    The grenade does the work. Effective against clustered enemies and Mobs. Collateral damage is a real concern — and a rich press source.
 
 23. **Psionic Scream** — "When I release my psychic anguish in a wave, I can inflict one Mental Hit on all enemies nearby."
     *Type: Custom (Area). Shines in: Combat. Genre: Space Opera / Superhero / Horror.*
-    Not Physical harm — this hits the Mental Side. Enemies clutch their heads, stagger, lose focus. Against enemies with weak Mental sides, this is devastating.
+    Not Physical harm — this hits Mental. Enemies clutch their heads, stagger, lose focus. Against enemies with weak Mental defenses, this is devastating.
 
 ---
 
@@ -398,20 +398,20 @@ A Power should be something your character is *known for*. When someone describe
 If a Power is so generic that it could belong to anyone, it needs more character. Compare:
 
 - Generic: "When I attack, I get +2 to Fight."
-- Signature: "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Spark."
+- Signature: "When I exploit a weakness in my opponent's guard, I set up an 'Opening' Mark."
 
 The second one tells you something about the character: they're methodical, they watch for patterns, they create opportunities. The first just says "I fight good."
 
-### Every Power Is a Compel Target
+### Every Power Is a Press Target
 
-When you write a Power, consider the downside angle. The GM will compel it, and the best compels feel like natural consequences of who you are.
+When you write a Power, consider the downside angle. The GM will press it, and the best presses feel like natural consequences of who you are.
 
-- **Shield Wall** compels: "You're so focused on defending that you don't notice the flanker." "Your position protects the group but traps you when the floor gives way."
-- **Arcane Sight** compels: "You opened your senses to magical currents, and something in those currents noticed you back."
-- **Beast Tongue** compels: "The animals are telling you something you really don't want to hear about what's ahead."
-- **Healing Touch** compels: "Everyone expects you to heal them. The desperate refugee camp won't let you leave until you've treated everyone — and there are hundreds."
+- **Shield Wall** presses: "You're so focused on defending that you don't notice the flanker." "Your position protects the group but traps you when the floor gives way."
+- **Arcane Sight** presses: "You opened your senses to magical currents, and something in those currents noticed you back."
+- **Beast Tongue** presses: "The animals are telling you something you really don't want to hear about what's ahead."
+- **Healing Touch** presses: "Everyone expects you to heal them. The desperate refugee camp won't let you leave until you've treated everyone — and there are hundreds."
 
-If you can't imagine a good compel for your Power, it might be too mechanical. The best Powers have clear fictional hooks that the GM can grab.
+If you can't imagine a good press for your Power, it might be too mechanical. The best Powers have clear fictional hooks that the GM can grab.
 
 ### Diversify Your Two Starting Powers
 
@@ -419,7 +419,7 @@ Two starting Powers should cover different situations. Don't stack both on comba
 
 A well-rounded starting pair:
 
-- **One signature Power for your strongest scene** (combat defense, social leverage, arcane investigation — whatever fits your Trait and Role)
+- **One signature Power for your strongest scene** (combat defense, social leverage, arcane investigation — whatever fits your Trait and Vocation)
 - **One off-axis Power for the scenes you'd otherwise sit out** — utility, support, mobility, information
 
 Examples:
@@ -435,29 +435,29 @@ The worst starting pair is two Powers that do the same thing in the same situati
 
 Powers don't exist in isolation. Two Powers used across consecutive turns, or a Power combined with a Facet focus, can create effects greater than the sum of their parts.
 
-### Combination 1: The Ambush Combo (Spark into Skill Bonus)
+### Combination 1: The Ambush Combo (Mark into Skill Bonus)
 
-**Vanish** (set up a "Hidden" Spark on yourself) + **Backstab** (+2 to Fight from hiding)
+**Vanish** (set up a "Hidden" Mark on yourself) + **Backstab** (+2 to Fight from hiding)
 
-Turn 1: Activate Vanish (1 Resource). You're Hidden — a Spark on the table.
-Turn 2: Activate Backstab (1 Resource). You attack from hiding with Fight +2. Focus the "Hidden" Spark for free (+1D6 before or +2 after).
+Turn 1: Activate Vanish (1 Resource). You're Hidden — a Mark on the table.
+Turn 2: Activate Backstab (1 Resource). You attack from hiding with Fight +2. Focus the "Hidden" Mark for free (+1D6 before or +2 after).
 
-Total: 2 Resources spent. Result: Fight +2 from the Power, plus a free Spark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
+Total: 2 Resources spent. Result: Fight +2 from the Power, plus a free Mark focus, plus whatever Facets you also focus. A devastating alpha strike — and every rogue's dream.
 
-### Combination 2: The Fortress (Spark Stacking)
+### Combination 2: The Fortress (Mark Stacking)
 
-**Ward of Shielding** (set up a "Warded" Spark on an ally) + **Shield Wall** (+2 to Fight when defending an ally)
+**Ward of Shielding** (set up a "Warded" Mark on an ally) + **Shield Wall** (+2 to Fight when defending an ally)
 
-The cleric Wards the fighter. The fighter activates Shield Wall and stands in front of the cleric. Now the fighter has Fight +2 for defense, and the Warded Spark is on the cleric — so if anything gets past the fighter, the cleric has a free focus. Two Powers, two characters, layered defense.
+The cleric Wards the fighter. The fighter activates Shield Wall and stands in front of the cleric. Now the fighter has Fight +2 for defense, and the Warded Mark is on the cleric — so if anything gets past the fighter, the cleric has a free focus. Two Powers, two characters, layered defense.
 
 ### Combination 3: The Coordinator (Support Cascade)
 
-**Hunter's Mark** (set up a "Marked Prey" Spark) + **Inspiring Ballad** (set up an "Inspired" Spark on all allies)
+**Hunter's Mark** (set up a "Marked Prey" Mark) + **Inspiring Ballad** (set up an "Inspired" Mark on all allies)
 
 Turn 1: The ranger marks the target (1 Resource). Everyone attacking the target gets a free focus.
 Turn 2: The bard inspires the party (1 Resource). Everyone gets a free "Inspired" focus too.
 
-Now every ally attacking the marked target can focus *two* Sparks — Marked Prey for free, then Inspired for free. The entire party's next round of attacks is dramatically amplified. Two Resources from two characters, but the whole table benefits.
+Now every ally attacking the marked target can focus *two* Marks — Marked Prey for free, then Inspired for free. The entire party's next round of attacks is dramatically amplified. Two Resources from two characters, but the whole table benefits.
 
 ### Combination 4: Power + Facet Stacking
 
@@ -467,14 +467,14 @@ One action: Activate Arcane Bolt (1 Resource) for Arcane +2. Focus the "Silver T
 
 Total roll: 3D6 + Arcane + 2. Cost: 1 Resource + 1 Focus token. This is the system's version of a "power attack" — spending from both economies simultaneously for maximum effect.
 
-### Combination 5: The Intel Package (Information into Spark)
+### Combination 5: The Intel Package (Information into Mark)
 
-**Psychic Read** (learn emotional state and intention) + **Cutting Words** (set up a "Flustered" Spark)
+**Psychic Read** (learn emotional state and intention) + **Cutting Words** (set up a "Flustered" Mark)
 
 Turn 1: Read the target's surface thoughts (1 Resource). You learn what they care about and what they're afraid of.
 Turn 2: Use that knowledge to deliver a perfectly aimed insult (1 Resource). Set up "Flustered." Your mockery lands *because* you knew exactly where to cut.
 
-Mechanically, two Resources for a Spark. Fictionally, a devastatingly personal attack that the whole party can exploit.
+Mechanically, two Resources for a Mark. Fictionally, a devastatingly personal attack that the whole party can exploit.
 
 ### Combination 6: The Lifeline (Movement into Healing)
 
@@ -483,7 +483,7 @@ Mechanically, two Resources for a Spark. Fictionally, a devastatingly personal a
 Turn 1: Teleport directly to the Downed ally behind enemy lines (1 Resource).
 Turn 2: Clear one of their Hits (1 Resource).
 
-You bypassed the entire battlefield to reach someone who needed you. Two Resources, one dramatic rescue. Excellent compel material for "I never leave anyone behind" Troubles.
+You bypassed the entire battlefield to reach someone who needed you. Two Resources, one dramatic rescue. Excellent press material for "I never leave anyone behind" Troubles.
 
 ---
 
@@ -498,7 +498,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 | Power | Type | Shines In |
 |-------|------|-----------|
 | **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight." | Skill Bonus | Combat |
-| **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy." | Spark | Combat / Social |
+| **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Mark on one enemy." | Mark | Combat / Social |
 | **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Physical Hit on myself." | Custom (Healing) | Combat |
 
 *Playstyle: The immovable defender. You protect your allies, rattle your enemies, and keep yourself in the fight when lesser warriors would fall. Your Shield Wall is your signature, your Battle Cry sets up the whole party, and Second Wind means you always get back up.*
@@ -510,10 +510,10 @@ Quick reference tables showing suggested starting Powers for common character ar
 | Power | Type | Shines In |
 |-------|------|-----------|
 | **Healing Touch** — "When I lay hands on an injured ally, I can clear one Hit on them." | Custom (Healing) | Combat / Exploration |
-| **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Spark on an ally." | Spark | Combat |
+| **Shield of the Faithful** — "When I invoke divine protection, I set up a 'Blessed Aegis' Mark on an ally." | Mark | Combat |
 | **Soothing Words** — "When I talk someone through their pain or fear, I can clear one Mental Hit on an ally." | Custom (Healing) | Exploration / Social |
 
-*Playstyle: The lifeline. You heal bodies with touch, heal minds with words, and protect the vulnerable with Sparks. Your party fights harder knowing you're behind them. Every power is support-oriented — you shine brightest when others need you most.*
+*Playstyle: The lifeline. You heal bodies with touch, heal minds with words, and protect the vulnerable with Marks. Your party fights harder knowing you're behind them. Every power is support-oriented — you shine brightest when others need you most.*
 
 ---
 
@@ -522,7 +522,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 | Power | Type | Shines In |
 |-------|------|-----------|
 | **Backstab** — "When I attack from hiding or from an unexpected angle, I get +2 to Fight." | Skill Bonus | Combat |
-| **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Spark on myself." | Spark | Combat / Exploration / Social |
+| **Vanish** — "When I slip into shadow or a crowd, I set up a 'Hidden' Mark on myself." | Mark | Combat / Exploration / Social |
 | **Lockpick** — "When I touch a mechanical lock, I can open it without tools or a roll." | Custom (Narrative) | Exploration |
 
 *Playstyle: The ghost. You disappear, reappear where you're not expected, and hit hard from the shadows. Out of combat, every locked door is an open invitation. Vanish into Backstab is your bread-and-butter combo, and Lockpick keeps the party moving through obstacles that would stop anyone else.*
@@ -535,9 +535,9 @@ Quick reference tables showing suggested starting Powers for common character ar
 |-------|------|-----------|
 | **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack." | Skill Bonus | Combat |
 | **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things." | Skill Swap | Exploration |
-| **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally." | Spark | Combat / Exploration |
+| **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Mark on myself or an ally." | Mark | Combat / Exploration |
 
-*Playstyle: The versatile arcanist. You attack with Arcane Bolt, detect with Arcane Sight, and protect with Ward. Your Arcane skill does triple duty — offense, perception, and defense — making you effective in any situation where the arcane is relevant. The Warded Spark makes you a team player even in a support role.*
+*Playstyle: The versatile arcanist. You attack with Arcane Bolt, detect with Arcane Sight, and protect with Ward. Your Arcane skill does triple duty — offense, perception, and defense — making you effective in any situation where the arcane is relevant. The Warded Mark makes you a team player even in a support role.*
 
 ---
 
@@ -546,10 +546,10 @@ Quick reference tables showing suggested starting Powers for common character ar
 | Power | Type | Shines In |
 |-------|------|-----------|
 | **Diplomat's Tongue** — "When I negotiate with authority figures, I get +2 to Charm." | Skill Bonus | Social |
-| **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Spark on all allies." | Spark | Combat / Social / Exploration |
+| **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Mark on all allies." | Mark | Combat / Social / Exploration |
 | **Fascinate** — "When I perform to captivate an audience, I use Charm instead of Command to hold their attention." | Skill Swap | Social |
 
-*Playstyle: The center of attention. You own every social encounter — negotiating with kings, distracting crowds, and inspiring your allies with a word or a song. Your Inspiring Ballad benefits the entire party, making you the most impactful support character outside of a dedicated healer. In combat, your Sparks do the heavy lifting while others swing the swords.*
+*Playstyle: The center of attention. You own every social encounter — negotiating with kings, distracting crowds, and inspiring your allies with a word or a song. Your Inspiring Ballad benefits the entire party, making you the most impactful support character outside of a dedicated healer. In combat, your Marks do the heavy lifting while others swing the swords.*
 
 ---
 
@@ -558,10 +558,10 @@ Quick reference tables showing suggested starting Powers for common character ar
 | Power | Type | Shines In |
 |-------|------|-----------|
 | **Commander's Bark** — "When I issue tactical orders during a fight, I get +2 to Command." | Skill Bonus | Combat |
-| **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Spark on all allies." | Spark | Combat / Social / Exploration |
+| **Inspiring Ballad** — "When I perform to lift spirits, I set up an 'Inspired' Mark on all allies." | Mark | Combat / Social / Exploration |
 | **Oath of Sacrifice** — "When I take a blow meant for an ally, I can redirect a Hit from them to myself." | Custom (Defense) | Combat |
 
-*Playstyle: The one in charge. You command with authority, inspire with presence, and take bullets for your people. Your Commander's Bark makes you effective in tactical situations, your Spark empowers the whole team, and Oath of Sacrifice means nobody goes down while you're still standing. Leadership isn't a title — it's what you do when things get bad.*
+*Playstyle: The one in charge. You command with authority, inspire with presence, and take bullets for your people. Your Commander's Bark makes you effective in tactical situations, your Mark empowers the whole team, and Oath of Sacrifice means nobody goes down while you're still standing. Leadership isn't a title — it's what you do when things get bad.*
 
 ---
 
@@ -579,13 +579,13 @@ Why combine? Three reasons:
 
 ### Example 1: Shielded Advance
 
-**Combined from:** Shield Wall (+2 to Fight when defending an ally) + Battle Cry (set up a "Shaken" Spark on one enemy)
+**Combined from:** Shield Wall (+2 to Fight when defending an ally) + Battle Cry (set up a "Shaken" Mark on one enemy)
 
-**Combined Power:** "When I advance to defend an ally, I get +2 to Fight for defense and set up a 'Shaken' Spark on the nearest enemy."
+**Combined Power:** "When I advance to defend an ally, I get +2 to Fight for defense and set up a 'Shaken' Mark on the nearest enemy."
 
 *Cost: 2 Resources. One action.*
 
-Before combining, this required two turns: one to set up the Spark, one to activate the defense bonus. Now it's simultaneous — you step forward, roar, and plant yourself in front of your ally. The enemy is shaken and you're fortified, all in one moment. This is the veteran warrior's signature: the advance that changes the shape of the fight.
+Before combining, this required two turns: one to set up the Mark, one to activate the defense bonus. Now it's simultaneous — you step forward, roar, and plant yourself in front of your ally. The enemy is shaken and you're fortified, all in one moment. This is the veteran warrior's signature: the advance that changes the shape of the fight.
 
 ---
 
@@ -603,13 +603,13 @@ The wizard's area attack and precision bonus merge into a single devastating str
 
 ### Example 3: Shadow Strike
 
-**Combined from:** Vanish (set up a "Hidden" Spark on self) + Backstab (+2 to Fight from hiding)
+**Combined from:** Vanish (set up a "Hidden" Mark on self) + Backstab (+2 to Fight from hiding)
 
-**Combined Power:** "When I melt into shadow and strike from the unseen angle, I set up a 'Hidden' Spark on myself and get +2 to Fight for an attack from hiding."
+**Combined Power:** "When I melt into shadow and strike from the unseen angle, I set up a 'Hidden' Mark on myself and get +2 to Fight for an attack from hiding."
 
 *Cost: 2 Resources. One action.*
 
-The rogue's signature combo — vanish and strike — compressed into a single fluid motion. No more spending two turns to set up the ambush. You disappear and attack in the same breath. The Hidden Spark is still on the table after the attack, meaning allies can focus it on subsequent turns if the rogue stays concealed.
+The rogue's signature combo — vanish and strike — compressed into a single fluid motion. No more spending two turns to set up the ambush. You disappear and attack in the same breath. The Hidden Mark is still on the table after the attack, meaning allies can focus it on subsequent turns if the rogue stays concealed.
 
 ---
 

@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Edge Fold slots are left blank -- they fill during play.
+Three complete starting characters. Each has 7 Facets (Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Facet slots are left blank -- they fill during play.
 
 These three know each other. They wouldn't call themselves friends, exactly -- they occupy adjacent orbits in the same mid-sized city. The journalist interviewed the cop once. The nurse treated the journalist's kid in the ER. The cop's partner used to date the nurse. They're connected by the ordinary threads that link people who live in the same place long enough.
 
@@ -14,21 +14,21 @@ None of them are prepared for what's coming.
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Relentless |
-| | Role | Investigative Journalist |
-| | Root | From a Long Line of Troublemakers |
-| **Bonds** | World Bond | The Millhaven Gazette : It's Dying, But It's Mine |
-| | Drive | Find out what really happened to the Garza family |
-| | Party Bond | Frank : He stonewalled me on a story once, but he slipped me the file anyway -- I think he needed someone to know |
-| **Edge** | Trouble | I can't let a story go, even when it starts costing me everything |
-| | Free | *(empty -- fills during play)* |
-| | Free | *(empty -- fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Relentless |
+| Vocation | Investigative Journalist |
+| Origin | From a Long Line of Troublemakers |
+| World Tie | The Millhaven Gazette : It's Dying, But It's Mine |
+| Drive | Find out what really happened to the Garza family |
+| Party Tie | Frank : He stonewalled me on a story once, but he slipped me the file anyway -- I think he needed someone to know |
+| Trouble | I can't let a story go, even when it starts costing me everything |
+| Free Facet | *(empty -- fills during play)* |
+| Free Facet | *(empty -- fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +0 (Untrained) |
 | | Stealth | +1 (Novice) |
@@ -49,7 +49,7 @@ None of them are prepared for what's coming.
 
 ### Powers
 
-1. **Connected the Dots** -- "When I find a pattern in the evidence, I set up a 'Connected the Dots' Spark."
+1. **Connected the Dots** -- "When I find a pattern in the evidence, I set up a 'Connected the Dots' Mark."
 2. **Press for Answers** -- "When I interview a witness or suspect, I use Investigation instead of Empathy to understand their motives."
 3. **Follow the Money** -- "When I dig into records, databases, or paper trails, I get +2 to Investigation."
 
@@ -61,7 +61,7 @@ Her social skills are sharp but instrumentalized. Manipulation +2 and Contacts +
 
 Her weaknesses are physical and occult. Fight +0 means she cannot handle violence. Occult +0 means the supernatural is a language she doesn't speak -- when the investigation leads somewhere that Investigation and Contacts can't follow, she needs the others. Medicine +0 means she can't treat the wounds this genre is going to inflict.
 
-Her Trouble ("I can't let a story go, even when it starts costing me everything") is the GM's primary compel hook. Dana will keep digging when the smart move is to walk away. She'll go back to the house. She'll open the file. She'll ask the question that makes the wrong people notice her. Every compel earns Focus, and Dana needs Focus to keep pressing -- her entire economy is built around the cycle of digging too deep and using the consequences as fuel.
+Her Trouble ("I can't let a story go, even when it starts costing me everything") is the GM's primary press hook. Dana will keep digging when the smart move is to walk away. She'll go back to the house. She'll open the file. She'll ask the question that makes the wrong people notice her. Every press earns Focus, and Dana needs Focus to keep pressing -- her entire economy is built around the cycle of digging too deep and using the consequences as fuel.
 
 Her Drive ("Find out what really happened to the Garza family") is the group's entry point into the horror. A family that vanished, or died, or changed. The story Dana started chasing for the Gazette. The story that turned into something else.
 
@@ -73,21 +73,21 @@ Her Drive ("Find out what really happened to the Garza family") is the group's e
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Quietly Perceptive |
-| | Role | Night-Shift ER Nurse |
-| | Root | Raised by a Grandmother Who Believed in Things |
-| **Bonds** | World Bond | St. Agatha's Hospital : I've Given Them Everything and They Don't Even Know My Name |
-| | Drive | Understand why the patients from Ridgeline keep coming in with the same impossible symptoms |
-| | Party Bond | Dana : She came to the ER for a story and I saw how tired she was -- I told her to eat something and she almost cried |
-| **Edge** | Trouble | I lost a patient named Tomás Garza and I can't stop seeing his face |
-| | Free | *(empty -- fills during play)* |
-| | Free | *(empty -- fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Quietly Perceptive |
+| Vocation | Night-Shift ER Nurse |
+| Origin | Raised by a Grandmother Who Believed in Things |
+| World Tie | St. Agatha's Hospital : I've Given Them Everything and They Don't Even Know My Name |
+| Drive | Understand why the patients from Ridgeline keep coming in with the same impossible symptoms |
+| Party Tie | Dana : She came to the ER for a story and I saw how tired she was -- I told her to eat something and she almost cried |
+| Trouble | I lost a patient named Tomás Garza and I can't stop seeing his face |
+| Free Facet | *(empty -- fills during play)* |
+| Free Facet | *(empty -- fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +0 (Untrained) |
 | | Stealth | +1 (Novice) |
@@ -122,7 +122,7 @@ Threshold Sense is her bridge to the supernatural. Occult +2 reflects her grandm
 
 Her weakness is social pressure. Manipulation +0 and Contacts +0 mean she can't work the system, can't call in favors, can't lean on anyone. She's an observer, not an operator. Dana handles the talking and the networking. Mara handles the aftermath.
 
-Her Trouble ("I lost a patient named Tomás Garza and I can't stop seeing his face") connects her to Dana's investigation. Tomás Garza -- maybe the father of the family Dana is looking into, maybe a son, maybe someone whose death doesn't match the official record. The Trouble means the GM can compel her whenever the investigation echoes that loss. A body on a table. A symptom she recognizes. A face that looks like his. Every compel earns Focus, and Mara's guilt is a deep well.
+Her Trouble ("I lost a patient named Tomás Garza and I can't stop seeing his face") connects her to Dana's investigation. Tomás Garza -- maybe the father of the family Dana is looking into, maybe a son, maybe someone whose death doesn't match the official record. The Trouble means the GM can press her whenever the investigation echoes that loss. A body on a table. A symptom she recognizes. A face that looks like his. Every press earns Focus, and Mara's guilt is a deep well.
 
 Refuse to Break is her one concession to physical durability. She can't fight, but she can survive. One Resource to clear a Hit on herself -- stubbornness learned from long shifts and longer nights, best used on a physical wound the fiction can sell. Under Hardcore tone, this is the difference between walking out and being carried out.
 
@@ -134,21 +134,21 @@ Refuse to Break is her one concession to physical durability. She can't fight, b
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Worn Down But Not Out |
-| | Role | Retired Beat Cop |
-| | Root | Thirty Years on the Same Streets |
-| **Bonds** | World Bond | Millhaven PD : They Pushed Me Out and I Let Them |
-| | Drive | Prove that the Garza case was covered up and find out who gave the order |
-| | Party Bond | Mara : She treated my partner after the Ridgeline call -- she knows something she's not saying and it's eating her alive |
-| **Edge** | Trouble | I drink because the alternative is thinking about what I saw |
-| | Free | *(empty -- fills during play)* |
-| | Free | *(empty -- fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Worn Down But Not Out |
+| Vocation | Retired Beat Cop |
+| Origin | Thirty Years on the Same Streets |
+| World Tie | Millhaven PD : They Pushed Me Out and I Let Them |
+| Drive | Prove that the Garza case was covered up and find out who gave the order |
+| Party Tie | Mara : She treated my partner after the Ridgeline call -- she knows something she's not saying and it's eating her alive |
+| Trouble | I drink because the alternative is thinking about what I saw |
+| Free Facet | *(empty -- fills during play)* |
+| Free Facet | *(empty -- fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +3 (Expert) |
 | | Stealth | +0 (Untrained) |
@@ -183,7 +183,7 @@ His real value is investigative. Investigation +2 is practiced -- thirty years o
 
 His weakness is emotional and arcane. Empathy +0 means he doesn't read people well. He misses the signs. He doesn't understand why Mara goes quiet sometimes, or why Dana pushes so hard. He solves problems by being present and stubborn, not by understanding them. Occult +0 means the supernatural is completely outside his framework -- he's going to resist accepting what's happening long after the evidence is clear. Firearms +1 and Driving +1 round out the old-cop toolkit: a service weapon he hasn't fired in years and a willingness to drive somewhere he shouldn't.
 
-His Trouble ("I drink because the alternative is thinking about what I saw") is devastating in play. The GM should compel it when Frank needs to be sharp and isn't. When the group needs him sober and he's had three. When the thing they're investigating reminds him of whatever happened on the Ridgeline call that he won't talk about. The bottle is his Burden before the game even gives him one. Every compel earns Focus, and Frank's Focus economy is built on the cycle of self-destruction and stubborn refusal to quit.
+His Trouble ("I drink because the alternative is thinking about what I saw") is devastating in play. The GM should press it when Frank needs to be sharp and isn't. When the group needs him sober and he's had three. When the thing they're investigating reminds him of whatever happened on the Ridgeline call that he won't talk about. The bottle is his Burden before the game even gives him one. Every press earns Focus, and Frank's Focus economy is built on the cycle of self-destruction and stubborn refusal to quit.
 
 ---
 
@@ -193,6 +193,6 @@ These three characters are woven together through the Garza case. Dana is invest
 
 None of them planned to work together. Dana came to the ER for a story and met Mara. Mara treated Frank's partner after a call to Ridgeline. Frank slipped Dana a file he shouldn't have because he needed someone outside the department to see what he'd seen.
 
-Their Party Bonds reflect this web. Each one sees something in another that the others don't: Dana sees Frank's hidden integrity. Mara sees Dana's hidden exhaustion. Frank sees Mara's hidden knowledge. They're connected by circumstance and guilt and the growing certainty that the Garza case is the tip of something much larger.
+Their Party Ties reflect this web. Each one sees something in another that the others don't: Dana sees Frank's hidden integrity. Mara sees Dana's hidden exhaustion. Frank sees Mara's hidden knowledge. They're connected by circumstance and guilt and the growing certainty that the Garza case is the tip of something much larger.
 
-The GM should use these connections as compel fuel. When Dana pushes too hard, compel her Trouble. When Mara sees echoes of Tomás, compel hers. When Frank reaches for the bottle, compel his. The Focus economy flows through their weaknesses, and the investigation advances through their stubbornness.
+The GM should use these connections as press fuel. When Dana pushes too hard, press her Trouble. When Mara sees echoes of Tomás, press hers. When Frank reaches for the bottle, press his. The Focus economy flows through their weaknesses, and the investigation advances through their stubbornness.

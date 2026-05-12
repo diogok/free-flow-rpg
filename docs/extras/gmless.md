@@ -1,8 +1,8 @@
 # GM-Less Play
 
-> *Same Prism, no Game Master. The deck pushes, the table responds.*
+> *Same system, no Game Master. The deck pushes, the table responds.*
 
-Three Fold Prism's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all ten player moves work exactly as written. What changes is where compels come from and who narrates consequences.
+Free Flow RPG's GM-less variant replaces a single Game Master with two lightweight components — a **Pressure Deck** and a set of **Ritual Phrases** — layered on top of the existing rules. The core resolution (2D6 + Skill), the dual economy (Focus / Power), and all ten player moves work exactly as written. What changes is where presses come from and who narrates consequences.
 
 The GM-less variant supports **2–5 players** for group play. A solo appendix with oracle tables is included at the end.
 
@@ -14,13 +14,13 @@ The existing economy already has the shape of a GM-less game. Focus is tight at 
 
 | GM Mode | GM-Less Mode |
 |---------|-------------|
-| GM pushes compels | Pressure Deck draws + Ritual Phrases |
-| GM places scene tags | Pressure Deck cards include scene tags |
+| GM pushes presses | Pressure Deck draws + Ritual Phrases |
+| GM places scene Marks | Pressure Deck cards include scene Marks |
 | GM narrates consequences | Card suggests failure shape; table fills in details |
 | GM sets difficulty | Default 9; Pressure Deck modifies when escalation demands it |
 | Spent Focus goes to GM pool | No GM pool — Focus comes from the supply |
 
-Take a Risk already lets players self-compel. The Pressure Deck adds *external* pressure so players aren't solely responsible for making their own lives harder.
+Take a Risk already lets players self-press. The Pressure Deck adds *external* pressure so players aren't solely responsible for making their own lives harder.
 
 ---
 
@@ -31,7 +31,7 @@ Five Actions you initiate. Four Reactions you do when something lands on you. Th
 ### Actions (you initiate)
 
 - **Overcome** — Roll 2D6 + Skill vs. difficulty. Miss = +1 Focus.
-- **Set Up** — Create a Spark (temporary tag).
+- **Set Up** — Create a Mark (temporary tag).
 - **Declare** — Spend 1 Focus to make something true about the world from a tag.
 - **Take a Risk** — Volunteer a complication from one of your own tags → +1 Focus.
 - **Use a Power** — Spend 1 Power to activate a Power.
@@ -49,7 +49,7 @@ The loop: Risks and failures feed Focus. Focus, Declare, and declining Risks spe
 
 ## The Pressure Deck
 
-A deck of 15 poker-size cards that replaces the GM's scene-framing, compel timing, and escalation pacing. The deck is the session's dramatic arc in physical form.
+A deck of 15 poker-size cards that replaces the GM's scene-framing, press timing, and escalation pacing. The deck is the session's dramatic arc in physical form.
 
 ### Card Anatomy
 
@@ -63,7 +63,7 @@ Each Pressure card has three elements:
 │  Flickering Lights                  │  Environmental detail — now true
 │                                     │
 ├─────────────────────────────────────┤
-│  Compel                             │
+│  Press                             │
 │  A Trouble catches up with          │  Which tag type is targeted
 │  someone.                           │
 │                                     │
@@ -74,9 +74,9 @@ Each Pressure card has three elements:
 └─────────────────────────────────────┘
 ```
 
-**Scene tag** — An environmental detail placed on the table at the start of the scene. It's a tag: anyone can focus or compel it. Examples: "Ticking Clock," "Narrow Catwalks," "Watched."
+**Scene Mark** — An environmental detail placed on the table at the start of the scene. It's a tag: anyone can focus or press it. Examples: "Ticking Clock," "Narrow Catwalks," "Watched."
 
-**Compel prompt** — Targets a tag type and suggests a complication. The player whose tag fits best takes the compel (accept for +1 Focus, refuse for -1 Focus — same rules as always).
+**Press prompt** — Targets a tag type and suggests a complication. The player whose tag fits best takes the press (accept for +1 Focus, refuse for -1 Focus — same rules as always).
 
 **Failure shape** — When a player misses a roll this scene, this line guides what kind of consequence follows. The player to the left of the roller narrates the specifics, using the failure shape as a prompt.
 
@@ -87,8 +87,8 @@ The deck is stacked, not shuffled. Five cards per tier, dealt in order:
 | Tier | Cards | Color | What it feels like |
 |------|-------|-------|-------------------|
 | **Mild** | 1–5 | Green | Establishing trouble. Complications are inconvenient. |
-| **Moderate** | 6–10 | Amber | Rising stakes. Compels hit harder, scene tags are hostile. |
-| **Crisis** | 11–15 | Red | Everything on fire. Compels target Burdens and Troubles. Difficulty shifts. |
+| **Moderate** | 6–10 | Amber | Rising stakes. Presses hit harder, scene Marks are hostile. |
+| **Crisis** | 11–15 | Red | Everything on fire. Presses target Burdens and Troubles. Difficulty shifts. |
 
 Crisis cards may include a **+3 difficulty** modifier for rolls that scene, replacing the GM's judgment about when things should be Hard.
 
@@ -96,45 +96,45 @@ The deck's physical position tells everyone where the session stands. When you'r
 
 ### Drawing Cards
 
-- **Start of each scene:** Draw one Pressure card. Place the scene tag on the table. Resolve the compel.
+- **Start of each scene:** Draw one Pressure card. Place the scene Mark on the table. Resolve the press.
 - **On a critical failure (double 1s):** Draw an additional Pressure card immediately. The crisis is deepening.
 
-If the compel prompt doesn't fit anyone's tags, the scene tag itself creates the complication — the environment acts against the group.
+If the press prompt doesn't fit anyone's tags, the scene Mark itself creates the complication — the environment acts against the group.
 
-### Who Takes the Compel?
+### Who Takes the Press?
 
-1. Look at the compel prompt's tag type (Trouble, Hit, Bond, Power, etc.).
+1. Look at the press prompt's tag type (Trouble, Hit, Bond, Power, etc.).
 2. The player whose tag fits best takes it.
 3. If two or more tags fit equally, the player with the **most Focus** takes it. This redistributes wealth and prevents any one player from hoarding.
 4. The targeted player accepts (+1 Focus) or refuses (-1 Focus), as normal.
 
 ### No GM Pool
 
-In GM mode, spent Focus flows to the GM's pool and returns via compels. In GM-less mode, there is no GM pool. Focus spent by players returns to a central supply (the token pile). Focus gained from compels, failures, and risks comes from the same supply. The visible flow is simpler — tokens move between players and the center of the table.
+In GM mode, spent Focus flows to the GM's pool and returns via presses. In GM-less mode, there is no GM pool. Focus spent by players returns to a central supply (the token pile). Focus gained from presses, failures, and risks comes from the same supply. The visible flow is simpler — tokens move between players and the center of the table.
 
 ---
 
 ## Ritual Phrases
 
-Three small cards — one set per player — that let players add friction to each other's narration. These replace the GM's ability to push compels, challenge declarations, and control pacing in the moment.
+Three small cards — one set per player — that let players add friction to each other's narration. These replace the GM's ability to push presses, challenge declarations, and control pacing in the moment.
 
 ### The Three Phrases
 
 | Phrase | Effect | In system terms |
 |--------|--------|----------------|
-| **"Not so easy."** | The thing you're doing hits a snag. One of your tags complicates it. | Player-to-player compel. Target accepts (+1 Focus) or refuses (-1 Focus). The player who said the phrase names which tag is activated. |
+| **"Not so easy."** | The thing you're doing hits a snag. One of your tags complicates it. | Player-to-player press. Target accepts (+1 Focus) or refuses (-1 Focus). The player who said the phrase names which tag is activated. |
 | **"What does that cost you?"** | You succeed, but something else suffers. | Succeed-at-a-cost. The *acting* player narrates the price — what breaks, who notices, what's lost. |
 | **"Show me."** | This moment matters. Slow down and describe it. | No mechanical effect. A pacing tool that prevents rushing past good fiction. |
 
 ### Constraints
 
-- **Only on others.** You can never play a phrase on yourself. Self-compels use Take a Risk.
-- **Once per scene per player.** You get one phrase per scene. Pick your moment. This prevents pile-ons and keeps the rhythm close to a GM's natural compel rate.
-- **"Not so easy" is a compel.** It follows all normal compel rules — the target can accept or refuse, and the complication must be tied to a specific tag on the table.
+- **Only on others.** You can never play a phrase on yourself. Self-presses use Take a Risk.
+- **Once per scene per player.** You get one phrase per scene. Pick your moment. This prevents pile-ons and keeps the rhythm close to a GM's natural press rate.
+- **"Not so easy" is a press.** It follows all normal press rules — the target can accept or refuse, and the complication must be tied to a specific tag on the table.
 
 ### Tempo
 
-In a 4-player game: 1 Pressure Deck compel per scene + up to 3 Ritual Phrases (one per other player) = a maximum of 4 pressure events per scene. In practice, not every player will use their phrase every scene, so expect 1–3. This matches a good GM's natural compel cadence.
+In a 4-player game: 1 Pressure Deck press per scene + up to 3 Ritual Phrases (one per other player) = a maximum of 4 pressure events per scene. In practice, not every player will use their phrase every scene, so expect 1–3. This matches a good GM's natural press cadence.
 
 ---
 
@@ -146,9 +146,9 @@ Without a GM, scenes need a lightweight structure.
 
 Any player can open a scene. When you do:
 
-1. **Draw a Pressure card.** Place the scene tag on the table.
+1. **Draw a Pressure card.** Place the scene Mark on the table.
 2. **State the location and situation.** One or two sentences. "We're at the docks. The ship we need leaves at dawn."
-3. **Resolve the compel** from the Pressure card.
+3. **Resolve the press** from the Pressure card.
 
 The player who opens the scene also voices any NPCs introduced in that scene (see NPCs below). This is not a rotating GM role — anyone can open any scene, and different players will naturally open different scenes based on whose story is in focus.
 
@@ -182,7 +182,7 @@ Players can also trigger succeed-at-a-cost through the "What does that cost you?
 
 ### Harm
 
-When a consequence involves harm, the failure shape on the Pressure card suggests which Side is threatened. If the card says "Things get physically worse," the harm is Physical. If it says "A relationship fractures," the harm is Social. The left-of-roller writes the Hit on the target's sheet, following the normal harm rules.
+When a consequence involves harm, the failure shape on the Pressure card suggests which area is threatened. If the card says "Things get physically worse," the harm is Physical. If it says "A relationship fractures," the harm is Social. The left-of-roller writes the Hit on the target's sheet, following the normal harm rules.
 
 ---
 
@@ -193,16 +193,16 @@ NPCs use the same stat blocks as GM mode (Mook through Boss). What changes is wh
 ### Who Voices NPCs?
 
 - **The scene opener** voices NPCs they introduced.
-- **Recurring NPCs** are voiced by whoever introduced them first, or by whoever has the strongest fictional connection (their Bond, their Trouble's source, etc.). Claim it at the table — "I'll run the Harbormaster, she's tied to my Root."
+- **Recurring NPCs** are voiced by whoever introduced them first, or by whoever has the strongest fictional connection (their Bond, their Trouble's source, etc.). Claim it at the table — "I'll run the Harbormaster, she's tied to my Origin."
 - **Enemy NPCs in conflict** are controlled by the player to the left of whoever they're targeting. This ensures the opposition has teeth — you're never fighting yourself.
 
-### NPC Compels and Focus
+### NPC Presses and Focus
 
-NPCs with Focus can compel player tags, same as in GM mode. The player controlling the NPC decides when to spend NPC Focus on compels and focuses. Since NPC Focus pools are small (0–3), this is a minor responsibility.
+NPCs with Focus can press player tags, same as in GM mode. The player controlling the NPC decides when to spend NPC Focus on presses and focuses. Since NPC Focus pools are small (0–3), this is a minor responsibility.
 
 ### Boss Fights
 
-Bosses (5 Facets, players−1 actions per round, 3 Focus) need a dedicated controller. Assign the Boss to the player with the *weakest* fictional connection to it — the player least likely to go easy. That player runs the Boss for the entire fight, spending its Focus and Power aggressively. The Boss's 5 Facets are compel targets for all players.
+Bosses (5 Facets, players−1 actions per round, 3 Focus) need a dedicated controller. Assign the Boss to the player with the *weakest* fictional connection to it — the player least likely to go easy. That player runs the Boss for the entire fight, spending its Focus and Power aggressively. The Boss's 5 Facets are press targets for all players.
 
 ---
 
@@ -214,7 +214,7 @@ In GM mode, the GM pre-builds Challenge Stacks (3–5 stage cards with escalatin
 
 During the **World Phase** of session zero (or at the start of a session):
 
-1. Each player writes **one Challenge Stack** of 3 stages on index cards. The stack should target *another player's* Trouble or a World tag — not your own.
+1. Each player writes **one Challenge Stack** of 3 stages on index cards. The stack should target *another player's* Trouble or a World Facet — not your own.
 2. Don't reveal the details. Write the situation and suggested skill on each stage card, face down.
 3. Shuffle all stacks together into a single pile.
 
@@ -252,12 +252,12 @@ Run collaboratively. All players contribute:
 
 - **Genre and tone** — decided together.
 - **Tone Dial** — voted on (Heroic / Standard / Hardcore).
-- **World tags** — each player contributes one. These are compellable tags on the table all session.
+- **World Facets** — each player contributes one. These are pressable tags on the table all session.
 - **Challenge Stacks** — each player builds one targeting another player's Trouble (see above).
 
 ### Character Phase
 
-Unchanged. Each player builds their character using the card deal. Trouble is still **required** — it's even more important in GM-less mode because it's the Pressure Deck's primary compel target.
+Unchanged. Each player builds their character using the card deal. Trouble is still **required** — it's even more important in GM-less mode because it's the Pressure Deck's primary press target.
 
 ### Play Phase
 
@@ -285,7 +285,7 @@ Everything not mentioned above works identically to GM mode:
 - The roll (2D6 + Skill vs. difficulty)
 - Focus and Power economies (start 3, cap 9)
 - All ten player moves (5 Actions + 5 Reactions)
-- Tags, Facets, Sparks, Hits, Burdens
+- Tags, Facets, Marks, Hits, Burdens
 - Harm, healing, the 4th Hit, Concede
 - Milestones and character growth
 - Powers, skills, and the skill array
@@ -299,7 +299,7 @@ For solo play, replace the Pressure Deck with 2D6 oracle rolls. Roll at the star
 
 ### Scene Oracle (2D6)
 
-Roll once for the scene tag, once for the compel source.
+Roll once for the scene Mark, once for the press source.
 
 **Scene Tag — What's true about this place?**
 
@@ -313,14 +313,14 @@ Roll once for the scene tag, once for the compel source.
 
 Pick the column that fits the fiction, or roll 1D6 (1–2 Physical, 3–4 Mental, 5–6 Social).
 
-**Compel Source — Where does the trouble come from?**
+**Press Source — Where does the trouble come from?**
 
 | Roll | Source | Target |
 |------|--------|--------|
-| 2–3 | Your past | A Trouble or Root Facet activates |
-| 4–5 | The environment | The scene tag turns against you |
+| 2–3 | Your past | A Trouble or Origin Facet activates |
+| 4–5 | The environment | The scene Mark turns against you |
 | 6–7 | Your tags | A Hit, Burden, or Power complicates things |
-| 8–9 | An ally or bond | A Bond Facet is tested |
+| 8–9 | An ally or bond | A Tie Facet is tested |
 | 10–11 | Escalation | The current threat gets worse |
 | 12 | Twist | Something you assumed was true isn't |
 
@@ -343,7 +343,7 @@ When you miss a roll solo and need a consequence:
 | Roll | Failure shape |
 |------|--------------|
 | 2–3 | A Facet backfires — write a new complication tied to it |
-| 4–5 | The environment shifts — the scene tag changes to something worse |
+| 4–5 | The environment shifts — the scene Mark changes to something worse |
 | 6–7 | Resource loss — lose 1 Focus or 1 Power (your choice) |
 | 8–9 | Collateral — an NPC or Bond is affected |
 | 10–11 | Delay — the goal is still reachable, but harder now |

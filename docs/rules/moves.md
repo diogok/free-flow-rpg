@@ -1,14 +1,14 @@
 # Moves
 
-Moves are the verbs of Three Fold Prism — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
+Moves are the verbs of Free Flow RPG — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
 There are **six Actions** and **six Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
-| [Overcome](#overcome--do-something) — *Do something!* | [Focus](#focus) — *channel a tag* |
+| [Overcome](#overcome--do-something) — *Do something!* | [Focus](#focus) — *channel a Facet* |
 | [Attack](#attack) — *deal a Hit to someone* | [Defend](#defend) — *avoid a Hit coming at you* |
-| [Set Up](#set-up) — *create a Spark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
+| [Set Up](#set-up) — *create a Mark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
 | [Declare](#declare) — *make a fact true* | [Help a Friend](#help-a-friend) — *give an ally +1* |
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
@@ -33,36 +33,36 @@ When you miss, you gain 1 Focus token. The dice always pay for failure — that'
 
 ### Attack
 
-You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of Side. **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Domain). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
 If you win, the target takes a **Hit** named from the fiction — "Bleeding," "Rattled," "Doubted." If you lose, nothing lands.
 
 **Attacks don't pay Focus on a miss.** Attack and Defend are the only rolls that break the "miss earns 1 Focus" rule — otherwise the economy would flood every time a sword swung. Succeed at a Cost is still available: the GM can offer you the Hit anyway at a price (you take a Hit in return, expose yourself, break your weapon).
 
-Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Spark, a weapon effect. Two 1s is the attack going dramatically wrong.
+Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
 
 ### Set Up
 
-You create a temporary tag — a **Spark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Spark. "I hack the security feed" creates "Eyes Everywhere."
+You create a temporary, focusable phrase — a **Mark** — in the scene. "I kick sand in his eyes" creates a "Blinded" Mark. "I hack the security feed" creates "Eyes Everywhere."
 
 You can Set Up in two ways:
 
-- **With a Power** that creates Sparks (automatic success — no roll needed).
+- **With a Power** that creates Marks (automatic success — no roll needed).
 - **With a skill roll** (anyone can try — GM sets the difficulty).
 
-Write the Spark down where everyone can see it. **Place one Focus token on it** — whoever focuses the Spark first takes it at no cost. After that, focusing the Spark costs 1 Focus token as normal. Anyone can focus it, ally or enemy.
+Write the Mark down where everyone can see it. **Place one Focus token on it** — whoever focuses the Mark first takes it at no cost. After that, focusing the Mark costs 1 Focus token as normal. Anyone can focus it, ally or enemy.
 
-Sparks disappear when the fiction no longer supports them.
+Marks disappear when the fiction no longer supports them.
 
 ### Declare
 
-When a tag suggests something should be true about the world, spend **1 Focus token** to declare it. "My Role is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows from the tag, it's now true. The GM can negotiate the details but should say yes when possible.
+When a Facet (or other focusable element) suggests something should be true about the world, spend **1 Focus token** to declare it. "My Vocation is Hacker — I've been to this subnet before, there's a back door." If it reasonably follows, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let you shape the fiction beyond your character's immediate actions. They're not wishes — they have to connect to something already established about who the character is.
 
 ### Take a Risk
 
-Volunteer a complication tied to one of your tags and gain **1 Focus token**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
+Volunteer a complication tied to one of your Facets (or other focusable element) and gain **1 Focus token**. "My Trouble says the authorities want me dead — I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
 
 Take a Risk gives quieter players a way to self-feed when nothing is being offered to them, and it rewards players who actively make the fiction messier.
 
@@ -70,9 +70,9 @@ The GM can veto a risk that doesn't actually make things harder. "I take a risk 
 
 ### Use a Power
 
-Activate one of your Powers. This costs **1 Resource** from the track specified on the Power. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Spark," "swap Arcane for Perception when sensing enchantments."
+Activate one of your Powers. This costs **1 Resource** from the track specified on the Power. The effect is whatever the Power says — "+2 to Fight when defending an ally," "set up a Pinned Down Mark," "swap Arcane for Perception when sensing enchantments."
 
-Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing tags, declaring, declining Risks); your Resources fuel your specialized abilities.
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Facets, declaring, declining Risks); your Resources fuel your specialized abilities.
 
 **Action or Reaction — depends on the Power.** The Power template is *"When I \_\_\_, I can \_\_\_."* The *when* clause is the trigger, and it can be an action you initiate ("When I roar a challenge") or a reaction to something landing on you ("When an ally is attacked"). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's trigger — that's when it goes off.
 
@@ -84,9 +84,9 @@ Reactions are what you do in response to something landing on you — a roll you
 
 ### Focus
 
-When a tag is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how the tag helps — a sentence is enough.
+When a Facet (or other focusable element) is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how it helps — a sentence is enough.
 
-**Any tag in play works** — your Facets, Scene tags, World tags, Sparks, an ally's tags, or an enemy's tags. NPCs with Focus tokens can focus player tags the same way.
+**Anything in play works** — your Facets, Scene Marks, World Marks, Marks, an ally's Facets, or an enemy's. NPCs with Focus tokens can focus player Facets the same way.
 
 The timing of your focus determines its effect:
 
@@ -94,7 +94,7 @@ The timing of your focus determines its effect:
 
 **Focus After** — See your result first, then spend. Add a flat **+2** to your total. Safe, tactical, precise. This is the clutch save — you know exactly what you're buying.
 
-You can focus multiple tags on the same roll, paying 1 Focus token each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both critical success and critical failure chance — the more you push, the more volatile the outcome.
+You can focus multiple Facets (or other focusable elements) on the same roll, paying 1 Focus token each, mixing before and after freely. Two before focuses = 4D6 + Skill. One before and one after = 3D6 + Skill + 2. Each additional die before rolling increases both critical success and critical failure chance — the more you push, the more volatile the outcome.
 
 **Stacking examples** (all cost 1 Focus token each):
 
@@ -115,7 +115,7 @@ Defend is always available — it's not a turn, it's the opposed half of every A
 
 Pick the skill that fits how you're resisting. Dodging a blade uses Athletics or Fight; resisting a manipulation uses Will or Resolve; weathering an insult uses Composure. The skill has to match the fiction of the defense, not the attack.
 
-**Defends don't pay Focus on a miss.** Losing the opposed roll means you take the Hit — that's already the cost. You can focus tags (before or after) like any roll, and Succeed at a Cost is still available: "you deflect the blade, but it bites your shoulder on the way past" (reduced effect at a price).
+**Defends don't pay Focus on a miss.** Losing the opposed roll means you take the Hit — that's already the cost. You can focus Facets (before or after) like any roll, and Succeed at a Cost is still available: "you deflect the blade, but it bites your shoulder on the way past" (reduced effect at a price).
 
 ### Succeed at a Cost
 
@@ -133,15 +133,15 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 ### Accept or Decline a Risk
 
-The GM offers a complication tied to one of your tags — a **Risk** on your character. "Your Trouble says you never leave anyone behind. The building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
+The GM offers a complication tied to one of your Facets (or other focusable element) — a **Risk** on your character. "Your Trouble says you never leave anyone behind. The building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
 If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus token**. If you **decline**, you spend **1 Focus token** to push past the complication.
 
 Risks should not be punishments, they work as offers that push the narrative in a new direction. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
 
-Risks can target any tag in play: your Trouble, your Facets, your Hits, your Burden, your Powers, Scene tags, World tags, or Sparks. The best sessions are the ones where Risks flow naturally from the fiction.
+Risks can target anything in play: your Trouble, your Facets, your Hits, your Burden, your Powers, Scene Marks, World Marks, or Marks. The best sessions are the ones where Risks flow naturally from the fiction.
 
-**You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's tag: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
+**You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's Facet: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 ### Concede
 

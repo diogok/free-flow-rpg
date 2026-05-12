@@ -1,6 +1,6 @@
 # Changelog
 
-Design changes to Three Fold Prism, most recent first.
+Design changes to Free Flow RPG, most recent first.
 
 ---
 

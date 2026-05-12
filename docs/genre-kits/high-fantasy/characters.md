@@ -1,6 +1,6 @@
 # Sample Characters
 
-Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Edge Fold slots are left blank — they fill during play.
+Three complete starting characters. Each has 7 Facets (Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble), the skill array distributed across sixteen skills, and 3 Powers. The two Free Facet slots are left blank — they fill during play.
 
 ---
 
@@ -10,21 +10,21 @@ Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Troubl
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Stubborn |
-| | Role | Shield-Bearer |
-| | Root | Of the Thornwall Marches |
-| **Bonds** | World Bond | The Order of the Dawning Sun : Grudging Respect |
-| | Drive | Find the captain who abandoned my regiment and make him answer for it |
-| | Party Bond | Mirael : She saved my life once and I'll never let the debt rest |
-| **Edge** | Trouble | I never leave anyone behind, even when I should |
-| | Free | *(empty — fills during play)* |
-| | Free | *(empty — fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Stubborn |
+| Vocation | Shield-Bearer |
+| Origin | Of the Thornwall Marches |
+| World Tie | The Order of the Dawning Sun : Grudging Respect |
+| Drive | Find the captain who abandoned my regiment and make him answer for it |
+| Party Tie | Mirael : She saved my life once and I'll never let the debt rest |
+| Trouble | I never leave anyone behind, even when I should |
+| Free Facet | *(empty — fills during play)* |
+| Free Facet | *(empty — fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +3 (Expert) |
 | | Athletics | +2 (Practiced) |
@@ -46,7 +46,7 @@ Three complete starting characters. Each has 7 Facets (Self 3 + Bonds 3 + Troubl
 ### Powers
 
 1. **Shield Wall** — "When I defend an ally adjacent to me, I get +2 to Fight."
-2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Spark on one enemy."
+2. **Battle Cry** — "When I roar a challenge, I set up a 'Shaken' Mark on one enemy."
 3. **Second Wind** — "When I grit my teeth and push through the pain, I can clear one Hit on myself."
 
 ### Playing Aldric
@@ -65,21 +65,21 @@ Focus his Facets aggressively. "Stubborn" works on almost any roll where willpow
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Relentlessly Curious |
-| | Role | Arcanist |
-| | Root | Graduate of the Silver Tower |
-| **Bonds** | World Bond | The Silver Tower : Complicated Loyalty |
-| | Drive | Decipher the rune-script found in the Shattered Span before the Weavers' Guild does |
-| | Party Bond | Aldric : His stubbornness makes me furious, but he's the only one I trust to watch my back |
-| **Edge** | Trouble | I can't leave a mystery unsolved, even when the answer is dangerous |
-| | Free | *(empty — fills during play)* |
-| | Free | *(empty — fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Relentlessly Curious |
+| Vocation | Arcanist |
+| Origin | Graduate of the Silver Tower |
+| World Tie | The Silver Tower : Complicated Loyalty |
+| Drive | Decipher the rune-script found in the Shattered Span before the Weavers' Guild does |
+| Party Tie | Aldric : His stubbornness makes me furious, but he's the only one I trust to watch my back |
+| Trouble | I can't leave a mystery unsolved, even when the answer is dangerous |
+| Free Facet | *(empty — fills during play)* |
+| Free Facet | *(empty — fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +0 (Untrained) |
 | | Athletics | +1 (Novice) |
@@ -101,7 +101,7 @@ Focus his Facets aggressively. "Stubborn" works on almost any roll where willpow
 ### Powers
 
 1. **Arcane Bolt** — "When I hurl arcane force at a target, I get +2 to Arcane for the attack."
-2. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Spark on myself or an ally."
+2. **Ward of Shielding** — "When I raise a magical barrier, I set up a 'Warded' Mark on myself or an ally."
 3. **Arcane Sight** — "When I open my senses to magical currents, I use Arcane instead of Perception to detect hidden things."
 
 ### Playing Mirael
@@ -112,7 +112,7 @@ Her unexpected strength is Faith +2. Maybe she studied comparative theology at t
 
 Her Trouble ("I can't leave a mystery unsolved") is the GM's invitation to dangle hooks. An ancient book, a locked door, a whispered rumor — Mirael will chase it, and the GM should compel her when the chase leads somewhere inconvenient. She earns Focus every time she follows her curiosity into trouble.
 
-Ward of Shielding is her team contribution. She doesn't just blast — she protects. When Aldric is tanking and taking Hits, Mirael's Warded Spark gives him (or anyone) a free focus to turn a hit into a near-miss. Arcane Sight lets her bypass Perception entirely when magic is involved, making her the party's magical detection specialist.
+Ward of Shielding is her team contribution. She doesn't just blast — she protects. When Aldric is tanking and taking Hits, Mirael's Warded Mark gives him (or anyone) a free focus to turn a hit into a near-miss. Arcane Sight lets her bypass Perception entirely when magic is involved, making her the party's magical detection specialist.
 
 ---
 
@@ -122,21 +122,21 @@ Ward of Shielding is her team contribution. She doesn't just blast — she prote
 
 ### Facets
 
-| Fold | Slot | Facet |
-|------|------|-------|
-| **Self** | Trait | Patient as Stone |
-| | Role | Storm Druid |
-| | Root | Of the Deep Thornwood |
-| **Bonds** | World Bond | The Thornwood : Sworn Protector |
-| | Drive | Find the source of the Blight before it reaches the forest's heart |
-| | Party Bond | Mirael : Her knowledge could save the forest, if I can keep her curiosity from destroying it first |
-| **Edge** | Trouble | The civilized world grates on me and I show it |
-| | Free | *(empty — fills during play)* |
-| | Free | *(empty — fills during play)* |
+| Slot | Facet |
+|------|-------|
+| Trait | Patient as Stone |
+| Vocation | Storm Druid |
+| Origin | Of the Deep Thornwood |
+| World Tie | The Thornwood : Sworn Protector |
+| Drive | Find the source of the Blight before it reaches the forest's heart |
+| Party Tie | Mirael : Her knowledge could save the forest, if I can keep her curiosity from destroying it first |
+| Trouble | The civilized world grates on me and I show it |
+| Free Facet | *(empty — fills during play)* |
+| Free Facet | *(empty — fills during play)* |
 
 ### Skills
 
-| Side | Skill | Rating |
+| Area | Skill | Rating |
 |------|-------|--------|
 | **Physical** | Fight | +1 (Novice) |
 | | Athletics | +2 (Practiced) |
@@ -159,7 +159,7 @@ Ward of Shielding is her team contribution. She doesn't just blast — she prote
 
 1. **Stormcaller** — "When I call down the fury of the sky, I get +2 to Nature for a ranged attack."
 2. **Beast Tongue** — "When I speak to an animal, I use Nature instead of Charm to communicate and persuade it."
-3. **Warden's Sense** — "When I read the land for signs of corruption or danger, I set up a 'The Forest Warns Me' Spark."
+3. **Warden's Sense** — "When I read the land for signs of corruption or danger, I set up a 'The Forest Warns Me' Mark."
 
 ### Playing Caelen
 
@@ -167,6 +167,6 @@ Caelen is the wilderness specialist. Nature +3 makes them expert-level at tracki
 
 Their Social dump is a feature, not a bug. Caelen's Trouble ("The civilized world grates on me and I show it") means the GM should compel them regularly in towns, courts, and negotiations. They say the wrong thing, offend the dignitary, snarl at the merchant. Every compel earns Focus, and Caelen needs that Focus because they lean hard on focusing Facets to compensate for their weak Social and Mental skills.
 
-Beast Tongue turns every animal into a potential ally, informant, or distraction. Warden's Sense is the exploration Power — it creates a Spark the whole party benefits from, and it's the early warning system for ambushes, traps, and unnatural corruption.
+Beast Tongue turns every animal into a potential ally, informant, or distraction. Warden's Sense is the exploration Power — it creates a Mark the whole party benefits from, and it's the early warning system for ambushes, traps, and unnatural corruption.
 
 The interplay with the other two sample characters is deliberate. Aldric protects Caelen in melee. Mirael provides the arcane knowledge Caelen lacks. Caelen keeps them both alive in the wilderness and provides the primal counterpart to Mirael's studied magic. Three characters, three Domain specialties (martial, arcane, primal) and three distinct approaches to the same world.

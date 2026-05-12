@@ -39,11 +39,11 @@ Distribute the Boss's actions across the round via Popcorn Initiative. Each acti
 
 ### Lair Actions
 
-A Boss's environment can act on its behalf. Place a Scene tag representing the lair at the start of the encounter. The Boss focuses this Scene tag **for free** once per round (no Focus cost). This is the lair acting.
+A Boss's environment can act on its behalf. Place a Scene Mark representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
 
-The lair escalates at Hit thresholds. When the Boss takes its second Hit, the Scene tag worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old tag, write the new one.
+The lair escalates at Hit thresholds. When the Boss takes its second Hit, the Scene Mark worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old Mark, write the new one.
 
-| Boss State | Example Scene Tag | Effect |
+| Boss State | Example Scene Mark | Effect |
 |-----------|-----------|--------|
 | Fresh | "Bubbling Lava Pools" | Boss focuses for free on defense |
 | 2 Hits | "Lava Erupts from the Floor" | Deals a Hit to a random PC each round |
@@ -53,7 +53,7 @@ The lair escalates at Hit thresholds. When the Boss takes its second Hit, the Sc
 
 A Boss can transform at Hit thresholds. When the Boss takes a specific Hit (usually Hit 2 or when the Burden is taken), the Boss enters a new phase:
 
-- A new Scene tag appears or the existing one transforms.
+- A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.
 - The Boss may lose a Facet — armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
 
@@ -63,6 +63,6 @@ Two phases is standard. Three phases is for climactic campaign-ending encounters
 
 Every Boss should have a discoverable weakness — a specific vulnerability the players can exploit.
 
-Players discover weaknesses through **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or through a **Set Up** that creates a "Weak Spot" Spark on the Boss. Once discovered, anyone can focus the Spark.
+Players discover weaknesses through **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or through a **Set Up** that creates a "Weak Spot" Mark on the Boss. Once discovered, anyone can focus the Mark.
 
 The weakness should be fictional, not just mechanical. "The dragon's left eye is scarred shut — approach from that side" or "The lich's phylactery pulses in rhythm with its spells" gives the players something to act on in the fiction.

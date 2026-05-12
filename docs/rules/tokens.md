@@ -1,15 +1,15 @@
 # Tokens & Resources
 
-Three Fold Prism uses two kinds of currency.
+Free Flow RPG uses two kinds of currency.
 
-- **Focus tokens** fuel narrative moves — focusing tags, declaring facts, and declining Risks.
+- **Focus tokens** fuel narrative moves — focusing Facets, declaring facts, and declining Risks.
 - **Resource Tracks** fuel your Powers — specialized abilities, spells, techniques, and gear effects.
 
 ## Focus Tokens
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a Risk <br /> Take a Risk <br /> Miss any roll | Focus a tag on a roll <br /> Declare a story detail <br /> Decline a Risk |
+| 3 | 9 | Accept a Risk <br /> Take a Risk <br /> Miss any roll | Focus a Facet on a roll <br /> Declare a story detail <br /> Decline a Risk |
 
 Focus tokens reset to your starting value at the end of each session. Permanent starting-Focus increases come from major milestones.
 
@@ -50,7 +50,7 @@ Resource Tracks reset to starting values at the end of each session.
 
 ## Focus as a Substitute for Resources
 
-Because every Power is also a tag, you can spend **Focus in place of a Resource**.
+Because every Power is focusable, you can spend **Focus in place of a Resource**.
 
 This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability.
 

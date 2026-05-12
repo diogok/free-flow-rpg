@@ -2,19 +2,19 @@
 
 Skills are what your character has trained in. They provide a numerical bonus to rolls — simple, predictable, and separate from the narrative power of Facets.
 
-Every character has **sixteen skills**, organized into four Sides of four. All sixteen are defined during the World phase when the table chooses a genre.
+Every character has **sixteen skills**, organized into four areas of four. All sixteen are defined during the World phase when the table chooses a genre.
 
 Every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
-## Four Sides, Four Skills Each
+## Four Areas, Four Skills Each
 
-The four Sides — **Physical**, **Mental**, **Social**, and **Domain** — organize your skills by the kind of action they represent. Each Side gets four skills that cover the major things characters do in that space.
+The four areas — **Physical**, **Mental**, **Social**, and **Domain** — organize your skills by the kind of action they represent. Each area gets four skills that cover the major things characters do in that space.
 
-Physical, Mental, and Social cover universal human capabilities — body, mind, and relationships. **Domain** is the genre lever: the skills that make this world different from ours. In a High Fantasy game, Domain holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Domain is the most genre-specific Side, and the one that changes most between settings.
+Physical, Mental, and Social cover universal human capabilities — body, mind, and relationships. **Domain** is the genre lever: the skills that make this world different from ours. In a High Fantasy game, Domain holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Domain is the most genre-specific area, and the one that changes most between settings.
 
-The Side tells you what kind of fiction the skill lives in. The skill tells you *how* your character does it — the specific training, technique, or experience they bring.
+The area tells you what kind of fiction the skill lives in. The skill tells you *how* your character does it — the specific training, technique, or experience they bring.
 
-Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be a Fight Expert who fights with a blade, while the other is a Stealth Expert who scouts, picks locks, and vanishes. The Side is shared, but the skills create distinct identities.
+Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be a Fight Expert who fights with a blade, while the other is a Stealth Expert who scouts, picks locks, and vanishes. The area is shared, but the skills create distinct identities.
 
 ## Example Skill Sets by Genre
 
@@ -27,7 +27,7 @@ Two characters can both be "Physical" types but play completely differently. In 
 | Superhero | Power<br /> Agility<br /> Toughness<br /> Stealth | Detection<br /> Strategy<br /> Science<br /> Medicine | Presence<br /> Connection<br /> Reputation<br /> Insight | Origin<br /> Gadgets<br /> Mutation<br /> Psionics |
 | School of Magic | Mischief<br /> Athletics<br /> Brawl<br /> Stealth | Lore<br /> Perception<br /> Study<br /> Investigation | Charm<br /> Deception<br /> Reputation<br /> Empathy | Spellcraft<br /> Alchemy<br /> Familiar<br /> Ritual |
 
-These are suggestions, not prescriptions. The table can mix, rename, or invent skills during the World phase. The only rule is: four per Side, sixteen total.
+These are suggestions, not prescriptions. The table can mix, rename, or invent skills during the World phase. The only rule is: four per area, sixteen total.
 
 ## Which Skill Do I Roll?
 
@@ -53,7 +53,7 @@ When you start with Fight at +3 (Expert), write "Fight — Expert +3" on your ch
 
 ## Skill Array
 
-At character creation, you distribute this array across your sixteen skills — one number to each. No restrictions on which Side gets what; you build the character you want.
+At character creation, you distribute this array across your sixteen skills — one number to each. No restrictions on which area gets what; you build the character you want.
 
 This array gives you a clear shape: **one peak skill** (Expert +3), **three strong skills** (Practiced +2), **six baseline skills** (Novice +1), and **six untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
@@ -61,4 +61,4 @@ Maximum starting rating: **+3 (Expert)**. Growth limit: **+6 (Mythic)**.
 
 ## Harm and Skills
 
-Skills can inflict harm on any Side depending on the fiction. A fireball (Arcane) deals Physical harm. A mind-control spell (Arcane) deals Mental harm. A curse of shame (Arcane) deals Social harm. The skill is the method; the Side is where the harm lands. The GM decides based on what makes sense in the story.
+Skills can inflict harm on any area depending on the fiction. A fireball (Arcane) deals Physical harm. A mind-control spell (Arcane) deals Mental harm. A curse of shame (Arcane) deals Social harm. The skill is the method; the area is where the harm lands. The GM decides based on what makes sense in the story.

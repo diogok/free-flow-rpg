@@ -6,7 +6,7 @@
 
 ## The Philosophy
 
-Three Fold Prism has no equipment lists, no inventory slots, no gold economy. If a Facet says you have it, you have it. "Herbalist's Satchel" means you carry herbs. "Well-Armed" means you have weapons. "Field Medic's Kit" means you have bandages and sutures.
+Free Flow RPG has no equipment lists, no inventory slots, no gold economy. If a Facet says you have it, you have it. "Herbalist's Satchel" means you carry herbs. "Well-Armed" means you have weapons. "Field Medic's Kit" means you have bandages and sutures.
 
 Consumables work the same way. A character with "Herbalist's Satchel" has healing herbs. They don't need to track how many. They don't need to buy them. The Facet is true, and the herbs exist because the Facet says they do.
 
@@ -60,7 +60,7 @@ Rope, lockpicks, alchemical reagents, hacking tools, climbing gear, disguise kit
 
 ### Information
 
-Maps, scrolls, coded messages, contacts, favors owed. A favor is a consumable -- once you cash it in, it's spent. "Your World Bond says the Merchants' Guild owes you a favor. You're calling it in now? That's a one-time thing. After this, the debt is settled." Information consumables are often the most narratively rich because spending them creates story.
+Maps, scrolls, coded messages, contacts, favors owed. A favor is a consumable -- once you cash it in, it's spent. "Your World Tie says the Merchants' Guild owes you a favor. You're calling it in now? That's a one-time thing. After this, the debt is settled." Information consumables are often the most narratively rich because spending them creates story.
 
 ### Weapons and Ammunition
 
@@ -70,7 +70,7 @@ Ammo, grenades, spell components, silver bullets, blessed bolts. Under default S
 
 ## How Consumables Fit the Economy
 
-Three Fold Prism has two economies -- Focus and Power -- and consumables deliberately sit outside both.
+Free Flow RPG has two economies -- Focus and Power -- and consumables deliberately sit outside both.
 
 **Healing with a Power** costs 1 Resource and clears 1 Hit automatically. This is reliable but drains a resource the character needs for their abilities.
 
@@ -82,13 +82,13 @@ This makes consumable Facets quietly powerful. A character with "Herbalist's Sat
 
 ---
 
-## Consumables as Sparks
+## Consumables as Marks
 
 Sometimes a consumable shows up during play rather than being part of a Facet. A character finds a healing potion in a dungeon, picks up a grenade from a fallen enemy, or receives a single-use scroll from an NPC.
 
-Handle these as Sparks. Write "Healing Potion" on the character sheet or an index card. It's a tag -- it can be focused. When the character uses it (focuses it to clear 1 Hit, or focuses it for some other appropriate effect), it's consumed. Cross it off.
+Handle these as Marks. Write "Healing Potion" on the character sheet or an index card. It's focusable. When the character uses it (focuses it to clear 1 Hit, or focuses it for some other appropriate effect), it's consumed. Cross it off.
 
-The first focus on any Spark is free. That means a found consumable costs nothing to use -- which is exactly what a consumable should be. After the first use, if somehow the Spark persists (a multi-dose potion, for example), subsequent focuses cost 1 Focus each.
+The first focus on any Mark is free. That means a found consumable costs nothing to use -- which is exactly what a consumable should be. After the first use, if somehow the Mark persists (a multi-dose potion, for example), subsequent focuses cost 1 Focus each.
 
 This also means found consumables can have Risks offered on them. "You're carrying that unstable alchemical compound. The fight's getting rough and the jar is rattling in your pack. Accept the Risk -- it shatters -- or spend 1 Focus to keep it safe."
 

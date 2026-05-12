@@ -74,7 +74,7 @@ Focus can substitute for Resources at 1:1 (narrative will fueling a Power in a d
 
 ## Summons Don't Get Their Own Turn
 
-A summon with its own turn, skills, and Hit track is a second character one player controls. This doubles that player's screen time, breaks action economy parity, and slows the game. The three summon patterns (Spark, Skill Swap, Companion) keep the summoner's turn length equal to every other player's. The Companion pattern — "it acts instead of me" — is the upper bound: maximum companion potency, maximum player cost.
+A summon with its own turn, skills, and Hit track is a second character one player controls. This doubles that player's screen time, breaks action economy parity, and slows the game. The three summon patterns (Mark, Skill Swap, Companion) keep the summoner's turn length equal to every other player's. The Companion pattern — "it acts instead of me" — is the upper bound: maximum companion potency, maximum player cost.
 
 ---
 
@@ -98,7 +98,7 @@ Fixed Boss actions (the old "2 per round") fail at both extremes: too few agains
 
 ## Status Effects Are Tags, Not a Subsystem
 
-Every status effect is either a Hit (persistent, fills a track slot) or a Spark (temporary, on the table). This eliminates the need for a separate condition list, duration tracking, or save-every-round mechanics. The tag system already handles everything a condition needs: it's true, it can be focused, and it can be offered as a Risk.
+Every status effect is either a Hit (persistent, fills a track slot) or a Mark (temporary, on the table). This eliminates the need for a separate condition list, duration tracking, or save-every-round mechanics. The tag system already handles everything a condition needs: it's true, it can be focused, and it can be offered as a Risk.
 
 The "players always act" golden rule prevents the most common complaint about status effects: losing your turn. A Stunned player still gets to play. The Stun makes their turn harder and more interesting, not absent.
 

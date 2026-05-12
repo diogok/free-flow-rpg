@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Three Fold Prism are recorded here.
+All notable changes to Free Flow RPG are recorded here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions are dated and described in plain language — this is a game, not software, so "changed" means design changes to rules, structure, or printables.
 
