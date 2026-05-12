@@ -15,12 +15,12 @@ Card-based variants (Card Edition, Adventure Card Game, Lite) are exploratory dr
 All canonical content lives in `docs/`, organized for mkdocs:
 
 - `docs/rules/` — Core rules, split by topic (moves, tokens, harm, powers, skills, facets, marks, combat, NPCs, growth, mods). Filenames may still reflect old vocab during the rename.
-- `docs/gameplay/` — Session zero/one scripts, quick reference, GM guide.
-- `docs/extras/` — GM-less play, From Fate, Full Dice Set.
+- `docs/gameplay/` — Session zero/one scripts, quick reference.
 - `docs/reference/` — Glossary, power catalog, genre table.
-- `docs/genre-kits/high-fantasy/`, `docs/genre-kits/cyberpunk/`, `docs/genre-kits/modern-horror/` — Genre kits.
 - `drafts/` — Exploratory work not part of canon (Card Edition, ACG, Lite, GM-less variants, adventures).
 - `design/` — Internal design notes (visual style, decisions, changelog). Not part of the public mkdocs site.
+
+GM Guide, Genre Kits, and Extras content lives on the `wip` branch — not ready for canonical main.
 
 ## Vocabulary (Always Use These)
 

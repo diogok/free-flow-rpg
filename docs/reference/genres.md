@@ -20,8 +20,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — for paladins who should feel powerful, not anxious.
 
-[Full genre kit →](../genre-kits/high-fantasy/index.md)
-
 ---
 
 ## Cyberpunk
@@ -38,8 +36,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Recommended mod**: None — Standard fits noir. Optionally [Heroic Tone](../rules/mods.md#heroic-tone) for action-thriller Cyberpunk.
 
-[Full genre kit →](../genre-kits/cyberpunk/index.md)
-
 ---
 
 ## Modern Horror
@@ -55,8 +51,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 **Tone**: Creepy, Paranoid, Tense. Characters are ordinary people facing extraordinary threats.
 
 **Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — fragile characters, sticky wounds, dangerous focusing. The horror works best when every Hit lingers.
-
-[Full genre kit →](../genre-kits/modern-horror/index.md)
 
 ---
 

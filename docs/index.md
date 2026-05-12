@@ -26,7 +26,6 @@ Free Flow RPG is genre-agnostic. High fantasy, cyberpunk, space opera, urban hor
 
     1. **[Session Zero](gameplay/session-zero.md)** — The complete read-aloud script. Print it and run a session cold.
     2. **[The Rules](rules/the-roll.md)** — Start with The Roll and read through the core system.
-    3. **[GM Guide](gameplay/gm-guide/index.md)** — Practical advice for running the game well.
 
 ---
 
