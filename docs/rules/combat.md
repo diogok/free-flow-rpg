@@ -36,7 +36,7 @@ Any action whose intent is to deal harm is an Attack, regardless of area (Physic
 
 "I attack three times" is one Attack roll that resolves the intent "I strike with overwhelming speed." The fiction describes multiple strikes; the dice resolve the outcome once. Narrate what you want to happen, then roll to see if it works.
 
-Every character gets one action per turn. Powers can enhance that action's consequences — deal an extra Hit, affect multiple targets, create a Mark alongside the attack — but the action is still one roll resolving one intent.
+Every character gets one action per turn. Powers can enhance that action's consequences — deal an extra Hit, write a Condition alongside the Hit, affect multiple targets, create a Mark — but the action is still one roll resolving one intent.
 
 If a Power grants extra consequences on that single roll, write it into the effect:
 
@@ -50,8 +50,8 @@ True extra actions in a single turn are extraordinary. They exist only through t
 
 ## Status Effects
 
-Status effects are focusable — [Hits](harm.md#conditions-as-hits) or [Marks](marks.md#conditions-as-marks) — not a separate mechanic.
+Status effects are focusable — [Conditions](harm.md#conditions) on a PC's sheet, or [Marks](marks.md#conditions-on-npcs) on an NPC at the table — not a separate mechanic.
 
-**Players always act.** Status effects make acting harder, not impossible. A "Stunned" character still takes their turn. A "Blinded" character still acts. The condition Mark can be focused against them and the GM can offer Risks on it, but the player always describes what their character does and rolls if needed.
+**Players always act.** Status effects make acting harder, not impossible. A "Stunned" character still takes their turn. A "Blinded" character still acts. The Condition can be focused against them and the GM can offer Risks on it, but the player always describes what their character does and rolls if needed.
 
 NPCs do not share this protection. A Stunned Mook can skip its turn. A Blinded Hitter loses effectiveness. The asymmetry is deliberate: players are protagonists, and protagonists always get to try.

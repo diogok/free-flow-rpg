@@ -237,6 +237,26 @@ body {
   flex-shrink: 0;
 }
 
+.hit-check--growth {
+  border-style: dashed;
+  border-color: var(--slate);
+  opacity: .7;
+}
+
+.hits-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  padding: 1mm 0;
+}
+
+.hits-row__desc {
+  font-size: 5.5pt;
+  color: var(--slate);
+  font-style: italic;
+  margin: .5mm 0 1.5mm 0;
+}
+
 .hit-num {
   font-size: 5.5pt;
   font-weight: 700;

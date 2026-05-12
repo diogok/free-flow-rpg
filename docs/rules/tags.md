@@ -5,18 +5,20 @@ Most things written on the table can be **focused** (channeled by a player into 
 ## What You Can Focus or Press
 
 - **Facets** — Your nine character defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Facet ×2).
-- **Hits** — Harm written on your Hit track ("Burned Arms," "Shaken Confidence").
+- **Conditions** — Temporary named states afflicting you ("Bleeding," "Rattled," "Doubted"). Three lines on your sheet.
 - **Burden** — A lasting wound that persists between sessions ("Broken Ribs," "Known Liar").
 - **Powers** — Your special abilities.
 - **Marks** — Temporary phrases created during play ("Pinned Down," "High Ground").
 - **World Marks** — Setting elements created during session zero ("The Blight Is Spreading").
 - **Scene Marks** — Environmental details set at the start of a scene ("Moonless Night," "Narrow Catwalks").
 
-All of these are **always true** — if it's written down and in play, it's part of the fiction.
+**Hits are not focusable** — they're a pure counter showing how close you are to going down, like Focus tokens or Resources. The named consequence of harm goes on a Condition line.
+
+All focusable elements are **always true** — if it's written down and in play, it's part of the fiction.
 
 ## How You Use Them
 
-**[Focus](moves.md#focus)** — Spend 1 Focus token to channel one into a roll. Anything in play is fair game: your Facets, an enemy's Hits, a Scene Mark, a Mark. Before the roll (+1D6, risky) or after (+2, safe).
+**[Focus](moves.md#focus)** — Spend 1 Focus token to channel one into a roll. Anything in play is fair game: your Facets, an enemy's Condition, a Scene Mark, a Mark. Before the roll (+1D6, risky) or after (+2, safe).
 
 **[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk)** — The GM Presses one of your Facets (or other element) to offer a complication. Accept it (+1 Focus token) or decline it (−1 Focus token). The engine that drives the game.
 

@@ -7,7 +7,7 @@ There are **six Actions** and **six Reactions**. You don't need to memorize them
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
 | [Overcome](#overcome--do-something) — *Do something!* | [Focus](#focus) — *channel a Facet* |
-| [Attack](#attack) — *deal a Hit to someone* | [Defend](#defend) — *avoid a Hit coming at you* |
+| [Attack](#attack) — *land harm on someone* | [Defend](#defend) — *avoid harm coming at you* |
 | [Set Up](#set-up) — *create a Mark* | [Succeed at a Cost](#succeed-at-a-cost) — *take success with a price* |
 | [Declare](#declare) — *make a fact true* | [Help a Friend](#help-a-friend) — *give an ally +1* |
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
@@ -33,13 +33,13 @@ When you miss, you gain 1 Focus token. The dice always pay for failure — that'
 
 ### Attack
 
-You try to land a Hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Domain). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+You try to land harm on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Domain). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
-If you win, the target takes a **Hit** named from the fiction — "Bleeding," "Rattled," "Doubted." If you lose, nothing lands.
+If you win, the target takes a **Hit** — fill one of their Hit slots. When the fiction calls for something nameable ("Bleeding," "Rattled," "Doubted"), also write a [Condition](harm.md#conditions). If you lose, nothing lands.
 
 **Attacks don't pay Focus on a miss.** Attack and Defend are the only rolls that break the "miss earns 1 Focus" rule — otherwise the economy would flood every time a sword swung. Succeed at a Cost is still available: the GM can offer you the Hit anyway at a price (you take a Hit in return, expose yourself, break your weapon).
 
-Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
+Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Condition, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
 
 ### Set Up
 
@@ -139,15 +139,15 @@ If you **accept** the Risk, something interesting and difficult happens, and you
 
 Risks should not be punishments, they work as offers that push the narrative in a new direction. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
 
-Risks can target anything in play: your Trouble, your Facets, your Hits, your Burden, your Powers, Scene Marks, World Marks, or Marks. The best sessions are the ones where Risks flow naturally from the fiction.
+Risks can target anything in play: your Trouble, your Facets, your Conditions, your Burden, your Powers, Scene Marks, World Marks, or Marks. The best sessions are the ones where Risks flow naturally from the fiction.
 
 **You can suggest Risks for the table.** Point at an NPC's Facet: "The Boss is 'Obsessed with the Artifact' — she'd abandon the fight to protect it." Point at another player's Facet: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules — the target accepts (gaining 1 Focus) or declines (spending 1 Focus). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 ### Concede
 
-When you have at least one Hit, you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits and no Burden. The opposition gets what they wanted in this moment.
+When you have at least one Hit, you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits, no new Conditions, and no Burden. The opposition gets what they wanted in this moment.
 
-Concede is the pressure valve. A 4th Hit means you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding at 3 Hits lets you avoid that. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
+Concede is the pressure valve. When your Hits are full and another would land, you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding before that point lets you avoid the Burden. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
 
-You can Concede at any Hit count, not just 3. A character at 1 Hit might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
+You can Concede at any Hit count, not just at the edge. A character at 1 Hit might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
 

@@ -49,15 +49,16 @@ Trait + Vocation + Origin compose as a sentence: "Stubborn Shield-Bearer of the 
 | Focus (noun: narrative currency; verb: channel a Facet) | ~~AP, EP, Fate Points, Invoke~~ |
 | Press (verb: GM activates a Facet against the player; player takes Focus or pays Focus to refuse) | ~~Compel~~ |
 | Power (ability: "When I ___, I can ___"; currency for activating Powers) | ~~Stunt, PP, Power Points~~ |
-| Hit (harm tag, written) | ~~Condition~~ |
-| Burden (deeper harm tag, written) | ~~Consequence~~ |
-| (no umbrella term for focusable things — refer to Facets, Marks, Hits, Burdens by name) | ~~Tag~~ |
+| Hit (harm counter slot; not focusable — like Focus/Resources) | ~~Wound, HP~~ |
+| Condition (named, focusable, temporary harm — 3 lines on the sheet) | ~~Status Effect, Debuff~~ |
+| Burden (named, focusable, lasting harm — 1 slot, persists between sessions) | ~~Consequence~~ |
+| (no umbrella term for focusable things — refer to Facets, Marks, Conditions, Burdens by name) | ~~Tag~~ |
 | (no umbrella term for the four areas — refer to Physical, Mental, Social, Domain directly) | ~~Side, Pillar~~ |
 | (no section/grouping names for Facets) | ~~Fold, Self Fold, Bonds Fold, Edge Fold~~ |
 
 ## Design Rules
 
-1. **Fiction first.** Facets, Marks, Hits, and Burdens are always true regardless of mechanics.
+1. **Fiction first.** Facets, Marks, Conditions, and Burdens are always true regardless of mechanics.
 2. **Two economies, never one.** Focus (narrative) and Resources (powers) are deliberately separate. The split is a core design pillar — don't merge them.
 3. **Genre-agnostic core.** Rules never assume a setting. Genre is chosen at session zero.
 4. **Visible state.** All game state is physically on the table.

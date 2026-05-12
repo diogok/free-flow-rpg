@@ -18,7 +18,7 @@ That's it. The trigger describes the situation. The effect describes what happen
 
 ## Summons and Companions
 
-Summoning a creature, calling a familiar, or deploying a drone is a Power, not a separate character. A summon does not get its own turn, its own skills, or its own Hit track. It enhances *your* turn.
+Summoning a creature, calling a familiar, or deploying a drone is a Power, not a separate character. A summon does not get its own turn, its own skills, or its own Hits and Conditions. It enhances *your* turn.
 
 Three patterns for summons, from lightest to heaviest:
 

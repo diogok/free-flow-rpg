@@ -26,15 +26,13 @@ Persistent Marks follow all normal Mark rules: they are focusable, anyone can fo
 
 The GM establishes **Scene Marks** at the start of a scene — things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These are focusable, can be offered as Risks, but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting. Write them where everyone can see them.
 
-## Conditions as Marks
+## Conditions on NPCs
 
-Temporary conditions that alter how a character acts go on the table as Marks.
+NPCs don't have a Conditions section on a sheet, so status effects that land on them — **Stunned**, **Blinded**, **Frightened**, **Charmed**, **Silenced**, **Prone** — go on the table as Marks. Write them, place one Focus token on them (first focus free, as with all Marks).
 
-**Stunned**, **Blinded**, **Frightened**, **Charmed**, **Silenced**, **Prone** — states that change the tactical picture without lasting harm. Write them as Marks. Place one Focus token on them (first focus free, as with all Marks).
+When the same status lands on a PC, write it on one of their [Condition lines](harm.md#conditions) instead. Same mechanics — focusable, the GM can offer Risks — different home. Marks live on the table, Conditions live on the sheet.
 
-The GM can focus these against the affected character. "The Blinded Mark is on you — the enemy focuses it against your defense roll." Allies can also focus them: "You're Frightened, and your fear makes you desperate — focus it for +1D6 on your escape."
-
-**Players always act.** A Stunned PC does not skip their turn. The Stunned Mark makes their action harder (the GM can focus it against them, offer Risks on it), but the player describes what their character does and rolls if the outcome is uncertain.
+**Players always act.** A Stunned PC does not skip their turn. The Stunned Condition makes their action harder (the GM can focus it against them, offer Risks on it), but the player describes what their character does and rolls if the outcome is uncertain.
 
 **NPCs can be removed from play by condition Marks.** A Stunned Mook skips its turn. A Blinded Hitter might act at reduced effectiveness (GM decides). The asymmetry is intentional — PCs are protagonists.
 
