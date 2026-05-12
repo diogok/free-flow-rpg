@@ -410,7 +410,7 @@
 
   <!-- POWERS -->
   <div class="teach">
-    <div class="teach__title">Powers <span class="teach__title-desc">"When I ___, I can ___"</span></div>
+    <div class="teach__title">Powers <span class="teach__title-desc">name &middot; resource &middot; effect</span></div>
 
     <!-- Starting 2 -->
     <div class="power-teach">
@@ -419,11 +419,11 @@
         <span class="power-teach__tag">Starting</span>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">When I</span>
+        <span class="power-teach__key">Name</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">I can</span>
+        <span class="power-teach__key">Effect</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__resource">
@@ -438,11 +438,11 @@
         <span class="power-teach__tag">Starting</span>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">When I</span>
+        <span class="power-teach__key">Name</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">I can</span>
+        <span class="power-teach__key">Effect</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__resource">
@@ -458,11 +458,11 @@
         <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">When I</span>
+        <span class="power-teach__key">Name</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">I can</span>
+        <span class="power-teach__key">Effect</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__resource">
@@ -477,11 +477,11 @@
         <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">When I</span>
+        <span class="power-teach__key">Name</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">I can</span>
+        <span class="power-teach__key">Effect</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__resource">
@@ -496,11 +496,11 @@
         <span class="power-teach__tag power-teach__tag--earned">Earned at milestone</span>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">When I</span>
+        <span class="power-teach__key">Name</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__line">
-        <span class="power-teach__key">I can</span>
+        <span class="power-teach__key">Effect</span>
         <div class="power-teach__input"></div>
       </div>
       <div class="power-teach__resource">
@@ -554,27 +554,27 @@
       <div class="tutorial">
 
         <h3>Powers <span class="tutorial__desc">signature abilities</span></h3>
-        <p>Powers are the unique things your character can do — equipment, training, magic, talents. Every Power follows the template <b><i>"When I ___, I can ___."</i></b> Activating a Power costs <b>1 Resource</b> (or 1 Focus) from the track noted on it.</p>
+        <p>Powers are the unique things your character can do — equipment, training, magic, talents. Each Power has three parts: a <b>name</b>, a <b>Resource cost</b> (usually 1 from a specified track), and an <b>effect</b>.</p>
         <p>Powers are also <b>focusable</b> — you can focus them on rolls, and the GM can Risk them.</p>
-        <p>Triggers should be <b>specific enough</b> that the Power doesn't always apply, and <b>broad enough</b> to come up regularly.</p>
+        <p>A Power can include a condition that scopes when the effect applies. Tighter limitations can trade for a stronger effect — talk it over with the GM.</p>
 
         <div class="array-card array-card--spaced">
           <div class="array-card__title">Four Power Shapes</div>
           <div class="shapes-list">
-            <div><b>Boost.</b> Add to a roll in a named situation. <i>When I defend an ally, I get +2 to Fight.</i></div>
-            <div><b>Swap.</b> Use one Skill where another would apply. <i>When I sense magic, I use Arcane instead of Perception.</i></div>
-            <div><b>Set Up Mark.</b> Automatically place a temporary, focusable phrase. <i>When I suppress with fire, I set up "Pinned Down."</i></div>
+            <div><b>Boost.</b> Add to a roll in a named situation. <i>Shield Wall (1 Stamina): +2 to Fight when defending an ally adjacent to me.</i></div>
+            <div><b>Swap.</b> Use one Skill where another would apply. <i>Arcane Sight (1 Mana): use Arcane instead of Perception to sense magic.</i></div>
+            <div><b>Set Up Mark.</b> Automatically place a temporary, focusable phrase. <i>Suppressing Fire (1 Ammo): set up a "Pinned Down" Mark on a target.</i></div>
             <div><b>Custom.</b> Anything that fits — talk it over with the GM.</div>
           </div>
         </div>
 
         <h3 class="spaced">Resources <span class="tutorial__desc">the fuel that activates Powers</span></h3>
         <p>You name <b>three Resource tracks</b>: two are set by the genre, the third is yours to define (mana, ammo, charges, gold, social capital — whatever fits). Each starts at <b>2</b>; max 6.</p>
-        <p>Focus can pay for a Resource one-for-one when you don't have any. Resources cannot pay for Focus.</p>
+        <p>Focus and Resources are separate currencies and do not substitute for each other. If a Power's track is empty, the Power cannot fire.</p>
 
         <h4>Setup</h4>
         <ul>
-          <li>Write <b>2</b> starting Powers using the template.</li>
+          <li>Write <b>2</b> starting Powers: name, Resource track, effect.</li>
           <li>Earn the 3rd, 4th, and 5th Power at milestones.</li>
           <li>Name 3 Resource tracks; start each at <b>2</b>.</li>
         </ul>
@@ -582,7 +582,7 @@
         <h4>In play</h4>
         <ul>
           <li>Activate a Power: spend 1 from the matching Resource track.</li>
-          <li>Out of Resources? Spend 1 Focus instead.</li>
+          <li>Out of Resources? The Power cannot fire — wait to recover.</li>
           <li>Recover <b>1 Resource per scene</b> to any one track.</li>
           <li>Resources refresh per genre rules at session start.</li>
         </ul>
@@ -630,7 +630,7 @@
           <li><b>Set Up.</b> Roll or use a Power to create a Mark, a temporary focusable phrase on the scene.</li>
           <li><b>Declare.</b> Spend 1 Focus to state a fact that follows from a Facet.</li>
           <li><b>Take a Risk.</b> Spend 1 Focus to volunteer a complication on one of your Facets.</li>
-          <li><b>Use a Power.</b> Spend 1 Resource (or 1 Focus) to activate a Power.</li>
+          <li><b>Use a Power.</b> Spend 1 Resource from the Power's track to activate it.</li>
         </ul>
       </div>
 

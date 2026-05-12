@@ -38,7 +38,7 @@ Every character has **three Resource Tracks**, each named by the genre. Two are 
 
 The third track is the player's to name — it should reflect something specific to their character. A bard might name it "Inspiration." A street doc might name it "Meds." A warlord might name it "Command."
 
-When you write a Power, you also write which Resource Track it draws from. "When I brace behind the Wardstone Shield, I can reroll a failed defense" might draw from Stamina. "When I channel lightning, I can deal an extra Hit as electricity" draws from Mana.
+When you write a Power, you also write which Resource Track it draws from. *Wardstone Shield: reroll a failed defense when bracing behind it* might draw from Stamina. *Lightning Strike: deal an extra Hit as electricity on a successful attack* draws from Mana.
 
 ## Recovery
 
@@ -48,15 +48,11 @@ Resource Tracks reset to starting values at the end of each session.
 
 > TODO: This need a dial and mods.
 
-## Focus as a Substitute for Resources
+## Two Economies, Separate
 
-Because every Power is focusable, you can spend **Focus in place of a Resource**.
+Focus and Resources are distinct currencies and do not exchange. Focus fuels narrative moves; Resources fuel Powers. If a Power's track is empty, the Power cannot fire — no amount of Focus refills it. If you run out of Focus, Resources can't pay for a Decline or a Declare.
 
-This represents digging deeper, pushing yourself — using narrative will to fuel a mechanical ability.
-
-It's never the efficient choice, but when you're out of Resources and the moment demands your signature move, it's there.
-
-Resources cannot substitute for Focus. Narrative authority can fuel a special ability, but mechanical power can't reshape the story.
+The split is deliberate: who-you-are (Focus, Facets) and what-you-can-do (Resources, Powers) are different pressures on a character, and the game keeps them visible separately.
 
 ## Physical Play
 
