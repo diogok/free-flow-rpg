@@ -12,7 +12,7 @@ Most things written on the table can be **focused** (channeled by a player into 
 - **World Marks** — Setting elements created during session zero ("The Blight Is Spreading").
 - **Scene Marks** — Environmental details set at the start of a scene ("Moonless Night," "Narrow Catwalks").
 
-**Hits are not focusable** — they're a pure counter showing how close you are to going down, like Focus tokens or Resources. The named consequence of harm goes on a Condition line.
+**Health is not focusable** — it's a pool that drains when hits land, like Focus tokens or Resources but consumed by the world instead of spent by the player. The named consequence of a hit goes on a Condition line.
 
 All focusable elements are **always true** — if it's written down and in play, it's part of the fiction.
 

@@ -68,7 +68,8 @@ nav:
     - Skills: rules/skills.md
     - Powers: rules/powers.md
     - Marks: rules/marks.md
-    - Harm: rules/harm.md
+    - Conditions: rules/conditions.md
+    - Health: rules/health.md
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
     - Growth: rules/growth.md

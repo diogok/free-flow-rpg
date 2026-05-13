@@ -13,7 +13,7 @@ There are **six Actions** and **six Reactions**. You don't need to memorize them
 | [Take a Risk](#take-a-risk) — *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk) — *respond to a complication* |
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
 
-**Use a Power** is listed as an Action because that's its default timing, but Powers whose effect is reactive (e.g. *Interpose: redirect a Hit from an adjacent ally to me*) fire as Reactions instead. The Power's effect text decides which column it lands in on any given occasion.
+**Use a Power** is listed as an Action because that's its default timing, but Powers whose effect is reactive (e.g. *Interpose: redirect a hit from an adjacent ally to me*) fire as Reactions instead. The Power's effect text decides which column it lands in on any given occasion.
 
 The two pillars of the economy are here: **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power.
 
@@ -27,19 +27,19 @@ Actions are what you do when it's your turn to drive the fiction forward. Each o
 
 The basic move. You try to do something with an uncertain outcome — investigate, sneak, persuade, climb, build, repair, anything that isn't directly dealing harm. **Roll 2D6 + Skill vs. difficulty.**
 
-If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty. When the thing you're trying to do is *deal a Hit to someone*, use [Attack](#attack) instead.
+If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty. When the thing you're trying to do is *land a hit on someone*, use [Attack](#attack) instead.
 
 When you miss, you gain 1 Focus token. The dice always pay for failure — that's not a separate move, it's just how rolls work.
 
 ### Attack
 
-You try to land harm on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Special). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+You try to land a hit on someone — a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack, regardless of area (Physical, Mental, Social, or Special). **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
-If you win, the target takes a **Hit** — fill one of their Hit slots. When the fiction calls for something nameable ("Bleeding," "Rattled," "Doubted"), also write a [Condition](harm.md#conditions). If you lose, nothing lands.
+If you win, the target takes a **hit** — empty one of their Health. When the fiction calls for something nameable ("Bleeding," "Rattled," "Doubted"), also write a [Condition](conditions.md). If you lose, nothing lands.
 
-**Attacks don't pay Focus on a miss.** Attack and Defend are the only rolls that break the "miss earns 1 Focus" rule — otherwise the economy would flood every time a sword swung. Succeed at a Cost is still available: the GM can offer you the Hit anyway at a price (you take a Hit in return, expose yourself, break your weapon).
+**Attacks don't pay Focus on a miss.** Attack and Defend are the only rolls that break the "miss earns 1 Focus" rule — otherwise the economy would flood every time a sword swung. Succeed at a Cost is still available: the GM can offer you the hit anyway at a price (you take a hit in return, expose yourself, break your weapon).
 
-Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second Hit, a Condition, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
+Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence — a second hit, a Condition, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
 
 ### Set Up
 
@@ -74,7 +74,7 @@ Activate one of your Powers. This costs **1 Resource** from the track specified 
 
 Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Facets, declaring, declining Risks); your Resources fuel your specialized abilities. **The two economies do not exchange** — Focus cannot pay for a Power, and Resources cannot pay for a Focus. If a Power's track is empty, the Power cannot fire.
 
-**Action or Reaction — depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a Hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect — that's when it goes off.
+**Action or Reaction — depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect — that's when it goes off.
 
 ---
 
@@ -115,11 +115,11 @@ Defend is always available — it's not a turn, it's the opposed half of every A
 
 Pick the skill that fits how you're resisting. Dodging a blade uses Athletics or Fight; resisting a manipulation uses Will or Resolve; weathering an insult uses Composure. The skill has to match the fiction of the defense, not the attack.
 
-**Defends don't pay Focus on a miss.** Losing the opposed roll means you take the Hit — that's already the cost. You can focus Facets (before or after) like any roll, and Succeed at a Cost is still available: "you deflect the blade, but it bites your shoulder on the way past" (reduced effect at a price).
+**Defends don't pay Focus on a miss.** Losing the opposed roll means you take the hit — that's already the cost. You can focus Facets (before or after) like any roll, and Succeed at a Cost is still available: "you deflect the blade, but it bites your shoulder on the way past" (reduced effect at a price).
 
 ### Succeed at a Cost
 
-When you miss a roll, the GM may offer you success with a price — take a Hit, attract attention, damage your gear, create a complication. You decide whether to accept the cost or take the clean failure.
+When you miss a roll, the GM may offer you success with a price — take a hit, attract attention, damage your gear, create a complication. You decide whether to accept the cost or take the clean failure.
 
 This is a narrative fork. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
@@ -145,9 +145,9 @@ Risks can target anything in play: your Trouble, your Facets, your Conditions, y
 
 ### Concede
 
-When you have at least one Hit, you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further Hits, no new Conditions, and no Burden. The opposition gets what they wanted in this moment.
+When you've taken at least one hit (any Health is empty), you can pull yourself out of the scene — retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further hits, no new Conditions, and no Burden. The opposition gets what they wanted in this moment.
 
-Concede is the pressure valve. When your Hits are full and another would land, you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding before that point lets you avoid the Burden. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
+Concede is the pressure valve. When your Health is out and another hit would land, you're out *and* you take a Burden — a lasting wound that follows you between sessions. Conceding before that point lets you avoid the Burden. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
 
-You can Concede at any Hit count, not just at the edge. A character at 1 Hit might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
+You can Concede at any point, not just at the edge. A character down only a single Health might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it — you can't Concede if you're chained to a wall.
 

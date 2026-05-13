@@ -38,7 +38,7 @@ Every character has **three Resource Tracks**, each named by the genre. Two are 
 
 The third track is the player's to name — it should reflect something specific to their character. A bard might name it "Inspiration." A street doc might name it "Meds." A warlord might name it "Command."
 
-When you write a Power, you also write which Resource Track it draws from. *Wardstone Shield: reroll a failed defense when bracing behind it* might draw from Stamina. *Lightning Strike: deal an extra Hit as electricity on a successful attack* draws from Mana.
+When you write a Power, you also write which Resource Track it draws from. *Wardstone Shield: reroll a failed defense when bracing behind it* might draw from Stamina. *Lightning Strike: deal an extra hit as electricity on a successful attack* draws from Mana.
 
 ## Recovery
 
@@ -56,8 +56,8 @@ The split is deliberate: who-you-are (Focus, Facets) and what-you-can-do (Resour
 
 ## Physical Play
 
-Use different tokens for each currency — coins for Focus, colored beads or dice for Resources. The important thing is that the economy is visible.
+Use different tokens for each pool — coins for Focus, colored beads or dice for each Resource Track, distinct markers for [Health](health.md). The important thing is that the state is visible.
 
-When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it.
+When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it. When their Health is down to one token, the table can feel it.
 
-Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM.
+Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM. Health and Resources don't flow to the GM — they're the character's own pools that drain and refill.

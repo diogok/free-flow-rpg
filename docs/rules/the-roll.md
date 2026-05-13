@@ -31,15 +31,15 @@ Whenever you miss a roll, you gain **1 Focus token**. Failure isn't just a setba
 
 This isn't a discrete move; it's a property of the dice. Every miss pays. The cautious player who never fails stays dry; the bold player who pushes their luck stays flush.
 
-**Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus. Combat rolls happen too often for the economy to absorb — a losing defender already takes a Hit, and a missed attacker already failed to land harm. The cost is the outcome.
+**Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus. Combat rolls happen too often for the economy to absorb — a losing defender already takes a hit, and a missed attacker already failed to land harm. The cost is the outcome.
 
 ## Succeed at a Cost
 
-When you miss a roll, the GM can offer success with a price: you take a Hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
+When you miss a roll, the GM can offer success with a price: you take a hit, attract attention, damage your gear, or create a complication. You decide whether to accept the cost or take the clean failure.
 
 This is a narrative choice. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
-The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take 1 Hit."
+The GM should offer costs that create fiction, not just mechanical penalties. "You leap the gap, but your pack tears open and scatters your supplies" is more interesting than "take a hit."
 
 A clean failure still earns you the Focus from the miss. Succeeding at a cost doesn't change the Focus payout — the cost *is* the cost.
 
@@ -59,4 +59,4 @@ For tables that want critical thresholds tied to genre tone, see the [Tone Dial]
 
 ## Margin Tiers (Mod)
 
-Default play resolves rolls as binary: succeed, miss, or Succeed at a Cost. If your table wants the *margin* of success or failure to matter on every roll — Strong Successes for big beats, Hard Failures for cascading complications, Big Hits for devastating blows — see [Success and Failure Tiers](mods.md#success-and-failure-tiers) in the mods.
+Default play resolves rolls as binary: succeed, miss, or Succeed at a Cost. If your table wants the *margin* of success or failure to matter on every roll — Strong Successes for big beats, Hard Failures for cascading complications, Big Hits (double hits) for devastating blows — see [Success and Failure Tiers](mods.md#success-and-failure-tiers) in the mods.

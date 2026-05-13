@@ -125,6 +125,17 @@
   flex-direction: row-reverse;
 }
 
+/* --- Tracks group (Resources / Focus / Health) ------------ */
+.tracks-group {
+  padding: 2mm 0 0;
+  margin-bottom: 2mm;
+}
+.tracks-group .area__title {
+  font-size: 7.5pt;
+  margin-bottom: 1mm;
+  padding-bottom: .5mm;
+}
+
 /* --- Power overrides -------------------------------------- */
 .slim-page .power-header {
   display: flex;
@@ -287,14 +298,42 @@
 .slim-page .token-dot    { width: 4mm; height: 4mm; border-width: .3mm; }
 .slim-page .token-number { width: 4.5mm; font-size: 5pt; }
 
+/* Health hearts: a touch bigger than the dots (we only have 3). */
+.slim-page .token-dot--health {
+  width: 5.5mm;
+  height: 5mm;
+  border: none;
+}
+
+/* Slim Health labels: tiny captions below each heart */
+.health-slots {
+  align-items: flex-start;
+  gap: 3mm;
+}
+.health-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1mm;
+}
+.health-slot__label {
+  font-size: 5pt;
+  color: var(--slate);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  font-weight: 700;
+  line-height: 1;
+}
+
 /* --- Section spacing -------------------------------------- */
 .slim-page .section-title { margin-bottom: 2mm; }
 .slim-page .slim-powers-title,
 .slim-page .slim-resources-title,
 .slim-page .slim-focus-title,
-.slim-page .slim-harm-title { margin-top: 4mm; }
+.slim-page .slim-harm-title,
+.slim-page .slim-tracks-title { margin-top: 4mm; }
 
-.slim-page .resource-track--focus { justify-content: center; }
+.slim-page .resource-track--focus { justify-content: flex-start; }
 .slim-page .token-track    { margin-bottom: .5mm; }
 
 

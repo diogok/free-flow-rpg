@@ -24,14 +24,14 @@ Most Powers fit one of four effect patterns. The patterns are guidelines, not ca
 
 A Power written with no conditions is short, broad, and gets a baseline effect. Adding limitations — a tighter situation, gear required, a self-imposed cost — lets the effect grow. This is always a conversation with the GM at the table.
 
-- *Strike (1 Stamina): deal an extra Physical Hit on a successful attack.* — Baseline. Always available.
-- *Backstab (1 Stamina): when attacking from hiding or an unexpected angle, deal an extra Physical Hit and set up an "Opening" Mark.* — Tighter trigger ("from hiding"), bigger effect (extra Hit *plus* a Mark).
+- *Strike (1 Stamina): deal an extra Physical hit on a successful attack.* — Baseline. Always available.
+- *Backstab (1 Stamina): when attacking from hiding or an unexpected angle, deal an extra Physical hit and set up an "Opening" Mark.* — Tighter trigger ("from hiding"), bigger effect (extra hit *plus* a Mark).
 
 The principle: a limitation has to be a real limitation. "Only on a full moon" doesn't shrink the Power if the campaign is full moons-only. "From hiding" works because hiding takes setup.
 
 ## Summons and Companions
 
-Summoning a creature, calling a familiar, or deploying a drone is a Power, not a separate character. A summon does not get its own turn, its own skills, or its own Hits and Conditions. It enhances *your* turn.
+Summoning a creature, calling a familiar, or deploying a drone is a Power, not a separate character. A summon does not get its own turn, its own skills, or its own Health and Conditions. It enhances *your* turn.
 
 Three patterns for summons, from lightest to heaviest:
 
@@ -59,7 +59,7 @@ A companion is focusable (the Power itself is). The GM can offer Risks on it. If
 
 A Power isn't always an innate ability — it can just as easily be a **piece of gear with a special effect.** A flaming sword, a warding shield, a cloak that breaks a fall — same shape:
 
-> **Flaming Sword (1 Stamina):** deal an extra Physical Hit as fire on a successful Attack.
+> **Flaming Sword (1 Stamina):** deal an extra Physical hit as fire on a successful Attack.
 >
 > **Wardstone Shield (1 Stamina):** reroll a failed defense when bracing behind the shield.
 >
@@ -83,7 +83,7 @@ Characters start with **2 Powers** (maximum **5**, gained through milestones). E
 
 Every Power is focusable.
 
-That means the GM can offer a Risk on it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. Accept the Risk: that's where the next Hit comes from."
+That means the GM can offer a Risk on it. "Your Shield Wall — you're so focused on defending that you don't see the flanker. Accept the Risk: that's where the next hit comes from."
 
 It also means you can focus a Power (spending Focus) for +1D6 before or +2 after, separately from activating it (spending a Resource).
 

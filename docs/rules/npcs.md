@@ -2,8 +2,8 @@
 
 NPCs come in six types, scaled by complexity and threat level.
 
-| Type | Facets | Skills | Hits | Power | Focus | Notes |
-|------|--------|--------|------|-----|-----|-------|
+| Type | Facets | Skills | Health | Power | Focus | Notes |
+|------|--------|--------|--------|-----|-----|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
@@ -19,7 +19,7 @@ NPCs don't track Conditions on a sheet — status effects that land on them go o
 
 Three or more Mooks acting as a single entity. Base skill +2, plus **+1 per extra Mook** beyond the first. Three Mooks = +4. Five = +6. Eight = +9.
 
-Each Hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob shrinks, its bonus drops. This creates a satisfying mechanical arc — the horde is overwhelming at first, then manageable, then scattered.
+Each hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob shrinks, its bonus drops. This creates a satisfying mechanical arc — the horde is overwhelming at first, then manageable, then scattered.
 
 ## Boss Encounters
 
@@ -43,17 +43,17 @@ Distribute the Boss's actions across the round via Popcorn Initiative. Each acti
 
 A Boss's environment can act on its behalf. Place a Scene Mark representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
 
-The lair escalates at Hit thresholds. When the Boss takes its second Hit, the Scene Mark worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old Mark, write the new one.
+The lair escalates as the Boss takes hits. When the Boss has taken two hits, the Scene Mark worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old Mark, write the new one.
 
 | Boss State | Example Scene Mark | Effect |
 |-----------|-----------|--------|
 | Fresh | "Bubbling Lava Pools" | Boss focuses for free on defense |
-| 2 Hits | "Lava Erupts from the Floor" | Deals a Hit to a random PC each round |
-| Burden | "The Cavern Is Collapsing" | All PCs take a Hit at the end of round 3 |
+| 2 hits taken | "Lava Erupts from the Floor" | Deals a hit to a random PC each round |
+| Burden | "The Cavern Is Collapsing" | All PCs take a hit at the end of round 3 |
 
 ### Phase Transitions
 
-A Boss can transform at Hit thresholds. When the Boss takes a specific Hit (usually Hit 2 or when the Burden is taken), the Boss enters a new phase:
+A Boss can transform after taking a certain number of hits (usually 2, or when the Burden is taken). When the threshold lands, the Boss enters a new phase:
 
 - A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.

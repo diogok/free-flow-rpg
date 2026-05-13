@@ -14,7 +14,7 @@ Card-based variants (Card Edition, Adventure Card Game, Lite) are exploratory dr
 
 All canonical content lives in `docs/`, organized for mkdocs:
 
-- `docs/rules/` — Core rules, split by topic (moves, tokens, harm, powers, skills, facets, marks, combat, NPCs, growth, mods). Filenames may still reflect old vocab during the rename.
+- `docs/rules/` — Core rules, split by topic (moves, tokens, health, conditions, powers, skills, facets, marks, combat, NPCs, growth, mods). Filenames may still reflect old vocab during the rename.
 - `docs/gameplay/` — Session zero/one scripts, quick reference.
 - `docs/reference/` — Glossary, power catalog, genre table.
 - `drafts/` — Exploratory work not part of canon (Card Edition, ACG, Lite, GM-less variants, adventures).
@@ -49,9 +49,10 @@ Trait + Vocation + Origin compose as a sentence: "Stubborn Shield-Bearer of the 
 | Focus (noun: narrative currency; verb: channel a Facet) | ~~AP, EP, Fate Points, Invoke~~ |
 | Press (verb: GM activates a Facet against the player; player takes Focus or pays Focus to refuse) | ~~Compel~~ |
 | Power (ability: **name + Resource cost + effect**; activated by spending a Resource) | ~~Stunt, PP, Power Points~~ |
-| Hit (harm counter slot; not focusable — like Focus/Resources) | ~~Wound, HP~~ |
-| Condition (named, focusable, temporary harm — 3 lines on the sheet) | ~~Status Effect, Debuff~~ |
-| Burden (named, focusable, lasting harm — 1 slot, persists between sessions) | ~~Consequence~~ |
+| Health (fixed pool of 3 that absorbs hits; not focusable — like Focus/Resources, but consumed by the world rather than spent. Does not grow with milestones.) | ~~Wound, HP, Harm track, Hit slots~~ |
+| hit (lowercase: the event — a successful Attack lands a hit, which empties one Health) | ~~Hit (capitalized as a slot)~~ |
+| Condition (named, focusable, temporary state on a character — can come from a hit, fiction, environment, or Power; 3 lines on the sheet as a scratchpad, not a cap) | ~~Status Effect, Debuff~~ |
+| Burden (named, focusable, lasting wound — 1 slot, lands when Health is out and another hit comes, persists between sessions) | ~~Consequence~~ |
 | (no umbrella term for focusable things — refer to Facets, Marks, Conditions, Burdens by name) | ~~Tag~~ |
 | (no umbrella term for the four areas — refer to Physical, Mental, Social, Special directly) | ~~Side, Pillar, Domain~~ |
 | (no section/grouping names for Facets) | ~~Fold, Self Fold, Bonds Fold, Edge Fold~~ |

@@ -30,7 +30,7 @@ The GM establishes **Scene Marks** at the start of a scene — things that are a
 
 NPCs don't have a Conditions section on a sheet, so status effects that land on them — **Stunned**, **Blinded**, **Frightened**, **Charmed**, **Silenced**, **Prone** — go on the table as Marks. Write them, place one Focus token on them (first focus free, as with all Marks).
 
-When the same status lands on a PC, write it on one of their [Condition lines](harm.md#conditions) instead. Same mechanics — focusable, the GM can offer Risks — different home. Marks live on the table, Conditions live on the sheet.
+When the same status lands on a PC, write it as a [Condition](conditions.md) instead. Same mechanics — focusable, the GM can offer Risks — different home. Marks live on the table, Conditions live on the character.
 
 **Players always act.** A Stunned PC does not skip their turn. The Stunned Condition makes their action harder (the GM can focus it against them, offer Risks on it), but the player describes what their character does and rolls if the outcome is uncertain.
 

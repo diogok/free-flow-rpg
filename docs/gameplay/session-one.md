@@ -84,19 +84,19 @@ Look at the characters' Troubles. Find one that fires naturally in the current s
 
 ### Scene 4: The Fight
 
-**Goal:** Hits, Conditions, Help.
+**Goal:** Health, Conditions, Help.
 
-Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Hit each). Keep it simple — this is a tutorial fight, not a boss encounter.
+Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Health each). Keep it simple — this is a tutorial fight, not a boss encounter.
 
 When a character takes harm:
 
-> "You take a Hit — fill the next slot on your Hit track. That's the wear counter; you've got three to start. If the fiction has something nameable here — Scratched, Winded, Bleeding — write that on a Condition line too. Conditions are focusable: I can offer Risks on them, and anyone can focus them."
+> "That's a hit — empty one of your Health. You've got three to start. If the fiction names something — Scratched, Winded, Bleeding — write that on a Condition line too. Conditions are focusable: I can offer Risks on them, and anyone can focus them."
 
 When a player wants to assist:
 
 > "That's Help a Friend. Spend your turn — no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
 
-**Teaches:** Hits as a counter. Conditions as the focusable, named part of harm. Help a Friend reaction.
+**Teaches:** Health as a pool. Conditions as the focusable, named part of a hit. Help a Friend reaction.
 
 ### Scene 5: The Advantage (Optional)
 
@@ -128,8 +128,8 @@ The blueprint above engineers the right scenes. This reference is what to say th
 **The first Risk** — A player's Facet creates a natural complication.
 > "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token — you go in. Decline it and spend 1 Focus token — you push past the instinct. What do you do?"
 
-**The first Hit** — A player takes harm.
-> "You take a Hit — fill the next slot on your Hit track. If the fiction has something nameable to go with it — Scratched, Winded, Bruised — write that on a Condition line too. The Condition is focusable: you can focus it, and I can offer Risks on it."
+**The first hit** — A player takes harm.
+> "That's a hit — empty one of your Health. If the fiction has something nameable to go with it — Scratched, Winded, Bruised — write that on a Condition line too. The Condition is focusable: you can focus it, and I can offer Risks on it."
 
 **The first Mark** — A player tries to create an advantage.
 > "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Mark." Write it where everyone can see it. "The first time anyone focuses this Mark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
@@ -148,8 +148,8 @@ Track which actions you've introduced during the first session. Don't force all 
 □ Failure → Focus    — Someone failed and gained Focus
 □ Focus              — Someone spent Focus before or after a roll
 □ Accept a Risk      — Someone accepted or declined a Risk
-□ Hit                — Someone took harm and filled a Hit slot
-□ Condition          — Someone wrote a named Condition for their Hit
+□ Hit                — Someone took harm and emptied a Health
+□ Condition          — Someone wrote a named Condition from a hit (or anywhere)
 □ Help a Friend      — Someone spent their turn to help an ally
 □ Set Up / Mark     — Someone created a temporary advantage (optional session 1)
 □ Use a Power        — Someone activated a Power (optional session 1)
@@ -175,7 +175,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> One Hit clears at the end of each scene. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can clear a Hit or Condition mid-scene. (If you turned on a Tone Dial mod, that pace shifts.)
+> One Health refills at the end of a scene if the fiction lets you breathe — a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can refill Health or clear a Condition mid-scene. (If you turned on a Tone Dial mod, that pace shifts.)
 
 ---
 
@@ -189,4 +189,4 @@ By the end of the first session, players should understand the core loop without
 - Risks are story offers, not penalties
 - Conditions are focusable — the named part of harm is fiction
 
-Everything else — Declare, Take a Risk, filling all your Hits, Concede, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.
+Everything else — Declare, Take a Risk, running out of Health, Concede, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.

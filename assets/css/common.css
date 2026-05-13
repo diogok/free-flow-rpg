@@ -258,7 +258,7 @@ body.dark-bg { background: #2a2a2a; }
   flex: 1;
 }
 
-/* --- 4th Hit row (Burden) ---------------------------------- */
+/* --- Burden row -------------------------------------------- */
 .burden-label {
   font-size: 7pt;
   font-weight: 700;
@@ -285,6 +285,33 @@ body.dark-bg { background: #2a2a2a; }
   border: .4mm dashed var(--slate);
   border-radius: 50%;
   flex-shrink: 0;
+}
+
+.token-dot--start {
+  border-style: solid;
+  border-width: .5mm;
+}
+
+/* Focus: rotated square = rhombus/diamond */
+.token-dot--focus {
+  border-radius: 0;
+  transform: rotate(45deg);
+}
+
+/* Health: outlined heart rendered as a background SVG.
+   Slightly larger than circles since there are fewer of them. */
+.token-dot--health {
+  width: 6mm;
+  height: 5.4mm;
+  border: none;
+  background: transparent;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'><path d='M16 26 C14 23 2 16 2 8 C2 3 5 0 9 0 C13 0 15 3 16 7 C17 3 19 0 23 0 C27 0 30 3 30 8 C30 16 18 23 16 26 Z' fill='none' stroke='%23343A40' stroke-width='2' stroke-linejoin='round' stroke-dasharray='2 1.5'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.token-dot--health.token-dot--start {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28'><path d='M16 26 C14 23 2 16 2 8 C2 3 5 0 9 0 C13 0 15 3 16 7 C17 3 19 0 23 0 C27 0 30 3 30 8 C30 16 18 23 16 26 Z' fill='none' stroke='%23343A40' stroke-width='3.5' stroke-linejoin='round'/></svg>");
 }
 
 .token-number {

@@ -201,7 +201,7 @@
 <div class="page page--a4 long-page">
 
   <div class="long-header">
-    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— Skills &amp; Harm</span></div>
+    <div class="long-header__title">Free Flow RPG <span class="long-header__title-sub">— Skills &amp; Health</span></div>
   </div>
 
   <div class="long-grid">
@@ -305,21 +305,18 @@
         </div>
       </div>
 
-      <!-- HARM -->
+      <!-- HEALTH -->
       <div class="teach">
-        <div class="teach__title">Harm <span class="teach__title-desc">Hits · Conditions · Burden</span></div>
+        <div class="teach__title">Health <span class="teach__title-desc">a pool · Conditions · Burden</span></div>
 
         <div class="harm-block">
           <div class="hits-row">
-            <div class="harm-block__label">Hits</div>
-            <div class="hit-check"></div>
-            <div class="hit-check"></div>
-            <div class="hit-check"></div>
-            <div class="hit-check hit-check--growth"></div>
-            <div class="hit-check hit-check--growth"></div>
-            <div class="hit-check hit-check--growth"></div>
+            <div class="harm-block__label">Health</div>
+            <div class="token-dot token-dot--health token-dot--start"></div>
+            <div class="token-dot token-dot--health token-dot--start"></div>
+            <div class="token-dot token-dot--health token-dot--start"></div>
           </div>
-          <div class="hits-row__desc">Bold = starting 3. Faded earned through play (max 6). All full → take a Burden and out for the scene.</div>
+          <div class="hits-row__desc">Each hit empties one. Refill 1 at scene end when fiction allows. All out + another hit → Burden.</div>
 
           <div class="harm-block__row">
             <div class="harm-block__label">Cond.</div>
@@ -335,14 +332,14 @@
           </div>
 
           <div class="fourth-hit">
-            <div class="fourth-hit__title">When Hits Are Full</div>
+            <div class="fourth-hit__title">When Health Is Out</div>
             <div class="fourth-hit__choice">
               <div class="fourth-hit__opt">
                 <b>Burden.</b> Out for the scene and take a lasting wound that persists between sessions.
               </div>
               <div class="fourth-hit__opt">
-                <b>Concede.</b> Pull yourself out — retreat, surrender, walk away. No further Hits, no new Conditions, no Burden.
-                <span class="fourth-hit__opt-note">Must have at least 1 Hit already.</span>
+                <b>Concede.</b> Pull yourself out — retreat, surrender, walk away. No further hits, no new Conditions, no Burden.
+                <span class="fourth-hit__opt-note">Must have at least 1 Health empty.</span>
               </div>
             </div>
             <div class="fourth-hit__burden">
@@ -350,7 +347,7 @@
               <div class="fourth-hit__burden-input"></div>
             </div>
             <div class="fourth-hit__warn">
-              If you already carry a Burden, another Hit means the character is lost.
+              If you already carry a Burden, another hit means the character is lost.
             </div>
           </div>
         </div>
@@ -379,22 +376,22 @@
           <li>Miss a roll and gain 1 Focus (except Attack &amp; Defend).</li>
         </ul>
 
-        <h3 class="spaced">Harm <span class="tutorial__desc">Hits, Conditions, and a Burden</span></h3>
-        <p><b>Hits</b> are a counter — three slots to start, up to six through play. Fill the next slot when harm lands. Like Focus and Resources, Hits are just a count; they are not focusable.</p>
-        <p>When the harm has something nameable, also write a <b>Condition</b> on one of the three lines: <i>Bleeding</i>, <i>Rattled</i>, <i>Doubted</i>. Conditions are focusable — anyone can focus them, the GM can offer Risks on them. They clear through fiction or healing.</p>
-        <p>When all your Hits are full and another would land, you're out for the scene and take a <b>Burden</b> — a lasting, named wound that persists between sessions. If you already carry one, the character is lost. <b>Concede</b> at any point with a Hit on you to avoid the Burden — you walk away, opposition wins the moment.</p>
+        <h3 class="spaced">Health <span class="tutorial__desc">a pool, Conditions, and a Burden</span></h3>
+        <p><b>Health</b> is a pool of <b>3</b> — fixed. Each character lives in the same three-Health pressure zone. When a hit lands, empty one Health. Like Focus and Resources, Health is a counter; it's not focusable. Unlike Focus and Resources, you don't spend it — the world drains it.</p>
+        <p>When the hit has something nameable, also write a <b>Condition</b> on one of the three lines: <i>Bleeding</i>, <i>Rattled</i>, <i>Doubted</i>. Conditions are focusable — anyone can focus them, the GM can offer Risks on them. They clear through fiction or healing. Conditions can also come from non-hit sources.</p>
+        <p>When your Health is out and another hit would land, you're out for the scene and take a <b>Burden</b> — a lasting, named wound that persists between sessions. If you already carry one, the character is lost. <b>Concede</b> with at least one Health empty to walk away before the next hit — opposition wins the moment.</p>
 
         <h4>Setup</h4>
         <ul>
-          <li>Hits, Conditions, and Burden all start empty.</li>
-          <li>You have 3 starting Hit slots — grows to 6 through Major Milestones.</li>
+          <li>Health starts at 3 filled. Conditions and Burden start empty.</li>
+          <li>Health does not grow through milestones — the pool is fixed.</li>
         </ul>
 
         <h4>In play</h4>
         <ul>
-          <li>Take a Hit and fill the next slot. Write a Condition too when the fiction names it.</li>
-          <li>Clear 1 Hit at the end of each scene. Conditions clear through fiction or healing.</li>
-          <li>All Hits full + another → Burden + out of scene. Already carrying a Burden → lost.</li>
+          <li>Take a hit and empty one Health. Write a Condition too when the fiction names it.</li>
+          <li>Refill 1 Health at scene end when the fiction allows (calm beat, no hit landed). Conditions clear through fiction or healing.</li>
+          <li>All Health empty + another hit → Burden + out of scene. Already carrying a Burden → lost.</li>
         </ul>
 
       </div>
@@ -636,7 +633,7 @@
         <div class="teach__title">Actions <span class="teach__title-desc">moves you initiate</span></div>
         <ul class="play-list">
           <li><b>Overcome.</b> Roll 2D6 + Skill vs difficulty for any uncertain action.</li>
-          <li><b>Attack.</b> Roll vs the target's Defend to land a Hit (and a Condition when the fiction names one).</li>
+          <li><b>Attack.</b> Roll vs the target's Defend to land a hit (empties one Health; add a Condition when the fiction names one).</li>
           <li><b>Set Up.</b> Roll or use a Power to create a Mark, a temporary focusable phrase on the scene.</li>
           <li><b>Declare.</b> Spend 1 Focus to state a fact that follows from a Facet.</li>
           <li><b>Take a Risk.</b> Spend 1 Focus to volunteer a complication on one of your Facets.</li>
@@ -648,7 +645,7 @@
       <div class="teach">
         <div class="teach__title">Tags <span class="teach__title-desc">what you can focus and Risk</span></div>
         <ul class="play-list">
-          <li>Your <b>Facets</b> are focusable. So are <b>Conditions</b>, <b>Burden</b>, <b>Marks</b>, and <b>Powers</b>. Hits are a counter, not focusable.</li>
+          <li>Your <b>Facets</b> are focusable. So are <b>Conditions</b>, <b>Burden</b>, <b>Marks</b>, and <b>Powers</b>. Health is a pool, not focusable.</li>
           <li><b>Skills are not Facets</b> — they only give a flat bonus on rolls.</li>
           <li>Focus a Facet for <b>+1D6 before</b> a roll, or <b>+2 after</b>. Up to 5D6 total per roll.</li>
           <li>The GM can <b>Risk</b> any of your Facets. Accept to gain 1 Focus, or spend 1 Focus to decline.</li>
@@ -669,7 +666,7 @@
           <li><b>Defend.</b> Roll 2D6 + Skill to defend against an Attack.</li>
           <li><b>Help a Friend.</b> Spend your turn to give an ally +1. Up to 3 helpers.</li>
           <li><b>Accept or Decline a Risk.</b> Accept to gain 1 Focus, or spend 1 Focus to decline.</li>
-          <li><b>Concede.</b> At 1+ Hits, leave the scene: no more Hits, no new Conditions, no Burden.</li>
+          <li><b>Concede.</b> When any Health is empty, leave the scene: no more hits, no new Conditions, no Burden.</li>
         </ul>
       </div>
 
@@ -685,14 +682,14 @@
         </ul>
       </div>
 
-      <!-- Marks & Harm -->
+      <!-- Marks & Health -->
       <div class="teach">
-        <div class="teach__title">Marks &amp; Harm <span class="teach__title-desc">temporary focusable phrases · clearing</span></div>
+        <div class="teach__title">Marks &amp; Health <span class="teach__title-desc">temporary focusable phrases · clearing</span></div>
         <ul class="play-list">
           <li>Anyone at the table can focus a <b>Mark</b> once for free; further focuses cost as normal.</li>
           <li>Marks last while the fiction holds them — <i>Pinned Down</i>, <i>High Ground</i>, <i>On Fire</i>.</li>
-          <li>Clear 1 <b>Hit</b> at end of scene. Conditions clear through fiction or healing.</li>
-          <li>All Hits full → take a Burden and out for the scene. Already carrying one → lost.</li>
+          <li>Refill 1 <b>Health</b> at scene end when fiction allows. Conditions clear through fiction or healing.</li>
+          <li>All Health empty → take a Burden and out for the scene. Already carrying one → lost.</li>
         </ul>
       </div>
 
@@ -702,7 +699,7 @@
         <ul class="play-list">
           <li>Focus resets to at least 3.</li>
           <li>Resources refresh per genre rules.</li>
-          <li>All remaining Hits clear; Conditions clear unless the fiction insists.</li>
+          <li>Health refills to starting; Conditions clear unless the fiction insists.</li>
           <li>Burdens stay until cleared in the fiction.</li>
         </ul>
       </div>

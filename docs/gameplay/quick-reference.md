@@ -132,7 +132,7 @@ Five Actions you initiate. Five Reactions you do in response. Listed from the pl
 | **Set Up** — create a Mark. Power = auto; skill = roll. First focus free. | **Succeed at a Cost** — when you miss, take success with a price (or refuse). |
 | **Declare** *(1 Focus)* — make a fact true from a Facet. | **Help a Friend** — spend your turn → +1 to an ally's next roll. Max **+3**. |
 | **Take a Risk** — volunteer a complication on one of your own Facets → **+1 Focus**. | **Accept or Decline a Risk** — GM offers a complication on a Facet. Accept → **+1 Focus**. Decline → **−1 Focus**. |
-| **Use a Power** *(1 Resource)* — effect is whatever the Power says. | **Concede** — at 1+ Hits, walk away from the scene. No further Hits, no new Conditions, no Burden — but the opposition wins. |
+| **Use a Power** *(1 Resource)* — effect is whatever the Power says. | **Concede** — when any Health is empty, walk away from the scene. No further hits, no new Conditions, no Burden — but the opposition wins. |
 
 ### Focusable Elements
 
@@ -140,7 +140,7 @@ Five Actions you initiate. Five Reactions you do in response. Listed from the pl
 
 **Types**: Facets · Conditions · Burden · Powers · Marks · World Facets · Scene Marks.
 
-*Hits are a counter (like Focus tokens), not focusable. The named state from harm goes on a Condition line.*
+*Health is a pool (like Focus tokens), not focusable. The named state from a hit goes on a Condition line.*
 
 ### Marks
 
@@ -148,38 +148,39 @@ Temporary focusable phrases created by Set Up. Write where everyone can see them
 
 **Scene Marks** are GM-declared environmental phrases placed at scene start — always true, focusable, pressable.
 
-### Harm — Hits, Conditions, Burden
+### Health, Conditions, Burden
 
 ```
-HITS:        [ ] [ ] [ ]               → start with 3 (grows up to 6)
-                                       → fill all, next harm = BURDEN + out for scene
+HEALTH:      ● ● ●                     → fixed pool of 3 (does not grow)
+                                       → each hit empties one
+                                       → all empty, next hit = BURDEN + out for scene
                                        → already carrying a Burden? → lost
 CONDITIONS:  ___________
              ___________               → 3 lines. Named, focusable, temporary.
-             ___________
+             ___________               → overflow on index cards is fine.
 
 BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 ```
 
-- **Take a Hit** → fill the next open slot. Hits are a counter, not focusable.
-- **Take a Condition** → write a short phrase on one of the three lines (when the fiction has something nameable: "Bleeding," "Stunned," "Doubted"). Focusable — anyone can focus it, the GM can offer Risks on it.
-- **All Hits full + another lands** → you're **out for the scene** and take a **Burden** (a lasting, named wound).
+- **Take a hit** → empty one Health. Health is a pool, not focusable.
+- **Take a Condition** → write a short phrase on one of the three lines (when the fiction names something: "Bleeding," "Stunned," "Doubted"). Focusable — anyone can focus it, the GM can offer Risks on it. Conditions also come from non-hit sources: fiction, environment, Powers.
+- **All Health empty + another hit lands** → you're **out for the scene** and take a **Burden** (a lasting, named wound).
 - **Already carry the Burden?** → the character is **lost**. Last resort.
-- **Concede** *(Reaction)* → at 1+ Hits, walk away before taking another. No further Hits, no new Conditions, no Burden — the opposition wins this moment.
+- **Concede** *(Reaction)* → with at least 1 Health empty, walk away before taking another hit. No further hits, no new Conditions, no Burden — the opposition wins this moment.
 
-*Three independent harm tracks (one per area — Physical, Mental, Social) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
+*Three independent Health pools (one per area — Physical, Mental, Social) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
 
 ### Healing
 
-**Healing an ally** clears one Hit *or* one Condition, the healer's choice. Three paths:
+**Healing an ally** refills one Health *or* clears one Condition, the healer's choice. Three paths:
 
 - **Healing Power** — auto success, 1 Resource.
 - **Justified Facet + roll** — focus a medical/therapeutic/social Facet (1 Focus) and roll the relevant skill.
-- **Consumable** — clears a Hit or Condition, no roll or cost. The item is used up.
+- **Consumable** — refills one Health or clears a Condition, no roll or cost. The item is used up.
 
 **Self-healing**: +3 difficulty AND creates a complication. Desperate, not efficient.
 
-**Default pace**: Clear **1 Hit per scene** at scene end. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. (Tables can opt into [Heroic or Hardcore Tone](../rules/mods.md#tone-dial) for a different rhythm.)
+**Default pace**: Refill **1 Health at scene end when the fiction allows** — a calm beat, no hit landed, a moment to breathe. Tense scenes that bleed into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. (Tables can opt into [Heroic or Hardcore Tone](../rules/mods.md#tone-dial) for a different rhythm.)
 
 ### Combat
 
@@ -191,11 +192,11 @@ BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 
 ### Status Effects
 
-**Players always act.** Status effects (Stunned, Blinded, Poisoned, etc.) are focusable — [Conditions](../rules/harm.md#conditions) on a PC's sheet, or [Marks](../rules/marks.md#conditions-on-npcs) on an NPC at the table — not a skip-your-turn mechanic. They make acting harder, not impossible. NPCs can be removed from play by conditions; players cannot.
+**Players always act.** Status effects (Stunned, Blinded, Poisoned, etc.) are focusable — [Conditions](../rules/conditions.md) on a PC's sheet, or [Marks](../rules/marks.md#conditions-on-npcs) on an NPC at the table — not a skip-your-turn mechanic. They make acting harder, not impossible. NPCs can be removed from play by conditions; players cannot.
 
 ### NPC Stats
 
-| Type | Facets | Skills | Hits | Pwr | Foc | Notes |
+| Type | Facets | Skills | Health | Pwr | Foc | Notes |
 |------|:---:|:---:|:---:|:---:|:---:|---|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | Has 1 Power |
@@ -204,7 +205,7 @@ BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1; solo +1)** |
 
-**Mob** — 3+ Mooks as one entity. Base skill **+2, +1 per extra Mook** beyond the first. Each Hit removes one Mook (area effects remove two); bonus drops as the Mob shrinks.
+**Mob** — 3+ Mooks as one entity. Base skill **+2, +1 per extra Mook** beyond the first. Each hit removes one Mook (area effects remove two); bonus drops as the Mob shrinks.
 
 ### Milestones
 
@@ -212,6 +213,6 @@ BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 
 **Major Milestone (End of Arc)** — each character gains:
 
-- Choose one: **+1 starting Focus** (max 9) OR **+1 to a Resource Track** (any one, max 5) OR **+1 Hit slot** (max 6).
+- Choose one: **+1 starting Focus** (max 9) OR **+1 to a Resource Track** (any one, max 5).
 - Choose one: **new Power** (max 5) OR **+1 to a skill** (max +6).
 - Clear the Burden narratively, if you carry one.

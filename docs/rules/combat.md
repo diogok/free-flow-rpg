@@ -28,7 +28,7 @@ Marks you create can be focused by **anyone**. When you Set Up a "Pinned Down" M
 
 Every [Attack](moves.md#attack) is answered by a [Defend](moves.md#defend). Both sides roll 2D6 + Skill; higher total wins, ties go to the defender. This applies symmetrically: PCs attacking NPCs, NPCs attacking PCs, PCs attacking PCs.
 
-Missing an Attack or a Defend does not grant Focus — see [Failure Earns Focus](the-roll.md#failure-earns-focus) for the exception. The Hit landing (or not) is the whole payoff.
+Missing an Attack or a Defend does not grant Focus — see [Failure Earns Focus](the-roll.md#failure-earns-focus) for the exception. The hit landing (or not) is the whole payoff.
 
 Any action whose intent is to deal harm is an Attack, regardless of area (Physical, Mental, Social, or Special). A sword strike, a cutting insult, a lie that wounds, a spell that burns — all Attacks, all answered by a Defend in the matching fiction.
 
@@ -36,13 +36,13 @@ Any action whose intent is to deal harm is an Attack, regardless of area (Physic
 
 "I attack three times" is one Attack roll that resolves the intent "I strike with overwhelming speed." The fiction describes multiple strikes; the dice resolve the outcome once. Narrate what you want to happen, then roll to see if it works.
 
-Every character gets one action per turn. Powers can enhance that action's consequences — deal an extra Hit, write a Condition alongside the Hit, affect multiple targets, create a Mark — but the action is still one roll resolving one intent.
+Every character gets one action per turn. Powers can enhance that action's consequences — deal an extra hit, write a Condition alongside it, affect multiple targets, create a Mark — but the action is still one roll resolving one intent.
 
 If a Power grants extra consequences on that single roll, write it into the effect:
 
-> **Twin Blades (1 Stamina):** deal an extra Hit on a successful Attack.
+> **Twin Blades (1 Stamina):** deal an extra hit on a successful Attack.
 
-That's one roll with enhanced effect, not two rolls. The extra Hit is part of the Power's cost (1 Resource) and its design.
+That's one roll with enhanced effect, not two rolls. The extra hit is part of the Power's cost (1 Resource) and its design.
 
 ## Extra Actions
 
@@ -50,7 +50,7 @@ True extra actions in a single turn are extraordinary. They exist only through t
 
 ## Status Effects
 
-Status effects are focusable — [Conditions](harm.md#conditions) on a PC's sheet, or [Marks](marks.md#conditions-on-npcs) on an NPC at the table — not a separate mechanic.
+Status effects are focusable — [Conditions](conditions.md) on a PC's sheet, or [Marks](marks.md#conditions-on-npcs) on an NPC at the table — not a separate mechanic.
 
 **Players always act.** Status effects make acting harder, not impossible. A "Stunned" character still takes their turn. A "Blinded" character still acts. The Condition can be focused against them and the GM can offer Risks on it, but the player always describes what their character does and rolls if needed.
 

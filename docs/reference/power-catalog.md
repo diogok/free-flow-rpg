@@ -244,42 +244,42 @@ Custom effects generally produce results that fall into one of the following sub
 ---
 
 #### Healing
-*Clear Hits or Conditions on allies (or yourself). The most straightforward custom effect.*
+*Refill Health or clear Conditions on allies (or yourself). The most straightforward custom effect.*
 
-1. **Healing Touch** *(1 Resource)* — clear one Hit or one Condition on an injured ally you can touch.
+1. **Healing Touch** *(1 Resource)* — refill one Health or clear one Condition on an injured ally you can touch.
    *Type: Custom (Healing). Shines in: Combat / Exploration. Genre: Fantasy.*
    The signature healing ability. Costs 1 Resource, no roll required, healer's choice. The most valuable single Power under the Heroic Tone Dial.
 
-2. **Soothing Words** *(1 Resource)* — clear one Mental Hit or Condition on an ally by talking them through their pain or fear.
+2. **Soothing Words** *(1 Resource)* — refill one Mental Health or clear one Mental Condition on an ally by talking them through their pain or fear.
    *Type: Custom (Healing). Shines in: Exploration / Social. Genre: Fantasy / Genre-neutral.*
    Mental healing through empathy, calm words, and presence. Limited to Mental harm — the mind-healer's tool.
 
-3. **Second Wind** *(1 Resource)* — clear one Physical Hit or Condition on yourself by gritting your teeth and pushing through.
+3. **Second Wind** *(1 Resource)* — refill one Physical Health or clear one Physical Condition on yourself by gritting your teeth and pushing through.
    *Type: Custom (Healing). Shines in: Combat. Genre: Fantasy / Genre-neutral.*
    Self-healing, but only Physical. The fighter digs deep, bandages the wound mid-fight, and keeps going.
 
-4. **Field Medic** *(1 Resource)* — clear one Physical Hit or Condition on an ally by applying emergency trauma care.
+4. **Field Medic** *(1 Resource)* — refill one Physical Health or clear one Physical Condition on an ally by applying emergency trauma care.
    *Type: Custom (Healing). Shines in: Combat / Exploration. Genre: Near-future / Space Opera / Genre-neutral.*
    Tourniquets, stim-patches, and pressure bandages. No magic required — just training and nerve.
 
-5. **System Reboot** *(1 Resource)* — clear one Mental Hit or Condition on yourself by flushing a corrupted neural process.
+5. **System Reboot** *(1 Resource)* — refill one Mental Health or clear one Mental Condition on yourself by flushing a corrupted neural process.
    *Type: Custom (Healing). Shines in: Combat (digital) / Exploration. Genre: Cyberpunk.*
    Biofeedback overload, ICE damage, sensory flooding — you force-quit the bad processes and come back online.
 
 ---
 
 #### Defense
-*Redirect harm, absorb Hits, or protect others.*
+*Redirect harm, absorb hits, or protect others.*
 
-6. **Oath of Sacrifice** *(1 Resource)* — redirect a Hit from an adjacent ally to yourself by taking the blow in their place.
+6. **Oath of Sacrifice** *(1 Resource)* — redirect a hit from an adjacent ally to yourself by taking the blow in their place.
    *Type: Custom (Defense). Shines in: Combat. Genre: Fantasy / Genre-neutral.*
-   The paladin's signature. An ally takes a Hit — you spend 1 Resource and take it (plus any Condition that came with it) instead. Works on any kind of harm: Physical blows, Mental shocks, Social fallout.
+   The paladin's signature. An ally takes a hit — you spend 1 Resource and take it (plus any Condition that came with it) instead. Works on any kind of harm: Physical blows, Mental shocks, Social fallout.
 
-7. **Ablative Plating** *(1 Resource)* — negate one Physical Hit but destroy one piece of equipment, when your armor takes a critical impact.
+7. **Ablative Plating** *(1 Resource)* — negate one Physical hit but destroy one piece of equipment, when your armor takes a critical impact.
    *Type: Custom (Defense). Shines in: Combat. Genre: Space Opera / Cyberpunk.*
-   The armor holds — barely. You don't take the Hit, but something breaks. Your gear is a shrinking resource.
+   The armor holds — barely. You don't take the hit, but something breaks. Your gear is a shrinking resource.
 
-8. **Countermeasure Suite** *(1 Resource)* — negate one Mental Hit from a digital attack when hostile software targets your implants.
+8. **Countermeasure Suite** *(1 Resource)* — negate one Mental hit from a digital attack when hostile software targets your implants.
    *Type: Custom (Defense). Shines in: Combat (digital). Genre: Cyberpunk.*
    Automated ICE, sandboxed processes, kill-switch protocols. The attack hits your defenses, not your brain.
 
@@ -359,7 +359,7 @@ Custom effects generally produce results that fall into one of the following sub
     *Type: Custom (Area). Shines in: Combat. Genre: Near-future / Cyberpunk / Genre-neutral.*
     The grenade does the work. Effective against clustered enemies and Mobs. Collateral damage is a real concern — and a rich press source.
 
-23. **Psionic Scream** *(1 Resource)* — inflict one Mental Hit on all enemies nearby by releasing your psychic anguish in a wave.
+23. **Psionic Scream** *(1 Resource)* — inflict one Mental hit on all enemies nearby by releasing your psychic anguish in a wave.
     *Type: Custom (Area). Shines in: Combat. Genre: Space Opera / Superhero / Horror.*
     Not Physical harm — this hits Mental. Enemies clutch their heads, stagger, lose focus. Against enemies with weak Mental defenses, this is devastating.
 
@@ -387,7 +387,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 ### Limitations Should Be Real Limitations
 
-A Power with no conditions ("+2 to Fight, no strings") is short, broad, and gets a baseline effect. A Power with a tighter condition ("when defending an ally adjacent to me") can earn a stronger effect — extra Hit, a Mark, a wider scope. The condition is the half that makes your Power interesting.
+A Power with no conditions ("+2 to Fight, no strings") is short, broad, and gets a baseline effect. A Power with a tighter condition ("when defending an ally adjacent to me") can earn a stronger effect — extra hit, a Mark, a wider scope. The condition is the half that makes your Power interesting.
 
 A limitation should be narrow enough that it doesn't apply to everything, but broad enough that it comes up regularly in play.
 
@@ -486,10 +486,10 @@ Mechanically, two Resources for a Mark. Fictionally, a devastatingly personal at
 
 ### Combination 6: The Lifeline (Movement into Healing)
 
-**Blink Step** (teleport to any point you can see) + **Healing Touch** (clear one Hit or Condition on an ally)
+**Blink Step** (teleport to any point you can see) + **Healing Touch** (refill one Health or clear one Condition on an ally)
 
 Turn 1: Teleport directly to the Downed ally behind enemy lines (1 Resource).
-Turn 2: Clear one of their Hits (1 Resource).
+Turn 2: Refill one of their Health (1 Resource).
 
 You bypassed the entire battlefield to reach someone who needed you. Two Resources, one dramatic rescue. Excellent press material for "I never leave anyone behind" Troubles.
 
@@ -507,7 +507,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 |-------|------|-----------|
 | **Shield Wall** *(1 Resource)* — +2 to Fight when defending an ally adjacent to me. | Skill Bonus | Combat |
 | **Battle Cry** *(1 Resource)* — set up a "Shaken" Mark on one enemy by roaring a challenge. | Mark | Combat / Social |
-| **Second Wind** *(1 Resource)* — clear one Physical Hit or Condition on yourself by gritting your teeth and pushing through. | Custom (Healing) | Combat |
+| **Second Wind** *(1 Resource)* — refill one Physical Health or clear one Physical Condition on yourself by gritting your teeth and pushing through. | Custom (Healing) | Combat |
 
 *Playstyle: The immovable defender. You protect your allies, rattle your enemies, and keep yourself in the fight when lesser warriors would fall. Your Shield Wall is your signature, your Battle Cry sets up the whole party, and Second Wind means you always get back up.*
 
@@ -517,9 +517,9 @@ Quick reference tables showing suggested starting Powers for common character ar
 
 | Power | Type | Shines In |
 |-------|------|-----------|
-| **Healing Touch** *(1 Resource)* — clear one Hit or Condition on an injured ally you can touch. | Custom (Healing) | Combat / Exploration |
+| **Healing Touch** *(1 Resource)* — refill one Health or clear one Condition on an injured ally you can touch. | Custom (Healing) | Combat / Exploration |
 | **Shield of the Faithful** *(1 Resource)* — set up a "Blessed Aegis" Mark on an ally by invoking divine protection. | Mark | Combat |
-| **Soothing Words** *(1 Resource)* — clear one Mental Hit or Condition on an ally by talking them through pain or fear. | Custom (Healing) | Exploration / Social |
+| **Soothing Words** *(1 Resource)* — refill one Mental Health or clear one Mental Condition on an ally by talking them through pain or fear. | Custom (Healing) | Exploration / Social |
 
 *Playstyle: The lifeline. You heal bodies with touch, heal minds with words, and protect the vulnerable with Marks. Your party fights harder knowing you're behind them. Every power is support-oriented — you shine brightest when others need you most.*
 
@@ -567,7 +567,7 @@ Quick reference tables showing suggested starting Powers for common character ar
 |-------|------|-----------|
 | **Commander's Bark** *(1 Resource)* — +2 to Command when issuing tactical orders during a fight. | Skill Bonus | Combat |
 | **Inspiring Ballad** *(1 Resource)* — set up an "Inspired" Mark on all allies by performing to lift spirits. | Mark | Combat / Social / Exploration |
-| **Oath of Sacrifice** *(1 Resource)* — redirect a Hit from an adjacent ally to yourself by taking the blow in their place. | Custom (Defense) | Combat |
+| **Oath of Sacrifice** *(1 Resource)* — redirect a hit from an adjacent ally to yourself by taking the blow in their place. | Custom (Defense) | Combat |
 
 *Playstyle: The one in charge. You command with authority, inspire with presence, and take bullets for your people. Your Commander's Bark makes you effective in tactical situations, your Mark empowers the whole team, and Oath of Sacrifice means nobody goes down while you're still standing. Leadership isn't a title — it's what you do when things get bad.*
 
@@ -623,9 +623,9 @@ The rogue's signature combo — vanish and strike — compressed into a single f
 
 ### Example 4: Warpriest's Judgment
 
-**Combined from:** Divine Judgment (+2 to Faith for attack) + Healing Touch (clear one Hit or Condition on an ally)
+**Combined from:** Divine Judgment (+2 to Faith for attack) + Healing Touch (refill one Health or clear one Condition on an ally)
 
-**Combined Power:** **Warpriest's Judgment** *(2 Resources)* — when calling down judgment while laying hands on the faithful, +2 to Faith for an attack and clear one Hit or Condition on an adjacent ally.
+**Combined Power:** **Warpriest's Judgment** *(2 Resources)* — when calling down judgment while laying hands on the faithful, +2 to Faith for an attack and refill one Health or clear one Condition on an adjacent ally.
 
 *One action.*
 

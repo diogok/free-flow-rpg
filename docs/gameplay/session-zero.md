@@ -117,7 +117,7 @@ Read the skills aloud as you write them.
 #### Tips
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per area (Physical, Mental, Social, Special), sixteen total.
-- Default play uses **Standard** tone — one Hit clears per scene, Conditions clear through fiction or healing, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
+- Default play uses **Standard** tone — one Health refills at scene end when the fiction allows (a calm beat, no hit landed), Conditions clear through fiction or healing, the Burden persists between sessions, criticals on any pair of 6s or 1s. If the genre wants something different (Heroic for high fantasy, Hardcore for horror), mention the [Tone Dial mod](../rules/mods.md#tone-dial) briefly: "We could turn on the Heroic mod so wounds clear faster, or the Hardcore mod so they stick. Or we keep the default. Up to the table."
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
 ### Step 2: Create the World Facets
@@ -417,7 +417,7 @@ Give some example effects:
 >
 > "**Custom**: *Lockpick (1 Stamina) — open any mechanical lock without tools or a roll.* Anything that makes sense for your character — including signature gear that does something on demand. Discuss it with me."
 
-> "If you want a bigger effect, you can write in a tighter limitation. *Backstab (1 Stamina) — when attacking from hiding, deal an extra Physical Hit and set up an 'Opening' Mark.* The narrow trigger pays for the stronger payoff. We'll talk about scope together."
+> "If you want a bigger effect, you can write in a tighter limitation. *Backstab (1 Stamina) — when attacking from hiding, deal an extra Physical hit and set up an 'Opening' Mark.* The narrow trigger pays for the stronger payoff. We'll talk about scope together."
 
 #### What to Wait For
 
