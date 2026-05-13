@@ -13,7 +13,15 @@ When a hit lands, the fiction may also leave a [Condition](conditions.md) on the
 
 Health is a pool of tokens (or dots on the sheet, or beads on the table — whatever your group uses). Every character has **3 Health**, filled at session start. The pool is fixed and does not grow — three is the pressure zone for everyone.
 
-When a hit lands on you, **empty one Health**. You can read the sheet at a glance: filled = still standing, empty = absorbed.
+When a hit lands on you, **mark the next Health from the left**. With physical tokens, remove the leftmost remaining token; with pencil, cross or fill the next open heart.
+
+The three hearts are labeled left to right: **Shaken · Hurt · Critical**. The just-crossed heart's label names your character's state at a glance:
+
+- "I'm Shaken." → one hit landed.
+- "I'm Hurt." → two hits.
+- "I'm Critical." → three hits; another hit means a Burden.
+
+The labels are a vocabulary, not a mechanic — they don't change rolls or focuses, just give the table a verbal shorthand for "how badly am I doing right now."
 
 A hit typically lands when you lose a [Defend](moves.md#defend) roll against an [Attack](moves.md#attack). Hits can also come from Succeed at a Cost, Risks, ongoing dangers, and the fiction itself — a fall, a fire, a betrayal. The pool doesn't care where the hit came from. A sword wound in combat and a betrayal at a banquet both empty Health.
 

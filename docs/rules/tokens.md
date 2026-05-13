@@ -61,3 +61,9 @@ Use different tokens for each pool — coins for Focus, colored beads or dice fo
 When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it. When their Health is down to one token, the table can feel it.
 
 Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM. Health and Resources don't flow to the GM — they're the character's own pools that drain and refill.
+
+## Marking Tracks
+
+Mark each track — Focus, Resources, Health — **left to right as you spend or lose**. The starting dots on the left wear the bold border; the dashed dots further right are growth slots unlocked through Major Milestones (Focus and Resources only; Health is fixed at 3).
+
+With physical tokens, remove the leftmost remaining token; with pencil, cross or fill the next open dot. When you recover or gain back, work in reverse — restore the rightmost marked dot first. This keeps the visual reading consistent at a glance: filled-from-the-left dots are what you've spent; the remaining dots on the right are what you still hold.
