@@ -10,9 +10,6 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 [Character Sheet · Trifold](assets/pdf/character-sheet-trifold.pdf){target=_blank}
 :   A4 landscape, two sides, six panels. Folds into a wallet; unfolds to a full sheet with a quick-reference flap and a portrait box on the cover.
 
-[Character Sheet · Long](assets/pdf/character-sheet-long.pdf){target=_blank}
-:   Two-page A4 portrait *teaching* sheet. Every section carries its own definition and explanation — fill this out and you've learned the rules.
-
 ## Character Creation
 
 [Character Creation — A4](assets/pdf/character-creation-a4.pdf){target=_blank}
@@ -34,14 +31,3 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 
 [Player Reference — Trifold](assets/pdf/player-reference-trifold.pdf){target=_blank}
 :   A4 landscape trifold, prose-style. Outside: turn flow, glossary, cover. Inside: Roll + Actions / Reactions + Marks / Harm + Economy.
-
-## GM Reference
-
-[GM Reference — A4](assets/pdf/gm-reference-a4.pdf){target=_blank}
-:   Difficulty table, Risk guide, NPC building (6 tiers: Mook/Hitter/Tank/Talker/Supporter/Boss), Popcorn Initiative, scene pacing, session structure. Behind the screen.
-
-[GM Reference — Trifold](assets/pdf/gm-reference-trifold.pdf){target=_blank}
-:   Same material, A4 landscape 2-sided trifold. Outside: NPC tiers, pacing, cover. Inside: Difficulty / Risk engine / Combat & initiative.
-
-[GM NPC Reference — A4](assets/pdf/gm-npc-reference-a4.pdf){target=_blank}
-:   One A4 dedicated to NPCs. Six boxes — one per template (Mook with Mob note, Hitter, Tank, Talker, Supporter, Boss) — with stats, role notes, examples, plus Boss action scaling, lair, and weakness guidance.

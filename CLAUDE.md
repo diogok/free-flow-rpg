@@ -94,7 +94,6 @@ Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite
 - `nav.css` — Sticky dark nav bar for multi-view files
 - `trifold.css` — 3-panel A4 landscape layout + `.prose` margin deltas for trifold panels (trifold HTML wrappers carry `class="trifold prose"`)
 - `slim.css` — Slim single-page A4 character sheet
-- `long.css` — Multi-page A4 long-form teaching character sheet
 - `trifold-sheet.css` — Foldable character sheet (trifold) panel components
 - `a4-ref.css` — Single-page A4 references (player / GM / character creation)
 - `session-one.css` — Session-one GM blueprint trifold
@@ -102,7 +101,7 @@ Card-edition assets and their stylesheets (`cards.css`, `poker-cards.css`, `lite
 
 **Class naming convention** (documented in `common.css` header):
 - `.facet`, `.facet-label`, `.facet-input` — form field blocks
-- `.area--physical`, `.area--mental`, `.area--social`, `.area--special` — modifiers for the four areas. (`.skills-area-block--*` is the long-sheet variant.)
+- `.area--physical`, `.area--mental`, `.area--social`, `.area--special` — modifiers for the four areas.
 - `.hit-*`, `.skill-*`, `.token-*`, `.power-*` — prefixed by system concept
 - `.rules-box`, `.rules-box__title` — reference text blocks
 - BEM-like: `block--modifier` or `block__element`
