@@ -12,49 +12,98 @@
 <body class="dark-bg">
 
 <!-- =================================================================
-     OUTSIDE (Page 1): Quick Reference (split across two panels) · Front cover / Identity
+     OUTSIDE (Page 1): Notes · Notes · Front cover / Identity
      When folded letter-style: P3 (right) tucks in, P1 (left) wraps on top.
      ================================================================= -->
 <div class="trifold prose">
 
-  <!-- ================= Panel 1 — Quick Reference (Moves) ================= -->
+  <!-- ================= Panel 1 — Tracks: Resources · Focus · Health ================= -->
   <div class="panel">
     <div class="panel__inner">
 
-      <div class="sheet-panel__head">
-        <div class="sheet-panel__title">Quick Reference</div>
-        <div class="sheet-panel__sub">The Roll &middot; Moves</div>
+      <div class="sheet-panel__head sheet-panel__head--center">
+        <div class="sheet-panel__title">Tracks</div>
       </div>
 
-      <div class="qref">
+      <!-- Resources -->
+      <div class="sheet-tokens">
+        <div class="sheet-tokens__title">Resources <span class="sheet-tokens__title-sub">· name each track · start 2 · max 6</span></div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+        <div class="sheet-resource-row">
+          <div class="sheet-resource-row__label"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot token-dot--start"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+          <div class="token-dot"></div>
+        </div>
+        <div class="sheet-tokens__note">
+          Bold circles = starting values. Blank circles earned through play.<br />
+          Powers are focusable.
+        </div>
+      </div>
 
-        <h4>The Roll</h4>
-        <p><b>Roll 2D6 + Skill</b> vs the difficulty the GM sets.</p>
-        <p>Ties go to the defender.</p>
-        <p>Miss a roll and gain 1 Focus (except Attack and Defend).</p>
-        <p>Two 6s is a critical success, something awesome happens.</p>
-        <p>Two 1s is a critical failure, something terrible happens.</p>
+      <!-- Focus -->
+      <div class="sheet-tokens">
+        <div class="sheet-tokens__title">Focus <span class="sheet-tokens__title-sub">· start 3 · max 9</span></div>
+        <div class="sheet-focus-track">
+          <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+          <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+        </div>
+        <div class="sheet-tokens__note">
+          Bold diamonds = starting value. Faint diamonds earned through play.<br />
+          Spend Focus to channel a Facet, declare a fact, or decline a Risk.<br />
+          Facets are always true.
+        </div>
+      </div>
 
-        <h4>Actions &middot; moves you initiate</h4>
-        <ul class="qref__moves">
-          <li><b>Overcome</b>: Roll 2D6 + Skill vs difficulty for any uncertain action.</li>
-          <li><b>Attack</b>: Roll vs the target's Defend to land a hit (empties one Health; write a Condition too when the fiction names one).</li>
-          <li><b>Set Up</b>: Roll or use a Power to create a Mark, a temporary focusable phrase.</li>
-          <li><b>Declare</b>: Spend <span class="qref__cost">1 Focus</span> to state a fact that follows from a Facet.</li>
-          <li><b>Take a Risk</b>: Spend <span class="qref__cost">1 Focus</span> to volunteer a complication on one of your Facets.</li>
-          <li><b>Use a Power</b>: Spend <span class="qref__cost">1 Resource</span> from the Power's track to activate it.</li>
-        </ul>
-
-        <h4>Reactions &middot; moves you respond with</h4>
-        <ul class="qref__moves">
-          <li><b>Focus a Facet</b>: Spend <span class="qref__cost">1 Focus</span> before a roll for +1D6, or after for +2. Up to 5D6 total.</li>
-          <li><b>Defend</b>: Roll 2D6 + Skill against an Attack.</li>
-          <li><b>Succeed at a Cost</b>: After a miss, accept a complication to turn it into a success.</li>
-          <li><b>Help a Friend</b>: Spend your turn to give an ally +1. Up to 3 helpers.</li>
-          <li><b>Accept or Decline a Risk</b>: Accept to gain 1 Focus, or spend 1 Focus to decline.</li>
-          <li><b>Concede</b>: When any Health is empty, leave the scene. No more hits, no new Conditions, no Burden.</li>
-        </ul>
-
+      <!-- Health -->
+      <div class="sheet-tokens">
+        <div class="sheet-tokens__title">Health <span class="sheet-tokens__title-sub">· fill on hits · clear when fiction allows</span></div>
+        <div class="resource-track resource-track--focus health-slots">
+          <div class="health-slot">
+            <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+            <div class="health-slot__label">Shaken</div>
+          </div>
+          <div class="health-slot">
+            <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+            <div class="health-slot__label">Hurt</div>
+          </div>
+          <div class="health-slot">
+            <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+            <div class="health-slot__label">Critical</div>
+          </div>
+        </div>
+        <div class="tracks-group">
+          <div class="area__title">Burden <span class="section-title__desc">· lasting wound · persists between sessions</span></div>
+          <div class="facet-input facet-input--tall"></div>
+          <div class="facet-subtitle">Lasting wound when Health is out + another hit. Already carry one? Another hit means lost.</div>
+        </div>
       </div>
 
     </div>
@@ -62,38 +111,13 @@
 
   <div class="fold-line"></div>
 
-  <!-- ================= Panel 2 — Quick Reference (State & Economy) ================= -->
+  <!-- ================= Panel 2 — Notes ================= -->
   <div class="panel">
     <div class="panel__inner">
 
       <div class="sheet-panel__head">
-        <div class="sheet-panel__title">Quick Reference</div>
-        <div class="sheet-panel__sub">Tags &middot; Tokens &middot; Health &middot; Growth</div>
-      </div>
-
-      <div class="qref">
-
-        <h4>Tags</h4>
-        <p><b>Facets</b>, <b>Conditions</b>, <b>Burden</b>, <b>Marks</b>, and <b>Powers</b> are all focusable. Skills and Health are not — Health is a pool.</p>
-        <p>Focus a Facet for <b>+1D6 before</b> a roll, or <b>+2 after</b>. The GM can <b>Risk</b> any of your Facets.</p>
-
-        <h4>Tokens</h4>
-        <p><b>Focus</b>: spend 1 to focus a Facet, declare a fact, or decline a Risk. Gain 1 by accepting or taking a Risk, or by missing a roll.</p>
-        <p><b>Resources</b>: spend 1 from a track to activate a Power. Recover 1 per scene to any one track. Focus and Resources are separate currencies and do not substitute.</p>
-
-        <h4>Health &middot; Marks</h4>
-        <p><b>Health</b> is a fixed pool of 3. Each hit empties one. It doesn't grow with milestones.</p>
-        <p>When the fiction names the harm — <i>Bleeding, Rattled, Doubted</i> — write a <b>Condition</b> on one of the three lines. Conditions are focusable and can also come from non-hit sources.</p>
-        <p>All Health empty + another hit → take a <b>Burden</b>, out for the scene. Already carrying a Burden? Lost. Or <b>Concede</b> early to avoid the Burden.</p>
-        <p>Refill 1 Health at scene end when the fiction allows (calm beat, no hit landed). Conditions clear through fiction or healing.</p>
-        <p><b>Marks</b>: temporary focusable phrases anyone can focus once for free. <i>Pinned Down, High Ground.</i></p>
-
-        <h4>Each Session</h4>
-        <p>Focus resets to at least 3. Resources refresh per genre. Health refills to starting; Conditions clear unless the fiction insists. Burdens stay.</p>
-
-        <h4>Growth</h4>
-        <p>Earn growth at milestones: a new Power (3rd–5th), a Skill step (up to <b>+6 Mythic</b>), or fill a Free Edge slot when something becomes undeniably true.</p>
-
+        <div class="sheet-panel__title">Notes</div>
+        <div class="sheet-panel__sub">Allies &middot; foes &middot; gear</div>
       </div>
 
     </div>
@@ -129,9 +153,7 @@
       </div>
 
       <!-- Portrait area -->
-      <div class="sheet-portrait">
-        <div class="sheet-portrait__label">Portrait</div>
-      </div>
+      <div class="sheet-portrait"></div>
 
     </div>
   </div>
@@ -148,37 +170,40 @@
   <div class="panel">
     <div class="panel__inner">
 
-      <div class="sheet-panel__head sheet-panel__head--compact">
+      <div class="sheet-panel__head sheet-panel__head--center">
         <div class="sheet-panel__title">Facets</div>
-        <div class="sheet-panel__sub">Who you are, who you're tied to, what makes you dangerous</div>
       </div>
 
+      <div class="sheet-panel__intro">Short phrases, always true about you. Channel one with Focus for a bonus, or take a Risk on one to gain Focus.</div>
+
       <div class="fold-box fold-box--compact">
+        <div class="facet-divider"><img src="../images/diamonds-painted.png" alt=""></div>
         <div class="facet">
           <div class="facet-header">
             <div class="facet-label">Trait</div>
-            <div class="facet-subtitle">one word, personality, temperament</div>
+            <div class="facet-subtitle">One word, personality, temperament</div>
           </div>
           <div class="facet-input"></div>
         </div>
         <div class="facet">
           <div class="facet-header">
             <div class="facet-label">Vocation</div>
-            <div class="facet-subtitle">vocation, calling, function</div>
+            <div class="facet-subtitle">What you do, vocation, calling</div>
           </div>
           <div class="facet-input"></div>
         </div>
         <div class="facet">
           <div class="facet-header">
             <div class="facet-label">Origin</div>
-            <div class="facet-subtitle">where you're from, what shaped you</div>
+            <div class="facet-subtitle">Where you're from, what shaped you</div>
           </div>
           <div class="facet-input"></div>
         </div>
+        <div class="facet-divider"><img src="../images/diamonds-painted.png" alt=""></div>
         <div class="facet">
           <div class="facet-header">
             <div class="facet-label">World Tie</div>
-            <div class="facet-subtitle">a person or faction you have history with</div>
+            <div class="facet-subtitle">A person or faction you have history with</div>
           </div>
           <div class="facet-split">
             <div class="facet-split__part">
@@ -194,15 +219,8 @@
         </div>
         <div class="facet">
           <div class="facet-header">
-            <div class="facet-label">Drive</div>
-            <div class="facet-subtitle">what pushes you right now, can change between sessions</div>
-          </div>
-          <div class="facet-input"></div>
-        </div>
-        <div class="facet">
-          <div class="facet-header">
             <div class="facet-label">Party Tie</div>
-            <div class="facet-subtitle">another PC and a feeling, written last</div>
+            <div class="facet-subtitle">Written last, after everyone knows each other</div>
           </div>
           <div class="facet-split">
             <div class="facet-split__part">
@@ -218,46 +236,88 @@
         </div>
         <div class="facet">
           <div class="facet-header">
+            <div class="facet-label">Drive</div>
+            <div class="facet-subtitle">What pushes you right now, your current motivation</div>
+          </div>
+          <div class="facet-input"></div>
+        </div>
+        <div class="facet-divider"><img src="../images/diamonds-painted.png" alt=""></div>
+        <div class="facet">
+          <div class="facet-header">
             <div class="facet-label">Trouble</div>
-            <div class="facet-subtitle">what keeps getting you into trouble? GM's Risk hook.</div>
+            <div class="facet-subtitle">What keeps getting you into trouble?</div>
           </div>
           <div class="facet-input"></div>
         </div>
         <div class="facet">
           <div class="facet-header">
-            <div class="facet-label">Free Facet <span class="edge-flag edge-flag--later">fill during play</span></div>
+            <div class="facet-label">Free Facet</div>
             <div class="facet-subtitle">item, trait, catchphrase, reputation, secret</div>
           </div>
           <div class="facet-input"></div>
         </div>
         <div class="facet">
           <div class="facet-header">
-            <div class="facet-label">Free Facet <span class="edge-flag edge-flag--later">fill during play</span></div>
+            <div class="facet-label">Free Facet</div>
             <div class="facet-subtitle">anything that becomes undeniably true about you</div>
           </div>
           <div class="facet-input"></div>
         </div>
       </div>
 
-      <!-- Focus track — sits with the Facets since Focus fuels them -->
-      <div class="sheet-tokens sheet-tokens--tight">
-        <div class="sheet-tokens__title sheet-tokens__title--focus">Focus <span class="sheet-tokens__title-sub">· start 3 · max 9</span></div>
-        <div class="sheet-focus-track">
-          <div class="token-dot token-dot--focus token-dot--start"></div>
-          <div class="token-dot token-dot--focus token-dot--start"></div>
-          <div class="token-dot token-dot--focus token-dot--start"></div>
-          <div class="token-dot token-dot--focus"></div>
-          <div class="token-dot token-dot--focus"></div>
-          <div class="token-dot token-dot--focus"></div>
-          <div class="token-dot token-dot--focus"></div>
-          <div class="token-dot token-dot--focus"></div>
-          <div class="token-dot token-dot--focus"></div>
+    </div>
+  </div>
+
+  <div class="fold-line"></div>
+
+  <!-- ================= Panel 5 — Powers ================= -->
+  <div class="panel">
+    <div class="panel__inner">
+
+      <div class="sheet-panel__head sheet-panel__head--powers sheet-panel__head--center">
+        <div class="sheet-panel__title">Powers</div>
+      </div>
+
+      <div class="sheet-panel__intro">Special abilities, each fueled by a Resource. Name it, note its cost, describe what it does.</div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__line">
+          <span class="sheet-power__key">Name</span><div class="sheet-power__input"></div>
+          <span class="sheet-power__key sheet-power__key--res">Resource</span><div class="sheet-power__input sheet-power__input--res"></div>
         </div>
-        <div class="sheet-tokens__note">
-          Bold circles = starting value. Blank circles earned through play.<br />
-          All these are Tags, can use for Focus or taking Risks.<br />
-          These Tags are always true.
+        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__line">
+          <span class="sheet-power__key">Name</span><div class="sheet-power__input"></div>
+          <span class="sheet-power__key sheet-power__key--res">Resource</span><div class="sheet-power__input sheet-power__input--res"></div>
         </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__line">
+          <span class="sheet-power__key">Name</span><div class="sheet-power__input"></div>
+          <span class="sheet-power__key sheet-power__key--res">Resource</span><div class="sheet-power__input sheet-power__input--res"></div>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__line">
+          <span class="sheet-power__key">Name</span><div class="sheet-power__input"></div>
+          <span class="sheet-power__key sheet-power__key--res">Resource</span><div class="sheet-power__input sheet-power__input--res"></div>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
+      </div>
+
+      <div class="sheet-power">
+        <div class="sheet-power__line">
+          <span class="sheet-power__key">Name</span><div class="sheet-power__input"></div>
+          <span class="sheet-power__key sheet-power__key--res">Resource</span><div class="sheet-power__input sheet-power__input--res"></div>
+        </div>
+        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
       </div>
 
     </div>
@@ -265,191 +325,52 @@
 
   <div class="fold-line"></div>
 
-  <!-- ================= Panel 5 — Skills + Health ================= -->
+  <!-- ================= Panel 6 — Skills ================= -->
   <div class="panel">
     <div class="panel__inner">
 
-      <div class="sheet-panel__head sheet-panel__head--skills">
+      <div class="sheet-panel__head sheet-panel__head--skills sheet-panel__head--center">
         <div class="sheet-panel__title">Skills</div>
-        <div class="sheet-panel__sub">4 areas · 4 skills each</div>
       </div>
 
       <div class="sheet-skills-grid">
 
         <div class="area area--physical">
-          <div class="area__title">Physical</div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="area__title">Physical <span class="section-title__desc">· body · moving · enduring</span></div>
+          <img class="area__icon" src="../images/muscle-up.png" alt="">
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
         </div>
 
         <div class="area area--mental">
-          <div class="area__title">Mental</div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="area__title">Mental <span class="section-title__desc">· mind · knowing · perceiving</span></div>
+          <img class="area__icon" src="../images/brain.png" alt="">
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
         </div>
 
         <div class="area area--social">
-          <div class="area__title">Social</div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="area__title">Social <span class="section-title__desc">· relations · persuading · leading</span></div>
+          <img class="area__icon" src="../images/chat-bubble.png" alt="">
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
         </div>
 
         <div class="area area--special">
-          <div class="area__title">Special</div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
-          <div class="skill-row"><div class="skill-circle"></div></div>
+          <div class="area__title">Special <span class="section-title__desc">· genre-specific expertise</span></div>
+          <img class="area__icon" src="../images/stars-stack.png" alt="">
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
+          <div class="skill-row"><div class="skill-circle"></div><div class="skill-input"></div></div>
         </div>
 
-      </div>
-
-      <div class="sheet-skills-hint">
-        <b>Starting array:</b> one <b>+3</b>, three <b>+2</b>, six <b>+1</b>, six <b>+0</b>.<br />
-        Skills are not Facets.
-      </div>
-
-      <div class="sheet-panel__head sheet-panel__head--harm sheet-panel__head--compact sheet-panel__head--spaced">
-        <div class="sheet-panel__title">Health</div>
-        <div class="sheet-panel__sub">a pool · Conditions · Burden</div>
-      </div>
-
-      <div class="sheet-harm">
-        <div class="sheet-harm__hits">
-          <div class="sheet-harm__label">Health</div>
-          <div class="token-dot token-dot--health token-dot--start"></div>
-          <div class="token-dot token-dot--health token-dot--start"></div>
-          <div class="token-dot token-dot--health token-dot--start"></div>
-        </div>
-        <div class="sheet-harm__hint">Each hit empties one. Refill 1 at scene end when fiction allows.</div>
-
-        <div class="sheet-harm__row">
-          <div class="sheet-harm__label">Cond.</div>
-          <div class="sheet-harm__input"></div>
-        </div>
-        <div class="sheet-harm__row">
-          <div class="sheet-harm__label">&nbsp;</div>
-          <div class="sheet-harm__input"></div>
-        </div>
-        <div class="sheet-harm__row">
-          <div class="sheet-harm__label">&nbsp;</div>
-          <div class="sheet-harm__input"></div>
-        </div>
-
-        <div class="sheet-fourth">
-          <div class="sheet-fourth__title">When Health Is Out</div>
-          <div class="sheet-fourth__opts">
-            <div class="sheet-fourth__opt"><b>Burden.</b> Out for the scene. Lasting wound that persists between sessions.</div>
-            <div class="sheet-fourth__opt"><b>Concede.</b> Pull out — no more hits, no new Conditions, no Burden. <i>At least 1 Health empty.</i></div>
-          </div>
-          <div class="sheet-fourth__burden">
-            <div class="sheet-fourth__burden-label">Burden:</div>
-            <div class="sheet-fourth__burden-input"></div>
-          </div>
-          <div class="sheet-fourth__warn">Already carry a Burden? Another hit means the character is lost.</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="fold-line"></div>
-
-  <!-- ================= Panel 6 — Powers + Focus + Resources ================= -->
-  <div class="panel">
-    <div class="panel__inner">
-
-      <div class="sheet-panel__head sheet-panel__head--powers">
-        <div class="sheet-panel__title">Powers</div>
-        <div class="sheet-panel__sub">name &middot; resource &middot; effect</div>
-      </div>
-
-      <div class="sheet-power">
-        <div class="sheet-power__head">
-          <span class="sheet-power__num">Power 1</span>
-          <span class="sheet-power__tag">Resource: _______________</span>
-        </div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Name</span><div class="sheet-power__input"></div></div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
-      </div>
-
-      <div class="sheet-power">
-        <div class="sheet-power__head">
-          <span class="sheet-power__num">Power 2</span>
-          <span class="sheet-power__tag">Resource: _______________</span>
-        </div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Name</span><div class="sheet-power__input"></div></div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
-      </div>
-
-      <div class="sheet-power">
-        <div class="sheet-power__head">
-          <span class="sheet-power__num">Power 3</span>
-          <span class="sheet-power__tag">Resource: _______________</span>
-        </div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Name</span><div class="sheet-power__input"></div></div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
-      </div>
-
-      <div class="sheet-power sheet-power--ghost">
-        <div class="sheet-power__head">
-          <span class="sheet-power__num">Power 4</span>
-          <span class="sheet-power__tag">Resource: _______________</span>
-        </div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Name</span><div class="sheet-power__input"></div></div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
-      </div>
-
-      <div class="sheet-power sheet-power--ghost">
-        <div class="sheet-power__head">
-          <span class="sheet-power__num">Power 5</span>
-          <span class="sheet-power__tag">Resource: _______________</span>
-        </div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Name</span><div class="sheet-power__input"></div></div>
-        <div class="sheet-power__line"><span class="sheet-power__key">Effect</span><div class="sheet-power__input"></div></div>
-      </div>
-
-      <!-- Resource tracks (Focus now lives on the Folds panel) -->
-      <div class="sheet-tokens">
-        <div class="sheet-tokens__title sheet-tokens__title--resources sheet-tokens__title--first">Resources <span class="sheet-tokens__title-sub">· name each track · start 2 · max 6</span></div>
-        <div class="sheet-resource-row">
-          <div class="sheet-resource-row__label"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-        </div>
-        <div class="sheet-resource-row">
-          <div class="sheet-resource-row__label"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-        </div>
-        <div class="sheet-resource-row">
-          <div class="sheet-resource-row__label"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot token-dot--start"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-          <div class="token-dot"></div>
-        </div>
-
-        <div class="sheet-tokens__note">
-          Bold circles = starting values. Blank circles earned through play.<br />
-          Powers are focusable.
-          </div>
       </div>
 
     </div>
