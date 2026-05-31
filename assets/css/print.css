@@ -35,4 +35,12 @@
   .trifold {
     page-break-after: always;
   }
+
+  /* Background-image icons (heart / diamond tokens) are dropped from
+     print by default — force them to render. */
+  .token-dot--health,
+  .token-dot--focus {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 }

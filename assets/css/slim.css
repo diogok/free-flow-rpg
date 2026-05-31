@@ -106,18 +106,47 @@
 /* --- Area title override ---------------------------------- */
 .slim-page .area__title { font-size: 8.5pt; }
 
+/* --- Section boxes ---------------------------------------- */
+.slim-box {
+  /* border: .25mm solid var(--mist); */
+  border-radius: 2mm;
+  padding: 2.5mm 3mm 3mm;
+  margin-bottom: 3mm;
+}
+.slim-box:last-child { margin-bottom: 0; }
+
 /* --- Skills grid (single column, all areas stacked) ------- */
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5mm;
+  gap: 2mm;
   padding: 2mm 0 0;
+}
+
+/* Each skill area gets its own box, with a category icon on the right */
+.skills-grid > div {
+  position: relative;
+  border: .25mm solid var(--mist);
+  border-radius: 2mm;
+  padding: 1.5mm 2.5mm 2mm 16mm;
+}
+.area__icon {
+  position: absolute;
+  left: 3mm;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 11mm;
+  height: auto;
+  opacity: .55;
 }
 
 .skills-grid .area__title {
   font-size: 7.5pt;
   margin-bottom: 1mm;
   padding-bottom: .5mm;
+  /* Cancel the box's left padding so the title sits flush-left,
+     above the icon, while the skill rows stay indented. */
+  margin-left: -13.5mm;
 }
 
 .skills-grid .skill-row {
@@ -137,6 +166,15 @@
 }
 
 /* --- Power overrides -------------------------------------- */
+/* Each power is its own box */
+.slim-page .power-box {
+  border: .25mm solid var(--mist);
+  border-radius: 2mm;
+  padding: 1.5mm 2.5mm;
+  margin-bottom: 2mm;
+}
+.slim-page .power-box:last-child { margin-bottom: 0; }
+
 .slim-page .power-header {
   display: flex;
   align-items: baseline;
@@ -181,6 +219,12 @@
   flex: 1;
   border-bottom: .1mm solid var(--slate);
   min-height: 7mm;
+}
+
+/* Effect field (2nd row of each power) gets extra writing space, no line */
+.slim-page .power-box .power-field-row:last-child .power-field-input {
+  min-height: 14mm;
+  border-bottom: none;
 }
 
 /* --- Token track header ----------------------------------- */
@@ -298,17 +342,32 @@
 .slim-page .token-dot    { width: 4mm; height: 4mm; border-width: .3mm; }
 .slim-page .token-number { width: 4.5mm; font-size: 5pt; }
 
-/* Health hearts: a touch bigger than the dots (we only have 3). */
-.slim-page .token-dot--health {
-  width: 5.5mm;
+/* Focus diamonds: <img> (already diamond-shaped, so no rotate).
+   Uses an <img> rather than a CSS background so it prints in all browsers. */
+.slim-page .token-dot--focus {
+  width: 5mm;
   height: 5mm;
   border: none;
+  transform: none;
+  object-fit: contain;
+}
+/* Non-start diamonds read as spare capacity (was: dashed border). */
+.slim-page .token-dot--focus:not(.token-dot--start) { opacity: .4; }
+
+/* Health hearts: <img>, bigger than the dots (we only have 3).
+   Uses an <img> rather than a CSS background so it prints in all browsers. */
+.slim-page .token-dot--health {
+  width: 15mm;
+  height: 12mm;
+  border: none;
+  background-image: none;
+  object-fit: contain;
 }
 
 /* Slim Health labels: tiny captions below each heart */
 .health-slots {
   align-items: flex-start;
-  gap: 3mm;
+  gap: 6mm;
 }
 .health-slot {
   display: flex;

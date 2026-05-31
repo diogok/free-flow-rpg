@@ -65,28 +65,26 @@
   border-color: var(--mist);
 }
 
-.a4-ref .npc-box__head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 2mm;
-  margin-bottom: 1mm;
-  flex-wrap: wrap;
-}
-
 .a4-ref .npc-box h3,
 .a4-ref .npc-box__name {
-  margin: 0;
+  margin: 0 0 1.5mm;
 }
 
-.a4-ref .npc-box__stats {
-  font-family: var(--sans);
-  font-size: 7pt;
-  color: var(--slate);
-  letter-spacing: .01em;
-  white-space: nowrap;
+.a4-ref .npc-box__body {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3mm;
+  flex: 1;
 }
-.a4-ref .npc-box__stats b { color: var(--ink); font-weight: 700; }
+
+.a4-ref .npc-box--boss .npc-box__body {
+  grid-template-columns: 1fr 40mm;
+}
+
+.a4-ref .npc-box__text {
+  display: flex;
+  flex-direction: column;
+}
 
 .a4-ref .npc-box p {
   font-size: 7.5pt;
@@ -97,6 +95,7 @@
 
 .a4-ref .npc-box__examples {
   margin-top: auto;
+  padding-top: 1mm;
   font-size: 7pt;
   color: var(--slate);
 }
@@ -108,9 +107,41 @@
   gap: 3mm;
 }
 
+/* --- Stats key/value table per box --------------------------- */
+.a4-ref .npc-stats {
+  border-collapse: collapse;
+  font-size: 7pt;
+  align-self: start;
+  border: .2mm solid var(--mist);
+}
+.a4-ref .npc-stats td {
+  padding: .8mm 2mm;
+  border-bottom: .15mm solid #eee;
+  white-space: nowrap;
+}
+.a4-ref .npc-stats tr:last-child td { border-bottom: none; }
+.a4-ref .npc-stats td:first-child {
+  font-size: 5.5pt;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--slate);
+  font-weight: 600;
+}
+.a4-ref .npc-stats td:last-child {
+  color: var(--ink);
+  font-weight: 700;
+  text-align: right;
+}
+
+.a4-ref .npc-box__stats-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+}
+
 .a4-ref .npc-box .data-table {
   font-size: 7pt;
-  margin-top: .5mm;
+  margin-top: 0;
   margin-bottom: 0;
 }
 .a4-ref .npc-box .data-table th,
