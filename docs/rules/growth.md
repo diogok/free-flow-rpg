@@ -4,7 +4,7 @@
 
 - Reset Focus tokens to your starting value.
 - Reset all Resource Tracks to their starting values.
-- Refill Health to your starting value (or per the [Tone Dial mod](mods.md#tone-dial), if your table opted in).
+- Refill Health to your starting value.
 - Optionally rewrite one Facet.
 - Clear remaining Conditions unless the fiction insists they carry over.
 - Heal the Burden if the fiction supports it.

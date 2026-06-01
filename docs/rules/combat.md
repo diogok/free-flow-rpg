@@ -46,7 +46,7 @@ That's one roll with enhanced effect, not two rolls. The extra hit is part of th
 
 ## Extra Actions
 
-True extra actions in a single turn are extraordinary. They exist only through the [Surge](mods.md#surge) mod or specific Boss abilities, not as a baseline option for player characters.
+True extra actions in a single turn are extraordinary. They exist only through specific Boss abilities, not as a baseline option for player characters.
 
 ## Status Effects
 

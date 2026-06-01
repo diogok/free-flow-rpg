@@ -2,7 +2,7 @@
 
 Moves are the verbs of Free Flow RPG — the things you can do at the table. They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
-There are **six Actions** and **six Reactions**. You don't need to memorize them — they're listed on the character sheet and they're all the player ever has to know.
+There are **six Actions** and **six Reactions**.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
@@ -14,8 +14,6 @@ There are **six Actions** and **six Reactions**. You don't need to memorize them
 | [Use a Power](#use-a-power) — *fire a Power* | [Concede](#concede) — *walk away before you break* |
 
 **Use a Power** is listed as an Action because that's its default timing, but Powers whose effect is reactive (e.g. *Interpose: redirect a hit from an adjacent ally to me*) fire as Reactions instead. The Power's effect text decides which column it lands in on any given occasion.
-
-The two pillars of the economy are here: **Risks** and **failures** feed your Focus pool. **Focus**, **Declare**, and **Decline a Risk** spend it. **Use a Power** spends Power.
 
 ---
 

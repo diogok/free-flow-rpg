@@ -41,8 +41,6 @@ The GM makes the call. If in doubt, lean toward letting the fiction breathe — 
 
 This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough session leaves you drained; a lucky one lets the pool breathe.
 
-For tables that want a different pace, the [Tone Dial](mods.md#tone-dial) mod offers Heroic (full refill at calm scene end) and Hardcore (no free recovery — treatment only).
-
 ## The Burden
 
 When your Health is **out** (all dots empty) and another hit would land, you're **out for the scene** and you take a **Burden** — a named, lasting wound that persists between sessions until the fiction clears it.
@@ -78,7 +76,3 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 **All three paths need fictional support.** You can reach the ally. The Facet fits the moment. The item is at hand. Mid-scene healing under fire is fine when the fiction allows it; pinned in a burning room with no supplies, it isn't. The GM makes the call.
 
 The Burden does not refill with these tools — it clears through fiction (treatment, time, a meaningful story moment), usually between sessions.
-
-## Per-Area Tracks
-
-If your table wants three independent Health pools — one per area (Physical, Mental, Social), **each a full 3 Health with its own Burden** — turn on the [Three Sides of Harm](mods.md#three-sides-of-harm) mod. Conditions split per area too in that mode.

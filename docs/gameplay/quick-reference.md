@@ -18,8 +18,6 @@ Filled during the World phase of [session zero](session-zero.md). Write everythi
     - A Faction That Matters
     - A Threat or Mystery
 
-*Tables that want a different temperature can opt into the [Tone Dial mod](../rules/mods.md#tone-dial) (Heroic or Hardcore). Default play is Standard.*
-
 ---
 
 ## Characters
@@ -102,8 +100,6 @@ Three named tracks replace Power Tokens. Each starts at **2** (total 6).
 
 **Opposed rolls**: both sides roll 2D6 + Skill; higher total wins; ties to defender.
 
-*Margin tiers (Strong Success, Hard Failure, Big Hit) are an [opt-in mod](../rules/mods.md#success-and-failure-tiers).*
-
 ### Focus Tokens
 
 | Start | Max | Gain | Spend |
@@ -168,8 +164,6 @@ BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 - **Already carry the Burden?** → the character is **lost**. Last resort.
 - **Concede** *(Reaction)* → with at least 1 Health empty, walk away before taking another hit. No further hits, no new Conditions, no Burden — the opposition wins this moment.
 
-*Three independent Health pools (one per area — Physical, Mental, Social) is an [opt-in mod](../rules/mods.md#three-sides-of-harm).*
-
 ### Healing
 
 **Healing an ally** refills one Health *or* clears one Condition, the healer's choice. Three paths:
@@ -180,7 +174,7 @@ BURDEN:      ___________               → 1 slot. Named, focusable, persists.
 
 **Self-healing**: +3 difficulty AND creates a complication. Desperate, not efficient.
 
-**Default pace**: Refill **1 Health at scene end when the fiction allows** — a calm beat, no hit landed, a moment to breathe. Tense scenes that bleed into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. (Tables can opt into [Heroic or Hardcore Tone](../rules/mods.md#tone-dial) for a different rhythm.)
+**Default pace**: Refill **1 Health at scene end when the fiction allows** — a calm beat, no hit landed, a moment to breathe. Tense scenes that bleed into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction.
 
 ### Combat
 

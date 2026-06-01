@@ -248,7 +248,7 @@ Custom effects generally produce results that fall into one of the following sub
 
 1. **Healing Touch** *(1 Resource)* — refill one Health or clear one Condition on an injured ally you can touch.
    *Type: Custom (Healing). Shines in: Combat / Exploration. Genre: Fantasy.*
-   The signature healing ability. Costs 1 Resource, no roll required, healer's choice. The most valuable single Power under the Heroic Tone Dial.
+   The signature healing ability. Costs 1 Resource, no roll required, healer's choice.
 
 2. **Soothing Words** *(1 Resource)* — refill one Mental Health or clear one Mental Condition on an ally by talking them through their pain or fear.
    *Type: Custom (Healing). Shines in: Exploration / Social. Genre: Fantasy / Genre-neutral.*

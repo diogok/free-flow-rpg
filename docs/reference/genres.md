@@ -2,8 +2,6 @@
 
 Free Flow RPG is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your sixteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is four per area (Physical, Mental, Social, Special), sixteen total.
 
-By default, every genre runs on **Standard** tone. Tables that want a different temperature can opt into the [Tone Dial mod](../rules/mods.md#tone-dial) (Heroic for forgiving recovery and safe focusing, or Hardcore for sticky wounds and dangerous focusing). The recommendations below are suggestions, not requirements.
-
 ---
 
 ## High Fantasy
@@ -17,8 +15,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 - **Resource Tracks**: Mana · Stamina · *player names third*
 
 **Tone**: Epic, Heroic. Characters are larger than life. The stakes are high, the victories feel earned, and the defeats drive the story forward.
-
-**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — for paladins who should feel powerful, not anxious.
 
 ---
 
@@ -34,8 +30,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Tone**: Gritty, Noir. The world is stacked against the characters. Trust is currency and betrayal is inflation.
 
-**Recommended mod**: None — Standard fits noir. Optionally [Heroic Tone](../rules/mods.md#heroic-tone) for action-thriller Cyberpunk.
-
 ---
 
 ## Modern Horror
@@ -49,8 +43,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 - **Resource Tracks**: Nerve · Supplies · *player names third*
 
 **Tone**: Creepy, Paranoid, Tense. Characters are ordinary people facing extraordinary threats.
-
-**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — fragile characters, sticky wounds, dangerous focusing. The horror works best when every Hit lingers.
 
 ---
 
@@ -66,8 +58,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Tone**: Pulpy, Adventurous. Grand-scale conflicts with personal stakes. Heroes get in over their heads and talk their way out.
 
-**Recommended mod**: None — Standard. Add [Heroic Tone](../rules/mods.md#heroic-tone) for swashbuckling adventures.
-
 ---
 
 ## School of Magic
@@ -81,8 +71,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 - **Resource Tracks**: Mana · Guts · *player names third*
 
 **Tone**: Whimsical, Darkening. Starts light and curious. Turns serious as the stakes rise and the institution's secrets surface.
-
-**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) early; switch to Standard or [Hardcore Tone](../rules/mods.md#hardcore-tone) when the secrets surface.
 
 ---
 
@@ -98,8 +86,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point — they're just wrong about the solution.
 
-**Recommended mod**: [Heroic Tone](../rules/mods.md#heroic-tone) — superheroes bounce back.
-
 ---
 
 ## Post-Apocalyptic
@@ -113,8 +99,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 - **Resource Tracks**: Scrap · Grit · *player names third*
 
 **Tone**: Harsh, Hopeful. Resources are scarce, trust is earned slowly, and every community is one bad winter from collapse. But people still build.
-
-**Recommended mod**: [Hardcore Tone](../rules/mods.md#hardcore-tone) — every wound matters.
 
 ---
 
@@ -130,8 +114,6 @@ By default, every genre runs on **Standard** tone. Tables that want a different 
 
 **Tone**: Pulpy, Hopeful. Thriller pacing with tech-forward setpieces. Characters are competent professionals in over their heads.
 
-**Recommended mod**: None — Standard works. Add [Heroic Tone](../rules/mods.md#heroic-tone) for high-octane spy thriller energy.
-
 ---
 
 ## Building Your Own Genre
@@ -144,6 +126,5 @@ If none of the suggestions fit, build your own:
 4. **Name four Special skills.** What does this world uniquely demand?
 5. **Name two Resource Tracks.** What fuels the Powers in this world? The third track is named by each player.
 6. **Set the tone.** One or two words that capture how the world feels.
-7. **Optional**: Pick a [Tone Dial mod](../rules/mods.md#tone-dial) — Heroic for forgiving, Hardcore for harsh. Default is Standard.
 
 The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.

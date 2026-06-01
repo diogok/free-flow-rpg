@@ -58,7 +58,3 @@ At character creation, you distribute this array across your sixteen skills — 
 This array gives you a clear shape: **one peak skill** (Expert +3), **three strong skills** (Practiced +2), **six baseline skills** (Novice +1), and **six untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 
 Maximum starting rating: **+3 (Expert)**. Growth limit: **+6 (Mythic)**.
-
-## Harm and Skills
-
-Skills can inflict harm on any area depending on the fiction. A fireball (Arcane) deals Physical harm. A mind-control spell (Arcane) deals Mental harm. A curse of shame (Arcane) deals Social harm. The skill is the method; the area is where the harm lands. The GM decides based on what makes sense in the story.

@@ -175,7 +175,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> One Health refills at the end of a scene if the fiction lets you breathe — a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can refill Health or clear a Condition mid-scene. (If you turned on a Tone Dial mod, that pace shifts.)
+> One Health refills at the end of a scene if the fiction lets you breathe — a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can refill Health or clear a Condition mid-scene.
 
 ---
 

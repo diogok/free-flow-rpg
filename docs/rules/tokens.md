@@ -46,8 +46,6 @@ At the start of each scene (fiction permitting), recover **1 Resource to any one
 
 Resource Tracks reset to starting values at the end of each session.
 
-> TODO: This need a dial and mods.
-
 ## Two Economies, Separate
 
 Focus and Resources are distinct currencies and do not exchange. Focus fuels narrative moves; Resources fuel Powers. If a Power's track is empty, the Power cannot fire — no amount of Focus refills it. If you run out of Focus, Resources can't pay for a Decline or a Declare.

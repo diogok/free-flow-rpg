@@ -83,7 +83,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet** — cannot be focused or pressed. |
-| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area also has its own Health pool, Conditions, and Burden. |
+| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. |
 | **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
 | **Untrained (+0)** | No training — gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
@@ -121,7 +121,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Health** | A pool of **3** that absorbs hits. Fixed — does not grow with milestones. Refill 1 at scene end **when the fiction allows** (a calm beat, no hit landed, a breath). Not focusable, not written — a counter like Focus tokens, but consumed by the world instead of spent by the player. Hearts mark left to right and are labeled **Shaken · Hurt · Critical** — a verbal shorthand for the table, not a mechanic. Default: one shared pool. With the [Three Sides of Harm](../rules/mods.md#three-sides-of-harm) mod, each area (Physical/Mental/Social) gets its own 3-Health pool. |
+| **Health** | A pool of **3** that absorbs hits. Fixed — does not grow with milestones. Refill 1 at scene end **when the fiction allows** (a calm beat, no hit landed, a breath). Not focusable, not written — a counter like Focus tokens, but consumed by the world instead of spent by the player. Hearts mark left to right and are labeled **Shaken · Hurt · Critical** — a verbal shorthand for the table, not a mechanic. |
 | **hit** | The event: a successful Attack (or other harm landing). When a hit lands, empty one Health. The hit isn't a thing on a sheet — it's an event whose consequence is recorded on Health (and sometimes as a Condition). |
 | **Condition** | A temporary, focusable phrase on a character: "Bleeding," "Stunned," "Tired," "Inspired." Three lines on the sheet as a scratchpad — overflow can go on index cards. Focusable — anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, or scene end depending on type. Can come from a hit, fiction, environment, or a Power. |
 | **Burden Trigger** | When your Health is out and another hit lands, you're **out for the scene** and you take a **Burden** — a lasting named wound. If you already carry a Burden when another hit lands, the character is **lost**. |
@@ -167,15 +167,3 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | **Lair Action** | A Boss's free focus of its lair Scene Mark, once per round. The lair escalates as the Boss takes hits. |
 | **Phase** | A Boss transformation after a number of hits. New Scene Mark, new or changed Power, lost Facet. |
 | **Mob** | 3+ Mooks as one entity. Base +2, +1 per extra Mook. Each hit removes one Mook. |
-
----
-
-## Optional Mods
-
-| Term | Definition |
-|------|-----------|
-| **Tone Dial** | Two opt-in tone alternatives to the Standard default. **Heroic** softens healing and critical failure; **Hardcore** makes everything stickier and pushes critical success to all 6s. See [Tone Dial mod](../rules/mods.md#tone-dial). |
-| **Three Sides of Harm** | Splits harm by area: each of Physical/Mental/Social gets its own **3 Health** (9 total), its own Conditions, and its own Burden. Burden triggers per area. See [mod](../rules/mods.md#three-sides-of-harm). |
-| **Success and Failure Tiers** | Adds Strong Success (beat by 3+), Hard Failure (miss by 3+), and Big Hit (miss by 4+ in harm — double hit) on top of the basic resolution. See [mod](../rules/mods.md#success-and-failure-tiers). |
-| **Safe Focus** | Focus After grants +3 instead of +2. Closes the gap between the safe and risky options. |
-| **Surge** | Opt-in extra Action. Cost: 2 Resources + 1 hit (with a Condition). Once per scene. See [mod](../rules/mods.md#surge). |

@@ -54,9 +54,3 @@ Criticals trigger when specific dice combinations appear — regardless of the t
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
 If both Criticals happens, the action is a Success but also has dire consequences.
-
-For tables that want critical thresholds tied to genre tone, see the [Tone Dial](mods.md#tone-dial) mod, which offers Heroic and Hardcore alternatives.
-
-## Margin Tiers (Mod)
-
-Default play resolves rolls as binary: succeed, miss, or Succeed at a Cost. If your table wants the *margin* of success or failure to matter on every roll — Strong Successes for big beats, Hard Failures for cascading complications, Big Hits (double hits) for devastating blows — see [Success and Failure Tiers](mods.md#success-and-failure-tiers) in the mods.
