@@ -1,4 +1,4 @@
-# Free Flow RPG — Power Catalog
+# Power Catalog
 
 > *A genre-agnostic reference for building, categorizing, and combining Powers.*
 

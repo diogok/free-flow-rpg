@@ -1,4 +1,4 @@
-# Free Flow RPG — Glossary
+# Glossary
 
 > Quick reference for all game terms. Organized by concept, not alphabetically, so related terms sit together.
 

@@ -61,7 +61,7 @@ nav:
   - Home: index.md
   - Rules:
     - Rolls: rules/the-roll.md
-    - Focus & Press: rules/tags.md
+    - Focus: rules/tags.md
     - Facets: rules/facets.md
     - Moves: rules/moves.md
     - Tokens: rules/tokens.md
@@ -74,11 +74,9 @@ nav:
     - NPCs: rules/npcs.md
     - Growth: rules/growth.md
   - Gameplay:
+    - Glossary: reference/glossary.md
     - Session Zero: gameplay/session-zero.md
     - Session One: gameplay/session-one.md
-    - Quick Reference: gameplay/quick-reference.md
-  - References:
-    - Glossary: reference/glossary.md
-    - Power Catalog: reference/power-catalog.md
     - Genres: reference/genres.md
+    - Power Catalog: reference/power-catalog.md
   - Assets: assets.md
