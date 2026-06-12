@@ -70,6 +70,7 @@ nav:
     - Marks: rules/marks.md
     - Conditions: rules/conditions.md
     - Health: rules/health.md
+    - Scenes: rules/scenes.md
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
     - Growth: rules/growth.md
@@ -77,6 +78,8 @@ nav:
     - Glossary: reference/glossary.md
     - Session Zero: gameplay/session-zero.md
     - Session One: gameplay/session-one.md
+    - Running the Game: gameplay/running-the-game.md
+    - Example of Play: gameplay/example-play.md
     - Genres: reference/genres.md
     - Power Catalog: reference/power-catalog.md
   - Design:

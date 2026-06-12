@@ -6,7 +6,7 @@ There are **six Actions** and **six Reactions**.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
-| [Overcome](#overcome--do-something): *Do something!* | [Focus](#focus): *channel a Facet* |
+| [Overcome](#overcome-do-something): *Do something!* | [Focus](#focus): *channel a Facet* |
 | [Attack](#attack): *land harm on someone* | [Defend](#defend): *avoid harm coming at you* |
 | [Set Up](#set-up): *create a Mark* | [Succeed at a Cost](#succeed-at-a-cost): *take success with a price* |
 | [Declare](#declare): *make a fact true* | [Help a Friend](#help-a-friend): *give an ally +1* |

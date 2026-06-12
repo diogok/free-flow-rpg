@@ -35,7 +35,7 @@ The three identity Facets (**Trait + Vocation + Origin**) compose as a sentence:
 
 ## Actions and Reactions
 
-The ten player verbs are split into Actions (you initiate) and Reactions (you respond). Five Actions, five Reactions.
+The twelve player verbs are split into Actions (you initiate) and Reactions (you respond). Six Actions, six Reactions.
 
 ### Actions
 
@@ -83,7 +83,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet**: cannot be focused or pressed. |
-| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. |
+| **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. |
 | **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
 | **Untrained (+0)** | No training: gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
@@ -110,8 +110,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 |------|-----------|
 | **Mark** | A temporary, focusable element created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it: allies or enemies. Disappears when fiction no longer supports it. |
 | **Persistent Mark** | A Mark that lasts until a specific removal condition is met. Used for summons, sustained effects, and environmental features. Follows all normal Mark rules. |
-| **Condition Mark** | A status effect written as a Mark on an NPC at the table: Stunned, Blinded, Frightened, etc. The same effect on a PC goes on a [Condition](#harm) line on their sheet. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
-| **Hazard Clock** | A countdown (ticks once per round) representing an escalating environmental threat. At the threshold, the hazard triggers. A Scene Mark. Players can Overcome to delay it, Set Up to mitigate it, or Declare to find an escape. |
+| **Condition Mark** | A status effect written as a Mark on an NPC at the table: Stunned, Blinded, Frightened, etc. The same effect on a PC goes on a [Condition](#health-harm) line on their sheet. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
 | **Scene Mark** | A Mark placed by the GM at the start of a scene. "Moonless Night." "Narrow Catwalks." Works like a player Mark but isn't created by player action. |
 | **World Mark** | A focusable element about the setting, created during session zero. A place, a faction, or a threat. Active for the whole campaign. |
 
@@ -147,10 +146,12 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
+| **Scene** | The basic unit of play: one situation, in one place, with something at stake. Resources recover at scene start and Health at scene end (fiction permitting); Concede removes you for the rest of the scene. The GM frames scenes and calls the cut. |
+| **Session** | One sitting at the table: a handful of scenes. At session end everything resets: Focus and Resources to starting values, Health recovered, Conditions cleared unless the fiction insists they carry over. One Facet may be rewritten. |
+| **Arc** | A complete story: the mystery solved, the quest finished, the threat defeated. Usually several sessions. Completing an arc grants each character a Major Milestone and clears a carried Burden. |
 | **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World Marks), **Character** (Facets filled one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
 | **Major Milestone** | End-of-arc growth. Choose +1 starting Focus (max 9) or +1 to a Resource Track (max 5). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden. |
-| **Challenge Stack** | A multi-roll challenge broken into stages. Successes and failures accumulate to determine the outcome. |
 
 ---
 

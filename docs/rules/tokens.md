@@ -17,6 +17,10 @@ Focus is tight at session start, deliberately so. With 9 Facets but only 3 Focus
 
 This means the GM offers Risks constantly, which means Facets matter from the first scene.
 
+### The GM's Pool
+
+The GM keeps a Focus pool of their own, starting each session **equal to the number of players** at the table. Every Risk a player accepts is paid from this pool, and every Focus token a player spends flows back into it. NPCs carry their own small Focus values (see [NPCs](npcs.md)) and spend them the way players do.
+
 The economy tries to balance itself: a cautious player who never fails and declines every Risk stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in Focus.
 
 ## Resource Tracks

@@ -42,6 +42,7 @@ RULES_CHAPTERS = [
     "rules/marks.md",
     "rules/conditions.md",
     "rules/health.md",
+    "rules/scenes.md",
     "rules/combat.md",
     "rules/npcs.md",
     "rules/growth.md",

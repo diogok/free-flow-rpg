@@ -21,7 +21,7 @@ The rules on this site are the reference implementation of this spec; genre kits
 ### Resolution
 
 7. Actions resolve as **2D6 plus a flat Proficiency number** against a difficulty. When two characters act directly against each other, both roll and ties favor the defender.
-8. Proficiency is a number, never a narrative handle. **Skills are never focused and never pressed.** Numbers and phrases do not double-dip.
+8. Proficiency is a number, never a narrative handle.
 9. **A miss pays 1 Focus**, with harm rolls (Attack and Defend) excepted. Failure feeds the economy.
 10. **Criticals trigger on pairs**, any two 6s or any two 1s, regardless of total. Because before-focuses add dice, pushing harder raises both the ceiling and the floor. This volatility is intentional and must survive any variant.
 11. On a miss, the GM may offer **success at a cost**.
@@ -44,6 +44,7 @@ These are not invariants, and a variant may rename or restructure them, but drop
 
 - **An identity sentence.** Trait, Vocation, and Origin, or the variant's equivalents, composing as one readable sentence: "Stubborn Shield-Bearer of the Thornwall Marches." It makes characters speakable at the table.
 - **A trouble-shaped Facet.** One Facet whose job is to generate complications, written by the player. Without a guaranteed hook per character the Risk flow dries up, and with it the whole Focus economy. Rename it freely; keep its function.
+- **Skills stay out of the Focus economy.** In canon, skills are never focused and never pressed: numbers and phrases don't double-dip. A variant may deliberately let a number-granting Facet stay focusable — heroic in a one-shot, inflationary over a campaign.
 
 ## The Sockets
 
@@ -52,7 +53,7 @@ A variant or genre kit plugs its own material into these points:
 | Socket | Invariant part | Canon default |
 |---|---|---|
 | Facet list | always-true phrases, two-way handles | the nine: Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, two Free Facets |
-| Proficiency | flat numbers, never focusable | sixteen genre-named skills in four areas |
+| Proficiency | flat numbers | sixteen genre-named skills in four areas |
 | Resource Tracks | sealed currency, Powers only | three tracks: two genre-named, one player-named |
 | Harm steps | drain, then Burden, then lost | a pool of 3: Shaken, Hurt, Critical |
 | Genre | never assumed by the core | enters through skill names, track names, and the Special area |

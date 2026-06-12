@@ -47,7 +47,7 @@ When your Health is **out** (none left) and another hit would land, you're **out
 
 The Burden is written. It is focusable. The GM can offer Risks on it. You can focus it when its history helps a roll.
 
-You only get one Burden slot. If you **already carry a Burden** when another hit would land, the character is **lost**. Death, ruin, exile, oblivion, whatever the fiction demands. Lost characters don't come back.
+You only get one Burden slot. If you **already carry a Burden** when another hit would land, the character is **lost**. Death, ruin, exile, oblivion, whatever the fiction demands. Lost characters don't come back. The player creates a new character, built as at session zero with the party's Major Milestones applied, and joins the story at the first natural opening.
 
 **Burden examples**: Broken Arm · Chronic Pain · Scarred · Missing Eye · Crippled Hand · Haunted · Paranoid · Flashbacks · Trust Issues · Known Liar · Exiled · Disgraced.
 
