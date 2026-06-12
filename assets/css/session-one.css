@@ -1,5 +1,5 @@
 /* ============================================================
-   Free Flow RPG — Session One Trifold (GM)
+   Free Flow RPG: Session One Trifold (GM)
    ============================================================
    Page-local helpers for the session-one blueprint trifold.
    Depends on common.css and trifold.css.
@@ -36,7 +36,7 @@
   letter-spacing: .05em;
 }
 
-/* Stage direction — italic pull-quote with hairline left rule */
+/* Stage direction: italic pull-quote with hairline left rule */
 .say {
   font-family: var(--display);
   font-style: italic;
@@ -54,7 +54,7 @@
 
 .triggers h3:first-child { margin-top: 0; }
 
-/* End-of-night checklist — square boxes, ink-only */
+/* End-of-night checklist: square boxes, ink-only */
 .so-checklist {
   font-size: 9pt;
   line-height: 1.6;

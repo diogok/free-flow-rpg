@@ -4,7 +4,7 @@
 
 - Reset Focus tokens to your starting value.
 - Reset all Resource Tracks to their starting values.
-- Refill Health to your starting value.
+- Recover Health to your starting value.
 - Optionally rewrite one Facet.
 - Clear remaining Conditions unless the fiction insists they carry over.
 - Heal the Burden if the fiction supports it.
@@ -12,13 +12,13 @@
 
 ## Major Milestone (End of Arc)
 
-When the table completes a significant story arc — the mystery is solved, the quest is finished, the threat is defeated — each character gains a Major Milestone:
+When the table completes a significant story arc (the mystery is solved, the quest is finished, the threat is defeated), each character gains a Major Milestone:
 
 - Choose one: **+1 starting Focus** (max 9) OR **+1 to a Resource Track** (any one).
 - Choose one: **new Power** (max 5) OR **+1 to a skill** (max +6).
 - Clear the Burden narratively, if you carry one.
 
-The first choice is the axis of character growth: narrative reach (Focus) or specialist depth (Resources). Health doesn't grow — every character lives in the same three-Health pressure zone, where each hit matters.
+The first choice is the axis of character growth: narrative reach (Focus) or specialist depth (Resources). Health doesn't grow: every character lives in the same three-Health pressure zone, where each hit matters.
 
 ## Advanced Powers
 

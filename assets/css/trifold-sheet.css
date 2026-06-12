@@ -1,5 +1,5 @@
 /* ============================================================
-   Free Flow RPG — Trifold Character Sheet
+   Free Flow RPG: Trifold Character Sheet
    ============================================================
    Sheet-specific layout for the foldable character sheet.
    Reuses common.css and trifold.css for type and layout.
@@ -7,7 +7,7 @@
 
 .trifold .panel__inner { padding: 5mm 4.5mm; }
 
-/* Panel header — ink underline, no area colors */
+/* Panel header: ink underline, no area colors */
 .sheet-panel__head {
   display: flex;
   justify-content: space-between;
@@ -59,7 +59,7 @@
   margin-bottom: 2mm;
 }
 
-/* Compact facet overrides — match slim-sheet tightness */
+/* Compact facet overrides: match slim-sheet tightness */
 .trifold .facet             { margin-bottom: 2mm; }
 .trifold .facet:last-child  { margin-bottom: 0; }
 .trifold .facet-label       { font-size: 7.5pt; color: var(--ink); }
@@ -67,7 +67,7 @@
 .trifold .facet-input       { min-height: 6.5mm; }
 .trifold .facet-input--tall { min-height: 8.5mm; }
 
-/* Facets list — all 9 in one compact container */
+/* Facets list: all 9 in one compact container */
 .trifold .fold-box--compact {
   padding: 0 0 2mm;
   margin-bottom: 2mm;
@@ -100,7 +100,7 @@
   font-style: italic;
 }
 
-/* Skills panel — areas stacked single-column; category icon top-right */
+/* Skills panel: areas stacked single-column; category icon top-right */
 .sheet-skills-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -156,7 +156,7 @@
 }
 .sheet-skills-hint b { color: var(--ink); font-style: normal; }
 
-/* Powers — each in its own bordered box */
+/* Powers: each in its own bordered box */
 .sheet-power {
   border: .25mm solid var(--mist);
   border-radius: 2mm;
@@ -258,7 +258,7 @@
   border-width: .5mm;
 }
 
-/* Health panel — named heart slots + Burden (mirrors the slim sheet) */
+/* Health panel: named heart slots + Burden (mirrors the slim sheet) */
 .trifold .tracks-group {
   padding: 2mm 0 0;
   margin-bottom: 2mm;

@@ -1,5 +1,5 @@
 /* ============================================================
-   Free Flow RPG — Print Styles
+   Free Flow RPG: Print Styles
    ============================================================
    @page rules and print overrides for all sheet types.
    ============================================================ */
@@ -37,7 +37,7 @@
   }
 
   /* Background-image icons (heart / diamond tokens) are dropped from
-     print by default — force them to render. */
+     print by default, force them to render. */
   .token-dot--health,
   .token-dot--focus {
     -webkit-print-color-adjust: exact;

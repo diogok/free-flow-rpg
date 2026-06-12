@@ -1,5 +1,5 @@
 /* ============================================================
-   Free Flow RPG — Common Styles
+   Free Flow RPG: Common Styles
    ============================================================
    Shared across every printable HTML asset.
 
@@ -13,7 +13,7 @@
    ============================================================ */
 
 /* Local fonts. Variable WOFF2 files cover the full weight range
-   declared in each @font-face. Latin subset only — extend if a
+   declared in each @font-face. Latin subset only, extend if a
    genre kit ever needs Cyrillic / Greek / Vietnamese. */
 
 @font-face {
@@ -46,7 +46,7 @@
 }
 
 :root {
-  /* Monochrome ink — the official palette (see visual-style.md).
+  /* Monochrome ink: the official palette (see visual-style.md).
      Hex values come from the Figma source. */
   --ink:    #343A40;
   --slate:  #666;

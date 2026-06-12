@@ -1,5 +1,5 @@
 /* ============================================================
-   Free Flow RPG — Trifold Layout
+   Free Flow RPG: Trifold Layout
    ============================================================
    A4 landscape folded into three 99mm panels. Single-sided
    reference sheets printed and folded in thirds.
@@ -150,7 +150,7 @@
   color: var(--ink);
 }
 .glossary dt::after {
-  content: " — ";
+  content: ": ";
   color: var(--light);
 }
 .glossary dd { display: inline; margin: 0; }

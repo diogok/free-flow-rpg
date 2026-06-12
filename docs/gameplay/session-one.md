@@ -7,13 +7,13 @@
 
 ## Launching Play
 
-Session zero hands you a full table: characters with seven Facets, a world with three World Facets, sixteen skills, tokens in front of every player. The character sheet is the whole reference — there is nothing left to explain before play begins.
+Session zero hands you a full table: characters with seven Facets, a world with three World Facets, sixteen skills, tokens in front of every player. The character sheet is the whole reference: there is nothing left to explain before play begins.
 
 Your job now is to start a scene and ask a question.
 
 ### What to Do
 
-1. Establish a **Scene Mark**. Write it where everyone can see it — something evocative about the environment, the mood, the immediate situation.
+1. Establish a **Scene Mark**. Write it where everyone can see it: something evocative about the environment, the mood, the immediate situation.
 2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Tie.
 3. Ask the question.
 
@@ -21,7 +21,7 @@ Your job now is to start a scene and ask a question.
 
 Write the Scene Mark and describe the scene. Here's an example structure:
 
-> "The scene is [Scene Mark — e.g., 'Rain-Soaked Docks at Midnight']. You're [situation — e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
+> "The scene is [Scene Mark, e.g., 'Rain-Soaked Docks at Midnight']. You're [situation, e.g., 'standing at the harbor gates, watching the last ship of the night pull in. The harbormaster is shouting at someone on the dock. The Faction you created? Their banner hangs from the ship's mast.']"
 
 Then turn to the players:
 
@@ -40,7 +40,7 @@ Then turn to the players:
 
 Five scene types, designed to surface rules in order.
 
-This is not a railroad — it's a checklist of situations to engineer.
+This is not a railroad: it's a checklist of situations to engineer.
 
 The fiction wraps around them. You don't need all five in the first session, but aim for at least the first four.
 
@@ -48,11 +48,11 @@ The fiction wraps around them. You don't need all five in the first session, but
 
 **Goal:** First roll. Build confidence.
 
-Start the session with a simple obstacle tied to one character's strongest skill. Set difficulty to 6 (Easy). Let them succeed cleanly — no complications, no twists.
+Start the session with a simple obstacle tied to one character's strongest skill. Set difficulty to 6 (Easy). Let them succeed cleanly: no complications, no twists.
 
 > "The passage is blocked by rubble. You can see a gap, but it'll take strength to shift the stones. Roll Fight."
 
-**Teaches:** The basic roll — 2D6 + Skill vs. difficulty.
+**Teaches:** The basic roll, 2D6 + Skill vs. difficulty.
 
 **Why this matters:** If the first roll is a failure, the system feels punishing before anyone understands the safety net. Let them feel competent first.
 
@@ -64,7 +64,7 @@ Raise the stakes. Difficulty 9 (standard). With a spread of skills around the ta
 
 When they fail:
 
-> "You don't make it. But — take a Focus token. Every failure fuels your next big moment. And now that you have Focus, you can spend it. Before a roll, 1 Focus adds an extra die — more ceiling, more risk. After a roll, 1 Focus adds a flat +2 — safe and precise."
+> "You don't make it. But, take a Focus token. Every failure fuels your next big moment. And now that you have Focus, you can spend it. Before a roll, 1 Focus adds an extra die: more ceiling, more risk. After a roll, 1 Focus adds a flat +2: safe and precise."
 
 If everyone succeeds, raise the next obstacle to 12 so someone hits the failure economy soon.
 
@@ -76,7 +76,7 @@ If everyone succeeds, raise the next obstacle to 12 so someone hits the failure 
 
 Look at the characters' Troubles. Find one that fires naturally in the current scene. Engineer the situation so the Trouble is relevant, then offer the Risk.
 
-> "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from deeper in the ruins — but the rest of the group is heading the other way. That's a Risk on your Trouble. Accept and you go in alone — gain 1 Focus. Decline and you push past the instinct — spend 1 Focus."
+> "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from deeper in the ruins, but the rest of the group is heading the other way. That's a Risk on your Trouble. Accept and you go in alone: gain 1 Focus. Decline and you push past the instinct: spend 1 Focus."
 
 **Teaches:** Risks (in other systems, the GM *compels* a tag). Accept/decline. The full Focus loop (earn from failure, earn from Risks, spend on Focus).
 
@@ -86,15 +86,15 @@ Look at the characters' Troubles. Find one that fires naturally in the current s
 
 **Goal:** Health, Conditions, Help.
 
-Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Health each). Keep it simple — this is a tutorial fight, not a boss encounter.
+Bring in a fight or high-stakes conflict. Use 2–3 Mooks (+2 skill, 1 Health each). Keep it simple: this is a tutorial fight, not a boss encounter.
 
 When a character takes harm:
 
-> "That's a hit — empty one of your Health. You've got three to start. If the fiction names something — Scratched, Winded, Bleeding — write that on a Condition line too. Conditions are focusable: I can offer Risks on them, and anyone can focus them."
+> "That's a hit: lose one of your Health. You've got three to start. If the fiction names something (Scratched, Winded, Bleeding), write that on a Condition line too. Conditions are focusable: I can offer Risks on them, and anyone can focus them."
 
 When a player wants to assist:
 
-> "That's Help a Friend. Spend your turn — no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
+> "That's Help a Friend. Spend your turn, no roll. Your ally gets +1 on their next roll. Up to three people can Help the same roll."
 
 **Teaches:** Health as a pool. Conditions as the focusable, named part of a hit. Help a Friend reaction.
 
@@ -102,11 +102,11 @@ When a player wants to assist:
 
 **Goal:** Set Up. Marks.
 
-If the opportunity arises — terrain to exploit, a trap to prepare, a distraction to create — introduce Set Up and Marks.
+If the opportunity arises (terrain to exploit, a trap to prepare, a distraction to create), introduce Set Up and Marks.
 
 > "You want to kick the table into him? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Pinned Behind Cover' Mark." Write it where everyone can see it. "The first time anyone Focuses this Mark, it's free. After that, 1 Focus like anything else."
 
-If no player initiates this naturally, have an NPC do it — an enemy sets up an advantage, and the players see how Marks work from the other side.
+If no player initiates this naturally, have an NPC do it: an enemy sets up an advantage, and the players see how Marks work from the other side.
 
 **Teaches:** Set Up action. Marks as temporary focusable elements. Free first Focus.
 
@@ -114,45 +114,45 @@ If no player initiates this naturally, have an NPC do it — an enemy sets up an
 
 ## Rule-Trigger Reference
 
-The blueprint above engineers the right scenes. This reference is what to say the first time each rule surfaces at the table, whichever scene it happens in. You don't explain the remaining rules up front — you teach them as they become relevant.
+The blueprint above engineers the right scenes. This reference is what to say the first time each rule surfaces at the table, whichever scene it happens in. You don't explain the remaining rules up front: you teach them as they become relevant.
 
-**The first roll** — A player tries something uncertain.
+**The first roll**: A player tries something uncertain.
 > "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
 
-**The first Focus** — A player rolls and wants to push the result, or a Facet is clearly relevant.
-> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die — roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2 — safe and precise. Your choice."
+**The first Focus**: A player rolls and wants to push the result, or a Facet is clearly relevant.
+> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die: roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2: safe and precise. Your choice."
 
-**The first failure** — A player misses a roll.
-> "You fail. But you gain 1 Focus token — take a token. That failure just fueled your next big moment."
+**The first failure**: A player misses a roll.
+> "You fail. But you gain 1 Focus token, take a token. That failure just fueled your next big moment."
 
-**The first Risk** — A player's Facet creates a natural complication.
-> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token — you go in. Decline it and spend 1 Focus token — you push past the instinct. What do you do?"
+**The first Risk**: A player's Facet creates a natural complication.
+> "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token: you go in. Decline it and spend 1 Focus token: you push past the instinct. What do you do?"
 
-**The first hit** — A player takes harm.
-> "That's a hit — empty one of your Health. If the fiction has something nameable to go with it — Scratched, Winded, Bruised — write that on a Condition line too. The Condition is focusable: you can focus it, and I can offer Risks on it."
+**The first hit**: A player takes harm.
+> "That's a hit: lose one of your Health. If the fiction has something nameable to go with it (Scratched, Winded, Bruised), write that on a Condition line too. The Condition is focusable: you can focus it, and I can offer Risks on it."
 
-**The first Mark** — A player tries to create an advantage.
-> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Mark." Write it where everyone can see it. "The first time anyone focuses this Mark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it — your allies or your enemies."
+**The first Mark**: A player tries to create an advantage.
+> "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Mark." Write it where everyone can see it. "The first time anyone focuses this Mark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it: your allies or your enemies."
 
-**The first Power use** — A player activates a Power.
-> "Spend 1 Resource from the track your Power specifies. Your Power fires. Read the effect — that's what happens."
+**The first Power use**: A player activates a Power.
+> "Spend 1 Resource from the track your Power specifies. Your Power fires. Read the effect: that's what happens."
 
 ---
 
 ## GM Checklist
 
-Track which actions you've introduced during the first session. Don't force all of them — some may wait until session two. The goal is Overcome through Help by the end of the first session.
+Track which actions you've introduced during the first session. Don't force all of them: some may wait until session two. The goal is Overcome through Help by the end of the first session.
 
 ```
-□ Overcome           — Someone rolled and succeeded
-□ Failure → Focus    — Someone failed and gained Focus
-□ Focus              — Someone spent Focus before or after a roll
-□ Accept a Risk      — Someone accepted or declined a Risk
-□ Hit                — Someone took harm and emptied a Health
-□ Condition          — Someone wrote a named Condition from a hit (or anywhere)
-□ Help a Friend      — Someone spent their turn to help an ally
-□ Set Up / Mark     — Someone created a temporary advantage (optional session 1)
-□ Use a Power        — Someone activated a Power (optional session 1)
+□ Overcome           : Someone rolled and succeeded
+□ Failure → Focus    : Someone failed and gained Focus
+□ Focus              : Someone spent Focus before or after a roll
+□ Accept a Risk      : Someone accepted or declined a Risk
+□ Hit                : Someone took harm and lost a Health
+□ Condition          : Someone wrote a named Condition from a hit (or anywhere)
+□ Help a Friend      : Someone spent their turn to help an ally
+□ Set Up / Mark     : Someone created a temporary advantage (optional session 1)
+□ Use a Power        : Someone activated a Power (optional session 1)
 ```
 
 ---
@@ -160,7 +160,7 @@ Track which actions you've introduced during the first session. Don't force all 
 ## Common First-Session Questions
 
 **"Can I focus more than one Facet on the same roll?"**
-> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6 — high ceiling, but also higher critical failure chance.
+> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6: high ceiling, but also higher critical failure chance.
 
 **"Can I focus my Power?"**
 > Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
@@ -169,13 +169,13 @@ Track which actions you've introduced during the first session. Don't force all 
 > Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Facets): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
 
 **"What are the blank Free Facet slots for?"**
-> When you discover something about your character during play — a signature item, a catchphrase, a secret — write it in a blank slot. It becomes a Facet immediately.
+> When you discover something about your character during play (a signature item, a catchphrase, a secret), write it in a blank slot. It becomes a Facet immediately.
 
 **"What happens when I run out of Focus?"**
 > You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> One Health refills at the end of a scene if the fiction lets you breathe — a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant a refill. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can refill Health or clear a Condition mid-scene.
+> One Health recovers at the end of a scene if the fiction lets you breathe: a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant recovery. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can recover Health or clear a Condition mid-scene.
 
 ---
 
@@ -187,6 +187,6 @@ By the end of the first session, players should understand the core loop without
 - Facets are always true and fuel the economy
 - Failure is a resource, not just a setback
 - Risks are story offers, not penalties
-- Conditions are focusable — the named part of harm is fiction
+- Conditions are focusable: the named part of harm is fiction
 
-Everything else — Declare, Take a Risk, running out of Health, Concede, the Burden, Criticals, Challenge Stacks — will emerge naturally as the campaign continues. Trust the system.
+Everything else (Declare, Take a Risk, running out of Health, Concede, the Burden, Criticals, Challenge Stacks) will emerge naturally as the campaign continues. Trust the system.

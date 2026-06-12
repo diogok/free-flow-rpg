@@ -2,8 +2,8 @@
 
 Free Flow RPG uses two kinds of currency.
 
-- **Focus tokens** fuel narrative moves — focusing Facets, declaring facts, and declining Risks.
-- **Resource Tracks** fuel your Powers — specialized abilities, spells, techniques, and gear effects.
+- **Focus tokens** fuel narrative moves: focusing Facets, declaring facts, and declining Risks.
+- **Resource Tracks** fuel your Powers: specialized abilities, spells, techniques, and gear effects.
 
 ## Focus Tokens
 
@@ -13,7 +13,7 @@ Free Flow RPG uses two kinds of currency.
 
 Focus tokens reset to your starting value at the end of each session. Permanent starting-Focus increases come from major milestones.
 
-Focus is tight at session start — deliberately so. With 9 Facets but only 3 Focus tokens, players must obtain more by accepting and taking Risks.
+Focus is tight at session start, deliberately so. With 9 Facets but only 3 Focus tokens, players must obtain more by accepting and taking Risks.
 
 This means the GM offers Risks constantly, which means Facets matter from the first scene.
 
@@ -36,32 +36,32 @@ Every character has **three Resource Tracks**, each named by the genre. Two are 
 | Modern Horror | Nerve | Supplies | ___ |
 | Space Opera | Fuel | Tech | ___ |
 
-The third track is the player's to name — it should reflect something specific to their character. A bard might name it "Inspiration." A street doc might name it "Meds." A warlord might name it "Command."
+The third track is the player's to name: it should reflect something specific to their character. A bard might name it "Inspiration." A street doc might name it "Meds." A warlord might name it "Command."
 
 When you write a Power, you also write which Resource Track it draws from. *Wardstone Shield: reroll a failed defense when bracing behind it* might draw from Stamina. *Lightning Strike: deal an extra hit as electricity on a successful attack* draws from Mana.
 
 ## Recovery
 
-At the start of each scene (fiction permitting), recover **1 Resource to any one track**. The player chooses which track. Recovery is not guaranteed — if the fiction doesn't support it (you're in chains, unconscious, cut off from your resources), the GM can skip it.
+At the start of each scene (fiction permitting), recover **1 Resource to any one track**. The player chooses which track. Recovery is not guaranteed: if the fiction doesn't support it (you're in chains, unconscious, cut off from your resources), the GM can skip it.
 
 Resource Tracks reset to starting values at the end of each session.
 
 ## Two Economies, Separate
 
-Focus and Resources are distinct currencies and do not exchange. Focus fuels narrative moves; Resources fuel Powers. If a Power's track is empty, the Power cannot fire — no amount of Focus refills it. If you run out of Focus, Resources can't pay for a Decline or a Declare.
+Focus and Resources are distinct currencies and do not exchange. Focus fuels narrative moves; Resources fuel Powers. If a Power's track is empty, the Power cannot fire: no amount of Focus refills it. If you run out of Focus, Resources can't pay for a Decline or a Declare.
 
 The split is deliberate: who-you-are (Focus, Facets) and what-you-can-do (Resources, Powers) are different pressures on a character, and the game keeps them visible separately.
 
 ## Physical Play
 
-Use different tokens for each pool — coins for Focus, colored beads or dice for each Resource Track, distinct markers for [Health](health.md). The important thing is that the state is visible.
+Use different tokens for each pool: coins for Focus, colored beads or dice for each Resource Track, distinct markers for [Health](health.md). The important thing is that the state is visible.
 
 When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it. When their Health is down to one token, the table can feel it.
 
-Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM. Health and Resources don't flow to the GM — they're the character's own pools that drain and refill.
+Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM. Health and Resources don't flow to the GM: they're the character's own pools that drain and recover.
 
 ## Marking Tracks
 
-Mark each track — Focus, Resources, Health — **left to right as you spend or lose**. The starting dots on the left wear the bold border; the dashed dots further right are growth slots unlocked through Major Milestones (Focus and Resources only; Health is fixed at 3).
+Mark Focus and Resources **left to right as you spend or lose**. The starting dots on the left wear the bold border; the dashed dots further right are growth slots unlocked through Major Milestones. Health is fixed at 3 with no growth slots: you simply lose and recover it, however your group marks it.
 
-With physical tokens, remove the leftmost remaining token; with pencil, cross or fill the next open dot. When you recover or gain back, work in reverse — restore the rightmost marked dot first. This keeps the visual reading consistent at a glance: filled-from-the-left dots are what you've spent; the remaining dots on the right are what you still hold.
+With physical tokens, remove the leftmost remaining token; with pencil, cross or fill the next open dot. When you recover or gain back, work in reverse: restore the rightmost marked dot first. This keeps the visual reading consistent at a glance: filled-from-the-left dots are what you've spent; the remaining dots on the right are what you still hold.

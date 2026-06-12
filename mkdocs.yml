@@ -79,4 +79,6 @@ nav:
     - Session One: gameplay/session-one.md
     - Genres: reference/genres.md
     - Power Catalog: reference/power-catalog.md
+  - Design:
+    - Core Spec: design/core-spec.md
   - Assets: assets.md

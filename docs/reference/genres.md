@@ -1,6 +1,6 @@
 # Genres
 
-Free Flow RPG is genre-agnostic. The same core handles any setting — you choose the genre during session zero, and it defines your sixteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely — the only rule is four per area (Physical, Mental, Social, Special), sixteen total.
+Free Flow RPG is genre-agnostic. The same core handles any setting: you choose the genre during session zero, and it defines your sixteen skills and the tone of your story. Each genre below is a starting point. The table can mix, rename, or invent skills freely: the only rule is four per area (Physical, Mental, Social, Special), sixteen total.
 
 ---
 
@@ -84,7 +84,7 @@ Free Flow RPG is genre-agnostic. The same core handles any setting — you choos
 - **Special**: Origin, Gadgets, Mutation, Psionics
 - **Resource Tracks**: Energy · Willpower · *player names third*
 
-**Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point — they're just wrong about the solution.
+**Tone**: Hopeful, Dramatic. Heroes protect people who can't protect themselves. The villains have a point: they're just wrong about the solution.
 
 ---
 
@@ -127,4 +127,4 @@ If none of the suggestions fit, build your own:
 5. **Name two Resource Tracks.** What fuels the Powers in this world? The third track is named by each player.
 6. **Set the tone.** One or two words that capture how the world feels.
 
-The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter — they tell everyone at the table what kind of story they're in.
+The skills you choose define the world. A game with "Netrunning" feels different from a game with "Arcane," even if the mechanics are identical. The names matter: they tell everyone at the table what kind of story they're in.

@@ -8,7 +8,7 @@
 
 | Term | Definition |
 |------|-----------|
-| **Focusable** | Anything that can be focused and pressed (offered as a Risk). There is no umbrella noun — **Facets**, **Marks**, **Conditions**, **Burdens**, and **Powers** are each focusable in their own right. Skills, tokens, Health, and moves are not. |
+| **Focusable** | Anything that can be focused and pressed (offered as a Risk). There is no umbrella noun: **Facets**, **Marks**, **Conditions**, **Burdens**, and **Powers** are each focusable in their own right. Skills, tokens, Health, and moves are not. |
 
 ---
 
@@ -19,14 +19,14 @@ A character has **nine Facets** (no sections, no groupings). Each Facet is indep
 | Term | Definition |
 |------|-----------|
 | **Facet** | A short phrase that is **always true** about a character. The core building block of identity. Nine Facets define who you are. Facets can be focused and pressed (offered as Risks). |
-| **Trait** | One word — personality, temperament, defining quality. "Stubborn." "Paranoid." |
-| **Vocation** | What you do — calling, function, competence. "Shield-Bearer." "Hacker." |
+| **Trait** | One word: personality, temperament, defining quality. "Stubborn." "Paranoid." |
+| **Vocation** | What you do: calling, function, competence. "Shield-Bearer." "Hacker." |
 | **Origin** | Where you're from, what shaped you. "Of the Thornwall Marches." |
 | **World Tie** | Someone or something in the world. Format: Name/Faction : Feeling. |
 | **Party Tie** | Another player's character. Format: Character : Feeling. Filled in last at session zero. |
 | **Drive** | What pulls you forward right now. Can change between sessions. |
 | **Trouble** | What keeps getting you into trouble. The GM's best Risk hook. Required at session zero. |
-| **Free Facet** | ×2 — anything: item, trait, catchphrase, reputation, secret. Can be filled during play. |
+| **Free Facet** | ×2, anything: item, trait, catchphrase, reputation, secret. Can be filled during play. |
 | **Character Sheet** | Where you track your character: 9 Facets (7 written + 2 blank Free Facet slots), 16 Skills, 2 Powers (max 5), Health (fixed 3), three Condition lines, the Burden slot, and token counts. |
 
 The three identity Facets (**Trait + Vocation + Origin**) compose as a sentence: "Stubborn Shield-Bearer of the Thornwall Marches."
@@ -41,8 +41,8 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers investigating, sneaking, persuading, climbing — anything with uncertain outcome that isn't directly dealing harm. Missing earns 1 Focus. |
-| **Attack** | *Action.* Any action whose intent is to deal harm — a sword strike, a cutting insult, a spell that burns. Opposed roll: attacker rolls 2D6 + Skill vs. the target's Defend. Higher wins, ties to the defender. On a win, the target takes a hit (one Health empties); when the fiction calls for it, write a Condition too. **Missing an Attack grants no Focus.** |
+| **Overcome** | *Action.* The basic roll. 2D6 + Skill vs. difficulty. Covers investigating, sneaking, persuading, climbing: anything with uncertain outcome that isn't directly dealing harm. Missing earns 1 Focus. |
+| **Attack** | *Action.* Any action whose intent is to deal harm: a sword strike, a cutting insult, a spell that burns. Opposed roll: attacker rolls 2D6 + Skill vs. the target's Defend. Higher wins, ties to the defender. On a win, the target takes a hit (lose one Health); when the fiction calls for it, write a Condition too. **Missing an Attack grants no Focus.** |
 | **Set Up** | *Action.* Create a Mark (temporary, focusable). With a Power: automatic. With a skill roll: GM sets difficulty. |
 | **Declare** | *Action.* Spend a Focus token to state a fact that follows from one of your Facets or another focusable element. If reasonable, it's true. |
 | **Take a Risk** | *Action.* Volunteer a complication tied to one of your Facets (or other focusable element). Gain a Focus token. Player-initiated complication. GM can veto if it doesn't make things harder. |
@@ -53,11 +53,11 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Focus** (verb) | *Reaction.* Channel a relevant Facet (or other focusable element) into a roll. Cost: 1 Focus token. **Before rolling**: add +1D6 (gamble). **After rolling**: add flat +2 (safe). Multiple focuses stack, mixing before and after freely. Before-focuses cap at 5D6 total (3 extra dice). After-focuses are uncapped. |
-| **Defend** | *Reaction.* When someone Attacks you, roll 2D6 + Skill against their total. Higher wins, ties to you. Pick the skill that fits the fiction of the defense. Lose the roll = take a hit (one Health empties, possibly with a Condition). **Missing a Defend grants no Focus.** |
-| **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss — **except on Attack or Defend misses, which grant no Focus**. |
+| **Defend** | *Reaction.* When someone Attacks you, roll 2D6 + Skill against their total. Higher wins, ties to you. Pick the skill that fits the fiction of the defense. Lose the roll = take a hit (lose one Health, possibly with a Condition). **Missing a Defend grants no Focus.** |
+| **Succeed at a Cost** | *Reaction.* When you miss a roll, the GM may offer success with a price. Accept the cost or take the clean failure. Either way you still earn Focus from the miss, **except on Attack or Defend misses, which grant no Focus**. |
 | **Help a Friend** | *Reaction.* Spend your turn to give an ally +1 on their next roll. No roll. Cap: +3 from helpers. |
-| **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to one of your Facets (or other focusable element) — a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
-| **Concede** | *Reaction.* Walk away from a scene before taking another hit (requires at least one Health already empty). You're gone for the rest of the scene — no further hits, no new Conditions, no Burden — but the opposition gets what they wanted in this moment. The smart time to Concede is when your Health is nearly out and the next hit would force a Burden. |
+| **Accept or Decline a Risk** | *Reaction.* The GM offers a complication tied to one of your Facets (or other focusable element): a Risk on your character. Accept = gain a Focus token. Decline = spend a Focus token. The engine of the game. |
+| **Concede** | *Reaction.* Walk away from a scene before taking another hit (requires at least one Health already lost). You're gone for the rest of the scene (no further hits, no new Conditions, no Burden), but the opposition gets what they wanted in this moment. The smart time to Concede is when your Health is nearly out and the next hit would force a Burden. |
 
 ### Risk (umbrella concept)
 
@@ -82,10 +82,10 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet** — cannot be focused or pressed. |
+| **Skill** | A trained ability that provides a numerical bonus to rolls. **Not a Facet**: cannot be focused or pressed. |
 | **Physical / Mental / Social / Special** | The four areas Skills fall into. Each area has four skills. Special skills route harm to Physical, Mental, or Social based on fiction. |
 | **Skill Array** | Starting allocation: 3/2/2/2/1/1/1/1/1/1/0/0/0/0/0/0 across sixteen skills. |
-| **Untrained (+0)** | No training — gaps show weaknesses. |
+| **Untrained (+0)** | No training: gaps show weaknesses. |
 | **Novice (+1)** | Basic competence. You know the fundamentals. |
 | **Practiced (+2)** | Reliable under pressure. You do this regularly. |
 | **Expert (+3)** | Among the best around. People seek you out. Starting maximum. |
@@ -100,7 +100,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 | Term | Definition |
 |------|-----------|
 | **Power** (ability) | A special ability, spell, technique, or gear effect. Three parts: a **name**, a **Resource cost** (usually 1 from a specified track), and an **effect**. Characters start with 2, max 5. Powers are focusable and pressable. |
-| **Power effects** | Common patterns: +2 to a skill (conditional), swap a skill for another, set up a Mark (auto, no roll), custom. Limitations on when a Power applies can trade for a stronger effect — negotiated with the GM. |
+| **Power effects** | Common patterns: +2 to a skill (conditional), swap a skill for another, set up a Mark (auto, no roll), custom. Limitations on when a Power applies can trade for a stronger effect, negotiated with the GM. |
 
 ---
 
@@ -108,7 +108,7 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Mark** | A temporary, focusable element created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it — allies or enemies. Disappears when fiction no longer supports it. |
+| **Mark** | A temporary, focusable element created during play. Represents a tactical shift or opportunity: "Pinned Down," "High Ground," "Eyes Everywhere." First focus is free, then 1 Focus token each. Anyone can focus it: allies or enemies. Disappears when fiction no longer supports it. |
 | **Persistent Mark** | A Mark that lasts until a specific removal condition is met. Used for summons, sustained effects, and environmental features. Follows all normal Mark rules. |
 | **Condition Mark** | A status effect written as a Mark on an NPC at the table: Stunned, Blinded, Frightened, etc. The same effect on a PC goes on a [Condition](#harm) line on their sheet. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
 | **Hazard Clock** | A countdown (ticks once per round) representing an escalating environmental threat. At the threshold, the hazard triggers. A Scene Mark. Players can Overcome to delay it, Set Up to mitigate it, or Declare to find an escape. |
@@ -121,13 +121,13 @@ The ten player verbs are split into Actions (you initiate) and Reactions (you re
 
 | Term | Definition |
 |------|-----------|
-| **Health** | A pool of **3** that absorbs hits. Fixed — does not grow with milestones. Refill 1 at scene end **when the fiction allows** (a calm beat, no hit landed, a breath). Not focusable, not written — a counter like Focus tokens, but consumed by the world instead of spent by the player. Hearts mark left to right and are labeled **Shaken · Hurt · Critical** — a verbal shorthand for the table, not a mechanic. |
-| **hit** | The event: a successful Attack (or other harm landing). When a hit lands, empty one Health. The hit isn't a thing on a sheet — it's an event whose consequence is recorded on Health (and sometimes as a Condition). |
-| **Condition** | A temporary, focusable phrase on a character: "Bleeding," "Stunned," "Tired," "Inspired." Three lines on the sheet as a scratchpad — overflow can go on index cards. Focusable — anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, or scene end depending on type. Can come from a hit, fiction, environment, or a Power. |
-| **Burden Trigger** | When your Health is out and another hit lands, you're **out for the scene** and you take a **Burden** — a lasting named wound. If you already carry a Burden when another hit lands, the character is **lost**. |
-| **Concede** | *Reaction move.* Walk away from a scene before taking another hit (requires at least one Health already empty). You're gone for the rest of the scene — no further hits, no new Conditions, no Burden — but the opposition gets what they wanted in this moment. |
-| **Burden** | A lasting, named wound that persists between sessions. One per character. Focusable — can be focused and offered as a Risk. Clears through fiction. If another hit would land while you already carry the Burden, the character is **lost**. |
-| **Lost** | Character ends the campaign. Death, ruin, exile — whatever the fiction demands. Triggered when a character carrying a Burden would take another hit. The system's last resort. |
+| **Health** | A pool of **3** that absorbs hits. Fixed, does not grow with milestones. Recover 1 at scene end **when the fiction allows** (a calm beat, no hit landed, a breath). Not focusable, not written: a counter like Focus tokens, but consumed by the world instead of spent by the player. The three, in order, are labeled **Shaken · Hurt · Critical**: a verbal shorthand for the table, not a mechanic. |
+| **hit** | The event: a successful Attack (or other harm landing). When a hit lands, lose one Health. The hit isn't a thing on a sheet: it's an event whose consequence is recorded on Health (and sometimes as a Condition). |
+| **Condition** | A temporary, focusable phrase on a character: "Bleeding," "Stunned," "Tired," "Inspired." Three lines on the sheet as a scratchpad: overflow can go on index cards. Focusable: anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, or scene end depending on type. Can come from a hit, fiction, environment, or a Power. |
+| **Burden Trigger** | When your Health is out and another hit lands, you're **out for the scene** and you take a **Burden**: a lasting named wound. If you already carry a Burden when another hit lands, the character is **lost**. |
+| **Concede** | *Reaction move.* Walk away from a scene before taking another hit (requires at least one Health already lost). You're gone for the rest of the scene (no further hits, no new Conditions, no Burden), but the opposition gets what they wanted in this moment. |
+| **Burden** | A lasting, named wound that persists between sessions. One per character. Focusable: can be focused and offered as a Risk. Clears through fiction. If another hit would land while you already carry the Burden, the character is **lost**. |
+| **Lost** | Character ends the campaign. Death, ruin, exile, whatever the fiction demands. Triggered when a character carrying a Burden would take another hit. The system's last resort. |
 
 ---
 
