@@ -7,14 +7,14 @@
 
 ## Launching Play
 
-Session zero hands you a full table: characters with seven Facets, a world with three World Facets, sixteen skills, tokens in front of every player. The character sheet is the whole reference: there is nothing left to explain before play begins.
+Session zero hands you a full table: characters with seven Facets, a world with three World Marks, sixteen skills, tokens in front of every player. The character sheet is the whole reference: there is nothing left to explain before play begins.
 
 Your job now is to start a scene and ask a question.
 
 ### What to Do
 
 1. Establish a **Scene Mark**. Write it where everyone can see it: something evocative about the environment, the mood, the immediate situation.
-2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Facet and at least one player's Drive or World Tie.
+2. Describe the opening scene. Ground it in the world the group just built. Connect it to at least one World Mark and at least one player's Drive or World Tie.
 3. Ask the question.
 
 ### What to Say
@@ -163,7 +163,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6: high ceiling, but also higher critical failure chance.
 
 **"Can I focus my Power?"**
-> Yes. A Power is a Facet. You can spend Focus to Focus it for +1D6 or +2, on top of the Power's own Power cost and effect. They stack.
+> Yes. Powers are focusable. You can spend Focus to focus one for +1D6 or +2, on top of the Power's own Resource cost and effect. They stack.
 
 **"When do I get Focus back?"**
 > Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Facets): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
@@ -189,4 +189,4 @@ By the end of the first session, players should understand the core loop without
 - Risks are story offers, not penalties
 - Conditions are focusable: the named part of harm is fiction
 
-Everything else (Declare, Take a Risk, running out of Health, Concede, the Burden, Criticals, Challenge Stacks) will emerge naturally as the campaign continues. Trust the system.
+Everything else (Declare, Take a Risk, running out of Health, Concede, the Burden, Criticals) will emerge naturally as the campaign continues. Trust the system.

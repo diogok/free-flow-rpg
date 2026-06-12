@@ -1,0 +1,223 @@
+/* ============================================================
+   Free Flow RPG: Booklet (A5)
+   ============================================================
+   Styles for generated booklet documents (generate_booklets.py
+   builds them from the canonical markdown in docs/).
+
+   One section per page: every h1/h2 in the source starts a new
+   page; longer sections flow onto the following pages.
+
+   Page size and outer margins come from the PDF exporter
+   (Playwright page.pdf, format A5), not from @page rules.
+   ============================================================ */
+
+/* --- Screen preview: page-like cards ----------------------- */
+@media screen {
+  body.booklet { padding: 10mm 0; }
+
+  .booklet-cover,
+  .booklet-section {
+    width: 148mm;
+    min-height: 210mm;
+    margin: 0 auto 8mm;
+    padding: 15mm 13mm;
+    background: var(--paper);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .4);
+  }
+}
+
+@media print {
+  body.booklet { background: #fff; }
+  .booklet-section { break-before: page; }
+}
+
+/* --- Cover -------------------------------------------------- */
+.booklet-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+@media print {
+  .booklet-cover { min-height: 170mm; }
+}
+
+.booklet-cover__kicker {
+  font-size: 8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .25em;
+  color: var(--slate);
+  margin-bottom: 6mm;
+}
+
+.booklet-cover__title {
+  font-family: var(--display);
+  font-size: 32pt;
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--ink);
+  margin-bottom: 4mm;
+}
+
+.booklet-cover__subtitle {
+  font-size: 10.5pt;
+  font-style: italic;
+  color: var(--slate);
+}
+
+.booklet-cover__contents {
+  list-style: none;
+  margin-top: 12mm;
+  font-size: 9.5pt;
+  line-height: 2.1;
+  color: var(--ink);
+}
+
+/* --- Section typography ------------------------------------ */
+.booklet-section h1 {
+  font-family: var(--display);
+  font-size: 25pt;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--ink);
+  margin: 0 0 6mm;
+}
+.booklet-section--chapter h1 { margin-top: 16mm; }
+
+.booklet-section h2 {
+  font-family: var(--display);
+  font-size: 17pt;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0 0 4mm;
+}
+
+.booklet-section h3 {
+  font-family: var(--display);
+  font-size: 12.5pt;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 5mm 0 2mm;
+}
+
+.booklet-section h4 {
+  font-size: 8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--slate);
+  margin: 4mm 0 1.5mm;
+}
+
+.booklet-section p {
+  font-size: 9.5pt;
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 2.5mm;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.booklet-section ul,
+.booklet-section ol {
+  font-size: 9.5pt;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 0 0 2.5mm 5mm;
+}
+.booklet-section li { margin-bottom: 1mm; }
+.booklet-section li p { margin-bottom: 1mm; }
+
+/* Read-aloud script blocks */
+.booklet-section blockquote {
+  border-left: .6mm solid var(--mist);
+  padding: .5mm 0 .5mm 4mm;
+  margin: 0 0 2.5mm;
+}
+.booklet-section blockquote p {
+  font-style: italic;
+  text-align: left;
+  hyphens: manual;
+}
+.booklet-section li blockquote { margin-top: 1mm; }
+
+/* Tables */
+.booklet-section table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 8.5pt;
+  margin: 1mm 0 3mm;
+}
+.booklet-section th {
+  text-align: left;
+  padding: 1.5mm 2mm;
+  font-size: 7pt;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--slate);
+  border-bottom: .3mm solid var(--ink);
+}
+.booklet-section td {
+  padding: 1.5mm 2mm;
+  border-bottom: .15mm solid #e3e2dd;
+  vertical-align: top;
+}
+.booklet-section td:first-child { font-weight: 700; }
+
+/* Code blocks (sheet diagrams in the gameplay scripts) */
+.booklet-section pre {
+  background: #f1f0ec;
+  padding: 3mm;
+  font-size: 7.5pt;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  margin: 1mm 0 3mm;
+}
+.booklet-section p code,
+.booklet-section li code {
+  background: #f1f0ec;
+  font-size: 85%;
+  padding: 0 1mm;
+}
+
+/* Task-list checkboxes (pymdownx.tasklist) */
+.booklet-section ul.task-list {
+  list-style: none;
+  margin-left: 1mm;
+}
+.booklet-section input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 3.2mm;
+  height: 3.2mm;
+  border: .4mm solid var(--slate);
+  vertical-align: -.4mm;
+  margin-right: 1.5mm;
+}
+
+.booklet-section hr {
+  border: none;
+  border-top: .3mm solid var(--faint);
+  margin: 4mm 0;
+}
+
+/* --- Print flow control ------------------------------------ */
+.booklet-section h1,
+.booklet-section h2,
+.booklet-section h3,
+.booklet-section h4 {
+  break-after: avoid;
+}
+.booklet-section table,
+.booklet-section pre,
+.booklet-section blockquote,
+.booklet-section li {
+  break-inside: avoid;
+}
+.booklet-section p {
+  orphans: 3;
+  widows: 3;
+}

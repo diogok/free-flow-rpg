@@ -10,3 +10,5 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 - Player Reference (Trifold): [HTML](assets/reference/player-reference-trifold.html){target=_blank}, [PDF](assets/pdf/player-reference-trifold.pdf){target=_blank}.
 - Session Zero (Trifold): [HTML](assets/reference/session-zero-gm-trifold.html){target=_blank}, [PDF](assets/pdf/session-zero-gm-trifold.pdf){target=_blank}.
 - Session One (Trifold): [HTML](assets/reference/session-one-trifold.html){target=_blank}, [PDF](assets/pdf/session-one-trifold.pdf){target=_blank}.
+- The Rules (A5 Booklet): [HTML](assets/booklets/rules-booklet.html){target=_blank}, [PDF](assets/pdf/rules-booklet.pdf){target=_blank}.
+- Session Zero Guide (A5 Booklet): [HTML](assets/booklets/session-zero-booklet.html){target=_blank}, [PDF](assets/pdf/session-zero-booklet.pdf){target=_blank}.

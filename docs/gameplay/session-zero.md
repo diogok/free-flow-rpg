@@ -16,7 +16,7 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 - [ ] **Focus tokens**: coins, glass beads, or any small token. At least 9 per player, plus a GM pool of 15–20
 - [ ] **Resource tokens**: a visually distinct second type. Three colors or shapes if possible (one per Resource Track). At least 6 per player, plus extras
 - [ ] **Pencils**: one per player
-- [ ] **Scratch paper or index cards**: for World Facets, Scene Marks, and Marks during play
+- [ ] **Scratch paper or index cards**: for World Marks, Scene Marks, and Marks during play
 - [ ] **This script**, or your own notes from it
 
 ---
@@ -80,7 +80,7 @@ Then briefly introduce Facets:
 
 ## World Phase: The World
 
-**Goal**: Pick a genre, name the sixteen skills, set the tone, and create three World Facets.
+**Goal**: Pick a genre, name the sixteen skills, set the tone, and create three World Marks.
 
 ### Step 1: Choose the Genre
 
@@ -117,16 +117,15 @@ Read the skills aloud as you write them.
 #### Tips
 
 - If the group wants to rename a skill or swap one from another genre, say yes. The only rule is four per area (Physical, Mental, Social, Special), sixteen total.
-- One Health recovers at scene end when the fiction allows (a calm beat, no hit landed), Conditions clear through fiction or healing, the Burden persists between sessions, criticals on any pair of 6s or 1s.
 - Don't let genre selection drag. If the group is stuck, pick one and say "We can always adjust after a session or two."
 
-### Step 2: Create the World Facets
+### Step 2: Create the World Marks
 
-Prepare three index cards, sticky notes, or a shared space to write the World Facets.
+Prepare three index cards, sticky notes, or a shared space to write the World Marks.
 
 #### What to Say
 
-> "Now we're going to build three facts about this world: things everyone knows. These are World Facets. Like character Facets, they're always true, and they'll come up during play. We're going to fill these in together."
+> "Now we're going to build three facts about this world: things everyone knows. These are World Marks. Like character Facets, they're always true, and they'll come up during play. We're going to fill these in together."
 
 > "First: **A Place Everyone Knows.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest, somewhere that matters. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of. What comes to mind?"
 
@@ -142,10 +141,10 @@ Same process. Let the table talk, then capture the answer.
 
 #### Tips
 
-- World Facets don't need to be perfect. They're seeds, not blueprints. You'll develop them during play.
+- World Marks don't need to be perfect. They're seeds, not blueprints. You'll develop them during play.
 - If a player is quiet, ask them directly: "What do you think? What would make this world feel real?"
-- Write the World Facets in clear, short phrases. "The Blight Is Spreading" is better than "There's a mysterious agricultural disease affecting the eastern provinces."
-- These World Facets will tie into the characters' World Ties in the next Phase. Keep them visible.
+- Write the World Marks in clear, short phrases. "The Blight Is Spreading" is better than "There's a mysterious agricultural disease affecting the eastern provinces."
+- These World Marks will tie into the characters' World Ties in the next Phase. Keep them visible.
 
 ### Transition
 
@@ -155,7 +154,7 @@ Same process. Let the table talk, then capture the answer.
 
 ## Character Phase: The Characters
 
-**Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Edge slots.
+**Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Free Facet slots.
 
 This is the heart of session zero. The order is deliberate: each Facet builds on the last, and Party Tie comes near the end (after everyone has shared Trait, Vocation, Origin, World Tie, and Drive) so players have enough to connect to before Trouble.
 
@@ -226,7 +225,7 @@ Move to the **Origin** line.
 >
 > "Examples: Of the Thornwall Marches. From the Stacks. Raised by the Iron Covenant. Survivor of the Burning."
 >
-> "Look at the World Facets on the table. Your Origin can connect to them, or deliberately contrast with them. Maybe you're from the Place Everyone Knows. Maybe you're from somewhere nobody's heard of."
+> "Look at the World Marks on the table. Your Origin can connect to them, or deliberately contrast with them. Maybe you're from the Place Everyone Knows. Maybe you're from somewhere nobody's heard of."
 
 #### What to Wait For
 
@@ -245,7 +244,7 @@ Move to the **World Tie** line.
 
 #### What to Say
 
-> "Now your connections. Your World Tie ties you to someone or something in the world. Look at the World Facets we created: the place, the faction, the threat. Pick one, or pick something else that exists in this world."
+> "Now your connections. Your World Tie ties you to someone or something in the world. Look at the World Marks we created: the place, the faction, the threat. Pick one, or pick something else that exists in this world."
 >
 > "Write it as a name or faction, then a feeling. Two parts."
 >
@@ -257,7 +256,7 @@ Give players room here. They're making a choice about how their character fits i
 
 #### Tips
 
-- Encourage connections to the World Facets the group just created. If someone writes a World Tie to the Faction That Matters, that faction is immediately more real.
+- Encourage connections to the World Marks the group just created. If someone writes a World Tie to the Faction That Matters, that faction is immediately more real.
 - The "feeling" half is the important part for play. It's what the GM offers Risks on. "The Iron Covenant" is a fact. "Grudging Respect" is a story hook.
 - If a player creates a new NPC or faction for their World Tie, write it down. You just got free world-building.
 
@@ -275,7 +274,7 @@ Move to the **Drive** line.
 
 #### What to Wait For
 
-Drives often align with or respond to the World Facets. If the Threat is "The Blight Is Spreading," someone's Drive might be to stop it.
+Drives often align with or respond to the World Marks. If the Threat is "The Blight Is Spreading," someone's Drive might be to stop it.
 
 #### Tips
 
@@ -454,10 +453,10 @@ Each player's character sheet should now be complete:
 IDENTITY:     [Trait]       [Vocation]      [Origin]
 CONNECTIONS:  [World Tie]   [Drive]         [Party Tie]
 EMERGENT:     [Trouble]     [___blank___]   [___blank___]
-SKILLS:       [+3]  [+2]  [+2]  [+1]  [+1]  [+1]  [+0]  [+0]  [+0]
+SKILLS:       one +3 · three +2 · six +1 · six +0   (sixteen total)
 POWERS:       [Power 1]     [Power 2]
 
-Focus: ooo (3 tokens)    Power: ooo (3 tokens)
+Focus: ooo (3 tokens)    Resources: oo oo oo (2 per track, 6 total)
 ```
 
 Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starting character.
@@ -476,7 +475,7 @@ Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starti
 |-------|--------------|
 | CATS | Safety, consent, expectations |
 | World: The Rules | Explain the core roll |
-| World: The World | Pick genre, name 16 skills, set tone, create 3 World Facets |
+| World: The World | Pick genre, name 16 skills, set tone, create 3 World Marks |
 | Character: The Characters | Guide 7 Facets one at a time, leave 2 blank Free Facet slots |
 | Character: The Powers | Assign skill array, write 2 Powers, name Resource Tracks, take tokens |
 

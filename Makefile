@@ -1,4 +1,4 @@
-.PHONY: serve build clean setup pdfs pdf-setup site-pdfs static
+.PHONY: serve build clean setup pdfs booklets pdf-setup site-pdfs static
 
 # Link printable assets into docs for serving
 setup:
@@ -18,6 +18,10 @@ clean:
 # Generate PDF versions of printable sheets (HTML assets in assets/)
 pdfs:
 	uv run generate_pdfs.py
+
+# Generate A5 booklet PDFs (Rules + Session Zero) from docs/ markdown
+booklets:
+	uv run generate_booklets.py
 
 # One-time: install the Chromium build Playwright uses for site PDF export
 pdf-setup:

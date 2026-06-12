@@ -22,6 +22,7 @@ All canonical content lives in `docs/`, organized for mkdocs:
 - `make serve` / `make build` — mkdocs via uvx (mkdocs-material + mkdocs-static-i18n). `site/` is build output — never edit it.
 - i18n: English default plus Portuguese (`pt`, suffix structure `*.pt.md`) is configured, but no translations exist yet.
 - `make pdfs` — regenerates `assets/pdf/` from the HTML assets via `generate_pdfs.py` (Playwright).
+- `make booklets` — A5 booklet PDFs (Rules + Session Zero) built from `docs/` markdown via `generate_booklets.py`; intermediate HTML in `assets/booklets/` (generated, gitignored), each h1/h2 starts a new page.
 - `make site-pdfs` — per-page site PDFs via mkdocs-exporter using `mkdocs.pdf.yml` (separate config because the exporter conflicts with static-i18n).
 
 ## Vocabulary (Always Use These)
