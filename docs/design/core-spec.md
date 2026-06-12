@@ -8,9 +8,9 @@ The rules on this site are the reference implementation of this spec; genre kits
 
 ### Identity
 
-1. A character is defined by short written phrases that are **always true**, called Facets. A Facet grants narrative permission just by existing, before any token is spent.
-2. Everything written down, on a sheet or on the table, is a handle that works **both ways**: anyone can focus it for a bonus, and the table can press it as a complication. There is no one-directional state.
-3. All game state is **physically visible** at the table: tokens, written phrases, harm.
+1. A character is defined by short written phrases that are **always true**, called Facets. 
+2. A Facet grants narrative permission just by existing.
+3. A Facet grants mechanical advantage by spending Tokens.
 
 ### Economy
 
@@ -28,14 +28,13 @@ The rules on this site are the reference implementation of this spec; genre kits
 
 ### Powers
 
-12. A Power is **a name, a Resource cost, and an effect**, written in one line. No fill-in-the-blank templates. A real limitation on when a Power applies may trade for a stronger effect, negotiated with the GM.
+12. A Power is **a name, a Resource cost, and an effect**, written in one line. A real limitation on when a Power applies may trade for a stronger effect, negotiated with the GM.
 
 ### Harm
 
-13. There is a harm system that **the world drains and the player never spends**. Harm cannot be traded, bet, or used to pay for anything.
+13. There is a harm system that the world drains.
 14. Drained harm ends in a **Burden**: a single, named, lasting, focusable wound that persists between sessions. Falling past the Burden **loses the character**.
 15. **Concede is always available** before the fall: leave the scene, lose the stakes, take no Burden.
-16. Harm is **area-agnostic**. A doubt at a banquet drains the same pool as a sword wound.
 
 The steps between unhurt and the Burden are a socket, not an invariant: see below.
 
@@ -58,9 +57,7 @@ A variant or genre kit plugs its own material into these points:
 | Harm steps | drain, then Burden, then lost | a pool of 3: Shaken, Hurt, Critical |
 | Genre | never assumed by the core | enters through skill names, track names, and the Special area |
 
-Examples of legal variation: a heroic game with a longer harm pool; a grittier variant where the harm steps are named condition slots in the style of Fate, each one focusable against you; a fast variant that rates the four areas directly instead of sixteen skills; a one-shot kit with five Facets. All of these are Free Flow.
-
-A variant where Resources buy Focus, where skills can be focused, or where harm can be spent is not.
+Examples of legal variation: a heroic game with a longer harm pool; a grittier variant where the harm steps are named condition slots, each one focusable against you; a fast variant that rates the four areas directly instead of sixteen skills; a one-shot kit with five Facets. All of these are Free Flow.
 
 ### Reference Tuning
 
