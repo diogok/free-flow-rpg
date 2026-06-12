@@ -1,6 +1,8 @@
 # The Core Spec
 
-This page defines the kernel of Free Flow RPG: the rules a game must keep to call itself Free Flow, and the sockets where a variant plugs in its own material. It is part of the SRD. The rules on this site are the reference implementation of this spec; genre kits, lighter variants, and hacks are free to diverge anywhere this page does not constrain them.
+This page defines the kernel of Free Flow RPG: the rules a game must keep to call itself Free Flow, and the sockets where a variant plugs in its own material. 
+
+The rules on this site are the reference implementation of this spec; genre kits, lighter variants, and hacks are free to diverge anywhere this page does not constrain them.
 
 ## The Invariants
 
