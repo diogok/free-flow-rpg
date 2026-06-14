@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Flow RPG: Mini Kit (A5)</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/mini.css">
+  <link rel="stylesheet" href="../css/print.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__title">Free Flow RPG · Mini Kit</div>
+  <button class="nav__btn nav__btn--active" data-target="view-sheet">Character Sheet</button>
+  <button class="nav__btn" data-target="view-fill">Fill the Sheet</button>
+  <button class="nav__btn" data-target="view-ref">Player Reference</button>
+  <div class="nav__note">Printing includes all three A5 pages · 2-up on A4 landscape makes a table kit</div>
+</nav>
+
+<!-- ========================= Character Sheet ========================= -->
+<div class="layout-wrap layout-wrap--visible" id="view-sheet">
+  <div class="layout-label">Character Sheet · A5</div>
+  <div class="page page--a5 mini-page">
+
+    <div class="mini-head">
+      <div class="mini-head__brand">
+        <div class="mini-eyebrow">Free Flow RPG · Mini</div>
+        <div class="mini-title">Character</div>
+      </div>
+      <div class="mini-head__field">
+        <div class="facet-label">Character Name</div>
+        <div class="facet-input"></div>
+      </div>
+      <div class="mini-head__field mini-head__field--narrow">
+        <div class="facet-label">Player</div>
+        <div class="facet-input"></div>
+      </div>
+    </div>
+
+    <!-- Identity sentence -->
+    <div class="identity">
+      <div class="identity__part">
+        <div class="facet-input"></div>
+        <div class="facet-subtitle">Trait · adjective, temperament</div>
+      </div>
+      <div class="identity__part">
+        <div class="identity__input-row">
+          <div class="facet-input"></div>
+          <span class="plus-badge">+2</span>
+        </div>
+        <div class="facet-subtitle">Vocation · what you do — +2 when it covers the roll</div>
+      </div>
+      <div class="identity__word">of</div>
+      <div class="identity__part">
+        <div class="facet-input"></div>
+        <div class="facet-subtitle">Origin · where you're from, what shaped you</div>
+      </div>
+    </div>
+    <div class="identity__caption">Reads as one sentence: &ldquo;Stubborn Shield-Bearer of the Thornwall Marches.&rdquo; Every phrase on this sheet is a Facet &mdash; always true, and worth Focus when it matters.</div>
+
+    <!-- Party Tie -->
+    <div class="facet">
+      <div class="facet-header">
+        <div class="facet-label">Party Tie</div>
+        <div class="facet-subtitle">written last, after everyone has a Trait</div>
+      </div>
+      <div class="facet-split">
+        <div class="facet-split__part">
+          <div class="facet-input"></div>
+          <div class="facet-subtitle">character</div>
+        </div>
+        <div class="facet-split__colon">:</div>
+        <div class="facet-split__part">
+          <div class="facet-input"></div>
+          <div class="facet-subtitle">feeling</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trouble -->
+    <div class="facet">
+      <div class="facet-label">Trouble</div>
+      <div class="facet-input facet-input--tall"></div>
+      <div class="facet-subtitle">what keeps getting you into trouble? Risks on it pay you Focus</div>
+    </div>
+
+    <!-- Powers -->
+    <div class="section-title">Powers <span class="section-title__desc">· three abilities · 1 Resource each · focusable like any Facet</span></div>
+    <div class="power-box">
+      <div class="power-row"><span class="power-row__label">Name</span><div class="power-row__input"></div><span class="power-cost-chip">cost 1</span></div>
+      <div class="power-row"><span class="power-row__label">Effect</span><div class="power-row__input"></div></div>
+    </div>
+    <div class="power-box">
+      <div class="power-row"><span class="power-row__label">Name</span><div class="power-row__input"></div><span class="power-cost-chip">cost 1</span></div>
+      <div class="power-row"><span class="power-row__label">Effect</span><div class="power-row__input"></div></div>
+    </div>
+    <div class="power-box">
+      <div class="power-row"><span class="power-row__label">Name</span><div class="power-row__input"></div><span class="power-cost-chip">cost 1</span></div>
+      <div class="power-row"><span class="power-row__label">Effect</span><div class="power-row__input"></div></div>
+    </div>
+
+    <!-- Tokens -->
+    <div class="section-title">Tokens <span class="section-title__desc">· mark left to right as spent or lost · restore right to left</span></div>
+
+    <div class="mini-track">
+      <div class="mini-track__title">Focus <span class="section-title__desc">· start 3 · earn by missing rolls &amp; taking Risks · reset each session</span></div>
+      <div class="mini-track__row">
+        <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+        <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+        <img class="token-dot token-dot--focus token-dot--start" src="../images/diamonds.png" alt="">
+        <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+        <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+        <img class="token-dot token-dot--focus" src="../images/diamonds.png" alt="">
+      </div>
+    </div>
+
+    <div class="mini-track">
+      <div class="mini-track__title">Resource <span class="section-title__desc">· fuels your Powers · recover 1 at scene start</span></div>
+      <div class="mini-track__row">
+        <div class="resource-name">
+          <div class="resource-name__input"></div>
+          <div class="facet-subtitle">name it: Mana, Ammo, Nerve, Grit&hellip;</div>
+        </div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot token-dot--start"></div>
+        <div class="token-dot token-dot--start"></div>
+      </div>
+    </div>
+
+    <div class="mini-track">
+      <div class="mini-track__title">Health <span class="section-title__desc">· hits drain it · recover 1 when a scene ends calm</span></div>
+      <div class="mini-track__row mini-track__row--health">
+        <div class="health-slot">
+          <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+          <div class="health-slot__label">Shaken</div>
+        </div>
+        <div class="health-slot">
+          <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+          <div class="health-slot__label">Hurt</div>
+        </div>
+        <div class="health-slot">
+          <img class="token-dot token-dot--health" src="../images/hearts.png" alt="">
+          <div class="health-slot__label">Critical</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mini-track">
+      <div class="mini-track__title">Burden <span class="section-title__desc">· the lasting wound past Critical</span></div>
+      <div class="facet-input"></div>
+      <div class="facet-subtitle">Health out + another hit: out of the scene, write a Burden. Carrying one already? The character is lost. Concede first and keep them.</div>
+    </div>
+
+    <div class="mini-foot">Miss any roll except Attack &amp; Defend: gain 1 Focus &nbsp;·&nbsp; Focus fuels phrases, Resource fuels Powers &mdash; they never trade</div>
+
+  </div>
+</div>
+
+<!-- ========================= Fill the Sheet ========================= -->
+<div class="layout-wrap" id="view-fill">
+  <div class="layout-label">Fill the Sheet · A5</div>
+  <div class="page page--a5 mini-page">
+
+    <div class="mini-eyebrow">Free Flow RPG · Mini</div>
+    <h1>Fill the Sheet</h1>
+    <hr class="head-rule">
+
+    <div class="intro-body">A full character in about ten minutes, top to bottom in one pass. Everything you write is a <b>Facet</b>: a short phrase that is <b>always true</b> about you. It grants permission just by existing, and a Focus token channels it into a roll when it matters.</div>
+
+    <div class="step">
+      <div class="step__num">1</div>
+      <div class="step__content"><span class="step__title">Say the premise</span>The table agrees on one sentence: the genre, the place, the job at hand. Everything on your sheet should fit it.</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">2</div>
+      <div class="step__content"><span class="step__title">Write your identity sentence</span><b>Trait</b> (an adjective) + <b>Vocation</b> (what you do) + <b>Origin</b> (where you're from): &ldquo;Stubborn Shield-Bearer of the Thornwall Marches.&rdquo; Read it aloud &mdash; if it doesn't sound like your character, rewrite it. Rolls your Vocation covers get <b>+2</b>.</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">3</div>
+      <div class="step__content"><span class="step__title">Write your Trouble</span>What keeps getting you into trouble? Make it active and specific: &ldquo;I never leave anyone behind&rdquo;, &ldquo;I'll take any bet.&rdquo; Trouble is how the GM pays you Focus.</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">4</div>
+      <div class="step__content"><span class="step__title">Name your Resource</span>One word for what fuels your Powers: Mana, Ammo, Nerve, Grit, Favors. All three Powers draw from it.</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">5</div>
+      <div class="step__content"><span class="step__title">Write three Powers</span>One line each: a name and an effect, costing 1 Resource. Four patterns: <b>+2 in a situation</b> &middot; <b>an extra hit</b> on a successful Attack &middot; <b>create a Mark</b>, no roll &middot; <b>anything custom</b> (agree the scope with the GM). A real limitation buys a bigger effect.</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">6</div>
+      <div class="step__content"><span class="step__title">Write your Party Tie &mdash; last</span>Look around the table: another character, and how you feel about them. &ldquo;Sable : I owe her my life and it terrifies me.&rdquo;</div>
+    </div>
+
+    <div class="step">
+      <div class="step__num">7</div>
+      <div class="step__content"><span class="step__title">Set your tokens &mdash; play</span>Focus <b>3</b> of 6 &middot; Resource <b>3</b> &middot; Health <b>3</b>. That's the whole sheet.</div>
+    </div>
+
+    <div class="mini-examples">
+      <div class="mini-examples__title">Example Powers · one per pattern</div>
+      <b>Shield Wall</b> (cost 1): +2 to Defend when I'm protecting someone.<br>
+      <b>Backstab</b> (cost 1): attacking from hiding, a hit deals one extra Health.<br>
+      <b>Suppressing Fire</b> (cost 1): create a &ldquo;Pinned Down&rdquo; Mark &mdash; no roll.<br>
+      <b>Lockpick</b> (cost 1): open any mechanical lock &mdash; no tools, no roll.
+    </div>
+
+    <div class="mini-examples">
+      <div class="mini-examples__title">A finished character</div>
+      Reckless Smuggler of the Rust Belt &middot; Party Tie &ldquo;Vex : the only one I trust&rdquo; &middot; Trouble &ldquo;I owe everyone money&rdquo; &middot; Resource: Luck &middot; Powers: Gun Hand, Hidden Compartment, One More Favor.
+    </div>
+
+  </div>
+</div>
+
+<!-- ========================= Player Reference ========================= -->
+<div class="layout-wrap" id="view-ref">
+  <div class="layout-label">Player Reference · A5</div>
+  <div class="page page--a5 mini-page mini-page--ref">
+
+    <div class="mini-eyebrow">Free Flow RPG · Mini</div>
+    <h1>Player Reference</h1>
+    <hr class="head-rule">
+
+    <div class="mini-cols">
+
+      <div>
+        <h2 class="first">The Roll</h2>
+        <p><b>Roll 2D6</b>, +2 if your Vocation covers the action, against a difficulty: <b>6</b> easy &middot; <b>9</b> standard &middot; <b>12</b> hard. In doubt, it's <b>9</b>.</p>
+        <p>Beat it to succeed. <b>Ties go to the defender</b> or the status quo.</p>
+        <p><b>Miss any roll: gain 1 Focus</b> &mdash; except Attack and Defend.</p>
+        <p><b>Two 6s</b>: critical success, you narrate a bonus. <b>Two 1s</b>: critical failure, the GM escalates. More dice, more chances of either.</p>
+
+        <h2>Focus</h2>
+        <p>Spend 1 Focus to channel any written phrase &mdash; your Facets, Powers, Marks, even your Burden &mdash; into a roll. Say how it helps.</p>
+        <p><b>Before</b> the roll: <b>+1D6</b> (max 5 dice). <b>After</b>: flat <b>+2</b>. Stack and mix freely, 1 Focus each. Before gambles; after is certain.</p>
+        <p>Earn it back by missing rolls and taking Risks. Focus resets each session &mdash; don't hoard it.</p>
+
+        <h2>Getting Hurt</h2>
+        <p>Hits drain Health in order: <i>Shaken &middot; Hurt &middot; Critical</i>. Health out + another hit: you're out of the scene and write a <b>Burden</b> &mdash; a named lasting wound, focusable like everything written.</p>
+        <p>Already carrying a Burden? Another fall and the character is <b>lost</b>.</p>
+        <p><b>Concede</b> any time after a hit: leave the scene, lose the stakes, take no Burden.</p>
+        <p>Scene ends calm: recover 1 Health. Scene starts: recover 1 Resource.</p>
+      </div>
+
+      <div>
+        <h2 class="first">Actions</h2>
+        <p class="lead">Six moves you initiate.</p>
+        <p><b>Overcome</b> &mdash; anything uncertain: roll vs. difficulty.</p>
+        <p><b>Attack</b> &mdash; intent to harm: opposed roll vs. Defend; win and they lose 1 Health. No Focus on a miss.</p>
+        <p><b>Set Up</b> &mdash; roll to write a Mark in the scene; the first focus on it is free, for anyone.</p>
+        <p><b>Declare</b> &mdash; pay 1 Focus: a fact that follows from your Facets becomes true.</p>
+        <p><b>Take a Risk</b> &mdash; volunteer a complication on your own Facet: gain 1 Focus.</p>
+        <p><b>Use a Power</b> &mdash; pay 1 Resource: the effect happens as written. Empty track, no Power.</p>
+
+        <h2>Reactions</h2>
+        <p class="lead">Six moves you respond with.</p>
+        <p><b>Focus</b> &mdash; pay 1 Focus: +1D6 before or +2 after; stack.</p>
+        <p><b>Defend</b> &mdash; when attacked, roll against their total; ties favor you. Lose: take a hit. No Focus on a miss.</p>
+        <p><b>Succeed at a Cost</b> &mdash; after a miss, the GM may offer success with a price. Your call; you keep the miss Focus either way.</p>
+        <p><b>Help a Friend</b> &mdash; spend your turn: an ally gets +1 (helpers stack to +3).</p>
+        <p><b>Accept or Decline a Risk</b> &mdash; accept: it happens, gain 1 Focus. Decline: push past, pay 1 Focus.</p>
+        <p><b>Concede</b> &mdash; walk away before the next hit: no Burden, but the opposition wins the moment.</p>
+      </div>
+
+    </div>
+
+    <div class="mini-foot">Focus fuels phrases &nbsp;·&nbsp; Resource fuels Powers &nbsp;·&nbsp; they never trade</div>
+
+  </div>
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.nav__btn');
+  const wraps = document.querySelectorAll('.layout-wrap');
+  btns.forEach(btn => btn.addEventListener('click', () => {
+    btns.forEach(b => b.classList.toggle('nav__btn--active', b === btn));
+    wraps.forEach(w => w.classList.toggle('layout-wrap--visible', w.id === btn.dataset.target));
+  }));
+</script>
+
+</body>
+</html>

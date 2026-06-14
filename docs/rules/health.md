@@ -11,7 +11,7 @@ When a hit lands, the fiction may also leave a [Condition](conditions.md) on the
 
 ## How Health Works
 
-Health is a pool of tokens (or dots on the sheet, or beads on the table, whatever your group uses). Every character has **3 Health** at session start. The pool is fixed and does not grow: three is the pressure zone for everyone.
+Health is a pool kept open to the whole table (tokens, dots on the sheet, a counter in your VTT — whatever your group can all access). Every character has **3 Health** at session start. The pool is fixed and does not grow: three is the pressure zone for everyone.
 
 When a hit lands on you, **lose one Health**.
 

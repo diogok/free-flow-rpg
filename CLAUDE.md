@@ -64,6 +64,7 @@ HTML files organized by type. No build step, no external dependencies (fonts are
 - `nav.css` — Sticky dark nav bar for multi-view files
 - `trifold.css` — 3-panel A4 landscape layout + `.prose` margin deltas for trifold panels (trifold HTML wrappers carry `class="trifold prose"`)
 - `slim.css` — Slim single-page A4 character sheet
+- `mini.css` — Mini Kit: A5 one-shot variant (sheet + fill guide + player reference in one file, `sheets/mini-kit.html`)
 - `trifold-sheet.css` — Foldable character sheet (trifold) panel components
 - `a4-ref.css` — Single-page A4 references (player / GM / character creation)
 - `session-one.css` — Session-one GM blueprint trifold

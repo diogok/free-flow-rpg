@@ -56,11 +56,11 @@ Focus and Resources are distinct currencies and do not exchange. Focus fuels nar
 
 The split is deliberate: who-you-are (Focus, Facets) and what-you-can-do (Resources, Powers) are different pressures on a character, and the game keeps them visible separately.
 
-## Physical Play
+## Accessible Play
 
-Use different tokens for each pool: coins for Focus, colored beads or dice for each Resource Track, distinct markers for [Health](health.md). The important thing is that the state is visible.
+All pools are open information, reachable by everyone at the table: each character's Focus, Resources, and [Health](health.md) are there for the whole group to read at any time. At a physical table that usually means distinct tokens for each pool — coins for Focus, colored beads or dice for each Resource Track, separate markers for Health. Online, any shared counter does the same job: a VTT pool, a dice bot, a shared sheet. Use whatever your group can all access — count aloud, use large or high-contrast markers, keep a screen-reader-friendly sheet. The medium doesn't matter, as long as everyone can reach the state.
 
-When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone sees it. When their Health is down to one token, the table can feel it.
+When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone registers it. When their Health is down to one, the table can feel it.
 
 Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's pool. This visible flow creates a sense of give-and-take between the players and the GM. Health and Resources don't flow to the GM: they're the character's own pools that drain and recover.
 
@@ -68,4 +68,4 @@ Spent Focus goes to the GM's pool. Accepted Risks return Focus from the GM's poo
 
 Mark Focus and Resources **left to right as you spend or lose**. The starting dots on the left wear the bold border; the dashed dots further right are growth slots unlocked through Major Milestones. Health is fixed at 3 with no growth slots: you simply lose and recover it, however your group marks it.
 
-With physical tokens, remove the leftmost remaining token; with pencil, cross or fill the next open dot. When you recover or gain back, work in reverse: restore the rightmost marked dot first. This keeps the visual reading consistent at a glance: filled-from-the-left dots are what you've spent; the remaining dots on the right are what you still hold.
+With tokens, remove the leftmost remaining token; with pencil or a digital sheet, cross or fill the next open dot. When you recover or gain back, work in reverse: restore the rightmost marked dot first. This keeps the visual reading consistent at a glance: filled-from-the-left dots are what you've spent; the remaining dots on the right are what you still hold.

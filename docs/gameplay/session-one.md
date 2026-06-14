@@ -7,7 +7,7 @@
 
 ## Launching Play
 
-Session zero hands you a full table: characters with seven Facets, a world with three World Marks, sixteen skills, tokens in front of every player. The character sheet is the whole reference: there is nothing left to explain before play begins.
+Session zero hands you a full table: characters with seven Facets, a world with three World Marks, sixteen skills, every player's pools full and open to the table. The character sheet is the whole reference: there is nothing left to explain before play begins.
 
 Your job now is to start a scene and ask a question.
 

@@ -16,6 +16,8 @@ SHEETS = [
     # --- Character sheets (portrait slim + trifold) ---
     ("sheets/character-sheet-slim.html", False),
     ("sheets/character-sheet-trifold.html", True),
+    # --- Mini kit (A5: sheet + fill guide + reference) ---
+    ("sheets/mini-kit.html", False),
     # --- Player reference (A4 portrait + trifold) ---
     ("reference/player-reference-a4.html", False),
     ("reference/player-reference-trifold.html", True),

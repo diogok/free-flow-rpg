@@ -19,6 +19,8 @@ Get everything ready before anyone sits down. Session zero runs smoothly when th
 - [ ] **Scratch paper or index cards**: for World Marks, Scene Marks, and Marks during play
 - [ ] **This script**, or your own notes from it
 
+**Playing online?** Skip the physical bits: any shared counter stands in for tokens (a VTT pool, a dice bot, a pinned message), and a shared document replaces index cards. The one requirement is that pools and Marks stay open and reachable to everyone, in whatever form the table can all access.
+
 ---
 
 ## CATS Framework: Safety and Consent
@@ -437,7 +439,7 @@ Players want to get Powers right, let them. This is the step worth lingering on.
 
 #### What to Say
 
-> "On the Focus track on your sheet, bold the first 3 circles: that's your starting Focus. It resets to that number each session. Then take 2 tokens for each of your three Resource Tracks: 6 Resource tokens total. Keep them visible in front of you."
+> "On the Focus track on your sheet, bold the first 3 circles: that's your starting Focus. It resets to that number each session. Then take 2 tokens for each of your three Resource Tracks: 6 Resource tokens total. Keep them where everyone can see them."
 >
 > "Focus is your narrative fuel. You spend it to Focus your Facets: to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
 >

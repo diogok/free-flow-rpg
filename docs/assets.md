@@ -4,6 +4,7 @@ Everything you need to play Free Flow RPG at the table. Download the PDF, print,
 
 - Character Sheet (A4): [HTML](assets/sheets/character-sheet-slim.html){target=_blank}, [PDF](assets/pdf/character-sheet-slim.pdf){target=_blank}.
 - Character Sheet (Trifold): [HTML](assets/sheets/character-sheet-trifold.html){target=_blank}, [PDF](assets/pdf/character-sheet-trifold.pdf){target=_blank}.
+- Mini Kit (A5 one-shot: sheet + fill guide + reference): [HTML](assets/sheets/mini-kit.html){target=_blank}, [PDF](assets/pdf/mini-kit.pdf){target=_blank}.
 - Character Creation (A4): [HTML](assets/reference/character-creation-a4.html){target=_blank}, [PDF](assets/pdf/character-creation-a4.pdf){target=_blank}.
 - Character Creation (Trifold): [HTML](assets/reference/character-creation-trifold.html){target=_blank}, [PDF](assets/pdf/character-creation-trifold.pdf){target=_blank}.
 - Player Reference (A4): [HTML](assets/reference/player-reference-a4.html){target=_blank}, [PDF](assets/pdf/player-reference-a4.pdf){target=_blank}.
