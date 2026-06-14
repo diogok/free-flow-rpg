@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Flow RPG: NPC Reference (A4)</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/slim.css">
+  <link rel="stylesheet" href="../css/print.css">
+  <link rel="stylesheet" href="../css/a4-ref.css">
+</head>
+<body>
+
+<div class="page page--a4 slim-page a4-ref prose">
+
+  <div class="eyebrow">Free Flow RPG &middot; GM</div>
+  <h1>NPC Reference</h1>
+  <hr>
+  <p class="lead">Six types, scaled by threat. Pick a row, give it Facets and a Power, and play. NPCs spend Focus to focus and Resources to fire Powers, exactly like players.</p>
+
+  <div class="npc-grid">
+
+    <!-- ===================== Mook ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Mook</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>Cannon fodder: one hit and it's Down. Alone it's a speed bump; its danger is in numbers. Group three or more into a <b>Mob</b>.</p>
+          <div class="npc-box__examples"><b>e.g.</b> bandit &middot; cultist &middot; guard &middot; drone</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Facets</td><td>1</td></tr>
+          <tr><td>Skills</td><td>+2</td></tr>
+          <tr><td>Health</td><td>1 &rarr; Down</td></tr>
+          <tr><td>Powers</td><td>0</td></tr>
+          <tr><td>Focus</td><td>0</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Hitter ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Hitter</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>The threat that draws blood. One good skill, one signature Power, enough Focus to focus a Facet at the right moment.</p>
+          <div class="npc-box__examples"><b>e.g.</b> duelist &middot; assassin &middot; enforcer</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Facets</td><td>2</td></tr>
+          <tr><td>Skills</td><td>+4 / +2</td></tr>
+          <tr><td>Health</td><td>2 &rarr; Down</td></tr>
+          <tr><td>Powers</td><td>1</td></tr>
+          <tr><td>Focus</td><td>1</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Tank ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Tank</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>Hard to put down. Carries a <b>Burden slot</b>: the third hit lands a lasting wound instead of dropping it, so it fights on one more beat.</p>
+          <div class="npc-box__examples"><b>e.g.</b> bodyguard &middot; ogre &middot; riot line</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Facets</td><td>2</td></tr>
+          <tr><td>Skills</td><td>+4 / +2</td></tr>
+          <tr><td>Health</td><td>3 + Burden</td></tr>
+          <tr><td>Powers</td><td>1</td></tr>
+          <tr><td>Focus</td><td>1</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Talker ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Talker</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>Fights with Facets, not fists. Three of them and a deep Focus pool make this NPC dangerous in a negotiation or a war of words.</p>
+          <div class="npc-box__examples"><b>e.g.</b> magistrate &middot; broker &middot; cult leader</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Facets</td><td>3</td></tr>
+          <tr><td>Skills</td><td>+4 / +3</td></tr>
+          <tr><td>Health</td><td>2 &rarr; Down</td></tr>
+          <tr><td>Powers</td><td>1</td></tr>
+          <tr><td>Focus</td><td>2</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Supporter ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Supporter</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>Force multiplier. Its Power is a <b>Set Up</b>: it makes Marks the rest of the cast feed on. Kill it first, or drown in its advantages.</p>
+          <div class="npc-box__examples"><b>e.g.</b> medic &middot; hacker &middot; banner-bearer</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Facets</td><td>2</td></tr>
+          <tr><td>Skills</td><td>+3 / +2</td></tr>
+          <tr><td>Health</td><td>2 &rarr; Down</td></tr>
+          <tr><td>Powers</td><td>1 (Set Up)</td></tr>
+          <tr><td>Focus</td><td>1</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Mob ===================== -->
+    <div class="npc-box">
+      <h3 class="npc-box__name">Mob</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>Three+ Mooks as one entity. Each hit removes one Mook; an area effect removes two. The bonus drops as it thins: overwhelming, then manageable, then scattered.</p>
+          <div class="npc-box__examples"><b>e.g.</b> the swarm &middot; the picket line &middot; the horde</div>
+        </div>
+        <table class="npc-stats">
+          <tr><td>Base</td><td>+2</td></tr>
+          <tr><td>Per extra</td><td>+1</td></tr>
+          <tr><td>3 Mooks</td><td>+4</td></tr>
+          <tr><td>5 Mooks</td><td>+6</td></tr>
+          <tr><td>8 Mooks</td><td>+9</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===================== Boss ===================== -->
+    <div class="npc-box npc-box--boss">
+      <h3 class="npc-box__name">Boss</h3>
+      <div class="npc-box__body">
+        <div class="npc-box__text">
+          <p>A scene unto itself. Five Facets and three Focus mean a Boss should focus <i>almost every round</i> &mdash; that's what makes it terrifying. Build it with two Powers and the four tools below.</p>
+          <div class="npc-box__cols">
+            <div>
+              <p><b>Scaling actions.</b> The Boss acts once per PC in the scene, <b>minus one</b> (minimum 1). Spread the actions across the round through Popcorn &mdash; each is its own turn, never all at once. A <b>solo Boss</b> (no other NPCs) gets +1.</p>
+              <p><b>Lair actions.</b> Place a Scene Mark for the lair; the Boss focuses it <b>free</b> once a round. It worsens when the Boss has taken two hits, then again at the Burden &mdash; cross out the old Mark, write the new.</p>
+            </div>
+            <div>
+              <p><b>Phase transitions.</b> After about two hits (or the Burden), the Boss transforms: a new or changed Scene Mark, a new or altered Power, maybe a lost Facet (armor cracks, a mask falls) that shifts its Risks. Two phases is standard; three for a finale.</p>
+              <p><b>Weakness discovery.</b> Give every Boss a fictional, discoverable weakness. Players find it via <b>Overcome</b> (Investigation, Lore, Perception&hellip;) vs <b>12</b>, or a <b>Set Up</b> "Weak Spot" Mark. Once found, anyone can focus it.</p>
+            </div>
+          </div>
+        </div>
+        <div class="npc-box__stats-col">
+          <table class="npc-stats">
+            <tr><td>Facets</td><td>5</td></tr>
+            <tr><td>Skills</td><td>+5/+4/+3/+2</td></tr>
+            <tr><td>Health</td><td>3 + Burden</td></tr>
+            <tr><td>Powers</td><td>2</td></tr>
+            <tr><td>Focus</td><td>3</td></tr>
+            <tr><td>Actions</td><td>PCs &minus; 1</td></tr>
+          </table>
+          <table class="data-table">
+            <thead><tr><th>PCs</th><th>Boss</th><th>Solo</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>1</td><td>2</td></tr>
+              <tr><td>2</td><td>1</td><td>2</td></tr>
+              <tr><td>3</td><td>2</td><td>3</td></tr>
+              <tr><td>4</td><td>3</td><td>4</td></tr>
+              <tr><td>5</td><td>4</td><td>5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== Running NPCs (note) ===================== -->
+    <div class="npc-box npc-box--note npc-box--boss">
+      <h3 class="npc-box__name">Running NPCs</h3>
+      <div class="npc-box__text">
+        <p><b>They play by your rules.</b> NPCs spend Focus to focus Facets and Resources to fire Powers, the same moves players make. Carry their small Focus values and spend them well.</p>
+        <p><b>No sheet, no Conditions section.</b> Status that lands on an NPC &mdash; Stunned, Blinded, Frightened, Charmed, Silenced, Prone &mdash; goes on the table as a <b>Mark</b> (first focus free), visually identical to a Scene Mark but attached to that NPC. A Stunned Mook can skip its turn; a Blinded Hitter acts at reduced effect. <b>Players never skip a turn</b> &mdash; protagonists always get to try.</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

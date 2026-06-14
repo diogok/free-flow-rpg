@@ -27,6 +27,9 @@ SHEETS = [
     # --- Session zero & one (GM-facing trifolds) ---
     ("reference/session-zero-gm-trifold.html", True),
     ("reference/session-one-trifold.html", True),
+    # --- GM reference (A4 NPC sheet + running-the-game trifold) ---
+    ("reference/gm-npc-reference-a4.html", False),
+    ("reference/gm-reference-trifold.html", True),
 ]
 
 
