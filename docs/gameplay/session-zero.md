@@ -45,7 +45,7 @@ Before you start the Phases, take a moment for a brief safety and consent check.
 
 > "Is there anything anyone would like to keep off the table? Any themes, situations, or content that would make the game less fun for you? There are no wrong answers here. If something comes up during play that isn't working for you, say so, we'll adjust."
 
-Give everyone a moment to speak. If your group uses safety tools like the X-Card or Lines and Veils, introduce them now. Then move on.
+Give everyone a moment to speak. CATS is the quick version; for the consent checklist (green/yellow/red), the X-Card, Lines and Veils, the script-change levers, and the after-game debrief, see [Safety & Consent](safety.md), and introduce whichever tools your group wants now. Then move on.
 
 ---
 
@@ -443,7 +443,7 @@ Players want to get Powers right, let them. This is the step worth lingering on.
 >
 > "Focus is your narrative fuel. You spend it to Focus your Facets: to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
 >
-> "Resources fuel your Powers. Each Power draws from a specific Resource Track: Mana, Stamina, or whatever your genre named them. You recover 1 Resource per scene to any track."
+> "Resources fuel your Powers. Each Power draws from a specific Resource Track: Mana, Stamina, or whatever your genre named them. They come back when you rest, at Downtime, not scene by scene, so spend with that in mind."
 >
 > "They're separate currencies on purpose, and they don't substitute for each other. Focus is about who you are; Resources are what you can do. If a Power's track is empty, that Power can't fire, you have to wait to recover."
 

@@ -1,6 +1,6 @@
 # Scenes, Sessions & Arcs
 
-Play nests in three units. A **scene** is one situation with something at stake. A **session** is one sitting at the table: a handful of scenes. An **arc** is a complete story: several sessions. Each boundary triggers its own recovery, so it's worth knowing where each one sits.
+Play nests in three units. A **scene** is one situation with something at stake. A **session** is one sitting at the table: a handful of scenes. An **arc** is a complete story: several sessions. Recovery keys off these boundaries and off one special scene, [Downtime](downtime.md), so it's worth knowing where each one sits.
 
 A **scene** is the basic unit of play: one situation, in one place, with something at stake. A negotiation in the magistrate's hall. A chase across the rooftops. A quiet night at camp where two characters finally talk.
 
@@ -21,11 +21,9 @@ A new location, a jump in time, or a new cast usually means a new scene. A scene
 **At the start of a scene:**
 
 - The GM places [Scene Marks](marks.md#scene-marks).
-- Each character recovers 1 Resource to any one track, fiction permitting ([Recovery](tokens.md#recovery)).
 
 **At the end of a scene:**
 
-- Recover one Health if the fiction lets you breathe ([Recovering Health](health.md#recovering-health)).
 - Light [Conditions](conditions.md) clear if the fiction no longer supports them: *Coughing* doesn't survive leaving the smoke.
 - [Marks](marks.md) the fiction no longer supports disappear.
 
@@ -33,9 +31,13 @@ A new location, a jump in time, or a new cast usually means a new scene. A scene
 
 - [Concede](moves.md#concede) removes you for the rest of the scene, not the session.
 
-## Scenes Tune the Economy
+Health and Resources do **not** come back at scene boundaries. They return at [Downtime](downtime.md) (a calm scene framed on purpose) and at the end of a session.
 
-Scene frequency is a dial. More, shorter scenes mean more Resource recovery and more chances for Health to come back. Fewer, longer scenes keep both scarce and the pressure high. Neither is wrong, but the GM should know which one they're turning: a session of two sprawling scenes plays harder than a session of six tight ones.
+## Downtime Tunes the Economy
+
+How often you reach Downtime is the dial. Recovery no longer trickles in scene by scene, so the pressure between rests is real: hits and spent Resources stay spent. Frame Downtime often and the game softens; withhold it and the pressure climbs toward Burdens. Neither is wrong, but the GM should know which one they're turning: a long run of pressed scenes with no rest in sight plays hard, and is meant to.
+
+The flip side is the GM's responsibility: when the party earns a lull, give them the Downtime to use it. The Burden is the dramatic cliff, not the toll for a session that never offered a rest beat.
 
 When in doubt, cut to where the next question is.
 
@@ -49,12 +51,15 @@ Nothing hoards across the boundary. Spend what you have: tokens left on the tabl
 
 An **arc** is a complete story: the mystery solved, the quest finished, the threat defeated. Like a scene, an arc asks a question; when it's answered, the arc is over. Most arcs span several sessions, but the table's pacing decides.
 
-Completing an arc grants each character a [Major Milestone](growth.md#major-milestone-end-of-arc): the only place permanent growth happens, and the point where a carried Burden clears.
+Completing an arc grants each character a [Major Milestone](growth.md#major-milestone-end-of-arc): the only place permanent growth happens. A Burden clears here too, but only if its [treatment](downtime.md#the-burden-is-different) was seen through; an untreated Burden carries on.
 
-## The Three Boundaries
+## Where Recovery Happens
 
-| Boundary | What happens |
+Three structural boundaries, plus one special scene you frame on purpose:
+
+| Moment | What happens |
 |----------|--------------|
-| **Scene ends** | Recover one Health, fiction permitting. Light Conditions clear; stale Marks fade. The next scene's start recovers 1 Resource. |
+| **Scene ends** | Light Conditions clear; stale Marks fade. No pools recover. |
+| **[Downtime](downtime.md)** *(a scene)* | Health to full; Resources refill (fiction permitting); Conditions clear. Not Focus, not the Burden. |
 | **Session ends** | Full reset: Focus, Resources, and Health to starting values. Conditions clear; one Facet may be rewritten. |
-| **Arc ends** | Major Milestone: permanent growth. The Burden clears. |
+| **Arc ends** | Major Milestone: permanent growth. A treated Burden clears. |

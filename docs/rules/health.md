@@ -11,7 +11,7 @@ When a hit lands, the fiction may also leave a [Condition](conditions.md) on the
 
 ## How Health Works
 
-Health is a pool kept open to the whole table (tokens, dots on the sheet, a counter in your VTT — whatever your group can all access). Every character has **3 Health** at session start. The pool is fixed and does not grow: three is the pressure zone for everyone.
+Health is a pool kept open to the whole table (tokens, dots on the sheet, a counter in your VTT: whatever your group can all access). Every character has **3 Health** at session start. The pool is fixed and does not grow: three is the pressure zone for everyone.
 
 When a hit lands on you, **lose one Health**.
 
@@ -29,17 +29,13 @@ Health is purely defensive. You don't choose to spend it: it drains when hits la
 
 ## Recovering Health
 
-When a scene ends and the fiction lets you breathe (a calm beat, a moment of quiet, a safe arrival), **recover one Health**.
+Health does not trickle back scene by scene. A lost Health stays lost until you reach a rest. Recovery happens at three moments:
 
-Not every scene grants recovery. Treat it as a guide, not an automatic tick:
+- **[Downtime](downtime.md)**: a calm scene framed on purpose. Recover Health to full.
+- **End of session**: the slate wipes and Health returns to 3 ([Growth](growth.md#end-of-session)).
+- **Mid-scene healing**: a [healing Power, a fitting Facet, or a consumable](#healing) can recover one Health any time the fiction allows.
 
-- **A calm scene** (downtime, travel, a quiet conversation, a meal) → recover 1.
-- **A scene where no hit landed on you** → almost always recover 1; the pressure stayed off.
-- **A scene that ended mid-pressure** (you Conceded, you fled, the threat is still pursuing, the next scene picks up immediately) → likely no recovery; nothing has changed for the character.
-
-The GM makes the call. If in doubt, lean toward letting the fiction breathe: characters who never recover get fragile fast, and the Burden trigger is meant to be the dramatic cliff, not the default outcome of a long session.
-
-This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough session leaves you drained; a lucky one lets the pool breathe.
+This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough stretch with no chance to breathe leaves you drained and close to a Burden; reaching a safe beat brings you all the way back. The Burden trigger is the dramatic cliff, not the default outcome of a long session, so when the party earns a lull, give them [Downtime](downtime.md).
 
 ## The Burden
 
@@ -51,7 +47,7 @@ You only get one Burden slot. If you **already carry a Burden** when another hit
 
 **Burden examples**: Broken Arm · Chronic Pain · Scarred · Missing Eye · Crippled Hand · Haunted · Paranoid · Flashbacks · Trust Issues · Known Liar · Exiled · Disgraced.
 
-The Burden persists between sessions and clears only through fiction: time, treatment, a meaningful story moment.
+The Burden persists between sessions and clears only through **dedicated treatment**: its own thread in the story, a small quest in itself (see [Downtime](downtime.md#the-burden-is-different)). A rest doesn't mend it, and it doesn't clear for free at an arc's end unless that treatment was seen through.
 
 ## Concede
 
@@ -75,4 +71,4 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **All three paths need fictional support.** You can reach the ally. The Facet fits the moment. The item is at hand. Mid-scene healing under fire is fine when the fiction allows it; pinned in a burning room with no supplies, it isn't. The GM makes the call.
 
-These tools don't touch the Burden: it clears only through fiction (treatment, time, a meaningful story moment), usually between sessions.
+These tools don't touch the Burden: it clears only through **dedicated treatment**, its own thread in the story (see [Downtime](downtime.md#the-burden-is-different)), not a rest or a session boundary.

@@ -1,7 +1,7 @@
 site_name: Free Flow RPG
-site_description: "2D6 · Fiction First — A genre-agnostic tabletop RPG"
+site_description: "2D6 · Fiction First: A genre-agnostic tabletop RPG"
 copyright: >
-  Free Flow RPG © 2026 by Diogo Souza da Silva —
+  Free Flow RPG © 2026 by Diogo Souza da Silva,
   licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 
 theme:
@@ -71,6 +71,8 @@ nav:
     - Conditions: rules/conditions.md
     - Health: rules/health.md
     - Scenes: rules/scenes.md
+    - Clocks: rules/clocks.md
+    - Downtime: rules/downtime.md
     - Combat: rules/combat.md
     - NPCs: rules/npcs.md
     - Growth: rules/growth.md
@@ -78,6 +80,9 @@ nav:
     - Glossary: reference/glossary.md
     - Session Zero: gameplay/session-zero.md
     - Session One: gameplay/session-one.md
+    - Safety & Consent: gameplay/safety.md
+    - Player Principles: gameplay/player-principles.md
+    - GM Principles: gameplay/gm-principles.md
     - Running the Game: gameplay/running-the-game.md
     - Example of Play: gameplay/example-play.md
     - Genres: reference/genres.md

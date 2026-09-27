@@ -73,7 +73,7 @@ The twelve player verbs are split into Actions (you initiate) and Reactions (you
 | Term | Definition |
 |------|-----------|
 | **Focus token** | Narrative currency. Spend to focus Facets (or other focusable elements), declare facts, and decline Risks. Gain from accepting Risks, taking Risks, and missing rolls. Start 3, max 9. Resets to starting value each session. |
-| **Resource Track** | Currency for activating Powers. Three named tracks per character: two set by genre, one chosen by the player. Each track starts at 2. Recover 1 to any single track per scene. Resets each session. Powers each specify which track they draw from. |
+| **Resource Track** | Currency for activating Powers. Three named tracks per character: two set by genre, one chosen by the player. Each track starts at 2. Refills at **Downtime** (each track as far as the fiction supports it) and resets each session, with no per-scene recovery. Powers each specify which track they draw from. |
 | **Two economies** | Focus and Resources are separate currencies and do **not** substitute for each other. A Power with an empty track cannot fire; narrative will doesn't refill it. |
 
 ---
@@ -101,6 +101,7 @@ The twelve player verbs are split into Actions (you initiate) and Reactions (you
 |------|-----------|
 | **Power** (ability) | A special ability, spell, technique, or gear effect. Three parts: a **name**, a **Resource cost** (usually 1 from a specified track), and an **effect**. Characters start with 2, max 5. Powers are focusable and pressable. |
 | **Power effects** | Common patterns: +2 to a skill (conditional), swap a skill for another, set up a Mark (auto, no roll), custom. Limitations on when a Power applies can trade for a stronger effect, negotiated with the GM. |
+| **Trade Menu** | A shared vocabulary for the limitation-for-strength trade. Ways a Power grows: **Wider**, **Marked**, **Overcharge**. Limitations that pay for it: **Situational**, **Gear-bound**, **Burnout**, **Self-cost**, **Standing hook**. A limitation buys a stronger effect or a lower Resource cost; the **Standing hook** is the one that instead pays Focus when the GM Presses it. |
 
 ---
 
@@ -113,6 +114,7 @@ The twelve player verbs are split into Actions (you initiate) and Reactions (you
 | **Condition Mark** | A status effect written as a Mark on an NPC at the table: Stunned, Blinded, Frightened, etc. The same effect on a PC goes on a [Condition](#health-harm) line on their sheet. Makes acting harder, not impossible. **Players always act.** NPCs can be removed from play by conditions. |
 | **Scene Mark** | A Mark placed by the GM at the start of a scene. "Moonless Night." "Narrow Catwalks." Works like a player Mark but isn't created by player action. |
 | **World Mark** | A focusable element about the setting, created during session zero. A place, a faction, or a threat. Active for the whole campaign. |
+| **Clock** | A segmented circle, drawn in open view, that fills as a situation advances. Answers *how close are we?* Sized 4 / 6 / 8 by scope. A **progress clock** fills toward something wanted; a **danger clock** toward something feared; run side by side they make a **race**. Optional: reach for one only when "how close?" keeps coming up. Not focusable. |
 
 ---
 
@@ -120,12 +122,12 @@ The twelve player verbs are split into Actions (you initiate) and Reactions (you
 
 | Term | Definition |
 |------|-----------|
-| **Health** | A pool of **3** that absorbs hits. Fixed, does not grow with milestones. Recover 1 at scene end **when the fiction allows** (a calm beat, no hit landed, a breath). Not focusable, not written: a counter like Focus tokens, but consumed by the world instead of spent by the player. The three, in order, are labeled **Shaken · Hurt · Critical**: a verbal shorthand for the table, not a mechanic. |
+| **Health** | A pool of **3** that absorbs hits. Fixed, does not grow with milestones. Recovers to full at **Downtime** (a calm scene framed on purpose) and at session end; mid-scene only through Healing. Does **not** trickle back scene by scene. Not focusable, not written: a counter like Focus tokens, but consumed by the world instead of spent by the player. The three, in order, are labeled **Shaken · Hurt · Critical**: a verbal shorthand for the table, not a mechanic. |
 | **hit** | The event: a successful Attack (or other harm landing). When a hit lands, lose one Health. The hit isn't a thing on a sheet: it's an event whose consequence is recorded on Health (and sometimes as a Condition). |
-| **Condition** | A temporary, focusable phrase on a character: "Bleeding," "Stunned," "Tired," "Inspired." Three lines on the sheet as a scratchpad: overflow can go on index cards. Focusable: anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, or scene end depending on type. Can come from a hit, fiction, environment, or a Power. |
+| **Condition** | A temporary, focusable phrase on a character: "Bleeding," "Stunned," "Tired," "Inspired." Three lines on the sheet as a scratchpad: overflow can go on index cards. Focusable: anyone can focus it, the GM can offer Risks on it. Clears through fiction, healing, scene end, or Downtime depending on type. Can come from a hit, fiction, environment, or a Power. |
 | **Burden Trigger** | When your Health is out and another hit lands, you're **out for the scene** and you take a **Burden**: a lasting named wound. If you already carry a Burden when another hit lands, the character is **lost**. |
 | **Concede** | *Reaction move.* Walk away from a scene before taking another hit (requires at least one Health already lost). You're gone for the rest of the scene (no further hits, no new Conditions, no Burden), but the opposition gets what they wanted in this moment. |
-| **Burden** | A lasting, named wound that persists between sessions. One per character. Focusable: can be focused and offered as a Risk. Clears through fiction. If another hit would land while you already carry the Burden, the character is **lost**. |
+| **Burden** | A lasting, named wound that persists between sessions. One per character. Focusable: can be focused and offered as a Risk. Clears only through **dedicated treatment** (its own thread in the story, a small quest in itself), not through Downtime or a free arc-end wipe. If another hit would land while you already carry the Burden, the character is **lost**. |
 | **Lost** | Character ends the campaign. Death, ruin, exile, whatever the fiction demands. Triggered when a character carrying a Burden would take another hit. The system's last resort. |
 
 ---
@@ -146,12 +148,24 @@ The twelve player verbs are split into Actions (you initiate) and Reactions (you
 
 | Term | Definition |
 |------|-----------|
-| **Scene** | The basic unit of play: one situation, in one place, with something at stake. Resources recover at scene start and Health at scene end (fiction permitting); Concede removes you for the rest of the scene. The GM frames scenes and calls the cut. |
+| **Scene** | The basic unit of play: one situation, in one place, with something at stake. Scene boundaries clear light Conditions and stale Marks but no pools; recovery happens at Downtime and session end. Concede removes you for the rest of the scene. The GM frames scenes and calls the cut. |
+| **Downtime** | A calm scene framed on purpose: the deliberate rest where recovery happens. Health to full; Resources refill as far as the fiction supports each track; Conditions clear (lasting or magical ones excepted). Does **not** restore Focus or clear the Burden. A scene like any other: it can be interrupted, and then recovery doesn't complete. |
 | **Session** | One sitting at the table: a handful of scenes. At session end everything resets: Focus and Resources to starting values, Health recovered, Conditions cleared unless the fiction insists they carry over. One Facet may be rewritten. |
-| **Arc** | A complete story: the mystery solved, the quest finished, the threat defeated. Usually several sessions. Completing an arc grants each character a Major Milestone and clears a carried Burden. |
+| **Arc** | A complete story: the mystery solved, the quest finished, the threat defeated. Usually several sessions. Completing an arc grants each character a Major Milestone and clears a Burden whose treatment was seen through (an untreated Burden carries on). |
 | **Phases** | The guided session zero process. Three named phases: **World** (genre, skills, World Marks), **Character** (Facets filled one at a time, skills, Powers), **Play** (ongoing). |
 | **Popcorn Initiative** | No initiative roll. GM picks first actor. After your turn, you pick who goes next. Last actor picks who starts the next round. |
-| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus (max 9) or +1 to a Resource Track (max 5). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden. |
+| **Major Milestone** | End-of-arc growth. Choose +1 starting Focus (max 9) or +1 to a Resource Track (max 5). Choose new Power (max 5) or +1 Skill (max +6). Clear the Burden if its treatment was seen through. |
+
+---
+
+## Running the Game
+
+| Term | Definition |
+|------|-----------|
+| **GM move** | A deliberate push on the fiction the GM makes when a player looks to them, a roll misses, or the fiction hands over a golden opportunity. Not the player [Moves](#actions-and-reactions): a separate GM-facing toolkit (offer a Risk, land a hit, tick a Clock, reveal a truth, and so on). |
+| **Soft move** | A GM move that sets up trouble the players can still answer: telegraphed, with room to react before it bites. A promise of worse. |
+| **Hard move** | A GM move that delivers the trouble: the threat lands, the clock fills, the cost is paid. Go hard when a soft move was ignored, a miss demands it, or on a critical failure. |
+| **Principle** | A habit of mind for running well (lead with the fiction, telegraph before it bites, play to find out). The lenses behind the moves, not procedures. |
 
 ---
 

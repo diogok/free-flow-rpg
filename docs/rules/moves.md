@@ -58,6 +58,8 @@ When a Facet (or other focusable element) suggests something should be true abou
 
 Declarations let you shape the fiction beyond your character's immediate actions. They're not wishes: they have to connect to something already established about who the character is.
 
+**A Declare can reach into the past: the flashback.** Nothing says the fact has to be about the present. Spend 1 Focus token to establish something your character already did: "My Vocation is Thief: I lifted a spare key on the way in." The preparation becomes true after the fact, as long as it follows from a Facet. If the flashback isn't a sure thing (the key might not have been there) roll for it now, in the past tense; the GM can raise the difficulty, or the cost, the further back or the more convenient the reach. Like any Declare, it bends to the GM's negotiation and has to fit who the character is.
+
 ### Take a Risk
 
 Volunteer a complication tied to one of your Facets (or other focusable element) and gain **1 Focus token**. "My Trouble says the authorities want me dead: I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.

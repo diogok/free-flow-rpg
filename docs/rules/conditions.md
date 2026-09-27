@@ -37,8 +37,9 @@ Through the fiction. The wound is bound, the fear fades, the rope is cut, the re
 - A **Facet + roll** can attempt to clear one if the Facet supports it.
 - A **consumable** clears one without a roll.
 - The **scene ending** clears most light Conditions naturally: *Coughing* doesn't survive leaving the smoke.
+- **[Downtime](downtime.md)** clears lingering Conditions the scene didn't: the exhaustion lifts, the wound is bound, the fear settles.
 
-Lasting or magical Conditions may need their own narrative resolution. *Cursed* won't fade because the scene ended.
+Lasting or magical Conditions may need their own narrative resolution. *Cursed* won't fade because the scene ended, or because you rested.
 
 ## Ongoing Conditions
 
@@ -46,7 +47,7 @@ Some Conditions get worse if left alone: *Poisoned*, *Burned*, *Cursed*, *Infect
 
 > *"If untreated by the end of the next scene, take a hit."*
 
-The Condition sits on its line, the clock ticks, the player decides how to spend the next scene.
+The Condition sits on its line, the deadline looms, the player decides how to spend the next scene. When the escalation is a slow build rather than a single deadline, track it with a [Clock](clocks.md).
 
 ## Examples
 

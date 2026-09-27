@@ -24,8 +24,10 @@ Free Flow RPG is genre-agnostic. High fantasy, cyberpunk, space opera, urban hor
 
     New to Free Flow RPG? Here's the fastest path to the table:
 
-    1. **[Session Zero](gameplay/session-zero.md)**: The complete read-aloud script. Print it and run a session cold.
+    1. **[Session Zero](gameplay/session-zero.md)**: The complete read-aloud script. Print it and run a session cold. Pair it with [Safety & Consent](gameplay/safety.md).
     2. **[The Rules](rules/the-roll.md)**: Start with The Roll and read through the core system.
+    3. **Playing?** Read the [Player Principles](gameplay/player-principles.md).
+    4. **Running it?** Read the [GM Principles](gameplay/gm-principles.md) and [Running the Game](gameplay/running-the-game.md) before you sit down.
 
 ---
 
@@ -40,6 +42,7 @@ Free Flow RPG stands on the shoulders of games that shaped its design:
 - **[Daggerheart](https://www.daggerheart.com/)** (Darrington Press): Dual-currency pacing and "when I \_\_\_, I can \_\_\_" powers.
 - **[Legend in the Mist](https://cityofmist.co/)** (Son of Oak): Tag-driven characters and narrative weight on every word.
 - **[Freeform Universal](https://www.perilplanet.com/freeform-universal/)** (Nathan Russell / Peril Planet): A lot came from here.
+- **[Forgotten Ballad](https://coolwayink.itch.io/forgottenballad)** (Coolway Ink): Player and GM principles for fiction-first, share-the-narrative play. The [Player Principles](gameplay/player-principles.md) page is adapted from it.
 
 *All game names are trademarks of their respective publishers. Free Flow RPG is an independent work, not affiliated with or endorsed by any of them.*
 

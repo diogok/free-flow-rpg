@@ -44,8 +44,8 @@ These are not invariants, and a variant may rename or restructure them, but drop
 
 - **An identity sentence.** Trait, Vocation, and Origin, or the variant's equivalents, composing as one readable sentence: "Stubborn Shield-Bearer of the Thornwall Marches." It makes characters speakable at the table.
 - **A trouble-shaped Facet.** One Facet whose job is to generate complications, written by the player. Without a guaranteed hook per character the Risk flow dries up, and with it the whole Focus economy. Rename it freely; keep its function.
-- **Skills stay out of the Focus economy.** In canon, skills are never focused and never pressed: numbers and phrases don't double-dip. A variant may deliberately let a number-granting Facet stay focusable — heroic in a one-shot, inflationary over a campaign.
-- **Open, accessible state.** Every pool — Focus, Resources, Health, the GM's own pool — stays open and reachable to the whole table, whatever the medium and however the table best perceives it: tokens at a physical table, counters in a VTT, a shared sheet, a spoken count. The give-and-take of the economy works through what everyone can read; hidden pools mute it.
+- **Skills stay out of the Focus economy.** In canon, skills are never focused and never pressed: numbers and phrases don't double-dip. A variant may deliberately let a number-granting Facet stay focusable, heroic in a one-shot, inflationary over a campaign.
+- **Open, accessible state.** Every pool (Focus, Resources, Health, the GM's own pool) stays open and reachable to the whole table, whatever the medium and however the table best perceives it: tokens at a physical table, counters in a VTT, a shared sheet, a spoken count. The give-and-take of the economy works through what everyone can read; hidden pools mute it.
 
 ## The Sockets
 
@@ -63,7 +63,7 @@ Examples of legal variation: a heroic game with a longer harm pool; a grittier v
 
 ### Reference Tuning
 
-Numbers the canon uses and a variant may retune: starting Focus of 3 with a maximum of 9. Three Resource Tracks of 2, recovering 1 per scene. Two starting Powers, five at most. Difficulty ladder of 6, 9, 12, and 15, with 9 as the default. Skill array of one at +3, three at +2, six at +1, six at +0. Dice cap at 5D6.
+Numbers the canon uses and a variant may retune: starting Focus of 3 with a maximum of 9. Three Resource Tracks of 2, refilling at Downtime rather than per scene. Two starting Powers, five at most. Difficulty ladder of 6, 9, 12, and 15, with 9 as the default. Skill array of one at +3, three at +2, six at +1, six at +0. Dice cap at 5D6.
 
 ## The Verb Set
 

@@ -3,6 +3,10 @@
 > How to teach Free Flow RPG as you play it.
 > Session zero builds the world and characters; this guide picks up at "What do you do?" and carries the teaching through the rest of play.
 
+!!! tip "Running it beyond the first session"
+
+    This guide is about *teaching* the game. For the ongoing craft of running it (making moves, pacing Risks, framing scenes) see [GM Principles](gm-principles.md) and [Running the Game](running-the-game.md).
+
 ---
 
 ## Launching Play
@@ -175,7 +179,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> One Health recovers at the end of a scene if the fiction lets you breathe: a calm beat, no hit landed on you, you got a moment of safety. Tense scenes that roll straight into the next don't grant recovery. Conditions clear through fiction or healing. The Burden persists between sessions and clears through fiction. An ally with a healing Power, the right Facet, or a consumable can recover Health or clear a Condition mid-scene.
+> Health and Resources don't trickle back scene by scene; they come back at Downtime, a calm scene you frame on purpose to rest (a night at camp, the ride home), and at end of session. Between rests, the only recovery is an ally's healing Power, the right Facet, or a consumable, which can restore Health or clear a Condition mid-scene. Conditions otherwise clear through fiction. The Burden persists and clears only through dedicated treatment, a thread of its own.
 
 ---
 

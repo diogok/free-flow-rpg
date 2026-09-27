@@ -29,7 +29,7 @@ Every character has **three Resource Tracks**, each named by the genre. Two are 
 
 | Start | Recovery | How to Spend |
 |-------|----------|--------------|
-| 2 per track (6 total) | 1 per scene to any one track | Activate a Power (1 Resource from the track specified on the Power) |
+| 2 per track (6 total) | Refill at Downtime (fiction permitting); reset each session | Activate a Power (1 Resource from the track specified on the Power) |
 
 **Examples by genre**:
 
@@ -46,9 +46,9 @@ When you write a Power, you also write which Resource Track it draws from. *Ward
 
 ## Recovery
 
-At the start of each scene (fiction permitting), recover **1 Resource to any one track**. The player chooses which track. Recovery is not guaranteed: if the fiction doesn't support it (you're in chains, unconscious, cut off from your resources), the GM can skip it.
+Resources come back at a rest, not scene by scene. In **[Downtime](downtime.md)** (a calm scene framed on purpose), refill your tracks, each one as far as the fiction supports it: meditation restores Mana, a meal and sleep restore Stamina, a resupply restores Ammo. A track the rest can't refill (no ammunition in the deep wilds) waits until the fiction can.
 
-Resource Tracks reset to starting values at the end of each session.
+Outside Downtime, Resources only return at the end of each session, when every track resets to its starting value.
 
 ## Two Economies, Separate
 
@@ -58,7 +58,7 @@ The split is deliberate: who-you-are (Focus, Facets) and what-you-can-do (Resour
 
 ## Accessible Play
 
-All pools are open information, reachable by everyone at the table: each character's Focus, Resources, and [Health](health.md) are there for the whole group to read at any time. At a physical table that usually means distinct tokens for each pool — coins for Focus, colored beads or dice for each Resource Track, separate markers for Health. Online, any shared counter does the same job: a VTT pool, a dice bot, a shared sheet. Use whatever your group can all access — count aloud, use large or high-contrast markers, keep a screen-reader-friendly sheet. The medium doesn't matter, as long as everyone can reach the state.
+All pools are open information, reachable by everyone at the table: each character's Focus, Resources, and [Health](health.md) are there for the whole group to read at any time. At a physical table that usually means distinct tokens for each pool: coins for Focus, colored beads or dice for each Resource Track, separate markers for Health. Online, any shared counter does the same job: a VTT pool, a dice bot, a shared sheet. Use whatever your group can all access: count aloud, use large or high-contrast markers, keep a screen-reader-friendly sheet. The medium doesn't matter, as long as everyone can reach the state.
 
 When a player is running low on Focus, everyone knows it. When they accept a Risk and gain one back, everyone registers it. When their Health is down to one, the table can feel it.
 

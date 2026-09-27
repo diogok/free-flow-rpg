@@ -28,7 +28,7 @@ pdf-setup:
 	uvx --with playwright playwright install chromium
 
 # Build site AND export per-page PDFs via mkdocs-exporter.
-# Uses mkdocs.pdf.yml (no i18n — mkdocs-exporter conflicts with mkdocs-static-i18n).
+# Uses mkdocs.pdf.yml (no i18n: mkdocs-exporter conflicts with mkdocs-static-i18n).
 # Requires `make pdf-setup` to have been run once first.
 site-pdfs: setup
 	MKDOCS_EXPORTER_PDF=true uvx --with mkdocs-material --with mkdocs-exporter mkdocs build -f mkdocs.pdf.yml

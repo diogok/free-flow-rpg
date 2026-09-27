@@ -65,6 +65,10 @@
 .trifold .check-item { gap: 1.8mm; padding: .5mm 0; }
 .trifold .check-box  { width: 3.2mm; height: 3.2mm; margin-top: .5mm; }
 
+/* Condensed Principles strip: bold lead + short gloss per line. */
+.trifold .principles { font-size: 8pt; line-height: 1.3; margin: 0; }
+.trifold .principles li { margin-bottom: 1.2mm; }
+
 .trifold .divider { margin: 2mm 0; }
 
 .trifold .data-table { font-size: 7pt; margin-bottom: 2mm; }
