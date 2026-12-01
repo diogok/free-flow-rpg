@@ -33,13 +33,13 @@ The basic move. You try to do something with an uncertain outcome: investigate, 
 
 If the fiction supports it, you just do the thing. You don't roll to walk through a door. You Overcome when there's resistance, risk, or meaningful uncertainty.
 
-When the thing you're trying to do is *land a hit on someone*, use [Attack](#attack) instead.
+When the intent is to land a hit on someone, use [Attack](#attack) instead.
 
 ### Attack
 
-You try to land a hit on someone: a sword strike, a cutting insult, a lie that wounds, a spell that burns. Any action whose intent is *to cause harm* is an Attack. **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
+An Attack is any action intended to cause harm: a sword strike, a cutting insult, a lie that wounds, a spell that burns. **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
-If you win, the target takes a **hit**: they lose one Health. When the fiction calls for something nameable ("Bleeding," "Rattled," "Doubted"), also write a [Condition](conditions.md). If you lose, nothing lands.
+On a success, the target takes a **hit** (loses one Health). If the fiction supports it, also write a [Condition](conditions.md). On a failure, nothing lands.
 
 Criticals still fire on Attack rolls. Both dice showing 6 on an attack is a dramatic extra consequence: a second hit, a Condition, a Mark, a weapon effect. Both dice showing 1 is the attack going dramatically wrong.
 
@@ -48,35 +48,34 @@ Criticals still fire on Attack rolls. Both dice showing 6 on an attack is a dram
 You create a temporary, focusable phrase, an **Mark**, in the scene. "I kick sand in his eyes" creates a "Blinded" Mark. "I hack the security feed" creates "Eyes Everywhere."
 
 You can Set Up in two ways:
+- **With a Power** that creates Marks (automatic success).
+- **With a skill roll** (GM sets the difficulty).
 
-- **With a Power** that creates Marks (automatic success, no roll needed).
-- **With a skill roll** (anyone can try, GM sets the difficulty).
-
-Write the Mark down where everyone can see it. **Place one Focus token on it**: whoever focuses the Mark first takes it at no cost. After that, focusing the Mark costs 1 Focus token as normal. Anyone can focus it, ally or enemy.
+Write the Mark visibly. **Place one Focus token on it**: the first person to focus the Mark does so for free. Subsequent uses cost 1 Focus token. Anyone can focus it, ally or enemy.
 
 Marks disappear when the fiction no longer supports them.
 
 ### Declare
 
-When an Aspect suggests something should be true about the world, spend **1 Focus token** to declare it. "My Vocation is Hacker: I've been to this subnet before, there's a back door." If it reasonably follows, it's now true. The GM can negotiate the details but should say yes when possible.
+Spend **1 Focus token** to declare a fact that reasonably follows from an Aspect. "My Vocation is Hacker: I've been to this subnet before, there's a back door." If it follows, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let you shape the fiction beyond your character's immediate actions. They're not wishes: they have to connect to something already established about who the character is.
 
-**A Declare can reach into the past: the flashback.** Nothing says the fact has to be about the present. Spend 1 Focus token to establish something your character already did: "My Vocation is Thief: I lifted a spare key on the way in." The preparation becomes true after the fact, as long as it follows from an Aspect. If the flashback isn't a sure thing (the key might not have been there) roll for it now, in the past tense; the GM can raise the difficulty, or the cost, the further back or the more convenient the reach. Like any Declare, it bends to the GM's negotiation and has to fit who the character is.
+A Declare can be a flashback. Spend 1 Focus token to establish something your character already did: "My Vocation is Thief: I lifted a spare key on the way in." The preparation becomes true after the fact, as long as it follows from an Aspect. If the flashback isn't a sure thing, roll for it now in the past tense; the GM may raise the difficulty or the cost based on how far back it reaches. Like any Declare, it must fit who the character is.
 
 ### Take a Risk
 
-Volunteer a complication tied to one of your Aspects and gain **1 Focus token**. "My Trouble says the authorities want me dead: I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
+Volunteer a complication tied to an Aspect to gain **1 Focus token**. "My Trouble says the authorities want me dead: I bet that guard recognizes me." The GM then runs with the complication.
 
-Take a Risk gives quieter players a way to self-feed when nothing is being offered to them, and it rewards players who actively make the fiction messier.
+Take a Risk allows players to proactively introduce conflict and rewards those who make the fiction messier.
 
-The GM can veto a risk that doesn't actually make things harder. "I take a risk that there's a convenient rope here" isn't a risk: it's a declaration.
+The GM may veto risks that do not introduce a genuine complication. "I take a risk that there's a convenient rope here" is a declaration, not a risk.
 
 ### Use a Power
 
-Activate one of your Powers. This costs **1 Resource token** from the track specified on the Power. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, *"use Arcane instead of Perception when sensing enchantments"*.
+Activate a Power by spending **1 Resource token** from its specified track. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, or *"use Arcane instead of Perception when sensing enchantments"*.
 
-Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies are separate**: Focus tokens cannot pay for a Power, and Resource tokens cannot be used for Declines or Declarations. If a Power's track is empty, the Power cannot fire.
+Resources fuel Powers; Focus fuels narrative actions. These economies are separate: Focus cannot pay for Powers, and Resources cannot be used for Declines or Declarations. If a track is empty, the Power cannot fire.
 
 **Action or Reaction: depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect: that's when it goes off.
 
@@ -88,9 +87,9 @@ Reactions are what you do in response to something: a roll you just made, a roll
 
 ### Focus
 
-When an Aspect (or other focusable element) is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how it helps: a sentence is enough.
+Spend a **Focus token** to focus a relevant Aspect or other focusable element. Briefly describe how it helps.
 
-**Anything in play works**: your Aspects, Scene Marks, World Marks, temporary Marks, an ally's Aspects, or an enemy's. NPCs with Focus tokens can focus player Aspects the same way.
+Any focusable element in play works: your Aspects, Marks, an ally's Aspects, or even an enemy's. NPCs can also focus player Aspects.
 
 The effect is a bonus of **+3** to your total roll.
 
@@ -100,9 +99,9 @@ Focusing multiple Aspects on a roll is a good strategy.
 
 ### Defend
 
-When someone [Attacks](#attack) you, you roll to resist. **Roll 2D6 + Skill** against the attacker's total. Higher wins; ties go to the defender.
+When [Attacked](#attack), roll **2D6 + Skill** to resist. Higher total wins; ties go to the defender.
 
-Defend is always available: it's not a turn, it's the opposed half of every Attack. PCs and NPCs Defend the same way: both sides roll.
+Defending is the opposed half of an Attack and does not cost a turn. Both PCs and NPCs roll.
 
 Pick the skill that fits how you're resisting. Dodging a blade uses Athletics or Fight; resisting a manipulation uses Will or Resolve; weathering an insult uses Composure. The skill has to match the fiction of the defense, not the attack.
 
@@ -126,7 +125,7 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 The GM offers a complication tied to one of your Aspects: a **Risk** on your character. "Your Trouble says you never leave anyone behind. The building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
-If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus token**. If you **decline**, you spend **1 Focus token** to push past the complication.
+Accept the Risk to gain **1 Focus token** and embrace the complication. Decline it by spending **1 Focus token** to push past.
 
 Risks should not be punishments, they work as offers that push the narrative in a new direction. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
 
@@ -136,9 +135,9 @@ Risks can target anything in play: your Trouble, your Aspect, your Conditions, y
 
 ### Concede
 
-When you've taken at least one hit (at least one Health lost), you can pull yourself out of the scene: retreat, surrender, walk away. You're gone for the rest of the scene, but you take no further hits, no new Conditions, and no Burden. The opposition gets what they wanted in this moment.
+If you have taken at least one hit, you may Concede: retreat, surrender, or walk away. You are removed from the scene and take no further hits, Conditions, or Burdens. The opposition achieves their immediate goal.
 
-Concede is the pressure valve. When your Health is out and another hit would land, you're out *and* you take a Burden: a lasting wound that follows you between sessions. Conceding before that point lets you avoid the Burden. But there is a cost: you lose whatever you were fighting for. The villain escapes. The negotiation fails on their terms. The heist is abandoned.
+Conceding is a way to avoid a Burden when Health is depleted. The cost is losing whatever you were fighting for.
 
-You can Concede at any point, not just at the edge. A character down only a single Health might Concede a social encounter when the political cost of staying outweighs the risk. The fiction has to support it: you can't Concede if you're chained to a wall.
+You may Concede at any time the fiction supports; you cannot Concede if you are chained to a wall.
 

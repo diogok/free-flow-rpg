@@ -43,7 +43,7 @@ Criticals trigger on specific dice combinations regardless of the total.
 
 **Both 1s**: Critical Failure. The GM escalates the situation: a weapon breaks, an alarm triggers, or a secret is revealed.
 
-If both Criticals happen (in opposed rolls), the action is a Success but carries dire consequences.
+If both Criticals happen (in opposed rolls), the action succeeds but carries dire consequences.
 
 ## Failure earns Focus
 
