@@ -1,6 +1,6 @@
 # Moves
 
-Usually during play, players can declare what characters are doing and how they are approaching each situation. A lot of times things just happens, characters talk, move and do things without issue. 
+Usually during play, players can declare what characters are doing and how they are approaching each situation. A lot of times things just happen, characters talk, move and do things without issue. 
 
 Sometimes, rules and tests are required, in those cases *Moves* help you classify those types of actions.
 
@@ -12,7 +12,7 @@ There are **six Actions** and **six Reactions**.
 
 | **Actions** *(you initiate)* | **Reactions** *(you respond)* |
 |---|---|
-| [Overcome](#overcome-do-something): *Do something!* | [Focus](#Focus): *invoke an Aspect* |
+| [Overcome](#overcome-do-something): *Do something!* | [Focus](#Focus): *focus an Aspect* |
 | [Attack](#attack): *land harm on someone* | [Defend](#defend): *avoid harm coming at you* |
 | [Set Up](#set-up): *create an Advantage* | [Succeed at a Cost](#succeed-at-a-cost): *take success with a price* |
 | [Declare](#declare): *make a fact true* | [Help a Friend](#help-a-friend): *give an ally a bonus* |
@@ -52,21 +52,21 @@ You can Set Up in two ways:
 - **With a Power** that creates Marks (automatic success, no roll needed).
 - **With a skill roll** (anyone can try, GM sets the difficulty).
 
-Write the Mark down where everyone can see it. **Place one Focus point on it**: whoever focuses the Mark first takes it at no cost. After that, invoking the Mark costs 1 Focus point as normal. Anyone can invoke it, ally or enemy.
+Write the Mark down where everyone can see it. **Place one Focus token on it**: whoever focuses the Mark first takes it at no cost. After that, focusing the Mark costs 1 Focus token as normal. Anyone can focus it, ally or enemy.
 
 Marks disappear when the fiction no longer supports them.
 
 ### Declare
 
-When an Aspect suggests something should be true about the world, spend **1 Focus point** to declare it. "My Vocation is Hacker: I've been to this subnet before, there's a back door." If it reasonably follows, it's now true. The GM can negotiate the details but should say yes when possible.
+When an Aspect suggests something should be true about the world, spend **1 Focus token** to declare it. "My Vocation is Hacker: I've been to this subnet before, there's a back door." If it reasonably follows, it's now true. The GM can negotiate the details but should say yes when possible.
 
 Declarations let you shape the fiction beyond your character's immediate actions. They're not wishes: they have to connect to something already established about who the character is.
 
-**A Declare can reach into the past: the flashback.** Nothing says the fact has to be about the present. Spend 1 Focus point to establish something your character already did: "My Vocation is Thief: I lifted a spare key on the way in." The preparation becomes true after the fact, as long as it follows from a Aspect. If the flashback isn't a sure thing (the key might not have been there) roll for it now, in the past tense; the GM can raise the difficulty, or the cost, the further back or the more convenient the reach. Like any Declare, it bends to the GM's negotiation and has to fit who the character is.
+**A Declare can reach into the past: the flashback.** Nothing says the fact has to be about the present. Spend 1 Focus token to establish something your character already did: "My Vocation is Thief: I lifted a spare key on the way in." The preparation becomes true after the fact, as long as it follows from an Aspect. If the flashback isn't a sure thing (the key might not have been there) roll for it now, in the past tense; the GM can raise the difficulty, or the cost, the further back or the more convenient the reach. Like any Declare, it bends to the GM's negotiation and has to fit who the character is.
 
 ### Take a Risk
 
-Volunteer a complication tied to one of your Aspects and gain **1 Focus point**. "My Trouble says the authorities want me dead: I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
+Volunteer a complication tied to one of your Aspects and gain **1 Focus token**. "My Trouble says the authorities want me dead: I bet that guard recognizes me." This is *you* offering the complication; the GM runs with it.
 
 Take a Risk gives quieter players a way to self-feed when nothing is being offered to them, and it rewards players who actively make the fiction messier.
 
@@ -74,9 +74,9 @@ The GM can veto a risk that doesn't actually make things harder. "I take a risk 
 
 ### Use a Power
 
-Activate one of your Powers. This costs **1 Power token** from the track specified on the Power. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, *"use Arcane instead of Perception when sensing enchantments"*.
+Activate one of your Powers. This costs **1 Resource token** from the track specified on the Power. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, *"use Arcane instead of Perception when sensing enchantments"*.
 
-Using a Power draws from your Resource Tracks, which are separate from Invokes. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies do not exchange**: Focus cannot pay for a Power, and Resources cannot pay for a Focus. If a Power's track is empty, the Power cannot fire.
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies do not exchange**: Focus cannot pay for a Power, and Resources cannot pay for a Focus. If a Power's track is empty, the Power cannot fire.
 
 **Action or Reaction: depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect: that's when it goes off.
 
@@ -88,15 +88,15 @@ Reactions are what you do in response to something: a roll you just made, a roll
 
 ### Focus
 
-When an Aspect (or other focusable element) is relevant to a roll, you can spend a **Focus point** to focus it. You must describe how it helps: a sentence is enough.
+When an Aspect (or other focusable element) is relevant to a roll, you can spend a **Focus token** to focus it. You must describe how it helps: a sentence is enough.
 
-**Anything in play works**: your Aspects, Scene Marks, World Marks, temporary Marks, an ally's Aspects, or an enemy's. NPCs with Focus points can focus player Aspects the same way.
+**Anything in play works**: your Aspects, Scene Marks, World Marks, temporary Marks, an ally's Aspects, or an enemy's. NPCs with Focus tokens can focus player Aspects the same way.
 
 The effect is a bonus of **+3** to your total roll.
 
-You can focus multiple Aspects on the same roll, paying 1 Focus point each, mixing before and after freely. You cannot Invoke the same Aspect more than once for each roll.
+You can focus multiple Aspects on the same roll, paying 1 Focus token each, mixing before and after freely. You cannot focus the same Aspect more than once for each roll.
 
-Stacking invokes is a good strategy.
+Focusing multiple Aspects on a roll is a good strategy.
 
 ### Defend
 
@@ -126,13 +126,13 @@ Helping is simple, effective, and costs nothing but your turn. It's the easiest 
 
 The GM offers a complication tied to one of your Aspects: a **Risk** on your character. "Your Trouble says you never leave anyone behind. The building is collapsing, but you can hear someone calling from the floor above. Do you go back in?"
 
-If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus point**. If you **decline**, you spend **1 Focus point** to push past the complication.
+If you **accept** the Risk, something interesting and difficult happens, and you gain **1 Focus token**. If you **decline**, you spend **1 Focus token** to push past the complication.
 
 Risks should not be punishments, they work as offers that push the narrative in a new direction. "Something interesting happens to you, and you get paid for it." A Risk is the GM saying: here's a fork in the road, your character's nature points one way, do you take it?
 
 Risks can target anything in play: your Trouble, your Aspect, your Conditions, your Burden, Scene Marks, World Marks, or Marks. The best sessions are the ones where Risks flow naturally from the fiction.
 
-**You can suggest Risks for the table.** Point at an NPC's Aspect: "The Boss is 'Obsessed with the Artifact': she'd abandon the fight to protect it." Point at another player's Aspect: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules: the target accepts (gaining 1 Invoke) or declines (spending 1 Invoke). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Invoke economy to gain from.
+**You can suggest Risks for the table.** Point at an NPC's Aspect: "The Boss is 'Obsessed with the Artifact': she'd abandon the fight to protect it." Point at another player's Aspect: "Shouldn't your Trouble fire here?" The GM decides whether to run it. Player-suggested Risks follow the same rules: the target accepts (gaining 1 Focus token) or declines (spending 1 Focus token). For NPC targets, the GM accepts or ignores the suggestion; NPCs don't have a Focus economy to gain from.
 
 ### Concede
 

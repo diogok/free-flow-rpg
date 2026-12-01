@@ -42,7 +42,7 @@ If a Power grants extra consequences on that single roll, write it into the effe
 
 > **Twin Blades (1 Stamina):** deal an extra hit on a successful Attack.
 
-That's one roll with enhanced effect, not two rolls. The extra hit is part of the Power's cost (1 Resource) and its design.
+That's one roll with enhanced effect, not two rolls. The extra hit is part of the Power's cost (1 Resource token) and its design.
 
 ## Extra Actions
 

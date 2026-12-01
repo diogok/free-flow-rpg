@@ -10,9 +10,9 @@ These are also the things the GM uses to create complications, and the things ot
 
 ## What to do with Aspects
 
-Most things written on the table can be **invoked** (channeled by a player into a roll) or **pressed** (activated by the GM against the player to offer a Risk).
+Most things written on the table can be **focused** (channeled by a player into a roll) or **pressed** (activated by the GM against the player to offer a Risk).
 
-- **Aspects:** Your nine character defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
+- **Aspects:** Your character defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
 - **Conditions:** Temporary named states afflicting you ("Bleeding," "Rattled," "Doubted"). Three lines on your sheet.
 - **Burden:** A lasting wound that persists between sessions ("Broken Ribs," "Known Liar").
 - **Marks:** Temporary phrases created during play ("Pinned Down," "High Ground").
@@ -25,16 +25,16 @@ All focusable elements are **always true:** if it's written down and in play, it
 
 **[Focus](moves.md#focus):** Spend 1 Focus token to channel one Aspect into a roll to get a bonus. There must be a justification why this Aspect would help you in that roll.
 
-**[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk):** The GM Presses one of your Aspects to offer a complication. Accept it to gain 1 Focus token or decline it by spending 1 Focus token. This is one of the main way to recover Focus during game.
+**[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk):** The GM Presses one of your Aspects to offer a complication. Accept it to gain 1 Focus token or decline it by spending 1 Focus token. This is one of the main ways to recover Focus during the game.
 
-**[Take a Risk](moves.md#take-a-risk):** You volunteer a complication tied to one of your own Aspects and gain 1 Focus token. A player-initiated complication.  This is another way to recover Focus during game.
+**[Take a Risk](moves.md#take-a-risk):** You volunteer a complication tied to one of your own Aspects and gain 1 Focus token. A player-initiated complication. This is another way to recover Focus during the game.
 
 
 See also: [moves](/00-rules/moves).
 
 ## Character Aspect
 
-Every character has some Aspect. Each one is independently focusable/invokable and pressable/compelled.
+Every character has some Aspect. Each one is independently focusable and pressable.
 
 The exact list of Aspect is game specific, to better fit that setting. But there are some common elements:
 
@@ -42,11 +42,11 @@ The exact list of Aspect is game specific, to better fit that setting. But there
 
 **Vocation**: What you *do*. Your calling, function, or competence. "Shield-Bearer." "Hacker." "Con Artist." This establishes your place in the world.
 
-**Lineage**: For settings when the lineaage or specie of the character is not obvious, this is the Aspect. Orc, Fairy, Cyborg and so on.
+**Lineage**: For settings when the lineage or species of the character is not obvious, this is the Aspect. Orc, Fairy, Cyborg and so on.
 
 **Origin**: Where you're from, what shaped you, or what you carry from your past. "Of the Thornwall Marches." "From the Stacks." "Of the Floating Markets." This grounds your character in the fiction and gives the GM a world to pull from.
 
-Together, **Trait + Vocation + Linage + Origin** compose as a sentence: "Stubborn Shield-Bearer Orc of the Thornwall Marches."
+Together, **Trait + Vocation + Lineage + Origin** compose as a sentence: "Stubborn Shield-Bearer Orc of the Thornwall Marches."
 
 **World Tie**: Someone or something in the world, expressed as a Name or Faction, and how you feel about them. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt." This ties your character to the setting the table just built, and gives the GM a ready-made relationship to test.
 
@@ -70,4 +70,4 @@ As mentioned, not only Characters have Aspects. NPCs have them too, either publi
 
 But any relevant information, that can help guide the game in a direction, can be an Aspect. A room can be "dark", a guard can be "drunk", the world can be in an "impending doom".
 
-If an Aspect is not declared but it is obvious that it should be there, the GM and Players can negotiate if there should be an Aspect, sometimes created by a dice roll to check if the characters can levarege it.
+If an Aspect is not declared but it is obvious that it should be there, the GM and Players can negotiate if there should be an Aspect, sometimes created by a dice roll to check if the characters can leverage it.

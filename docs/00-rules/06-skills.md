@@ -12,7 +12,7 @@ The split is to encourage balance on a mechanical level of each common type of i
 
 The four sections, **Physical**, **Mental**, **Social**, and **Special** (the most genre specific), organize your skills by the kind of action they represent. Each section gets four skills that cover the major things characters do in that space. Names can differ according to the genre.
 
-Physical, Mental, and Social cover universal human capabilities: body, mind, and relationships. **Special** is the genre speciality: the skills that make this world different from ours. In a High Fantasy game, Special holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Special is the most genre-specific section, and the one that changes most between settings.
+Physical, Mental, and Social cover universal human capabilities: body, mind, and relationships. **Special** is the genre specialty: the skills that make this world different from ours. In a High Fantasy game, Special holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Special is the most genre-specific section, and the one that changes most between settings.
 
 The section tells you what kind of fiction the skill lives in. The skill tells you *how* your character does it: the specific training, technique, or experience they bring.
 
@@ -29,7 +29,7 @@ Two characters can both be "Physical" types but play completely differently. In 
 | Superhero | Power<br /> Agility<br /> Toughness<br /> Stealth | Detection<br /> Strategy<br /> Science<br /> Medicine | Presence<br /> Connection<br /> Reputation<br /> Insight | Origin<br /> Gadgets<br /> Mutation<br /> Psionics |
 | School of Magic | Mischief<br /> Athletics<br /> Brawl<br /> Stealth | Lore<br /> Perception<br /> Study<br /> Investigation | Charm<br /> Deception<br /> Reputation<br /> Empathy | Spellcraft<br /> Alchemy<br /> Familiar<br /> Ritual |
 
-These are suggestions, the group should decide on what actually matter for their characters. The table can mix, rename, or invent skills.
+These are suggestions, the group should decide on what actually matters for their characters. The table can mix, rename, or invent skills.
 
 ## Which Skill Do I Roll?
 
@@ -53,7 +53,7 @@ Skills are rated from +0 to +6. Each rating has a name that doubles as a narrati
 
 When you start with Fight at +3 (Expert), you can choose to write "Fight: Expert +3" on your character sheet as a reminder of the level you are in narratively.
 
-## Starting rantings
+## Starting ratings
 
 At character creation, you distribute this array across your sixteen skills, one number to each. No restrictions on which area gets what; you build the character you want.
 

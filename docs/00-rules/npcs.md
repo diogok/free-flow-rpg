@@ -9,7 +9,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Aspect-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
-| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1)** |
+| **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players-1 actions (min 1)** |
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 
@@ -57,7 +57,7 @@ A Boss can transform after taking a certain number of hits (usually 2, or when t
 
 - A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.
-- The Boss may lose a Aspect: armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
+- The Boss may lose an Aspect: armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
 
 Two phases is standard. Three phases is for climactic campaign-ending encounters.
 

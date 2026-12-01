@@ -340,7 +340,7 @@ Point out the two **Free Aspect** lines on the character sheet.
 
 #### What to Say
 
-> "These last two Aspect spots stay blank for now. These are your Free Aspect slots. During play, when you discover something about your character (a signature item, a catchphrase, a secret, a reputation) you write it here and it's immediately a Aspect."
+> "These last two Aspect spots stay blank for now. These are your Free Aspect slots. During play, when you discover something about your character (a signature item, a catchphrase, a secret, a reputation) you write it here and it's immediately an Aspect."
 >
 > "Don't worry about your character being 'incomplete.' Seven Aspects is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
 
@@ -404,7 +404,7 @@ Have each player find the Powers section on their character sheet.
 
 > "Powers are your special abilities: the things only your character can do. Each Power has three parts: a **name**, a **Resource cost**, and an **effect**."
 >
-> "Costs are 1 Resource from a specific track, you'll write which track on the Power. The effect is what happens when you spend that Resource."
+> "Costs are 1 Resource token from a specific track, you'll write which track on the Power. The effect is what happens when you spend that Resource token."
 
 Give some example effects:
 
@@ -430,9 +430,9 @@ Players want to get Powers right, let them. This is the step worth lingering on.
 
 - If the Power has a limitation, make it specific enough to not apply to every roll, but broad enough to come up regularly. "When fighting" is no limitation at all. "When fighting left-handed at dawn" never comes up. "When defending an ally" is the sweet spot: situational but choosable.
 - Powers are focusable. Mention this:
-  > "Your Powers are focusable, which means two things. One, the GM can offer a Risk on them: your 'Shield Wall' means you're so focused on defense that you might miss a flanker. Two, you can focus them like any focusable: spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
+  > "Your Powers are focusable, which means two things. One, the GM can offer a Risk on them: your 'Shield Wall' means you're so focused on defense that you might miss a flanker. Two, you can focus them like any focusable: spend 1 Focus token for +3, on top of the Power's own effect."
 - If a player is stuck, suggest they look at their Trait, Vocation, and skills. A Stubborn Shield-Bearer with Fight +3 might write *Bracing Stance (1 Stamina): +2 to resist being pushed or moved when feet are planted.* Powers should feel like extensions of who the character already is.
-- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills, don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Aspect slot when it shows up in play, focusable and pressable, but no activated effect. Only gear with an activated special effect (a flaming sword, a warding shield, a featherfall cloak) goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Aspect; if it *does* something on demand, it's a Power.
+- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills, don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Aspect slot when it shows up in play, focusable and pressable, but no activated effect. Only gear with an activated special effect (a flaming sword, a warding shield, a featherfall cloak) goes in the Powers section. Rule of thumb: if the gear just *is*, it's an Aspect; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
 ### Step 3: Take Tokens

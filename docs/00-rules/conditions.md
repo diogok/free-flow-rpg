@@ -8,7 +8,7 @@ Conditions sit between Aspects and Marks on the scale of how long a focusable ph
 - **Conditions**: true right now. Temporary character state.
 - **Marks**: true in the scene. On the table, not on a character.
 
-Mechanically a Condition behaves like a Aspect that fades: focusable by anyone for +1D6 before or +2 after, pressable by the GM as a Risk, always true while it sits in play.
+Mechanically a Condition behaves like an Aspect that fades: focusable by anyone for +3, pressable by the GM as a Risk, always true while it sits in play.
 
 ## Where They Come From
 

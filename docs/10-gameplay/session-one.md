@@ -68,11 +68,11 @@ Raise the stakes. Difficulty 9 (standard). With a spread of skills around the ta
 
 When they fail:
 
-> "You don't make it. But, take a Focus token. Every failure fuels your next big moment. And now that you have Focus, you can spend it. Before a roll, 1 Focus adds an extra die: more ceiling, more risk. After a roll, 1 Focus adds a flat +2: safe and precise."
+> "You don't make it. But, take a Focus token. Every failure fuels your next big moment. And now that you have Focus, you can spend it: 1 Focus adds a flat +3 to your roll."
 
 If everyone succeeds, raise the next obstacle to 12 so someone hits the failure economy soon.
 
-**Teaches:** Failure earns Focus. Focus Before (+1D6) and After (+2).
+**Teaches:** Failure earns Focus. Focus gives +3.
 
 ### Scene 3: The Complication
 
@@ -123,8 +123,8 @@ The blueprint above engineers the right scenes. This reference is what to say th
 **The first roll**: A player tries something uncertain.
 > "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
 
-**The first Focus**: A player rolls and wants to push the result, or a Aspect is clearly relevant.
-> "Your Aspect is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die: roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2: safe and precise. Your choice."
+**The first Focus**: A player rolls and wants to push the result, or an Aspect is clearly relevant.
+> "Your Aspect is relevant here. You can spend 1 Focus token to focus it: it adds a flat +3 to your roll."
 
 **The first failure**: A player misses a roll.
 > "You fail. But you gain 1 Focus token, take a token. That failure just fueled your next big moment."
@@ -139,7 +139,7 @@ The blueprint above engineers the right scenes. This reference is what to say th
 > "You want to kick sand in his eyes? That's a Set Up. Roll your skill against difficulty 9." On success: "You create a 'Blinded' Mark." Write it where everyone can see it. "The first time anyone focuses this Mark, it's free. After that, it costs 1 Focus token like any other. And anyone can focus it: your allies or your enemies."
 
 **The first Power use**: A player activates a Power.
-> "Spend 1 Resource from the track your Power specifies. Your Power fires. Read the effect: that's what happens."
+> "Spend 1 Resource token from the track your Power specifies. Your Power fires. Read the effect: that's what happens."
 
 ---
 
@@ -164,16 +164,16 @@ Track which actions you've introduced during the first session. Don't force all 
 ## Common First-Session Questions
 
 **"Can I focus more than one Aspect on the same roll?"**
-> Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6: high ceiling, but also higher critical failure chance.
+> Yes. Each costs 1 Focus token, and it adds a flat +3 to the roll.
 
 **"Can I focus my Power?"**
-> Yes. Powers are focusable. You can spend Focus to focus one for +1D6 or +2, on top of the Power's own Resource cost and effect. They stack.
+> Yes. Powers are focusable. You can spend Focus to focus one for +3, on top of the Power's own Resource cost and effect. They stack.
 
 **"When do I get Focus back?"**
 > Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Aspects): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
 
 **"What are the blank Free Aspect slots for?"**
-> When you discover something about your character during play (a signature item, a catchphrase, a secret), write it in a blank slot. It becomes a Aspect immediately.
+> When you discover something about your character during play (a signature item, a catchphrase, a secret), write it in a blank slot. It becomes an Aspect immediately.
 
 **"What happens when I run out of Focus?"**
 > You can't focus Aspects, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.

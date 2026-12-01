@@ -22,4 +22,4 @@ The first choice is the axis of character growth: narrative reach (Focus) or spe
 
 ## Advanced Powers
 
-At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Resources** to activate. This frees up a Power slot for something new.
+At a Major Milestone, you may combine two existing Powers into one. The combined Power does both effects but costs **2 Resource tokens** to activate. This frees up a Power slot for something new.

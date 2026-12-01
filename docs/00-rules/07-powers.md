@@ -29,7 +29,7 @@ The principle: a limitation has to be a real limitation. "Only on a full moon" d
 
 ### Common implements
 
-The trade between more power and limiations is always a conversation, but it doesn't have to start from nothing. These are the common shapes that conversation usually takes, to give it a shared vocabulary.
+The trade between more power and limitations is always a conversation, but it doesn't have to start from nothing. These are the common shapes that conversation usually takes, to give it a shared vocabulary.
 
 **Ways a Power grows** (what a limitation buys):
 
@@ -57,7 +57,7 @@ Three patterns for summons, from lightest to heaviest:
 
 > **Shadow Hawk (1 Mana):** set up a "Shadow Hawk Circling" persistent Mark.
 
-The summon exists as a [persistent Mark](marks.md#persistent-marks). Anyone can invoke it. It disappears when the fiction removes it (the hawk is dismissed, driven away, killed). This is the lightest summon: the hawk scouts, the spirit distracts, the familiar delivers a message. No separate action economy.
+The summon exists as a [persistent Mark](marks.md#persistent-marks). Anyone can focus it. It disappears when the fiction removes it (the hawk is dismissed, driven away, killed). This is the lightest summon: the hawk scouts, the spirit distracts, the familiar delivers a message. No separate action economy.
 
 ### Summon as a Skill Swap
 
@@ -88,10 +88,10 @@ The Resource represents the gear's charge, attunement, or dramatic availability,
 Not every piece of gear belongs here, though. Free Flow RPG handles gear in three places:
 
 - **Mundane gear** is part of your fiction. A fighter has a sword; a hacker has a deck; a medic has a kit. Your Vocation covers them; your skills handle rolls with them.
-- **Signature gear** that's part of who you are is a **Aspect**, not a Power. *"My father's dented shield is the only thing I own."* Always true, invokable, compellabe, but no activated effect.
+- **Signature gear** that's part of who you are is an **Aspect**, not a Power. *"My father's dented shield is the only thing I own."* Always true, focusable, compellable, but no activated effect.
 - **Gear with an activated special effect** is a **Power.** Name, Resource cost, effect, and like any Power, focusable on top of its effect.
 
-Rule of thumb: if the gear just *is*, it's a Aspect. If it *does* something on demand, it's a Power. If it's just the tool anyone in your Vocation would carry, it's fiction: leave it off the sheet.
+Rule of thumb: if the gear just *is*, it's an Aspect. If it *does* something on demand, it's a Power. If it's just the tool anyone in your Vocation would carry, it's fiction: leave it off the sheet.
 
 ## Starting Powers
 
