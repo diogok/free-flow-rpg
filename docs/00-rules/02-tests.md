@@ -54,7 +54,7 @@ More dice means more chances for pairs. Focusing is high risk, high reward: you'
 
 If both Criticals happen, the action is a Success but also has dire consequences.
 
-## Failure earns focus
+## Failure earns Focus
 
 This is an optional rule in case the players are being too scarce on Focus or too afraid to try harder tests.
 

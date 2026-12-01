@@ -5,7 +5,7 @@
 
 !!! tip "Running it beyond the first session"
 
-    This guide is about *teaching* the game. For the ongoing craft of running it (making moves, pacing Risks, framing scenes) see [GM Principles](gm-principles.md) and [Running the Game](running-the-game.md).
+    This guide is about *teaching* the game. For the ongoing craft of running it (making moves, pacing Risks, framing scenes) see [GM Principles](gm-principles.md).
 
 ---
 

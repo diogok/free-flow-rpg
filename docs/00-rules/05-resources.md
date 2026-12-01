@@ -11,7 +11,7 @@ These are resources you manage for when you need to boost your rolls.
 
 | Start | Maximum | How to Gain | How to Spend |
 |-------|---------|-------------|--------------|
-| 3 | 9 | Accept a Risk <br /> Take a Risk <br /> Miss any roll | Focus an Aspect on a roll <br /> Declare a story detail <br /> Decline a Risk |
+| 3 | 9 | Accept a Risk <br /> Take a Risk <br /> Miss a roll | Focus an Aspect on a roll <br /> Declare a story detail <br /> Decline a Risk |
 
 Focus tokens reset to your starting value at the end of each session. Permanent starting value increases come from major milestones.
 
@@ -25,7 +25,7 @@ The GM keeps a Focus pool of their own, starting each session **equal to the num
 
 Every Risk a player accepts is paid from this pool, and every Focus token a player spends flows back into it.
 
-NPCs carry their own small Focus values (see [NPCs](running-the-game.md)) and spend them the way players do.
+NPCs carry their own small Focus values (see [NPCs](../10-gameplay/npcs.md)) and spend them the way players do.
 
 The economy tries to balance itself: a cautious player who never fails and declines every Risk stays dry. A reckless player who accepts complications and pushes past their limits is rewarded in tokens.
 

@@ -29,7 +29,7 @@ The principle: a limitation has to be a real limitation. "Only on a full moon" d
 
 ### Common implements
 
-The trade between more power and limitations is always a conversation, but it doesn't have to start from nothing. These are the common shapes that conversation usually takes, to give it a shared vocabulary.
+The trade between more power and limitations is always a conversation with the GM. These shapes give that conversation a shared vocabulary.
 
 **Ways a Power grows** (what a limitation buys):
 

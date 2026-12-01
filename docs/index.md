@@ -6,7 +6,7 @@
 
 Free Flow RPG is a tabletop roleplaying game for pump-action adventures, where characters are proactive, competent and dramatic, defined by their history and experiences.
 
-The system runs on Aspects, which are short phrases that define truths about truths about the characters, tests run 2D6 + Skill rolls, and a meta currency of Resources (for narrative control and special abilities).
+The system runs on Aspects, which are short phrases that define truths about the characters, tests run 2D6 + Skill rolls, and a meta currency of Resources (for narrative control and special abilities).
 
 Characters are built quickly, the rules are learned during play, and everything you need is a character sheet, two dice, and some tokens.
 

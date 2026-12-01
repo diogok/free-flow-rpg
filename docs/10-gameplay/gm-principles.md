@@ -1,6 +1,6 @@
 # GM Principles
 
-These are the habits of mind behind running Free Flow well. Not procedures (those live in [Running the Game](running-the-game.md)) but the lenses you hold while you run it. When a moment is unclear, reach for one of these and it will usually tell you what to do.
+These are the habits of mind behind running Free Flow well. Not procedures (those live in the session guides) but the lenses you hold while you run it. When a moment is unclear, reach for one of these and it will usually tell you what to do.
 
 Three goals sit underneath all of them, the thing every principle is in service of:
 
@@ -20,7 +20,7 @@ Every scene should imply a question: *will the magistrate sign? do you reach the
 
 ## Don't roll unless both ways are interesting
 
-If success is certain, say yes. If failure is certain, say no. The dice are for the space between, where both a win and a miss would push the story somewhere worth going. A roll you already know the outcome of is a roll you don't need.
+If success is certain, say yes. If failure is certain, say no. The dice are for moments where both a win and a miss would push the story somewhere worth going. A roll you already know the outcome of is a roll you don't need.
 
 ## Offer Risks constantly
 
@@ -44,7 +44,7 @@ Everyone at the table should get to shine. Track who's been driving the scene an
 
 ## Play the world honestly
 
-NPCs act from their own Aspects and spend their own [Focus](00-rules/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](00-rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
+NPCs act from their own Aspects and spend their own [Focus](../10-gameplay/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](00-rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
 
 ## Paint the world
 

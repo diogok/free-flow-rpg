@@ -14,7 +14,7 @@ There are **six Actions** and **six Reactions**.
 |---|---|
 | [Overcome](#overcome-do-something): *Do something!* | [Focus](#Focus): *focus an Aspect* |
 | [Attack](#attack): *land harm on someone* | [Defend](#defend): *avoid harm coming at you* |
-| [Set Up](#set-up): *create an Advantage* | [Succeed at a Cost](#succeed-at-a-cost): *take success with a price* |
+| [Set Up](#set-up): *create a Mark* | [Succeed at a Cost](#succeed-at-a-cost): *take success with a price* |
 | [Declare](#declare): *make a fact true* | [Help a Friend](#help-a-friend): *give an ally a bonus* |
 | [Take a Risk](#take-a-risk): *volunteer trouble for Focus* | [Accept or Decline a Risk](#accept-or-decline-a-risk): *respond to a complication* |
 | [Use a Power](#use-a-power): *use a Power* | [Concede](#concede): *walk away before you break* |
@@ -76,7 +76,7 @@ The GM can veto a risk that doesn't actually make things harder. "I take a risk 
 
 Activate one of your Powers. This costs **1 Resource token** from the track specified on the Power. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, *"use Arcane instead of Perception when sensing enchantments"*.
 
-Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies do not exchange**: Focus cannot pay for a Power, and Resources cannot pay for a Focus. If a Power's track is empty, the Power cannot fire.
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies do not exchange**: Focus cannot pay for a Power, and Resources can't pay for Declines or Declarations. If a Power's track is empty, the Power cannot fire.
 
 **Action or Reaction: depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect: that's when it goes off.
 

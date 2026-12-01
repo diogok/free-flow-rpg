@@ -33,7 +33,7 @@ nav:
       - Combat: 00-rules/combat.md
       - Growth: 00-rules/growth.md
     - Running the game:
-      - NPCs: running-the-game.md
+      - NPCs: 10-gameplay/npcs.md
       - GM Principles: 10-gameplay/gm-principles.md
       - Player Principles: 10-gameplay/player-principles.md
       - Safety & Consent: 10-gameplay/safety.md
