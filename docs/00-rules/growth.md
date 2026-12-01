@@ -5,10 +5,10 @@
 - Reset Focus tokens to your starting value.
 - Reset all Resource Tracks to their starting values.
 - Recover Health to your starting value.
-- Optionally rewrite one Facet.
+- Optionally rewrite one Aspect.
 - Clear remaining Conditions unless the fiction insists they carry over.
 - A Burden clears only if its [treatment](downtime.md#the-burden-is-different) was seen through; otherwise it carries to next session.
-- Fill an empty Free Facet slot if something emerged during play.
+- Fill an empty Free Aspect slot if something emerged during play.
 
 ## Major Milestone (End of Arc)
 

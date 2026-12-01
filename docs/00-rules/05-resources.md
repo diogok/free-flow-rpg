@@ -23,7 +23,7 @@ This means the GM offers Risks constantly, which means Aspects matter from the f
 
 The GM keeps an Invoke pool of their own, starting each session **equal to the number of players** at the table.
 
-Every Risk a player accepts is paid from this pool, and every Invoke token a player spends flows back into it.
+Every Risk a player accepts is paid from this pool, and every Focus point a player spends flows back into it.
 
 NPCs carry their own small invoke values (see [NPCs](npcs.md)) and spend them the way players do.
 

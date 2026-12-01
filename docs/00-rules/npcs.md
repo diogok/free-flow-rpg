@@ -2,16 +2,16 @@
 
 NPCs come in six types, scaled by complexity and threat level.
 
-| Type | Facets | Skills | Health | Power | Focus | Notes |
+| Type | Aspects | Skills | Health | Power | Focus | Notes |
 |------|--------|--------|--------|-----|-----|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
-| **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Facet-heavy |
+| **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Aspect-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players−1 actions (min 1)** |
 
-NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Facets and 3 Focus should be focusing almost every round: that's what makes them terrifying.
+NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 
 NPCs don't track Conditions on a sheet: status effects that land on them go on the table as [Marks](marks.md#conditions-on-npcs).
 
@@ -57,7 +57,7 @@ A Boss can transform after taking a certain number of hits (usually 2, or when t
 
 - A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.
-- The Boss may lose a Facet: armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
+- The Boss may lose a Aspect: armor cracks, a mask falls, a disguise drops. This changes which Risks are available.
 
 Two phases is standard. Three phases is for climactic campaign-ending encounters.
 

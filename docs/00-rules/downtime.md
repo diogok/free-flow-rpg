@@ -29,7 +29,7 @@ Downtime does **not** clear the **Burden** (see below).
 Downtime isn't only pools refilling. It's a scene, so the characters can act in it. Each character can take one meaningful beat, played out in fiction, not bought with tokens:
 
 - Tend an ally: bind wounds, talk someone down, [heal](health.md#healing).
-- Mend or strain a [Tie](facets.md): the conversation that's been waiting.
+- Mend or strain a [Tie](aspects.md): the conversation that's been waiting.
 - Prepare: gather information, train, ready gear for what's coming.
 - Work on a **Burden's treatment** (see below).
 
@@ -55,7 +55,7 @@ Recovery happens across these moments, weakest to strongest:
 
 | Moment | What comes back |
 |---|---|
-| **Mid-scene** | Only through [Healing](health.md#healing): a Power, a fitting Facet, or a consumable. |
+| **Mid-scene** | Only through [Healing](health.md#healing): a Power, a fitting Aspect, or a consumable. |
 | **Scene ends** | No pools. Light [Conditions](conditions.md) clear; stale [Marks](marks.md) fade. |
 | **Downtime** | Health full; Resources refill (fiction permitting); Conditions clear. Not Focus, not the Burden. |
 | **Session ends** | Full reset: Focus, Resources, Health to starting values; Conditions clear ([Growth](growth.md#end-of-session)). |

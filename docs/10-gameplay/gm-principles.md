@@ -12,7 +12,7 @@ Everything below is how you keep them.
 
 ## Lead with the fiction
 
-Everything starts from what's true in the story. [Facets](../rules/facets.md), [Marks](../rules/marks.md), [Conditions](../rules/conditions.md), and [Burdens](../rules/health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
+Everything starts from what's true in the story. [Aspects](../rules/aspects.md), [Marks](../rules/marks.md), [Conditions](../rules/conditions.md), and [Burdens](../rules/health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
 
 ## Cut to the question
 
@@ -24,7 +24,7 @@ If success is certain, say yes. If failure is certain, say no. The dice are for 
 
 ## Offer Risks constantly
 
-The [Focus economy](../rules/tokens.md) only breathes if [Risks](../rules/moves.md#accept-or-decline-a-risk) flow. Read the table's Facets (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk isn't a punishment, it's a fork with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
+The [Focus economy](../rules/tokens.md) only breathes if [Risks](../rules/moves.md#accept-or-decline-a-risk) flow. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk isn't a punishment, it's a fork with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
 
 ## Telegraph before it bites
 
@@ -44,7 +44,7 @@ Everyone at the table should get to shine. Track who's been driving the scene an
 
 ## Play the world honestly
 
-NPCs act from their own Facets and spend their own [Focus](../rules/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](../rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
+NPCs act from their own Aspects and spend their own [Focus](../rules/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](../rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
 
 ## Paint the world
 

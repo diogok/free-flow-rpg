@@ -18,8 +18,8 @@ This is the base difficulty table.
 |--------|------|-------------|
 | 6 | Easy | Anyone with basic competence handles this, but things could go wrong |
 | **9** | **Standard** | **The default. Use this for most rolls.** |
-| 12 | Hard | Requires skill plus a focused Facet on top |
-| 15 | Legendary | Everything has to go right: skill, Facets, and luck |
+| 12 | Hard | Requires skill plus a focused Aspect on top |
+| 15 | Legendary | Everything has to go right: skill, Aspects, and luck |
 
 When in doubt, the difficulty is **9**.
 

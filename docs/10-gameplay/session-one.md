@@ -11,7 +11,7 @@
 
 ## Launching Play
 
-Session zero hands you a full table: characters with seven Facets, a world with three World Marks, sixteen skills, every player's pools full and open to the table. The character sheet is the whole reference: there is nothing left to explain before play begins.
+Session zero hands you a full table: characters with seven Aspects, a world with three World Marks, sixteen skills, every player's pools full and open to the table. The character sheet is the whole reference: there is nothing left to explain before play begins.
 
 Your job now is to start a scene and ask a question.
 
@@ -34,7 +34,7 @@ Then turn to the players:
 ### Tips for the Opening Scene
 
 - **Start with action or tension.** Don't open with "you're in a tavern." Open with "the tavern door splinters inward and three figures in iron masks step through."
-- **Touch at least two players' Facets in the first scene.** Offer Risks early. Let players see the Focus economy in motion.
+- **Touch at least two players' Aspects in the first scene.** Offer Risks early. Let players see the Focus economy in motion.
 - **Don't rush.** The first scene is where the game clicks. Let players explore their characters.
 - **If a player forgets a rule, restate it in a sentence.** The rules are simple enough to explain on the fly.
 
@@ -123,13 +123,13 @@ The blueprint above engineers the right scenes. This reference is what to say th
 **The first roll**: A player tries something uncertain.
 > "Roll 2D6 plus your relevant Skill. You're trying to beat a 9."
 
-**The first Focus**: A player rolls and wants to push the result, or a Facet is clearly relevant.
-> "Your Facet is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die: roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2: safe and precise. Your choice."
+**The first Focus**: A player rolls and wants to push the result, or a Aspect is clearly relevant.
+> "Your Aspect is relevant here. You can spend 1 Focus token to focus it. Before the roll, it adds an extra die: roll 3D6 instead of 2D6, bigger gamble. After the roll, it adds a flat +2: safe and precise. Your choice."
 
 **The first failure**: A player misses a roll.
 > "You fail. But you gain 1 Focus token, take a token. That failure just fueled your next big moment."
 
-**The first Risk**: A player's Facet creates a natural complication.
+**The first Risk**: A player's Aspect creates a natural complication.
 > "Your Trouble says you can't walk away from someone in need. That crying you hear from the alley? You hear it louder than anyone else. That's a Risk. Accept it and take 1 Focus token: you go in. Decline it and spend 1 Focus token: you push past the instinct. What do you do?"
 
 **The first hit**: A player takes harm.
@@ -163,23 +163,23 @@ Track which actions you've introduced during the first session. Don't force all 
 
 ## Common First-Session Questions
 
-**"Can I focus more than one Facet on the same roll?"**
+**"Can I focus more than one Aspect on the same roll?"**
 > Yes. Each costs 1 Focus token. You can mix before and after freely. Two Focuses before means rolling 4D6: high ceiling, but also higher critical failure chance.
 
 **"Can I focus my Power?"**
 > Yes. Powers are focusable. You can spend Focus to focus one for +1D6 or +2, on top of the Power's own Resource cost and effect. They stack.
 
 **"When do I get Focus back?"**
-> Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Facets): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
+> Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Aspects): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
 
-**"What are the blank Free Facet slots for?"**
-> When you discover something about your character during play (a signature item, a catchphrase, a secret), write it in a blank slot. It becomes a Facet immediately.
+**"What are the blank Free Aspect slots for?"**
+> When you discover something about your character during play (a signature item, a catchphrase, a secret), write it in a blank slot. It becomes a Aspect immediately.
 
 **"What happens when I run out of Focus?"**
-> You can't focus Facets, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
+> You can't focus Aspects, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> Health and Resources don't trickle back scene by scene; they come back at Downtime, a calm scene you frame on purpose to rest (a night at camp, the ride home), and at end of session. Between rests, the only recovery is an ally's healing Power, the right Facet, or a consumable, which can restore Health or clear a Condition mid-scene. Conditions otherwise clear through fiction. The Burden persists and clears only through dedicated treatment, a thread of its own.
+> Health and Resources don't trickle back scene by scene; they come back at Downtime, a calm scene you frame on purpose to rest (a night at camp, the ride home), and at end of session. Between rests, the only recovery is an ally's healing Power, the right Aspect, or a consumable, which can restore Health or clear a Condition mid-scene. Conditions otherwise clear through fiction. The Burden persists and clears only through dedicated treatment, a thread of its own.
 
 ---
 
@@ -188,7 +188,7 @@ Track which actions you've introduced during the first session. Don't force all 
 By the end of the first session, players should understand the core loop without having been lectured:
 
 - Roll dice, add skill, beat a number
-- Facets are always true and fuel the economy
+- Aspects are always true and fuel the economy
 - Failure is a resource, not just a setback
 - Risks are story offers, not penalties
 - Conditions are focusable: the named part of harm is fiction

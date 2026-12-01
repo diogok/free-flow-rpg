@@ -91,7 +91,7 @@ Not every piece of gear belongs here, though. Free Flow RPG handles gear in thre
 - **Signature gear** that's part of who you are is a **Aspect**, not a Power. *"My father's dented shield is the only thing I own."* Always true, invokable, compellabe, but no activated effect.
 - **Gear with an activated special effect** is a **Power.** Name, Resource cost, effect, and like any Power, focusable on top of its effect.
 
-Rule of thumb: if the gear just *is*, it's a Facet. If it *does* something on demand, it's a Power. If it's just the tool anyone in your Vocation would carry, it's fiction: leave it off the sheet.
+Rule of thumb: if the gear just *is*, it's a Aspect. If it *does* something on demand, it's a Power. If it's just the tool anyone in your Vocation would carry, it's fiction: leave it off the sheet.
 
 ## Starting Powers
 

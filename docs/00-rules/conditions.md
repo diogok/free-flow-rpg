@@ -2,13 +2,13 @@
 
 A **Condition** is a temporary, focusable phrase attached to a character. It's true right now, until the fiction clears it.
 
-Conditions sit between Facets and Marks on the scale of how long a focusable phrase sticks around:
+Conditions sit between Aspects and Marks on the scale of how long a focusable phrase sticks around:
 
-- **Facets**: always true. Permanent identity.
+- **Aspects**: always true. Permanent identity.
 - **Conditions**: true right now. Temporary character state.
 - **Marks**: true in the scene. On the table, not on a character.
 
-Mechanically a Condition behaves like a Facet that fades: focusable by anyone for +1D6 before or +2 after, pressable by the GM as a Risk, always true while it sits in play.
+Mechanically a Condition behaves like a Aspect that fades: focusable by anyone for +1D6 before or +2 after, pressable by the GM as a Risk, always true while it sits in play.
 
 ## Where They Come From
 
@@ -34,7 +34,7 @@ NPCs don't have a sheet, so their Conditions go on the table next to them, visua
 Through the fiction. The wound is bound, the fear fades, the rope is cut, the rest comes.
 
 - A **healing Power** can clear a Condition (or recover one Health, healer's choice). See [Healing](health.md#healing).
-- A **Facet + roll** can attempt to clear one if the Facet supports it.
+- A **Aspect + roll** can attempt to clear one if the Aspect supports it.
 - A **consumable** clears one without a roll.
 - The **scene ending** clears most light Conditions naturally: *Coughing* doesn't survive leaving the smoke.
 - **[Downtime](downtime.md)** clears lingering Conditions the scene didn't: the exhaustion lifts, the wound is bound, the fear settles.

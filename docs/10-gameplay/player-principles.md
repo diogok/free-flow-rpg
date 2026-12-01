@@ -4,11 +4,11 @@ The [GM Principles](gm-principles.md) are the lenses the GM holds. These are you
 
 ## Describe before you roll
 
-Say what your character *does* in the fiction before you reach for the dice. "I want to use Stealth" is a mechanic; "I press into the shadow of the colonnade and wait for the patrol to pass" is a scene. The second one tells everyone what's happening, and a vivid, specific description often shapes which [Skill](../rules/skills.md) applies, which [Facets](../rules/facets.md) come into play, and sometimes whether a roll is needed at all. The fiction comes first; the dice answer a question the fiction has already asked.
+Say what your character *does* in the fiction before you reach for the dice. "I want to use Stealth" is a mechanic; "I press into the shadow of the colonnade and wait for the patrol to pass" is a scene. The second one tells everyone what's happening, and a vivid, specific description often shapes which [Skill](../rules/skills.md) applies, which [Aspects](../rules/aspects.md) come into play, and sometimes whether a roll is needed at all. The fiction comes first; the dice answer a question the fiction has already asked.
 
 ## Use your head, not just your sheet
 
-Your sheet has a handful of Facets, sixteen skills, and two Powers. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
+Your sheet has a handful of Aspects, sixteen skills, and two Powers. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
 
 ## Give life to your character, but stay free
 
@@ -24,7 +24,7 @@ You are one of the bold ones. Take action, set goals, push toward them. There's 
 
 ## Take Risks, and bring your own
 
-[Risks](../rules/moves.md#accept-or-decline-a-risk) are the engine of the [Focus economy](../rules/tokens.md), and they run both ways. When the GM offers one (usually pointed at your [Trouble](../rules/facets.md) or another Facet), accepting it earns you Focus and bends the story somewhere interesting; declining costs Focus to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Facet would plausibly complicate the moment, say so and take the Risk yourself. A player who leans into their Trouble keeps their pool full and keeps the scene alive.
+[Risks](../rules/moves.md#accept-or-decline-a-risk) are the engine of the [Focus economy](../rules/tokens.md), and they run both ways. When the GM offers one (usually pointed at your [Trouble](../rules/aspects.md) or another Aspect), accepting it earns you Focus and bends the story somewhere interesting; declining costs Focus to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Aspect would plausibly complicate the moment, say so and take the Risk yourself. A player who leans into their Trouble keeps their pool full and keeps the scene alive.
 
 ## Spend Focus boldly
 

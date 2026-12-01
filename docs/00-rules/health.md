@@ -33,7 +33,7 @@ Health does not trickle back scene by scene. A lost Health stays lost until you 
 
 - **[Downtime](downtime.md)**: a calm scene framed on purpose. Recover Health to full.
 - **End of session**: the slate wipes and Health returns to 3 ([Growth](growth.md#end-of-session)).
-- **Mid-scene healing**: a [healing Power, a fitting Facet, or a consumable](#healing) can recover one Health any time the fiction allows.
+- **Mid-scene healing**: a [healing Power, a fitting Aspect, or a consumable](#healing) can recover one Health any time the fiction allows.
 
 This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough stretch with no chance to breathe leaves you drained and close to a Burden; reaching a safe beat brings you all the way back. The Burden trigger is the dramatic cliff, not the default outcome of a long session, so when the party earns a lull, give them [Downtime](downtime.md).
 
@@ -63,12 +63,12 @@ Healing is intentionally limited. Not everyone can heal, and you can never fully
 
 **A healing Power**: e.g. *Healing Touch (1 Mana): recover one Health or clear one Condition on an ally you can touch.* Automatic success. This is the healer role: a deliberate character build choice.
 
-**A justified Facet + roll**: If your Vocation or a Free Facet establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus token to focus the Facet, roll the relevant skill vs. difficulty. Success recovers one Health or clears one Condition.
+**A justified Aspect + roll**: If your Vocation or a Free Aspect establishes medical, therapeutic, or social ability ("Brilliant Field Medic," "Herbalist's Satchel," "The Voice of Reason"), you can attempt to heal. Spend 1 Focus token to focus the Aspect, roll the relevant skill vs. difficulty. Success recovers one Health or clears one Condition.
 
 **A consumable**: Potions, medkits, stims, a favor owed. Using one recovers one Health or clears a Condition without a roll or cost, but the item is used up.
 
 **Self-healing** is possible but significantly harder. The difficulty is **+3 higher** than it would be for an ally, and success creates a complication. Self-healing is a desperate act, not an efficient one.
 
-**All three paths need fictional support.** You can reach the ally. The Facet fits the moment. The item is at hand. Mid-scene healing under fire is fine when the fiction allows it; pinned in a burning room with no supplies, it isn't. The GM makes the call.
+**All three paths need fictional support.** You can reach the ally. The Aspect fits the moment. The item is at hand. Mid-scene healing under fire is fine when the fiction allows it; pinned in a burning room with no supplies, it isn't. The GM makes the call.
 
 These tools don't touch the Burden: it clears only through **dedicated treatment**, its own thread in the story (see [Downtime](downtime.md#the-burden-is-different)), not a rest or a session boundary.

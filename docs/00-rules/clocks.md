@@ -28,7 +28,7 @@ A clock ticks off the rolls you already make. You don't roll *the clock*: you ac
 - **A critical success** (any two 6s) ticks **2**, or fills the clock outright if the fiction is dramatic enough.
 - **[Succeed at a Cost](moves.md#succeed-at-a-cost)** still ticks 1 (you made progress) but the price lands too, often as a tick on a danger clock beside it.
 - **A critical failure** (any two 1s) can tick an opposing danger clock instead of yours.
-- A **decisive action** (the right [Power](powers.md), a perfectly fitting [Facet](facets.md), a clever angle) can tick more than one. That's the GM's call, and it's a fiction call, not a formula.
+- A **decisive action** (the right [Power](powers.md), a perfectly fitting [Aspect](aspects.md), a clever angle) can tick more than one. That's the GM's call, and it's a fiction call, not a formula.
 
 Bigger fictional swings move more segments. The point isn't to meter every roll the same; it's to make effort add up to something the table can watch approach.
 

@@ -43,7 +43,7 @@ When in doubt, cut to where the next question is.
 
 ## Sessions
 
-A **session** is one sitting at the table. When it ends, the slate wipes: Focus and Resources return to their starting values, Health recovers, and Conditions clear unless the fiction insists they carry over. See [End of Session](growth.md#end-of-session) for the full list, including the optional Facet rewrite.
+A **session** is one sitting at the table. When it ends, the slate wipes: Focus and Resources return to their starting values, Health recovers, and Conditions clear unless the fiction insists they carry over. See [End of Session](growth.md#end-of-session) for the full list, including the optional Aspect rewrite.
 
 Nothing hoards across the boundary. Spend what you have: tokens left on the table at session end are simply gone.
 
@@ -61,5 +61,5 @@ Three structural boundaries, plus one special scene you frame on purpose:
 |----------|--------------|
 | **Scene ends** | Light Conditions clear; stale Marks fade. No pools recover. |
 | **[Downtime](downtime.md)** *(a scene)* | Health to full; Resources refill (fiction permitting); Conditions clear. Not Focus, not the Burden. |
-| **Session ends** | Full reset: Focus, Resources, and Health to starting values. Conditions clear; one Facet may be rewritten. |
+| **Session ends** | Full reset: Focus, Resources, and Health to starting values. Conditions clear; one Aspect may be rewritten. |
 | **Arc ends** | Major Milestone: permanent growth. A treated Burden clears. |

@@ -65,9 +65,9 @@ Explain the core roll:
 >
 > "If you fail, something bad happens, but you also gain 1 Focus token, which is a resource you can spend later to push your luck or shape the story. We'll get to that."
 
-Then briefly introduce Facets:
+Then briefly introduce Aspects:
 
-> "A Facet is a short phrase that's always true about your character. We're about to start creating those. Everything else (the moves, the economy, the combat) you'll learn by playing. Let's build a world."
+> "A Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else (the moves, the economy, the combat) you'll learn by playing. Let's build a world."
 
 ### Tips
 
@@ -127,7 +127,7 @@ Prepare three index cards, sticky notes, or a shared space to write the World Ma
 
 #### What to Say
 
-> "Now we're going to build three facts about this world: things everyone knows. These are World Marks. Like character Facets, they're always true, and they'll come up during play. We're going to fill these in together."
+> "Now we're going to build three facts about this world: things everyone knows. These are World Marks. Like character Aspects, they're always true, and they'll come up during play. We're going to fill these in together."
 
 > "First: **A Place Everyone Knows.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest, somewhere that matters. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of. What comes to mind?"
 
@@ -156,15 +156,15 @@ Same process. Let the table talk, then capture the answer.
 
 ## Character Phase: The Characters
 
-**Goal**: Guide players through Facets one at a time. Everyone fills in the same Facet on their character sheet before moving to the next. By the end, each player has seven written Facets and two blank Free Facet slots.
+**Goal**: Guide players through Aspects one at a time. Everyone fills in the same Aspect on their character sheet before moving to the next. By the end, each player has seven written Aspects and two blank Free Aspect slots.
 
-This is the heart of session zero. The order is deliberate: each Facet builds on the last, and Party Tie comes near the end (after everyone has shared Trait, Vocation, Origin, World Tie, and Drive) so players have enough to connect to before Trouble.
+This is the heart of session zero. The order is deliberate: each Aspect builds on the last, and Party Tie comes near the end (after everyone has shared Trait, Vocation, Origin, World Tie, and Drive) so players have enough to connect to before Trouble.
 
 **Order**: Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble. This walks down the character sheet, identity first (Trait + Vocation + Origin), then connections (World Tie, Drive, Party Tie), then the hook (Trouble).
 
 ### Ground Rules
 
-> "I'm going to walk you through your Facets one at a time. I'll tell you what each one is, you'll write it on your character sheet, then read it aloud to the table. Everyone shares before we move on. This is how we learn about each other's characters."
+> "I'm going to walk you through your Aspects one at a time. I'll tell you what each one is, you'll write it on your character sheet, then read it aloud to the table. Everyone shares before we move on. This is how we learn about each other's characters."
 
 ### Trait
 
@@ -231,14 +231,14 @@ Move to the **Origin** line.
 
 #### What to Wait For
 
-Sharing Origins often sparks conversation. Players start connecting their backstories. Encourage it, but keep it brief, the other Facets will do more work soon.
+Sharing Origins often sparks conversation. Players start connecting their backstories. Encourage it, but keep it brief, the other Aspects will do more work soon.
 
 #### Tips
 
-- Your three identity Facets now read as a single phrase: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
+- Your three identity Aspects now read as a single phrase: "Stubborn Shield-Bearer of the Thornwall Marches." Point this out:
   > "Notice how Trait, Vocation, and Origin read together like a title. But each one is separate: each can be focused independently, and the GM can offer a Risk on each one separately."
-- This is a good moment to briefly reinforce what Facets do:
-  > "Remember: Facets are always true. If your Origin says you're from the Thornwall Marches, that's a fact: people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
+- This is a good moment to briefly reinforce what Aspects do:
+  > "Remember: Aspects are always true. If your Origin says you're from the Thornwall Marches, that's a fact: people from there recognize you, you know the terrain, you carry the accent. No cost, no roll. It's just true."
 
 ### World Tie
 
@@ -313,15 +313,15 @@ This is often the most fun step. Players laugh, point at each other, negotiate. 
 
 ### Trouble
 
-Move to the **Trouble** line. This is the last Facet of session zero, the two Free Facet slots stay blank for play.
+Move to the **Trouble** line. This is the last Aspect of session zero, the two Free Aspect slots stay blank for play.
 
 #### What to Say
 
-> "Now for Trouble. It's what keeps getting you into problems: the thing about you that makes life harder, and the game more interesting. It's also the last thing you'll write today, the two Free Facet slots fill during play."
+> "Now for Trouble. It's what keeps getting you into problems: the thing about you that makes life harder, and the game more interesting. It's also the last thing you'll write today, the two Free Aspect slots fill during play."
 >
 > "Examples: 'I never leave anyone behind, even when I should.' 'I'll take any bet.' 'The authorities want me dead.' 'I can't resist a mystery.'"
 >
-> "This is my favorite Facet as a GM. Your Trouble is a built-in story engine. I will offer Risks on it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or decline it and spend 1 Focus token. Either way, your Trouble makes the game better."
+> "This is my favorite Aspect as a GM. Your Trouble is a built-in story engine. I will offer Risks on it. When I do, you'll have a choice: accept the complication and gain 1 Focus token, or decline it and spend 1 Focus token. Either way, your Trouble makes the game better."
 
 #### What to Wait For
 
@@ -332,25 +332,25 @@ Some players write Trouble easily: they already know their character's flaw. Oth
 #### Tips
 
 - Good Troubles have a clear trigger. "I have a dark past" is hard to use. "I can't walk away from someone in need" fires every session.
-- Trouble is the only required emergent-side Facet at session zero. Emphasize this: the two Free Facet slots are intentionally blank.
+- Trouble is the only required emergent-side Aspect at session zero. Emphasize this: the two Free Aspect slots are intentionally blank.
 
 ### The Blank Slots
 
-Point out the two **Free Facet** lines on the character sheet.
+Point out the two **Free Aspect** lines on the character sheet.
 
 #### What to Say
 
-> "These last two Facet spots stay blank for now. These are your Free Facet slots. During play, when you discover something about your character (a signature item, a catchphrase, a secret, a reputation) you write it here and it's immediately a Facet."
+> "These last two Aspect spots stay blank for now. These are your Free Aspect slots. During play, when you discover something about your character (a signature item, a catchphrase, a secret, a reputation) you write it here and it's immediately a Aspect."
 >
-> "Don't worry about your character being 'incomplete.' Seven Facets is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
+> "Don't worry about your character being 'incomplete.' Seven Aspects is plenty to start. These blank slots are a feature, not a gap. You'll fill them when the fiction reveals them."
 
 #### Tips
 
-- Some players will want to fill these immediately. Gently redirect: "Save them. The best Free Facets are the ones you discover in play."
+- Some players will want to fill these immediately. Gently redirect: "Save them. The best Free Aspects are the ones you discover in play."
 
 ### Character Sheet Check
 
-At this point, each player's character sheet should have seven Facets written and two blank Free Facet slots:
+At this point, each player's character sheet should have seven Aspects written and two blank Free Aspect slots:
 
 ```
 IDENTITY:     [Trait]       [Vocation]      [Origin]
@@ -393,7 +393,7 @@ Once a player has assigned their numbers, have them write each skill and its rat
 #### Tips
 
 - Players sometimes want to put all their high skills in one area. That's a valid character choice, but warn them: "If all your high skills are Physical, you'll struggle in Mental and Social situations. That can be fun if you lean into it."
-- The +0 gaps are important for table dynamics. If nobody has high Social skills, social encounters will require creative Facet use and teamwork. That's a feature, not a problem.
+- The +0 gaps are important for table dynamics. If nobody has high Social skills, social encounters will require creative Aspect use and teamwork. That's a feature, not a problem.
 - Remind players: "This is your starting array. At milestones, you can increase a skill by +1. Your character will grow."
 
 ### Step 2: Write Powers
@@ -432,7 +432,7 @@ Players want to get Powers right, let them. This is the step worth lingering on.
 - Powers are focusable. Mention this:
   > "Your Powers are focusable, which means two things. One, the GM can offer a Risk on them: your 'Shield Wall' means you're so focused on defense that you might miss a flanker. Two, you can focus them like any focusable: spend 1 Focus token for +1D6 or +2, on top of the Power's own effect."
 - If a player is stuck, suggest they look at their Trait, Vocation, and skills. A Stubborn Shield-Bearer with Fight +3 might write *Bracing Stance (1 Stamina): +2 to resist being pushed or moved when feet are planted.* Powers should feel like extensions of who the character already is.
-- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills, don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Facet slot when it shows up in play, focusable and pressable, but no activated effect. Only gear with an activated special effect (a flaming sword, a warding shield, a featherfall cloak) goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Facet; if it *does* something on demand, it's a Power.
+- **Gear lives in three places.** Mundane gear (a sword, a lockpick set, a medkit) is covered by the character's Vocation and skills, don't write it as a Power. Signature gear that's part of *who they are* (*"My father's dented shield"*) belongs in a Free Aspect slot when it shows up in play, focusable and pressable, but no activated effect. Only gear with an activated special effect (a flaming sword, a warding shield, a featherfall cloak) goes in the Powers section. Rule of thumb: if the gear just *is*, it's a Aspect; if it *does* something on demand, it's a Power.
 - Don't let perfect be the enemy of good. Powers can be rewritten between sessions.
 
 ### Step 3: Take Tokens
@@ -441,7 +441,7 @@ Players want to get Powers right, let them. This is the step worth lingering on.
 
 > "On the Focus track on your sheet, bold the first 3 circles: that's your starting Focus. It resets to that number each session. Then take 2 tokens for each of your three Resource Tracks: 6 Resource tokens total. Keep them where everyone can see them."
 >
-> "Focus is your narrative fuel. You spend it to Focus your Facets: to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
+> "Focus is your narrative fuel. You spend it to Focus your Aspects: to push a roll higher, to declare a fact about the world, or to decline a Risk. You earn it by accepting Risks, taking Risks on your own, and by failing rolls."
 >
 > "Resources fuel your Powers. Each Power draws from a specific Resource Track: Mana, Stamina, or whatever your genre named them. They come back when you rest, at Downtime, not scene by scene, so spend with that in mind."
 >
@@ -461,7 +461,7 @@ POWERS:       [Power 1]     [Power 2]
 Focus: ooo (3 tokens)    Resources: oo oo oo (2 per track, 6 total)
 ```
 
-Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starting character.
+Seven Aspects, sixteen skills, two Powers, plus tokens. This is a complete starting character.
 
 ### Transition
 
@@ -478,7 +478,7 @@ Seven Facets, sixteen skills, two Powers, plus tokens. This is a complete starti
 | CATS | Safety, consent, expectations |
 | World: The Rules | Explain the core roll |
 | World: The World | Pick genre, name 16 skills, set tone, create 3 World Marks |
-| Character: The Characters | Guide 7 Facets one at a time, leave 2 blank Free Facet slots |
+| Character: The Characters | Guide 7 Aspects one at a time, leave 2 blank Free Aspect slots |
 | Character: The Powers | Assign skill array, write 2 Powers, name Resource Tracks, take tokens |
 
 When the table is ready to play, continue with **[Session One](session-one.md)**, it picks up at the opening scene and carries teaching through the rest of play.
@@ -491,11 +491,11 @@ When the table is ready to play, continue with **[Session One](session-one.md)**
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system, they just don't realize they learned it.
 
-**The blanks are a feature.** Two blank Free Facet slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Facets, sixteen skills, and two Powers is a full starting character. The blanks are room to grow.
+**The blanks are a feature.** Two blank Free Aspect slots and six untrained skills. New GMs sometimes worry the character feels incomplete. It isn't. Seven Aspects, sixteen skills, and two Powers is a full starting character. The blanks are room to grow.
 
 **Offer Risks early, offer Risks often.** The Focus economy depends on Risks (in other systems, the GM *compels* a tag). If you don't offer them, players run out of Focus and the game stalls. Offer one in the first scene. Offer one on a Trouble. Offer one on a Trait. Offer one on a Scene Mark. Every Risk is an offer: "Something interesting happens, and you get paid."
 
-**Listen during session zero.** When players share their Facets aloud, they're handing you plot hooks. A World Tie of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
+**Listen during session zero.** When players share their Aspects aloud, they're handing you plot hooks. A World Tie of "The Iron Covenant : Guilt" is an entire story arc. A Drive of "Find what's killing the farmlands" is your first adventure. Write it all down.
 
 **The Party Tie closes out the connection block.** By the time players write it, they've heard everyone's Trait, Vocation, Origin, World Tie, and Drive: enough raw material to form a specific connection rather than a generic one. ("Marcus : He reminds me of someone I failed.") Then Trouble lands and the sheet is done.
 
