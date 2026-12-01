@@ -2,10 +2,10 @@
 
 Characters get hurt. Free Flow RPG tracks that with two things:
 
-- **Health**: a pool of **3** that absorbs incoming hits. Fixed at 3 for every character; the drama lives in the gap between full and a Burden.
+- **Health**: a pool that absorbs incoming hits. Fixed for every character; the drama lives in the gap between full and a Burden.
 - **Burden**: one lasting, named wound that lands when Health runs out and another hit comes.
 
-When a hit lands, the fiction may also leave a [Condition](conditions.md) on the character: *Bleeding*, *Rattled*, *Doubted*. Conditions are an independent concept and can come from many sources beyond hits; Health drains regardless of whether a Condition gets written.
+When a hit lands, the fiction **may** also leave a [Condition](conditions.md) on the character: *Bleeding*, *Rattled*, *Doubted*. Conditions are an independent concept and can come from many sources beyond hits; Health drains regardless of whether a Condition gets written.
 
 > "Health," like Focus and Resources, is a metaphor. A doubt at a banquet drains it the same way a sword wound does: it's the character's capacity to stay in the scene, not literal hit points.
 
@@ -31,8 +31,8 @@ Health is purely defensive. You don't choose to spend it: it drains when hits la
 
 Health does not trickle back scene by scene. A lost Health stays lost until you reach a rest. Recovery happens at three moments:
 
-- **[Downtime](downtime.md)**: a calm scene framed on purpose. Recover Health to full.
-- **End of session**: the slate wipes and Health returns to 3 ([Growth](growth.md#end-of-session)).
+- **[Downtime](downtime.md)**: a calm scene framed on purpose. Recover one Health slot.
+- **End of session**: the slate wipes and Health returns to full ([Growth](growth.md#end-of-session)), if fiction allows it
 - **Mid-scene healing**: a [healing Power, a fitting Aspect, or a consumable](#healing) can recover one Health any time the fiction allows.
 
 This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough stretch with no chance to breathe leaves you drained and close to a Burden; reaching a safe beat brings you all the way back. The Burden trigger is the dramatic cliff, not the default outcome of a long session, so when the party earns a lull, give them [Downtime](downtime.md).

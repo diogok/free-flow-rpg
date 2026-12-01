@@ -23,9 +23,9 @@ Conditions are not paired with hits one-to-one. An Attack lands a hit (see [Heal
 
 ## Where to Write Them
 
-The sheet has **three Condition lines** as a scratchpad for the ones the player wants front-of-mind: long-running, mechanically important, or narratively heavy.
+The sheet has some **Condition lines** as a scratchpad for the ones the player wants front-of-mind: long-running, mechanically important, or narratively heavy.
 
-Lighter or briefer Conditions can go on an index card, a sticky note, or the shared notepad. The number of sheet lines is not a cap; a character can carry more than three Conditions at once if the fiction supports it.
+Lighter or briefer Conditions can go on an index card, a sticky note, or the shared notepad. The number of sheet lines is not a cap; a character can carry more Conditions at once if the fiction supports it.
 
 NPCs don't have a sheet, so their Conditions go on the table next to them, visually identical to a Mark, but attached to a character rather than the scene.
 

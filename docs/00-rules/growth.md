@@ -1,6 +1,6 @@
 # Character Growth
 
-## End of Session
+## Minor Milestone (End of Session)
 
 - Reset Focus tokens to your starting value.
 - Reset all Resource Tracks to their starting values.

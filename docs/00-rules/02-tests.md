@@ -31,13 +31,6 @@ Use static difficulty as the default. Use opposed rolls when both sides are acti
 
 **[Attack](moves.md#attack) and [Defend](moves.md#defend) are always opposed**: that's the whole structure of the pair. Whenever harm is on the line, both sides roll.
 
-## Failure earns focus
-
-Whenever you miss a roll, you gain **1 Focus token**. The more you push and fall short, the more you accumulate for the moments that truly matter.
-
-This plays into risk and reward, and encourages proactive plays and risk taking, as both results are interesting for the player.
-
-**Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus. Combat rolls happen too often. A losing defender already takes a hit, and a missed attacker already failed to land harm.
 
 ## Succeed at a cost
 
@@ -60,3 +53,13 @@ Criticals trigger when specific dice combinations appear, regardless of the tota
 More dice means more chances for pairs. Focusing is high risk, high reward: you're pushing harder, and the universe might push back.
 
 If both Criticals happen, the action is a Success but also has dire consequences.
+
+## Failure can earns focus
+
+This is an optional rule in case the players are being to scarse on Focus or to afraid to try harder tests.
+
+Whenever you miss a roll, you gain **1 Focus token**. The more you push and fall short, the more you accumulate for the moments that truly matter.
+
+This plays into risk and reward, and encourages proactive plays and risk taking, as both results are interesting for the player.
+
+**Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus. Combat rolls happen too often. A losing defender already takes a hit, and a missed attacker already failed to land harm.

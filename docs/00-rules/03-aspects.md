@@ -1,6 +1,6 @@
 # Aspects
 
-An Aspect (as taken directly from Fate) is a short phrase that is **always true** about a character, location or thing. Not sometimes true, not true when activated, always.
+An Aspect is a short phrase that is **always true** about a character, location or thing. Not sometimes true, not true when activated, always.
 
 If an Aspect says "Retractable mono-blades in both forearms," they are always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects grant narrative permission just by existing, even when not spending any points on them.
 

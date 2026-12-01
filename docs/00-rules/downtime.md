@@ -8,7 +8,7 @@ Recovery no longer trickles in scene by scene. Hits and spent Resources stay spe
 
 Downtime is a scene like any other. The GM cuts to it and frames where you are and what the rest looks like. What makes it Downtime is that nothing is pressing: there is time and safety to recover.
 
-The length is whatever the fiction needs: a single night, a long ride, a season of convalescence. Free Flow doesn't measure Downtime in hours; it measures it in story.
+The length is whatever the fiction needs: a single night, a long ride, a season of convalescence.
 
 Anyone can ask for Downtime ("can we hole up and patch up?"), but the GM frames it only when the fiction allows. A party still being hunted doesn't get to rest by declaring it.
 
@@ -26,20 +26,20 @@ Downtime does **not** clear the **Burden** (see below).
 
 ## What You Do in Downtime
 
-Downtime isn't only pools refilling. It's a scene, so the characters can act in it. Each character can take one meaningful beat, played out in fiction, not bought with tokens:
+Downtime isn't only pools refilling. It's a scene, so the characters can act in it. Each character can take meaningful action too:
 
 - Tend an ally: bind wounds, talk someone down, [heal](health.md#healing).
 - Mend or strain a [Tie](aspects.md): the conversation that's been waiting.
 - Prepare: gather information, train, ready gear for what's coming.
 - Work on a **Burden's treatment** (see below).
 
-Keep it light. Downtime is a breath, not a second economy: one telling beat per character is plenty.
+Keep it light. Downtime is a breath, not a second action phase.
 
-## Downtime Can Break
+## Interrupting Downtime
 
 Because Downtime is a scene, it can carry a stake or be interrupted. The camp is ambushed; the inn is raided; the safe house wasn't. If the rest breaks, it converts to a pressured scene and recovery doesn't complete. You keep only what the fiction granted before it went wrong. "Do we have time to rest here?" is a real question, and sometimes the answer is no.
 
-## The Burden Is Different
+## Handling Burden
 
 Downtime patches Health, Conditions, and Resources, the things a good rest fixes. It does **not** touch the [Burden](health.md#the-burden). A Burden is a lasting wound, and it clears only through **dedicated treatment**: its own thread in the story.
 
@@ -48,17 +48,3 @@ A *Broken Arm* needs a real healer and time to set. *Haunted* needs the ghost la
 If the table likes to see the distance, track the treatment as a [Clock](clocks.md): 4, 6, or 8 segments by how hard the cure is, ticked as the work advances. It's optional, a Burden can clear on the GM's read of the fiction just as well, but the clock makes "how close am I to mending?" visible to everyone.
 
 A Burden clears when its treatment is seen through: not on a schedule, and not for free at the end of an arc. A [Major Milestone](growth.md#major-milestone-end-of-arc) clears a Burden **only if its treatment was handled**; an untreated Burden carries forward.
-
-## Where Downtime Sits
-
-Recovery happens across these moments, weakest to strongest:
-
-| Moment | What comes back |
-|---|---|
-| **Mid-scene** | Only through [Healing](health.md#healing): a Power, a fitting Aspect, or a consumable. |
-| **Scene ends** | No pools. Light [Conditions](conditions.md) clear; stale [Marks](marks.md) fade. |
-| **Downtime** | Health full; Resources refill (fiction permitting); Conditions clear. Not Focus, not the Burden. |
-| **Session ends** | Full reset: Focus, Resources, Health to starting values; Conditions clear ([Growth](growth.md#end-of-session)). |
-| **Arc ends** | A [Major Milestone](growth.md#major-milestone-end-of-arc): permanent growth. A treated Burden clears. |
-
-Between the breath at a scene's end and the full reset when the table stops, Downtime is the recovery you reach for on purpose, inside the fiction.
