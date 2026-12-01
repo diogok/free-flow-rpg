@@ -31,7 +31,7 @@ Use static difficulty by default. Use opposed rolls only when both sides are act
 
 When a player misses a roll, the GM can offer success at a price: the character takes a hit, attracts attention, damages gear, or creates a complication. The player decides whether to accept the cost or take a clean failure.
 
-This allows the player to trade a complication for success. The GM should offer costs that introduce new narrative elements rather than simple mechanical penalties (e.g., "Your pack tears open" rather than "take a hit").
+Players can trade a complication for success. The GM should offer costs that introduce new narrative elements rather than simple mechanical penalties (e.g., "Your pack tears and spills" rather than "take a hit").
 
 A clean failure earns the same Focus payout as succeeding at a cost.
 

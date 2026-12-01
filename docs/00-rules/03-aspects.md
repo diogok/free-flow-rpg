@@ -8,7 +8,7 @@ Aspects define character identity, capabilities, and complications. The GM uses 
 
 ## Using Aspects
 
-Players can **focus** aspects for bonuses; GMs can **press** them to offer Risks.
+Players can **focus** an Aspect for a bonus; GMs can **press** them to offer Risks.
 
 - **Aspects:** Defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
 - **Conditions:** Temporary states ("Bleeding," "Rattled").
@@ -41,21 +41,21 @@ Every character has a set of Aspects. Each is independently focusable and pressa
 
 **Origin**: Where the character is from or what shaped them. "Of the Thornwall Marches." "From the Stacks."
 
-Combined, these four aspects create a character's descriptive title: *"Stubborn Shield-Bearer Orc of the Thornwall Marches."*
+Together, these four Aspects create a descriptive title: *"Stubborn Shield-Bearer Orc of the Thornwall Marches."*
 
-**World Tie**: A relationship with a person or faction. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt". This ties the character to this world.
+**World Tie**: A relationship with a person or faction. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt". This anchors the character to the world.
 
-**Party Tie**: A relationship with another player character. "Sable : I owe her my life and that terrifies me". It creates PC-to-PC connection and tension from the start.
+**Party Tie**: A relationship with another player character. "Sable : I owe her my life and that terrifies me". This establishes connection and tension between PCs from the start.
 
-**Drive/Goal**: The character's current objective. "Protect my village." "Reach the orbital station.". This is something the GM can pull the character forward into adventure.
+**Drive/Goal**: The character's current objective. "Protect my village." "Reach the orbital station.". The GM can use this to pull characters into the adventure.
 
-**Trouble**: A persistent flaw or complication. "I never leave anyone behind." "I'll take any bet.". This is a tool to take risks and gain Focus tokens.
+**Trouble**: A persistent flaw or complication. "I never leave anyone behind." "I'll take any bet.". Use this to take risks and earn Focus tokens.
 
 **Free Aspect** (×2): Any signature item, reputation, or secret. "My father's dented shield." "I've been hit by worse."
 
 ### Organic Development
 
-Not all Aspects must be filled at character creation. Aspects can be determined during play, similar to how characters are revealed in a series.
+Not all Aspects must be filled at character creation. Aspects can be determined during play, as characters are revealed through their actions.
 
 ## Other Aspects
 

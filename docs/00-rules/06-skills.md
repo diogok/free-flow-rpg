@@ -6,7 +6,7 @@ Every character has **sixteen skills**, organized into four sections of four ski
 
 Every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
 
-The split is to encourage balance on a mechanical level of each common type of interaction.
+The split ensures mechanical balance across the most common types of interaction.
 
 ## Skill sections
 
@@ -14,7 +14,7 @@ The four sections, **Physical**, **Mental**, **Social**, and **Special** (the mo
 
 Physical, Mental, and Social cover universal human capabilities: body, mind, and relationships. **Special** is the genre specialty: the skills that make this world different from ours. In a High Fantasy game, Special holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Special is the most genre-specific section, and the one that changes most between settings.
 
-The section tells you what kind of fiction the skill lives in. The skill tells you *how* your character does it: the specific training, technique, or experience they bring.
+The section defines the domain of the action, while the skill defines the character's specific training, technique, or experience.
 
 Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be a Fight Expert who fights with a blade, while the other is a Stealth Expert who scouts, picks locks, and vanishes. The section is the same, but the skills create distinct identities.
 
@@ -29,7 +29,7 @@ Two characters can both be "Physical" types but play completely differently. In 
 | Superhero | Power<br /> Agility<br /> Toughness<br /> Stealth | Detection<br /> Strategy<br /> Science<br /> Medicine | Presence<br /> Connection<br /> Reputation<br /> Insight | Origin<br /> Gadgets<br /> Mutation<br /> Psionics |
 | School of Magic | Mischief<br /> Athletics<br /> Brawl<br /> Stealth | Lore<br /> Perception<br /> Study<br /> Investigation | Charm<br /> Deception<br /> Reputation<br /> Empathy | Spellcraft<br /> Alchemy<br /> Familiar<br /> Ritual |
 
-These are suggestions, the group should decide on what actually matters for their characters. The table can mix, rename, or invent skills.
+These are suggestions; the group should decide which skills matter most for their story. The table can mix, rename, or invent skills.
 
 ## Which Skill Do I Roll?
 
@@ -55,7 +55,7 @@ When you start with Fight at +3 (Expert), you can choose to write "Fight: Expert
 
 ## Starting ratings
 
-At character creation, you distribute this array across your sixteen skills, one number to each. No restrictions on which area gets what; you build the character you want.
+At character creation, you distribute this array across your sixteen skills, one number to each. Distribute them freely to build the character you want.
 
 This gives you a clear shape: **one peak skill** (Expert +3), **three strong skills** (Practiced +2), **six baseline skills** (Novice +1), and **six untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
 

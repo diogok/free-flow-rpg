@@ -1,12 +1,12 @@
 # Moves
 
-Usually during play, players can declare what characters are doing and how they are approaching each situation. A lot of times things just happen, characters talk, move and do things without issue. 
+Usually during play, players can declare what characters are doing and how they are approaching each situation. Often, characters simply talk, move, and act without needing a rule. 
 
 Sometimes, rules and tests are required, in those cases *Moves* help you classify those types of actions.
 
 Moves are the verbs of Free Flow RPG, the things you can do at the table.
 
-They're listed from the player's point of view and split in two: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
+Moves are written from the player's perspective and divided into two categories: **Actions** (when you decide what your character does) and **Reactions** (when you respond to something landing on you).
 
 There are **six Actions** and **six Reactions**.
 
@@ -76,7 +76,7 @@ The GM can veto a risk that doesn't actually make things harder. "I take a risk 
 
 Activate one of your Powers. This costs **1 Resource token** from the track specified on the Power. The effect is whatever the Power says: *"+2 to Fight when defending an ally"*, *"set up a Pinned Down Mark"*, *"use Arcane instead of Perception when sensing enchantments"*.
 
-Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies do not exchange**: Focus cannot pay for a Power, and Resources can't pay for Declines or Declarations. If a Power's track is empty, the Power cannot fire.
+Using a Power draws from your Resource Tracks, which are separate from Focus. Your Focus fuels your narrative actions (focusing Aspects, declaring, declining risks); your Resources fuel your specialized abilities. **The two economies are separate**: Focus tokens cannot pay for a Power, and Resource tokens cannot be used for Declines or Declarations. If a Power's track is empty, the Power cannot fire.
 
 **Action or Reaction: depends on the Power.** A Power's effect can describe something you initiate (*"roar a challenge to set up a Shaken Mark"*) or something that responds to a moment (*"redirect a hit from an adjacent ally to me"*). Use a Power is listed under Actions because that's its most common shape, but a reactive Power fires as a Reaction without costing your turn. Read the Power's effect: that's when it goes off.
 
@@ -112,7 +112,7 @@ See [Health](health.md) for how to absorb the hits.
 
 When you miss a roll, the GM may offer you success with a price: take a hit, attract attention, damage your gear, create a complication. You decide whether to accept the cost or take the clean failure.
 
-This is a narrative decision. You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
+You got what you wanted, but something went wrong along the way. The lockpick snaps but the door opens. The spell works but the backlash burns you. The lie lands but someone noticed.
 
 You can refuse and accept the failure cleanly. The choice is yours.
 
