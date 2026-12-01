@@ -2,9 +2,9 @@
 
 A **clock** is a circle divided into segments, drawn where everyone can see it, that fills up as a situation advances. It answers one question (*how close are we?*) and answers it out loud, in front of the whole table.
 
-Most questions in Free Flow settle in a single [roll](00-rules/02-tests.md): you pick the lock or you don't. A clock is for the ones that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
+Most questions in Free Flow settle in a single [roll](00-rules/02-tests.md): you pick the lock or you don't. A clock is for those that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
 
-Clocks are optional. The game runs fine on rolls alone; reach for a clock only when "how close?" is a question the table keeps asking.
+Clocks are optional. The game runs fine on rolls alone; use a clock only when the table repeatedly asks "how close?"
 
 ## How a Clock Works
 
@@ -30,7 +30,7 @@ A clock ticks off the rolls you already make. You don't roll *the clock*: you ac
 - **A critical failure** (both dice showing 1) can tick an opposing danger clock instead of yours.
 - A **decisive action** (right [Power](07-powers.md), a perfectly fitting [Aspect](03-aspects.md), a clever angle) can tick more than one. That's the GM's call, and it's a fiction call, not a formula.
 
-Bigger fictional swings move more segments. The point isn't to meter every roll the same; it's to make effort add up to something the table can watch approach.
+Bigger fictional swings move more segments. The goal is not to meter every roll identically, but to make effort accumulate into a visible progression.
 
 ## Progress and Danger
 

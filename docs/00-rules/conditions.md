@@ -2,7 +2,7 @@
 
 A **Condition** is a temporary, focusable phrase attached to a character. It's true right now, until the fiction clears it.
 
-Conditions sit between Aspects and Marks on the scale of how long a focusable phrase sticks around:
+Conditions fall between Aspects and Marks in terms of duration:
 
 - **Aspects**: always true. Permanent identity.
 - **Conditions**: true right now. Temporary character state.
@@ -25,7 +25,7 @@ Conditions are not paired with hits one-to-one. An Attack lands a hit (see [Heal
 
 The sheet has some **Condition lines** as a scratchpad for the ones the player wants front-of-mind: long-running, mechanically important, or narratively heavy.
 
-Lighter or briefer Conditions can go on an index card, a sticky note, or the shared notepad. The number of sheet lines is not a cap; a character can carry more Conditions at once if the fiction supports it.
+Lighter or briefer Conditions can go on an index card, a sticky note, or the shared notepad. The number of lines on the sheet is not a limit; characters can carry as many Conditions as the fiction supports.
 
 NPCs don't have a sheet, so their Conditions go on the table next to them, visually identical to a Mark, but attached to a character rather than the scene.
 

@@ -35,7 +35,7 @@ Health does not trickle back scene by scene. A lost Health stays lost until you 
 - **End of session**: the slate wipes and Health returns to full ([Growth](growth.md#end-of-session)), if fiction allows it
 - **Mid-scene healing**: a [healing Power, a fitting Aspect, or a consumable](#healing) can recover one Health any time the fiction allows.
 
-This means damage accumulates across pressed scenes and clears when the fiction lets you rest. A rough stretch with no chance to breathe leaves you drained and close to a Burden; reaching a safe beat brings you all the way back. The Burden trigger is the dramatic cliff, not the default outcome of a long session, so when the party earns a lull, give them [Downtime](downtime.md).
+Damage accumulates across pressed scenes and clears when the fiction allows a rest. A rough stretch with no chance to breathe leaves you drained and close to a Burden; reaching a safe beat brings you all the way back. The Burden trigger is the dramatic cliff, not the default outcome of a long session; when the party earns a lull, grant them [Downtime](downtime.md).
 
 ## The Burden
 

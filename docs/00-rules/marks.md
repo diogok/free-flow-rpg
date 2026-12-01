@@ -4,13 +4,13 @@ A **Mark** is a temporary, focusable phrase created during play.
 
 It represents something in the scene that didn't exist a moment ago: a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
 
-Marks define what you create in the moment.
+Marks track immediate creations.
 
 ## How Marks Work
 
 - Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
 - Written down where everyone can see them: a shared notepad, index card, or whiteboard.
-- **When a Mark is created, place one Focus token on it.** This token is free to use: whoever focuses the Mark first takes it at no cost. After that, focusing the Mark costs 1 Focus token as normal.
+- **When a Mark is created, place one Focus token on it.** This token is free: the first person to focus the Mark does so at no cost. After that, focusing the Mark costs 1 Focus token as normal.
 - **Anyone can focus a Mark:** not just the person who created it. Enemies can focus your Marks against you, too.
 - Marks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Mark is gone.
 

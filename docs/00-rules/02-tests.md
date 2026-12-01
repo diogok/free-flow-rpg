@@ -47,7 +47,7 @@ If both Criticals happen (in opposed rolls), the action is a Success but carries
 
 ## Failure earns Focus
 
-Optional rule to increase Focus availability and encourage risk-taking.
+Optional rule to increase Focus availability and reward risk-taking.
 
 Whenever a player misses a roll, they gain **1 Focus token**. This rewards proactive play by ensuring failure remains beneficial.
 

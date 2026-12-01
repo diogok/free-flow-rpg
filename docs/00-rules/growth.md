@@ -18,7 +18,7 @@ When the table completes a significant story arc (the mystery is solved, the que
 - Choose one: **new Power** (max 5) OR **+1 to a skill** (max +6).
 - Clear the Burden **if its [treatment](downtime.md#the-burden-is-different) was seen through**. An untreated Burden carries forward; the Milestone is the payoff of the treatment, not a free wipe.
 
-The first choice is the axis of character growth: narrative reach (Focus) or specialist depth (Resources). Health doesn't grow: every character lives in the same three-Health pressure zone, where each hit matters.
+The first choice defines the axis of character growth: narrative reach (Focus) or specialist depth (Resources). Health doesn't grow: every character lives in the same three-Health pressure zone, where each hit matters.
 
 ## Advanced Powers
 
