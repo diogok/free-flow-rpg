@@ -1,4 +1,4 @@
-# Clocks
+# Clocks and Pacing
 
 A **clock** is a circle divided into segments, drawn where everyone can see it, that fills up as a situation advances. It answers one question (*how close are we?*) and answers it out loud, in front of the whole table.
 

@@ -1,92 +1,42 @@
 site_name: Free Flow RPG
-site_description: "2D6 · Fiction First: A genre-agnostic tabletop RPG"
+site_description: "A generic tabletop RPG"
 copyright: >
   Free Flow RPG © 2026 by Diogo Souza da Silva,
   licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 
 theme:
   name: material
-  palette:
-    - scheme: default
-      primary: teal
-      accent: deep orange
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - scheme: slate
-      primary: teal
-      accent: deep orange
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
-  font:
-    text: DM Sans
-    code: DM Mono
   features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.expand
-    - navigation.indexes
-    - navigation.top
     - search.suggest
     - search.highlight
     - content.tabs.link
 
 plugins:
-  - i18n:
-      docs_structure: suffix
-      languages:
-        - locale: en
-          default: true
-          name: English
-          build: true
-        - locale: pt
-          name: Português
-          build: true
   - search
 
-markdown_extensions:
-  - tables
-  - admonition
-  - pymdownx.details
-  - pymdownx.superfences
-  - attr_list
-  - def_list
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - toc:
-      permalink: true
-
 nav:
-  - Home: index.md
-  - Rules:
-    - Rolls: rules/the-roll.md
-    - Focus: rules/tags.md
-    - Facets: rules/facets.md
-    - Moves: rules/moves.md
-    - Tokens: rules/tokens.md
-    - Skills: rules/skills.md
-    - Powers: rules/powers.md
-    - Marks: rules/marks.md
-    - Conditions: rules/conditions.md
-    - Health: rules/health.md
-    - Scenes: rules/scenes.md
-    - Clocks: rules/clocks.md
-    - Downtime: rules/downtime.md
-    - Combat: rules/combat.md
-    - NPCs: rules/npcs.md
-    - Growth: rules/growth.md
-  - Gameplay:
-    - Glossary: reference/glossary.md
-    - Session Zero: gameplay/session-zero.md
-    - Session One: gameplay/session-one.md
-    - Safety & Consent: gameplay/safety.md
-    - Player Principles: gameplay/player-principles.md
-    - GM Principles: gameplay/gm-principles.md
-    - Running the Game: gameplay/running-the-game.md
-    - Example of Play: gameplay/example-play.md
-    - Genres: reference/genres.md
-    - Power Catalog: reference/power-catalog.md
-  - Design:
-    - Core Spec: design/core-spec.md
-  - Assets: assets.md
+  - The Game:
+    - Introduction: index.md
+    - Base rules:
+      - Rolls: 00-rules/02-tests.md
+      - Aspects: 00-rules/03-aspects.md
+      - Moves: 00-rules/04-moves.md
+      - Resources: 00-rules/05-resources.md
+      - Skills: 00-rules/06-skills.md
+      - Powers: 00-rules/07-powers.md
+      - Marks: 00-rules/marks.md
+      - Conditions: 00-rules/conditions.md
+      - Health: 00-rules/health.md
+      - Scenes: 00-rules/scenes.md
+      - Clocks: 00-rules/clocks.md
+      - Downtime: 00-rules/downtime.md
+      - Combat: 00-rules/combat.md
+      - Enimies: 00-rules/npcs.md
+      - Growth: 00-rules/growth.md
+    - Running the game:
+      - GM Principles: 10-gameplay/gm-principles.md
+      - Player Principles: 10-gameplay/player-principles.md
+      - Safety & Consent: 10-gameplay/safety.md
+      - Session Zero: 10-gameplay/session-zero.md
+      - Session One: 10-gameplay/session-one.md
+      - Example of Play: 10-gameplay/example-play.md
