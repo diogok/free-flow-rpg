@@ -2,14 +2,16 @@
 
 NPCs come in six types, scaled by complexity and threat level.
 
-| Type | Aspects | Skills | Health | Power | Focus | Notes |
-|------|--------|--------|--------|-----|-----|-------|
+| Type | Aspects | Skills | Health | Powers | Focus | Notes |
+|------|--------|--------|--------|--------|-------|-------|
 | **Mook** | 1 | +2 | 1 → Down | 0 | 0 | Group into Mobs |
 | **Hitter** | 2 | +4/+2 | 2 → Down | 1 | 1 | 1 Power |
 | **Tank** | 2 | +4/+2 | 3 + Burden | 1 | 1 | Gets a Burden slot |
 | **Talker** | 3 | +4/+3 | 2 → Down | 1 | 2 | Aspect-heavy |
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players-1 actions (min 1)** |
+
+The **Powers** column is an approximate count of distinct abilities an NPC has at its disposal. There are no strict rules governing how these work: pick the number, write something thematic, and let the fiction decide when it matters. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 

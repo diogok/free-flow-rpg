@@ -12,7 +12,7 @@ Everything below is how you keep them.
 
 ## Lead with the fiction
 
-Everything starts from what's true in the story. [Aspects](../rules/aspects.md), [Marks](../rules/marks.md), [Conditions](../rules/conditions.md), and [Burdens](../rules/health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
+Everything starts from what's true in the story. [Aspects](00-rules/03-aspects.md), [Marks](00-rules/marks.md), [Conditions](00-rules/conditions.md), and [Burdens](00-rules/health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
 
 ## Cut to the question
 
@@ -24,15 +24,15 @@ If success is certain, say yes. If failure is certain, say no. The dice are for 
 
 ## Offer Risks constantly
 
-The [Focus economy](../rules/tokens.md) only breathes if [Risks](../rules/moves.md#accept-or-decline-a-risk) flow. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk isn't a punishment, it's a fork with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
+The [Focus economy](00-rules/05-resources.md) only breathes if [Risks](00-rules/04-moves.md#accept-or-decline-a-risk) flow. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk isn't a punishment, it's a fork with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
 
 ## Telegraph before it bites
 
-Name the danger before it lands. Write the [Scene Mark](../rules/marks.md#scene-marks) (*Narrow Catwalks*, *The Floor Is Giving Way*) and let a threat **build** where the table can see it, often as a danger [Clock](../rules/clocks.md), rather than dropping out of nowhere. A consequence the players saw coming and walked into anyway is fair; one that ambushes them isn't.
+Name the danger before it lands. Write the [Scene Mark](00-rules/marks.md#scene-marks) (*Narrow Catwalks*, *The Floor Is Giving Way*) and let a threat **build** where the table can see it, often as a danger [Clock](00-rules/clocks.md), rather than dropping out of nowhere. A consequence the players saw coming and walked into anyway is fair; one that ambushes them isn't.
 
 ## A miss moves the story
 
-A failed roll is never a dead stop. Offer [Succeed at a Cost](../rules/moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger clock. The cautious player who never fails stays dry on Focus; the bold one who pushes and falls short stays flush. Reward the push.
+A failed roll is never a dead stop. Offer [Succeed at a Cost](00-rules/04-moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger clock. The cautious player who never fails stays dry on Focus; the bold one who pushes and falls short stays flush. Reward the push.
 
 ## Aim at what they wrote
 
@@ -44,7 +44,7 @@ Everyone at the table should get to shine. Track who's been driving the scene an
 
 ## Play the world honestly
 
-NPCs act from their own Aspects and spend their own [Focus](../rules/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](../rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
+NPCs act from their own Aspects and spend their own [Focus](00-rules/npcs.md). Factions and dangers move whether or not the players are watching; advance them on [Clocks](00-rules/clocks.md) between scenes. The world isn't a backdrop that waits; it's a set of pressures with their own momentum.
 
 ## Paint the world
 
@@ -56,7 +56,7 @@ Don't script the ending. Set the situation in motion, ask questions, and build o
 
 ## Keep the state on the table
 
-Every pool (Focus, Resources, [Health](../rules/health.md), your own GM pool, every Mark and Clock) stays open and readable to the whole group. The give-and-take of the economy only works through what everyone can see. Hidden pools mute the game.
+Every pool (Focus, Resources, [Health](00-rules/health.md), your own GM pool, every Mark and Clock) stays open and readable to the whole group. The give-and-take of the economy only works through what everyone can see. Hidden pools mute the game.
 
 ## Know your table
 
@@ -64,4 +64,4 @@ Being a fan of the characters starts with knowing what their players enjoy. Not 
 
 ## The Burden is a cliff, not a toll
 
-A [Burden](../rules/health.md#the-burden) is the dramatic edge a character falls to; not the price of a long session. When the party earns a lull, give them the [Downtime](../rules/downtime.md) to use it. How often you grant rest is the dial that tunes the whole game's pressure: withhold it and the tension climbs toward Burdens; offer it and the game softens. Turn that dial on purpose, and know which way you're turning it.
+A [Burden](00-rules/health.md#the-burden) is the dramatic edge a character falls to; not the price of a long session. When the party earns a lull, give them the [Downtime](00-rules/downtime.md) to use it. How often you grant rest is the dial that tunes the whole game's pressure: withhold it and the tension climbs toward Burdens; offer it and the game softens. Turn that dial on purpose, and know which way you're turning it.

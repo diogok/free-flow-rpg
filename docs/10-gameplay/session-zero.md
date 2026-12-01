@@ -45,7 +45,7 @@ Before you start the Phases, take a moment for a brief safety and consent check.
 
 > "Is there anything anyone would like to keep off the table? Any themes, situations, or content that would make the game less fun for you? There are no wrong answers here. If something comes up during play that isn't working for you, say so, we'll adjust."
 
-Give everyone a moment to speak. CATS is the quick version; for the consent checklist (green/yellow/red), the X-Card, Lines and Veils, the script-change levers, and the after-game debrief, see [Safety & Consent](safety.md), and introduce whichever tools your group wants now. Then move on.
+Give everyone a moment to speak. CATS is the quick version; for the consent checklist (green/yellow/red), the X-Card, Lines and Veils, the script-change levers, and the after-game debrief, see [Safety & Consent](10-gameplay/safety.md), and introduce whichever tools your group wants now. Then move on.
 
 ---
 
@@ -67,7 +67,7 @@ Explain the core roll:
 
 Then briefly introduce Aspects:
 
-> "A Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else (the moves, the economy, the combat) you'll learn by playing. Let's build a world."
+> "An Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else (the moves, the economy, the combat) you'll learn by playing. Let's build a world."
 
 ### Tips
 
@@ -481,13 +481,13 @@ Seven Aspects, sixteen skills, two Powers, plus tokens. This is a complete start
 | Character: The Characters | Guide 7 Aspects one at a time, leave 2 blank Free Aspect slots |
 | Character: The Powers | Assign skill array, write 2 Powers, name Resource Tracks, take tokens |
 
-When the table is ready to play, continue with **[Session One](session-one.md)**, it picks up at the opening scene and carries teaching through the rest of play.
+When the table is ready to play, continue with **[Session One](10-gameplay/session-one.md)**, it picks up at the opening scene and carries teaching through the rest of play.
 
 ---
 
 ## Final Notes for the GM
 
-**Read [Session One](session-one.md) before your first game.** It picks up where session zero ends: launching the opening scene, a scene-by-scene blueprint for teaching the remaining rules through play, and read-aloud scripts for the first time each rule surfaces.
+**Read [Session One](10-gameplay/session-one.md) before your first game.** It picks up where session zero ends: launching the opening scene, a scene-by-scene blueprint for teaching the remaining rules through play, and read-aloud scripts for the first time each rule surfaces.
 
 **Trust the process.** The guided sequence is designed so the rules teach themselves. Introduce one concept at a time, let the player fill it in, move on. By the end, they know the system, they just don't realize they learned it.
 

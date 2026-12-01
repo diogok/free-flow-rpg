@@ -41,7 +41,7 @@ You try to land a hit on someone: a sword strike, a cutting insult, a lie that w
 
 If you win, the target takes a **hit**: they lose one Health. When the fiction calls for something nameable ("Bleeding," "Rattled," "Doubted"), also write a [Condition](conditions.md). If you lose, nothing lands.
 
-Criticals still fire on Attack rolls. Two 6s on an attack is a dramatic extra consequence: a second hit, a Condition, a Mark, a weapon effect. Two 1s is the attack going dramatically wrong.
+Criticals still fire on Attack rolls. Both dice showing 6 on an attack is a dramatic extra consequence: a second hit, a Condition, a Mark, a weapon effect. Both dice showing 1 is the attack going dramatically wrong.
 
 ### Set Up
 

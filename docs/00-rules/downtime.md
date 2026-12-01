@@ -16,7 +16,7 @@ Anyone can ask for Downtime ("can we hole up and patch up?"), but the GM frames 
 
 When you take Downtime and the rest holds:
 
-- **Health: full.** Every lost Health comes back. You walk out of Downtime at 3.
+- **Health: one slot.** Downtime recovers one Health slot by default (e.g., 1/3 → 2/3). Additional recovery requires dedicated treatment, a healing Power on a willing ally, or a consumable.
 - **Resources: refill, fiction permitting.** Refill your tracks, but each one only as far as the rest supports it. Meditation restores Mana; a meal and sleep restore Stamina; a resupply restores Ammo. A track the fiction can't refill here stays where it is: no ammunition in the deep wilds means your Ammo waits for a town.
 - **Conditions: clear.** Lingering [Conditions](conditions.md) resolve in the rest: the wound is bound, the fear settles, the exhaustion lifts. Conditions with their own narrative weight (*Cursed*, *Infected*) still need their own resolution; Downtime doesn't dispel a curse.
 

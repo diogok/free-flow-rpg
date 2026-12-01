@@ -54,9 +54,9 @@ More dice means more chances for pairs. Focusing is high risk, high reward: you'
 
 If both Criticals happen, the action is a Success but also has dire consequences.
 
-## Failure can earns focus
+## Failure earns focus
 
-This is an optional rule in case the players are being to scarse on Focus or to afraid to try harder tests.
+This is an optional rule in case the players are being too scarce on Focus or too afraid to try harder tests.
 
 Whenever you miss a roll, you gain **1 Focus token**. The more you push and fall short, the more you accumulate for the moments that truly matter.
 

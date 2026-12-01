@@ -28,7 +28,7 @@ Marks you create can be focused by **anyone**. When you Set Up a "Pinned Down" M
 
 Every [Attack](moves.md#attack) is answered by a [Defend](moves.md#defend). Both sides roll 2D6 + Skill; higher total wins, ties go to the defender. This applies symmetrically: PCs attacking NPCs, NPCs attacking PCs, PCs attacking PCs.
 
-Missing an Attack or a Defend does not grant Focus, see [Failure Earns Focus](the-roll.md#failure-earns-focus) for the exception. The hit landing (or not) is the whole payoff.
+Missing an Attack or a Defend does not grant Focus, see [Failure earns focus](00-rules/02-tests.md#failure-can-earns-focus) for the exception. The hit landing (or not) is the whole payoff.
 
 Any action whose intent is to deal harm is an Attack, regardless of area (Physical, Mental, Social, or Special). A sword strike, a cutting insult, a lie that wounds, a spell that burns: all Attacks, all answered by a Defend in the matching fiction.
 

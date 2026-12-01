@@ -2,7 +2,7 @@
 
 A **clock** is a circle divided into segments, drawn where everyone can see it, that fills up as a situation advances. It answers one question (*how close are we?*) and answers it out loud, in front of the whole table.
 
-Most questions in Free Flow settle in a single [roll](the-roll.md): you pick the lock or you don't. A clock is for the ones that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
+Most questions in Free Flow settle in a single [roll](00-rules/02-tests.md): you pick the lock or you don't. A clock is for the ones that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
 
 Clocks are optional. The game runs fine on rolls alone; reach for a clock only when "how close?" is a question the table keeps asking.
 
@@ -25,10 +25,10 @@ When the last segment fills, the thing happens. The vault opens. The alarm goes 
 A clock ticks off the rolls you already make. You don't roll *the clock*: you act in the fiction, and the result moves it:
 
 - **A clean success** ticks **1 segment**.
-- **A critical success** (any two 6s) ticks **2**, or fills the clock outright if the fiction is dramatic enough.
+- **A critical success** (both dice showing 6) ticks **2**, or fills the clock outright if the fiction is dramatic enough.
 - **[Succeed at a Cost](moves.md#succeed-at-a-cost)** still ticks 1 (you made progress) but the price lands too, often as a tick on a danger clock beside it.
-- **A critical failure** (any two 1s) can tick an opposing danger clock instead of yours.
-- A **decisive action** (the right [Power](powers.md), a perfectly fitting [Aspect](aspects.md), a clever angle) can tick more than one. That's the GM's call, and it's a fiction call, not a formula.
+- **A critical failure** (both dice showing 1) can tick an opposing danger clock instead of yours.
+- A **decisive action** (right [Power](07-powers.md), a perfectly fitting [Aspect](03-aspects.md), a clever angle) can tick more than one. That's the GM's call, and it's a fiction call, not a formula.
 
 Bigger fictional swings move more segments. The point isn't to meter every roll the same; it's to make effort add up to something the table can watch approach.
 
