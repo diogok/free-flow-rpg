@@ -1,73 +1,64 @@
 # Aspects
 
-An Aspect is a short phrase that is **always true** about a character, location or thing. Not sometimes true, not true when activated, always.
+An Aspect is a short phrase that is **always true** about a character, location, or thing. They are persistent truths.
 
-If an Aspect says "Retractable mono-blades in both forearms," they are always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects grant narrative permission just by existing, even when not spending any points on them.
+If an Aspect says "Retractable mono-blades in both forearms," the character is always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects provide narrative justification without requiring resources.
 
-Aspects are the heart of Free Flow RPG. They define who your character is, what they can do, and what gets them into trouble.
+Aspects define character identity, capabilities, and complications. The GM uses them to create complications, and players can leverage them in the fiction.
 
-These are also the things the GM uses to create complications, and the things other players can leverage in the fiction.
+## Using Aspects
 
-## What to do with Aspects
+Players can **focus** aspects for bonuses; GMs can **press** them to offer Risks.
 
-Most things written on the table can be **focused** (channeled by a player into a roll) or **pressed** (activated by the GM against the player to offer a Risk).
-
-- **Aspects:** Your character defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
-- **Conditions:** Temporary named states afflicting you ("Bleeding," "Rattled," "Doubted"). Three lines on your sheet.
-- **Burden:** A lasting wound that persists between sessions ("Broken Ribs," "Known Liar").
+- **Aspects:** Defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
+- **Conditions:** Temporary states ("Bleeding," "Rattled").
+- **Burden:** Lasting wounds ("Broken Ribs," "Known Liar").
 - **Marks:** Temporary phrases created during play ("Pinned Down," "High Ground").
-- **World Marks:** Setting elements created during session zero ("The Blight Is Spreading").
-- **Scene Marks:** Environmental details set at the start of a scene ("Moonless Night," "Narrow Catwalks").
+- **World Marks:** Setting elements ("The Blight Is Spreading").
+- **Scene Marks:** Environmental details ("Moonless Night," "Narrow Catwalks").
 
-All focusable elements are **always true:** if it's written down and in play, it's part of the fiction.
+All focusable elements are **always true**.
 
-### How You Use Them
+### Mechanics
 
-**[Focus](moves.md#focus):** Spend 1 Focus token to channel one Aspect into a roll to get a bonus. There must be a justification why this Aspect would help you in that roll.
+**[Focus](moves.md#focus):** Spend 1 Focus token to add a bonus to a roll. There must be a justification for why the Aspect helps.
 
-**[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk):** The GM Presses one of your Aspects to offer a complication. Accept it to gain 1 Focus token or decline it by spending 1 Focus token. This is one of the main ways to recover Focus during the game.
+**[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk):** The GM Presses an Aspect to offer a complication. Accept it to gain 1 Focus token, or decline it by spending 1 Focus token.
 
-**[Take a Risk](moves.md#take-a-risk):** You volunteer a complication tied to one of your own Aspects and gain 1 Focus token. A player-initiated complication. This is another way to recover Focus during the game.
+**[Take a Risk](moves.md#take-a-risk):** A player volunteers a complication tied to their own Aspect and gains 1 Focus token.
 
+See also [moves](/00-rules/moves).
 
-See also: [moves](/00-rules/moves).
+## Character Aspects
 
-## Character Aspect
+Every character has a set of Aspects. Each is independently focusable and pressable. The exact list may vary by setting, but common elements include:
 
-Every character has some Aspect. Each one is independently focusable and pressable.
+**Trait**: An adjective defining personality or temperament. "Stubborn." "Paranoid." "Charming."
 
-The exact list of Aspect is game specific, to better fit that setting. But there are some common elements:
+**Vocation**: The character's calling or function. "Shield-Bearer." "Hacker." "Con Artist."
 
-**Trait**: An adjective that defines your personality, temperament, or defining quality. "Stubborn." "Paranoid." "Charming." This is the word that, if someone described you in one breath, they'd reach for first.
+**Lineage**: Species or lineage, if not obvious. "Orc." "Fairy." "Cyborg."
 
-**Vocation**: What you *do*. Your calling, function, or competence. "Shield-Bearer." "Hacker." "Con Artist." This establishes your place in the world.
+**Origin**: Where the character is from or what shaped them. "Of the Thornwall Marches." "From the Stacks."
 
-**Lineage**: For settings when the lineage or species of the character is not obvious, this is the Aspect. Orc, Fairy, Cyborg and so on.
+Combined, these four aspects create a character's descriptive title: *"Stubborn Shield-Bearer Orc of the Thornwall Marches."*
 
-**Origin**: Where you're from, what shaped you, or what you carry from your past. "Of the Thornwall Marches." "From the Stacks." "Of the Floating Markets." This grounds your character in the fiction and gives the GM a world to pull from.
+**World Tie**: A relationship with a person or faction. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt". This ties the character to this world.
 
-Together, **Trait + Vocation + Lineage + Origin** compose as a sentence: "Stubborn Shield-Bearer Orc of the Thornwall Marches."
+**Party Tie**: A relationship with another player character. "Sable : I owe her my life and that terrifies me". It creates PC-to-PC connection and tension from the start.
 
-**World Tie**: Someone or something in the world, expressed as a Name or Faction, and how you feel about them. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt." This ties your character to the setting the table just built, and gives the GM a ready-made relationship to test.
+**Drive/Goal**: The character's current objective. "Protect my village." "Reach the orbital station.". This is something the GM can pull the character forward into adventure.
 
-**Party Tie**: Another player's character, and how you feel about them. "Sable : I owe her my life and that terrifies me." This is filled in last, after everyone has their Trait, so you know who you're connecting to. It creates PC-to-PC tension from the start.
+**Trouble**: A persistent flaw or complication. "I never leave anyone behind." "I'll take any bet.". This is a tool to take risks and gain Focus tokens.
 
-**Drive/Goal**: What pulls you forward right now? This Aspect can change between sessions. "Protect my village, it's the only home I've ever known." "Reach the orbital station; whatever's there is worth everything." Drives give the GM a clear thread to pull.
+**Free Aspect** (×2): Any signature item, reputation, or secret. "My father's dented shield." "I've been hit by worse."
 
-**Trouble**: What keeps getting you into trouble? "I never leave anyone behind, even when I should." "I'll take any bet." "The authorities want me dead." Trouble is the GM's best friend: it's pre-built Risk material, and the player designed it themselves.
+### Organic Development
 
-**Free Aspect** (×2): Anything. A signature item, a catchphrase, a personality trait, a reputation, a secret. "My father's dented shield is the only thing I own." "I've been hit by worse." These are the wild cards that make your character unique.
-
-### Leave some blanks
-
-Not all Aspects need to be filled before the game starts. It is OK to figure out some characteristics of the character as the game goes.
-
-Think of it like in TV, Comics or Movies where we learn a bit of the character during the first few episodes instead of during the introduction.
+Not all Aspects must be filled at character creation. Aspects can be determined during play, similar to how characters are revealed in a series.
 
 ## Other Aspects
 
-As mentioned, not only Characters have Aspects. NPCs have them too, either public or to be discovered by the players.
-
-But any relevant information, that can help guide the game in a direction, can be an Aspect. A room can be "dark", a guard can be "drunk", the world can be in an "impending doom".
+NPCs also have Aspects. Any relevant information that guides the game can be an Aspect, such as a room being "dark," a guard being "drunk," or a world facing "impending doom."
 
 If an Aspect is not declared but it is obvious that it should be there, the GM and Players can negotiate if there should be an Aspect, sometimes created by a dice roll to check if the characters can leverage it.
