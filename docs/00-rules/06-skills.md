@@ -1,62 +1,58 @@
 # Skills
 
-Skills are what your character has trained in. They provide a numerical bonus to rolls.
+Skills represent your character's training and experience, providing a numerical bonus to rolls.
 
-Every character has **sixteen skills**, organized into four sections of four skills each.
+Characters have **sixteen skills**, divided into four categories of four skills each. These categories ensure a balance of capabilities across the most common types of interaction.
 
-Every skill is specific to the setting, which means the entire skill list reinforces the feel of the world you're playing in.
+## Skill Categories
 
-The split ensures mechanical balance across the most common types of interaction.
+- **Physical**: Body and athleticism.
+- **Mental**: Intellect, perception, and knowledge.
+- **Social**: Relationships and communication.
+- **Special**: Genre-specific abilities (e.g., Magic, Hacking, Occult).
 
-## Skill sections
+The specific skills within each category are determined by the setting.
 
-The four sections, **Physical**, **Mental**, **Social**, and **Special** (the most genre specific), organize your skills by the kind of action they represent. Each section gets four skills that cover the major things characters do in that space. Names can differ according to the genre.
-
-Physical, Mental, and Social cover universal human capabilities: body, mind, and relationships. **Special** is the genre specialty: the skills that make this world different from ours. In a High Fantasy game, Special holds Arcane, Faith, Nature, and Craft. In a Cyberpunk game, it holds Netrunning, Tech, Cybernetics, and Surveillance. Special is the most genre-specific section, and the one that changes most between settings.
-
-The section defines the domain of the action, while the skill defines the character's specific training, technique, or experience.
-
-Two characters can both be "Physical" types but play completely differently. In a High Fantasy game, one might be a Fight Expert who fights with a blade, while the other is a Stealth Expert who scouts, picks locks, and vanishes. The section is the same, but the skills create distinct identities.
-
-## Example Skill Sets by Genre
+### Example Skill Sets by Genre
 
 | Genre | Physical | Mental | Social | Special |
-|-------|----------|--------|--------|--------|
-| High Fantasy | Fight<br /> Athletics<br /> Stealth<br /> Endurance | Lore<br /> Perception<br /> Medicine<br /> Investigation | Charm<br /> Command<br /> Insight<br /> Contacts | Arcane<br /> Faith<br /> Nature<br /> Craft |
-| Cyberpunk | Fight<br /> Reflex<br /> Stealth<br /> Endurance | Analysis<br /> Medicine<br /> Awareness<br /> Investigation | Streetwise<br /> Deception<br /> Influence<br /> Contacts | Netrunning<br /> Tech<br /> Cybernetics<br /> Surveillance |
-| Modern Horror | Fight<br /> Stealth<br /> Endurance<br /> Athletics | Investigation<br /> Medicine<br /> Awareness<br /> Research | Manipulation<br /> Empathy<br /> Contacts<br /> Persuasion | Occult<br /> Firearms<br /> Driving<br /> Technology |
-| Space Opera | Combat<br /> Piloting<br /> EVA<br /> Endurance | Science<br /> Perception<br /> Medicine<br /> Navigation | Diplomacy<br /> Smuggling<br /> Leadership<br /> Contacts | Xeno<br /> Tech<br /> Astrogation<br /> Engineering |
-| Superhero | Power<br /> Agility<br /> Toughness<br /> Stealth | Detection<br /> Strategy<br /> Science<br /> Medicine | Presence<br /> Connection<br /> Reputation<br /> Insight | Origin<br /> Gadgets<br /> Mutation<br /> Psionics |
-| School of Magic | Mischief<br /> Athletics<br /> Brawl<br /> Stealth | Lore<br /> Perception<br /> Study<br /> Investigation | Charm<br /> Deception<br /> Reputation<br /> Empathy | Spellcraft<br /> Alchemy<br /> Familiar<br /> Ritual |
+|---|---|---|---|---|
+| High Fantasy | Fight, Athletics, Stealth, Endurance | Lore, Perception, Medicine, Investigation | Charm, Command, Insight, Contacts | Arcane, Faith, Nature, Craft |
+| Cyberpunk | Fight, Reflex, Stealth, Endurance | Analysis, Medicine, Awareness, Investigation | Streetwise, Deception, Influence, Contacts | Netrunning, Tech, Cybernetics, Surveillance |
+| Modern Horror | Fight, Stealth, Endurance, Athletics | Investigation, Medicine, Awareness, Research | Manipulation, Empathy, Contacts, Persuasion | Occult, Firearms, Driving, Technology |
+| Space Opera | Combat, Piloting, EVA, Endurance | Science, Perception, Medicine, Navigation | Diplomacy, Smuggling, Leadership, Contacts | Xeno, Tech, Astrogation, Engineering |
+| Superhero | Power, Agility, Toughness, Stealth | Detection, Strategy, Science, Medicine | Presence, Connection, Reputation, Insight | Origin, Gadgets, Mutation, Psionics |
+| School of Magic | Mischief, Athletics, Brawl, Stealth | Lore, Perception, Study, Investigation | Charm, Deception, Reputation, Empathy | Spellcraft, Alchemy, Familiar, Ritual |
 
-These are suggestions; the group should decide which skills matter most for their story. The table can mix, rename, or invent skills.
+These are suggestions; the group may rename, replace, or invent skills to fit their story.
 
-## Which Skill Do I Roll?
+## Determining the Skill
 
-When you act, you roll the skill that best matches what you're doing. Most of the time this is obvious: swinging a sword is Fight, picking a lock is Stealth or Tech, persuading a guard is Charm or Deception.
+Roll the skill that best matches the character's action (e.g., swinging a sword is **Fight**, picking a lock is **Stealth** or **Tech**).
 
-When no skill is a perfect fit, the **GM picks the closest one.** "Lifting a boulder isn't exactly Fight or Athletics, but Athletics is closer, roll that." This keeps the game moving without needing a generic fallback stat. If the action is genuinely outside everything your character has trained in, you roll at +0 (Untrained).
+When no skill is a perfect fit, the GM chooses the closest match. If the action is genuinely outside the character's training, the roll is made at **+0 (Untrained)**.
 
 ## Skill Ratings
 
-Skills are rated from +0 to +6. Each rating has a name that doubles as a narrative description.
+Skills are rated from +0 to +6.
 
-| Rating | Name | What It Means |
-|--------|------|---------------|
-| +0 | Untrained | No particular training. You're winging it. |
-| +1 | Novice | Basic competence. You know the fundamentals. |
-| +2 | Practiced | Reliable under pressure. You do this regularly. |
-| +3 | Expert | Among the best around. People seek you out. |
-| +4 | Master | Exceptional and renowned. A lifetime of dedication. |
-| +5 | Legendary | The best alive. Stories are told about you. |
-| +6 | Mythic | Beyond living memory. Songs are sung about what you can do. |
+| Rating | Name | Description |
+|---|---|---|
+| +0 | Untrained | No particular training. |
+| +1 | Novice | Basic competence. |
+| +2 | Practiced | Reliable under pressure. |
+| +3 | Expert | Highly skilled; sought after. |
+| +4 | Master | Exceptional and renowned. |
+| +5 | Legendary | One of the best alive. |
+| +6 | Mythic | Beyond living memory. |
 
-When you start with Fight at +3 (Expert), you can choose to write "Fight: Expert +3" on your character sheet as a reminder of the level you are in narratively.
+## Starting Ratings
 
-## Starting ratings
+At character creation, distribute the following array across your sixteen skills:
 
-At character creation, you distribute this array across your sixteen skills, one number to each. Distribute them freely to build the character you want.
+- **1 skill**: +3 (Expert)
+- **3 skills**: +2 (Practiced)
+- **6 skills**: +1 (Novice)
+- **6 skills**: +0 (Untrained)
 
-This gives you a clear shape: **one peak skill** (Expert +3), **three strong skills** (Practiced +2), **six baseline skills** (Novice +1), and **six untrained skills** (+0). Your strengths and weaknesses are immediately visible on your character sheet.
-
-Maximum starting rating: **+3 (Expert)**. Growth limit: **+6 (Mythic)**.
+The maximum starting rating is **+3**, and the absolute growth limit is **+6**.
