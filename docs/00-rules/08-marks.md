@@ -1,39 +1,34 @@
 # Marks
 
-A **Mark** is a temporary, focusable phrase created during play.
-
-It represents something in the scene that didn't exist a moment ago: a tactical shift, an environmental change, an opportunity someone seized. "Pinned Down." "Crackling Ozone." "High Ground." "Distracted." "Eyes Everywhere."
-
-Marks track immediate creations.
+A **Mark** is a temporary, focusable phrase created during play. It represents a tactical shift, an environmental change, or an opportunity seized: "Pinned Down," "Crackling Ozone," "High Ground," "Distracted," "Eyes Everywhere."
 
 ## How Marks Work
 
-- Created by Set Up Powers (automatic success) or by rolling a skill to Set Up (anyone can try, GM sets difficulty).
-- Written down where everyone can see them: a shared notepad, index card, or whiteboard.
-- **When a Mark is created, place one Focus token on it.** This token is free: the first person to focus the Mark does so at no cost. After that, focusing the Mark costs 1 Focus token as normal.
-- **Anyone can focus a Mark:** not just the person who created it. Enemies can focus your Marks against you, too.
-- Marks disappear when the fiction no longer supports them. If you created "High Ground" and the building collapses, the Mark is gone.
+- **Creation**: Marks are created by Set Up Powers (automatic) or by rolling a skill to Set Up (difficulty set by the GM).
+- **Initial Focus**: When a Mark is created, place one Focus token on it. The first person to focus the Mark does so for free. Subsequent focuses cost 1 Focus token.
+- **Open Access**: Anyone can focus a Mark, including enemies.
+- **Removal**: Marks disappear when the fiction no longer supports them (e.g., "High Ground" vanishes if the building collapses).
 
 ## Persistent Marks
 
-Most Marks disappear when the fiction no longer supports them. A **persistent Mark** lasts until a specific condition removes it: an action, a Power, or the end of the scene.
+A **persistent Mark** lasts until a specific condition removes it: a targeted action, a Power, or the end of the scene.
 
-Persistent Marks are used for summons, environmental effects, and sustained abilities. "Shadow Hawk Circling" persists until the hawk is dismissed or driven away. "Warded" persists until the ward is broken. The key distinction: a persistent Mark has a stated removal condition, written when it is created.
-
-Persistent Marks follow all normal Mark rules: they are focusable, anyone can focus them, and the first focus is free.
+Persistent Marks are used for summons, environmental effects, and sustained abilities ("Shadow Hawk Circling," "Warded"). Every persistent Mark must have a stated removal condition written when it is created. They follow all normal Mark rules.
 
 ## Scene Marks
 
-The GM establishes **Scene Marks** at the start of a scene: things that are already true about the environment. "Moonless Night." "The Room Smells Like Smoke." "Narrow Catwalks." These are focusable, can be offered as Risks, but weren't created by a player action. They're the GM's way of making the environment tactically and narratively interesting. Write them where everyone can see them.
+The GM establishes **Scene Marks** at the start of a scene to define the environment: "Moonless Night," "The Room Smells Like Smoke," "Narrow Catwalks."
 
-## Conditions on NPCs
+Scene Marks are focusable and can be offered as Risks, but they are not created by player actions. Like other Marks, they should be written where everyone can see them.
 
-NPCs don't have a Conditions section on a sheet, so status effects that land on them, **Stunned**, **Blinded**, **Frightened**, **Charmed**, **Silenced**, **Prone**, go on the table as Marks. Write them, place one Focus token on them (first focus free, as with all Marks).
+## Status Effects on NPCs
 
-When the same status lands on a PC, write it as a [Condition](conditions.md) instead. Same mechanics, focusable, the GM can offer Risks, different home. Marks live on the table, Conditions live on the character.
+Since NPCs do not use Conditions on character sheets, status effects (e.g., **Stunned**, **Blinded**, **Frightened**) are tracked as Marks on the table. They follow all normal Mark rules, including the free first focus.
 
-**Players always act.** A Stunned PC does not skip their turn. The Stunned Condition makes their action harder (the GM can focus it against them, offer Risks on it), but the player describes what their character does and rolls if the outcome is uncertain.
+When a status effect lands on a PC, it is recorded as a [Condition](conditions.md). Mechanically they are similar—both are focusable and can be used for Risks—but Marks live on the table while Conditions live on the character sheet.
 
-**NPCs can be removed from play by condition Marks.** A Stunned Mook skips its turn. A Blinded Hitter might act at reduced effectiveness (GM decides). The asymmetry is intentional: PCs are protagonists.
+**Players always act.** A Stunned PC does not skip their turn. Instead, the Condition makes their action harder (the GM can focus it against them or offer Risks). The player still describes the action and rolls for the outcome.
 
-Condition Marks disappear when the fiction no longer supports them: the stun wears off, the blindness clears, the fear fades. The GM decides when, based on the fiction.
+**NPCs can be limited by Marks.** A Stunned Mook may skip its turn, or a Blinded Hitter may act with reduced effectiveness. This asymmetry ensures PCs remain the protagonists.
+
+Condition Marks disappear when the fiction supports it (the stun wears off, the blindness clears). The GM decides the timing.

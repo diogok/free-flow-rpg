@@ -2,7 +2,9 @@
 
 Skills represent your character's training and experience, providing a numerical bonus to rolls.
 
-Characters have **sixteen skills**, divided into four categories of four skills each. These categories ensure a balance of capabilities across the most common types of interaction.
+Characters normally have **sixteen skills**, divided into four categories of four skills each. These categories ensure a balance of capabilities across the most common types of interaction.
+
+If you feel your setting or game require a different number of skills, feel free to change it, but it is recommended to balance them in the categories to keep the game varied (if that what you want).
 
 ## Skill Categories
 

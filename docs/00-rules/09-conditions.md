@@ -1,69 +1,67 @@
 # Conditions
 
-A **Condition** is a temporary, focusable phrase attached to a character. It's true right now, until the fiction clears it.
+A **Condition** is a temporary, focusable phrase attached to a character. It describes a current state that remains true until the fiction clears it.
 
-Conditions fall between Aspects and Marks in terms of duration:
+Conditions sit between Aspects and Marks in terms of duration:
 
-- **Aspects**: always true. Permanent identity.
-- **Conditions**: true right now. Temporary character state.
-- **Marks**: true in the scene. On the table, not on a character.
+- **Aspects**: Permanent identity. Always true.
+- **Conditions**: Temporary state. True right now.
+- **Marks**: Scene-based. True in the environment.
 
-Mechanically a Condition behaves like an Aspect that fades: focusable by anyone for +3, pressable by the GM as a Risk, always true while it sits in play.
+Mechanically, a Condition behaves like a fading Aspect: anyone can focus it for +3, the GM can press it as a Risk, and it is always true while in play.
 
-## Where They Come From
+## Origins
 
-Anywhere the fiction wants one.
+Conditions arise from the fiction:
 
-- **From a hit**: a hit lands and the GM (or the player) writes what came with it: *Bleeding*, *Rattled*, *Doubted*.
-- **From fiction**: hours on the road leaves you *Tired*. A public slip leaves you *Ashamed*. The kidnappers bind your hands, you're *Tied*.
-- **From environment**: walking through smoke leaves you *Coughing*. A failed stealth roll leaves you *Spotted*.
-- **From a Power**: a hex, a spell, a focused threat, or a blessing. *Cursed*, *Charmed*, *Inspired*, *Blessed*.
+- **From a hit**: A hit lands and the GM or player adds a Condition (*Bleeding*, *Rattled*, *Doubted*).
+- **From narrative**: Hours on the road leave you *Tired*; a public slip leaves you *Ashamed*.
+- **From environment**: Walking through smoke leaves you *Coughing*; a failed stealth roll leaves you *Spotted*.
+- **From a Power**: A hex, spell, or blessing (*Cursed*, *Charmed*, *Inspired*).
 
-Conditions are not paired with hits one-to-one. An Attack lands a hit (see [Health](health.md)): you lose one Health; the GM may *also* write a Condition if the fiction names one, the way they'd place a Mark on the scene. The two are independent.
+Conditions are independent of hits. An Attack that deals a hit (see [Health](health.md)) may also create a Condition if the fiction supports it.
 
-## Where to Write Them
+## Recording Conditions
 
-The sheet has some **Condition lines** as a scratchpad for the ones the player wants front-of-mind: long-running, mechanically important, or narratively heavy.
+Use the **Condition lines** on the character sheet for long-running or mechanically important states. Lighter, briefer Conditions can be tracked on a separate notepad or index card. The number of lines on the sheet is not a limit; characters carry as many Conditions as the fiction supports.
 
-Lighter or briefer Conditions can go on an index card, a sticky note, or the shared notepad. The number of lines on the sheet is not a limit; characters can carry as many Conditions as the fiction supports.
+NPC Conditions are tracked on the table, visually identical to Marks but attached to the character.
 
-NPCs don't have a sheet, so their Conditions go on the table next to them, visually identical to a Mark, but attached to a character rather than the scene.
+## Clearing Conditions
 
-## How They Clear
+Conditions clear when the fiction supports it: a wound is bound, fear fades, or a rope is cut.
 
-Through the fiction. The wound is bound, the fear fades, the rope is cut, the rest comes.
+- **Healing Powers**: Can clear a Condition or recover one Health (healer's choice). See [Healing](health.md#healing).
+- **Aspect + Roll**: An Aspect that supports the action can be used to roll to clear a Condition.
+- **Consumables**: May clear a Condition without a roll.
+- **Scene End**: Most light Conditions (e.g., *Coughing*) clear naturally when the scene ends.
+- **[Downtime](downtime.md)**: Clears lingering Conditions that survived the scene.
 
-- A **healing Power** can clear a Condition (or recover one Health, healer's choice). See [Healing](health.md#healing).
-- A **Aspect + roll** can attempt to clear one if the Aspect supports it.
-- A **consumable** clears one without a roll.
-- The **scene ending** clears most light Conditions naturally: *Coughing* doesn't survive leaving the smoke.
-- **[Downtime](downtime.md)** clears lingering Conditions the scene didn't: the exhaustion lifts, the wound is bound, the fear settles.
-
-Lasting or magical Conditions may need their own narrative resolution. *Cursed* won't fade because the scene ended, or because you rested.
+Lasting or magical Conditions (e.g., *Cursed*) may require specific narrative resolution and will not fade automatically.
 
 ## Ongoing Conditions
 
-Some Conditions get worse if left alone: *Poisoned*, *Burned*, *Cursed*, *Infected*, *Hexed*. Write the escalation when the Condition lands:
+Some Conditions escalate if left untreated: *Poisoned*, *Burned*, *Cursed*, *Infected*. When these land, define the escalation:
 
 > *"If untreated by the end of the next scene, take a hit."*
 
-The Condition sits on its line, the deadline looms, the player decides how to spend the next scene. When the escalation is a slow build rather than a single deadline, track it with a [Clock](clocks.md).
+If the escalation is a gradual build rather than a single deadline, track it with a [Clock](clocks.md).
 
 ## Examples
 
-- *Physical*: Bleeding · Burned · Sprained · Stunned · Prone · Pinned · Tired · Winded · Coughing
-- *Mental*: Rattled · Confused · Frightened · Charmed · Deceived · Dazed
-- *Social*: Embarrassed · Insulted · Doubted · Ashamed · Caught Lying · Snubbed
-- *Situational*: Tied · Disguised · Hidden · Tracked · Cornered · Spotted
-- *Positive*: Inspired · Cloaked · Empowered · Blessed
+- **Physical**: Bleeding · Burned · Sprained · Stunned · Prone · Pinned · Tired · Winded · Coughing
+- **Mental**: Rattled · Confused · Frightened · Charmed · Deceived · Dazed
+- **Social**: Embarrassed · Insulted · Doubted · Ashamed · Caught Lying · Snubbed
+- **Situational**: Tied · Disguised · Hidden · Tracked · Cornered · Spotted
+- **Positive**: Inspired · Cloaked · Empowered · Blessed
 
-Conditions aren't only harm: they're whatever named, temporary truth just landed on a character.
+Conditions are not limited to harm; they are any named, temporary truth affecting a character.
 
 ## Conditions vs. Marks
 
-Both are temporary, focusable phrases. The difference is where they live.
+Both are temporary, focusable phrases. The difference is their location:
 
-- **Conditions** are on a character, PC or NPC. They describe state.
-- **Marks** are on the table: scene, environment, advantage, threat.
+- **Conditions** describe a character's state (PC or NPC).
+- **Marks** describe the scene, environment, advantages, or threats.
 
-If the same word could fit either (a *Pinned Down* enemy is a Mark on their piece; a *Pinned* character is a Condition on them), let location decide. The rules are the same on both sides: anyone can focus them, the GM can offer Risks on them, they clear when the fiction stops supporting them.
+If a term fits both (e.g., *Pinned Down*), its location determines its type. In both cases, anyone can focus them, the GM can offer Risks, and they clear when the fiction no longer supports them.
