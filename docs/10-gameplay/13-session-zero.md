@@ -31,7 +31,7 @@ Before you start the Phases, take a moment for a brief safety and consent check.
 
 **Concept**: What is this game about?
 
-> "Free Flow RPG is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. I'll walk you through the rules as we go, you don't need to read anything in advance."
+> "This is a fiction-first tabletop RPG. We're going to build the world together, create characters that fit it, and then play to find out what happens. I'll walk you through the rules as we go, you don't need to read anything in advance."
 
 **Aim**: What kind of experience are we going for?
 
@@ -55,7 +55,7 @@ Give everyone a moment to speak. CATS is the quick version; for the consent chec
 
 ### What to Say
 
-> "Welcome to Free Flow RPG. We're going to build a world, create characters, and start playing."
+> "Welcome. We're going to build a world, create characters, and start playing."
 >
 > "I'll introduce the rules one at a time as we go. You don't need to read a rulebook or memorize anything. You'll learn by doing."
 

@@ -4,7 +4,7 @@
 
 At the end of each session, characters undergo a Minor Milestone:
 
-- **Reset**: Focus, some Resource Tracks, and someimtes Health are restored to starting values.
+- **Reset**: Focus tokens are restored to starting values.
 - **Aspects**: Optionally rewrite one Aspect or fill an empty Free Aspect slot if something emerged during play.
 - **Conditions**: Clear remaining Conditions unless the fiction insists they carry over.
 - **Burdens**: Clear a Burden only if its [treatment](downtime.md#the-burden-is-different) was completed; otherwise, it carries over.

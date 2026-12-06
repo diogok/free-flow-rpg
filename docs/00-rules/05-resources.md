@@ -29,7 +29,7 @@ Every character has **three Resource Tracks**. Two are defined by the genre; the
 
 | Start | Recovery | Use |
 |---|---|---|
-| 2 per track | Refill at [Downtime](downtime.md) or end of session | Spend 1 token from the specified track to activate a Power |
+| 2 per track | Refill at [Downtime](downtime.md) | Spend 1 token from the specified track to activate a Power |
 
 **Genre Examples:**
 

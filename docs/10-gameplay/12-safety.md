@@ -1,6 +1,6 @@
 # Safety & Consent
 
-Free Flow leans into trouble: characters get hurt, Troubles fire, and the table plays to find out what happens. That only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear. They cost a few minutes and pay for the whole campaign.
+This game leans into trouble: characters get hurt, Troubles fire, and the table plays to find out what happens. That only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear. They cost a few minutes and pay for the whole campaign.
 
 None of this is heavy. Most of it is one short conversation at [Session Zero](10-gameplay/session-zero.md) and a couple of shared signals everyone can use during play.
 

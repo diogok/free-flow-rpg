@@ -28,7 +28,6 @@ Health is purely defensive. It is consumed by the world and cannot be spent by t
 Health does not recover automatically between scenes. It is restored at three specific moments:
 
 - **[Downtime](downtime.md)**: Recover one Health slot during a dedicated calm scene.
-- **End of session**: Health returns to full ([Growth](growth.md#end-of-session)), provided the fiction allows it.
 - **Mid-scene healing**: Use a [healing Power, a fitting Aspect, or a consumable](#healing) to recover one Health.
 
 Damage accumulates across scenes. A prolonged stretch without rest leaves a character close to a Burden. When the party earns a calm scene, the GM should grant them [Downtime](downtime.md).

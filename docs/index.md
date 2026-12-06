@@ -21,7 +21,6 @@ Free Flow RPG takes inspirations from many different games, among those:
 - **[Cortex Prime](https://www.cortexrpg.com/)** (Dire Wolf Digital): Modular design philosophy. The idea that a game should ship with a solid default that supports a story told at the table.
 - **[Dungeon World](https://dungeon-world.com/)** / **Powered by the Apocalypse** (Sage LaTorra & Adam Koebel / Vincent Baker): 2D6 resolution, moves as player verbs, and the "fiction first, then mechanics". The Action/Reaction structure and Succeed at a Cost are PbtA inspired too.
 - **[Daggerheart](https://www.daggerheart.com/)** (Darrington Press): Meta currency pacing and "when I \_\_\_, I can \_\_\_" type of powers.
-- **[Legend in the Mist](https://cityofmist.co/)** (Son of Oak): Tag-driven characters and narrative weight on each of them.
 - **[Freeform Universal](https://www.perilplanet.com/freeform-universal/)** (Nathan Russell / Peril Planet): Just a lot came from here.
 - **[Forgotten Ballad](https://coolwayink.itch.io/forgottenballad)** (Coolway Ink): Player and GM principles for fiction-first, share-the-narrative gameplay.
 

@@ -2,7 +2,7 @@
 
 A **clock** is a circle divided into segments, drawn where everyone can see it, that fills up as a situation advances. It answers one question (*how close are we?*) and answers it out loud, in front of the whole table.
 
-Most questions in Free Flow settle in a single [roll](00-rules/02-tests.md): you pick the lock or you don't. A clock is for those that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
+Most questions settle in a single [roll](00-rules/02-tests.md): you pick the lock or you don't. A clock is for those that don't. When an effort takes more than one push, when a danger builds instead of striking all at once, or when two pressures race each other, draw a clock and let it track the distance.
 
 Clocks are optional. The game runs fine on rolls alone; use a clock only when the table repeatedly asks "how close?"
 
@@ -16,7 +16,7 @@ The GM (or anyone at the table) names the clock and gives it segments. The numbe
 | **6** | An involved effort: crack the vault, win the council over, set a broken bone. |
 | **8** | A major undertaking: breach the keep, unmask the conspiracy, mend a deep wound. |
 
-Write it where the table can read it: the same place your [Marks](marks.md) and [Conditions](conditions.md) live. Like every pool in Free Flow, a clock is **open state**: its job is to make pressure legible, and a clock nobody can see does no work.
+Write it where the table can read it: the same place your [Marks](marks.md) and [Conditions](conditions.md) live. Like every pool in the game, a clock is **open state**: its job is to make pressure legible, and a clock nobody can see does no work.
 
 When the last segment fills, the thing happens. The vault opens. The alarm goes out. The ritual completes. The clock is spent; erase it or leave it as a fact of the fiction.
 

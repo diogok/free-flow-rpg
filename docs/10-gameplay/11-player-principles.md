@@ -1,6 +1,6 @@
 # Player Principles
 
-The [GM Principles](gm-principles.md) are the lenses the GM holds. These are yours. Free Flow is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of this is a rule you can break; it's how you get the most out of the game.
+The [GM Principles](gm-principles.md) are the lenses the GM holds. These are yours. This is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of this is a rule you can break; it's how you get the most out of the game.
 
 ## Describe before you roll
 

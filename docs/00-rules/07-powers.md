@@ -56,7 +56,7 @@ The summon allows you to apply a different skill. The companion acts through you
 
 You forgo your action to direct the companion. The companion uses one of your skills (specified by the Power). This is the heaviest summon pattern: the companion is mechanically potent but consumes your entire turn.
 
-A companion is focusable, and the GM can offer Risks on it. If the fiction removes the companion (destroyed, banished), the Power remains but cannot be activated until the fiction restores it.
+If the fiction removes the companion (destroyed, banished), the Power remains but cannot be activated until the fiction restores it.
 
 ## Gear as Powers
 

@@ -1,6 +1,6 @@
 # GM Principles
 
-These are the habits of mind behind running Free Flow well. Not procedures (those live in the session guides) but the lenses you hold while you run it. When a moment is unclear, reach for one of these and it will usually tell you what to do.
+These are the habits of mind behind running the game well. Not procedures (those live in the session guides) but the lenses you hold while you run it. When a moment is unclear, reach for one of these and it will usually tell you what to do.
 
 Three goals sit underneath all of them, the thing every principle is in service of:
 

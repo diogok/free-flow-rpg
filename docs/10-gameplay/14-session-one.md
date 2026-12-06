@@ -1,6 +1,6 @@
 # Session One
 
-> How to teach Free Flow RPG as you play it.
+> How to teach the game as you play it.
 > Session zero builds the world and characters; this guide picks up at "What do you do?" and carries the teaching through the rest of play.
 
 !!! tip "Running it beyond the first session"
@@ -167,7 +167,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > Yes. Each costs 1 Focus token, and it adds a flat +3 to the roll.
 
 **"Can I focus my Power?"**
-> Yes. Powers are focusable. You can spend Focus to focus one for +3, on top of the Power's own Resource cost and effect. They stack.
+> No. Powers are not focusable. You spend Resource tokens to activate their effects, but you cannot spend Focus tokens on the Power itself.
 
 **"When do I get Focus back?"**
 > Three ways. **Accept a Risk** (the GM offers one and you take it): +1 Focus. **Take a Risk** (you volunteer a complication on one of your own Aspects): +1 Focus. **Miss a roll**: +1 Focus. You reset to your starting amount at the end of the session.
@@ -179,7 +179,7 @@ Track which actions you've introduced during the first session. Don't force all 
 > You can't focus Aspects, declare facts, or decline Risks. You'll want to accept the next Risk that comes your way to refill.
 
 **"How does healing work?"**
-> Health and Resources don't trickle back scene by scene; they come back at Downtime, a calm scene you frame on purpose to rest (a night at camp, the ride home), and at end of session. Between rests, the only recovery is an ally's healing Power, the right Aspect, or a consumable, which can restore Health or clear a Condition mid-scene. Conditions otherwise clear through fiction. The Burden persists and clears only through dedicated treatment, a thread of its own.
+> Health and Resources don't trickle back scene by scene; they come back at Downtime, a calm scene you frame on purpose to rest (a night at camp, the ride home). Between rests, the only recovery is an ally's healing Power, the right Aspect, or a consumable, which can restore Health or clear a Condition mid-scene. Conditions otherwise clear through fiction. The Burden persists and clears only through dedicated treatment, a thread of its own.
 
 ---
 
