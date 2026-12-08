@@ -29,7 +29,7 @@ Every character has **three Resource Tracks**. Two are defined by the genre; the
 
 | Start | Recovery | Use |
 |---|---|---|
-| 2 per track | Refill at [Downtime](downtime.md) | Spend 1 token from the specified track to activate a Power |
+| 2 per track | Refill at [Downtime](12-downtime.md) | Spend 1 token from the specified track to activate a Power |
 
 **Genre Examples:**
 
@@ -44,7 +44,7 @@ Powers specify which Resource Track they draw from. For example, a *Lightning St
 
 ## Recovery
 
-Resources are restored during **[Downtime](downtime.md)** as supported by the fiction (e.g., meditation restores Mana, sleep restores Stamina). If a resource cannot be refilled in the current setting, it remains depleted until the character reaches a suitable location.
+Resources are restored during **[Downtime](12-downtime.md)** as supported by the fiction (e.g., meditation restores Mana, sleep restores Stamina). If a resource cannot be refilled in the current setting, it remains depleted until the character reaches a suitable location.
 
 ## Resource Separation
 

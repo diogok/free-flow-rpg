@@ -44,7 +44,7 @@ Summons follow one of three patterns:
 ### Summon as a Mark
 > **Shadow Hawk (1 Mana):** set up a "Shadow Hawk Circling" persistent Mark.
 
-The summon is a [persistent Mark](marks.md#persistent-marks) that anyone can focus. It disappears when the fiction removes it (dismissed, driven away, killed). This is the lightest summon: used for scouting, distracting, or delivering messages.
+The summon is a [persistent Mark](08-marks.md#persistent-marks) that anyone can focus. It disappears when the fiction removes it (dismissed, driven away, killed). This is the lightest summon: used for scouting, distracting, or delivering messages.
 
 ### Summon as a Skill Swap
 > **Wolf Companion (1 Stamina):** when my wolf fights beside me, use Nature instead of Fight.

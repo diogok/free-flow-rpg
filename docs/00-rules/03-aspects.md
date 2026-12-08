@@ -2,7 +2,7 @@
 
 An Aspect is a short phrase that is **always true** about a character, location, or thing. They are persistent truths.
 
-If an Aspect says "Retractable mono-blades in both forearms," the character is always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects provide narrative justification without requiring resources.
+If an Aspect says "Retractable mono-blades in both forearms," the character is always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects provide narrative justification without requiring Resource tokens.
 
 Aspects define character identity, capabilities, and complications. The GM uses them to create complications, and players can leverage them in the fiction.
 
@@ -21,13 +21,13 @@ All focusable elements are **always true**.
 
 ### Mechanics
 
-**[Focus](moves.md#focus):** Spend 1 Focus token to add a bonus to a roll. There must be a justification for why the Aspect helps.
+**[Focus](04-moves.md#focus):** Spend 1 Focus token to add a bonus to a roll. There must be a justification for why the Aspect helps.
 
-**[Accept or Decline a Risk](moves.md#accept-or-decline-a-risk):** The GM Presses an Aspect to offer a complication. Accept it to gain 1 Focus token, or decline it by spending 1 Focus token.
+**[Accept or Decline a Risk](04-moves.md#accept-or-decline-a-risk):** The GM Presses an Aspect to offer a complication. Accept it to gain 1 Focus token, or decline it by spending 1 Focus token.
 
-**[Take a Risk](moves.md#take-a-risk):** A player volunteers a complication tied to their own Aspect and gains 1 Focus token.
+**[Take a Risk](04-moves.md#take-a-risk):** A player volunteers a complication tied to their own Aspect and gains 1 Focus token.
 
-See also [moves](/00-rules/moves).
+See also [moves](04-moves.md).
 
 ## Character Aspects
 

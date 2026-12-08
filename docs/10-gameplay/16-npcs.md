@@ -15,7 +15,7 @@ The Powers column is a suggestion for how many abilities to give the NPC. Keep i
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 
-NPCs don't track Conditions on a sheet: status effects that land on them go on the table as [Marks](marks.md#conditions-on-npcs).
+NPCs don't track Conditions on a sheet: status effects that land on them go on the table as [Marks](../00-rules/08-marks.md#conditions-on-npcs).
 
 ## Mobs
 

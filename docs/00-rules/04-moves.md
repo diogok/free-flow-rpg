@@ -29,7 +29,7 @@ Roll only when there is meaningful resistance or uncertainty. Simple tasks (e.g.
 ### Attack
 Any action intended to cause harm: a physical strike, a cutting insult, or a damaging spell. **Roll 2D6 + Skill; the target rolls 2D6 + Skill to [Defend](#defend).** Higher total wins; ties go to the defender.
 
-On a success, the target takes a **hit** (loses one Health) and may receive a [Condition](conditions.md) if the fiction supports it. On a failure, no harm is dealt.
+On a success, the target takes a **hit** (loses one Health) and may receive a [Condition](09-conditions.md) if the fiction supports it. On a failure, no harm is dealt.
 
 Criticals trigger normally: double 6s may cause extra hits, Conditions, or Marks; double 1s result in a dramatic failure.
 
@@ -77,7 +77,7 @@ When [Attacked](#attack), roll **2D6 + Skill** to resist. Higher total wins; tie
 
 Defending is the opposed half of an Attack and does not cost a turn. Choose the skill that fits the fiction of the defense (e.g., Athletics to dodge, Will to resist manipulation), not the attack.
 
-See [Health](health.md) for absorbing hits.
+See [Health](10-health.md) for absorbing hits.
 
 ### Succeed at a Cost
 When you miss a roll, the GM may offer success at a price: taking a hit, attracting attention, damaging gear, or creating a complication. You may accept the cost or take a clean failure.

@@ -5,7 +5,7 @@ Characters track their resilience using **Health** and **Burden**.
 - **Health**: A pool that absorbs incoming hits.
 - **Burden**: A lasting, named wound that occurs when a character is hit while their Health is depleted.
 
-When a hit lands, it may also leave a [Condition](conditions.md) (*Bleeding*, *Rattled*, *Doubted*). Conditions are independent of Health; Health drains regardless of whether a Condition is created.
+When a hit lands, it may also leave a [Condition](09-conditions.md) (*Bleeding*, *Rattled*, *Doubted*). Conditions are independent of Health; Health drains regardless of whether a Condition is created.
 
 > **Note**: Health is a metaphor for a character's capacity to remain in a scene, not literal hit points. A psychological shock at a banquet drains Health just as a sword wound does.
 
@@ -19,7 +19,7 @@ When a hit lands, **lose one Health**. Health is lost in the following order: **
 - **Hurt**: 2 hits landed.
 - **Critical**: 3 hits landed; the next hit results in a Burden.
 
-Hits typically result from losing a [Defend](moves.md#defend) roll against an [Attack](moves.md#attack), but can also come from Succeed at a Cost, Risks, ongoing dangers, or the fiction itself (e.g., a fall or a betrayal).
+Hits typically result from losing a [Defend](04-moves.md#defend) roll against an [Attack](04-moves.md#attack), but can also come from Succeed at a Cost, Risks, ongoing dangers, or the fiction itself (e.g., a fall or a betrayal).
 
 Health is purely defensive. It is consumed by the world and cannot be spent by the player for bonuses or to refuse Risks.
 
@@ -27,10 +27,10 @@ Health is purely defensive. It is consumed by the world and cannot be spent by t
 
 Health does not recover automatically between scenes. It is restored at three specific moments:
 
-- **[Downtime](downtime.md)**: Recover one Health slot during a dedicated calm scene.
+- **[Downtime](12-downtime.md)**: Recover one Health slot during a dedicated calm scene.
 - **Mid-scene healing**: Use a [healing Power, a fitting Aspect, or a consumable](#healing) to recover one Health.
 
-Damage accumulates across scenes. A prolonged stretch without rest leaves a character close to a Burden. When the party earns a calm scene, the GM should grant them [Downtime](downtime.md).
+Damage accumulates across scenes. A prolonged stretch without rest leaves a character close to a Burden. When the party earns a calm scene, the GM should grant them [Downtime](12-downtime.md).
 
 ## The Burden
 
@@ -42,7 +42,7 @@ Burdens are written on the character sheet, are focusable, and can be used as Ri
 
 **Examples of Burdens**: Broken Arm, Chronic Pain, Scarred, Missing Eye, Haunted, Paranoid, Exiled, Disgraced.
 
-Burdens do not clear via rests or session boundaries. They require **dedicated treatment**, a narrative thread or small quest (see [Downtime](downtime.md#the-burden-is-different)).
+Burdens do not clear via rests or session boundaries. They require **dedicated treatment**, a narrative thread or small quest (see [Downtime](12-downtime.md#the-burden-is-different)).
 
 ## Concede
 
@@ -54,7 +54,7 @@ Concede is a Reaction move. It is typically used when Health is nearly depleted,
 
 Healing is limited; characters hardly fully heal only by themselves.
 
-**Healing an ally** restores one Health or clears one [Condition](conditions.md). The healer chooses based on the fiction. There are three methods:
+**Healing an ally** restores one Health or clears one [Condition](09-conditions.md). The healer chooses based on the fiction. There are three methods:
 
 - **Healing Power**: (e.g., *Healing Touch*) Automatic success.
 - **Aspect + Roll**: Use an Aspect establishing medical or therapeutic ability (e.g., "Brilliant Field Medic"). Spend 1 Focus token to focus the Aspect and roll the relevant skill against the difficulty.
@@ -64,4 +64,4 @@ Healing is limited; characters hardly fully heal only by themselves.
 
 All healing requires fictional support: the healer must be able to reach the target, the Aspect must fit the moment, and items must be available. The GM determines if the situation allows for mid-scene healing.
 
-Healing tools do not affect Burdens, which only clear through dedicated treatment (see [Downtime](downtime.md#the-burden-is-different)).
+Healing tools do not affect Burdens, which only clear through dedicated treatment (see [Downtime](12-downtime.md#the-burden-is-different)).

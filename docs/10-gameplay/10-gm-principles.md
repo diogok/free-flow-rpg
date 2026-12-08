@@ -12,7 +12,7 @@ Everything below is how you keep them.
 
 ## Lead with the fiction
 
-Everything starts from what's true in the story. [Aspects](00-rules/03-aspects.md), [Marks](00-rules/marks.md), [Conditions](00-rules/conditions.md), and [Burdens](00-rules/health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
+Everything starts from what's true in the story. [Aspects](00-rules/03-aspects.md), [Marks](../00-rules/08-marks.md), [Conditions](../00-rules/09-conditions.md), and [Burdens](../00-rules/10-health.md#the-burden) are always true whether or not a die is on the table; let them shape the scene before any roll does. Don't ask "what does the rule say?" first; ask "what's happening?" and let the rule serve the answer.
 
 ## Cut to the question
 
@@ -25,11 +25,11 @@ The [Focus economy](00-rules/05-resources.md) only breathes if [Risks](00-rules/
 
 ## Make danger obvious
 
-Name the danger before it lands. Write the [Scene Mark](00-rules/marks.md#scene-marks) (*Narrow Catwalks*, *The Floor Is Giving Way*) and let a threat **build** where the table can see it, often as a danger [Clock](00-rules/clocks.md), rather than dropping out of nowhere. A consequence the players saw coming and walked into anyway is fair; one that ambushes them isn't.
+Name the danger before it lands. Write the [Scene Mark](../00-rules/08-marks.md#scene-marks) (*Narrow Catwalks*, *The Floor Is Giving Way*) and let a threat **build** where the table can see it, often as a danger [Challenge track](../00-rules/15-challenges.md), rather than dropping out of nowhere. A consequence the players saw coming and walked into anyway is fair; one that ambushes them isn't.
 
 ## Fail forward
 
-A failed roll is never a dead stop. Offer [Succeed at a Cost](00-rules/04-moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger clock. The cautious player who never fails stays dry on Focus; the bold one who pushes and falls short stays flush. Reward the push.
+A failed roll is never a dead stop. Offer [Succeed at a Cost](00-rules/04-moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger challenge track. The cautious player who never fails stays dry on Focus; the bold one who pushes and falls short stays flush. Reward the push.
 
 ## Build around the characters
 

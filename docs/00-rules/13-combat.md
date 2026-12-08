@@ -12,17 +12,17 @@ Combat uses the following initiative system: GM decides who goes girst, characte
 
 ### Helping
 
-Refer to [Help a Friend](moves.md#help-a-friend). In combat, this is the most reliable way to ensure a critical action succeeds.
+Refer to [Help a Friend](04-moves.md#help-a-friend). In combat, this is the most reliable way to ensure a critical action succeeds.
 
 ### Setting Up
 
-Marks created via [Set Up](moves.md#set-up) can be focused by **anyone**. When you Set Up a "Pinned Down" Mark, any ally can focus it on their attack for free (the first focus), then subsequent users pay 1 Focus token. Creating opportunities for allies is the primary tactical goal of support.
+Marks created via [Set Up](04-moves.md#set-up) can be focused by **anyone**. When you Set Up a "Pinned Down" Mark, any ally can focus it on their attack for free (the first focus), then subsequent users pay 1 Focus token. Creating opportunities for allies is the primary tactical goal of support.
 
 ## Resolution & Action Economy
 
 ### One Roll, One Intent
 
-An action that describes multiple strikes (e.g., "I attack three times") is a single [Attack](moves.md#attack) roll resolving the intent "I strike with overwhelming speed." Narrate the action; the dice resolve the outcome once.
+An action that describes multiple strikes (e.g., "I attack three times") is a single [Attack](04-moves.md#attack) roll resolving the intent "I strike with overwhelming speed." Narrate the action; the dice resolve the outcome once.
 
 Every character gets one action per turn. Powers may enhance a roll's consequences like dealing extra hits, applying Conditions, or affecting multiple targets, but the action remains a single roll.
 
@@ -38,7 +38,7 @@ Extra actions in a single turn are extraordinary. They are restricted to specifi
 
 ## Status Effects
 
-Status effects are simply [Conditions](conditions.md) (on PCs) or [Marks](marks.md#conditions-on-npcs) (on NPCs).
+Status effects are simply [Conditions](09-conditions.md) (on PCs) or [Marks](08-marks.md#conditions-on-npcs) (on NPCs).
 
 **Players always act.** Conditions make acting harder, not impossible. A "Stunned" or "Blinded" character still takes their turn. These states provide opportunities for enemies to focus Aspects or offer Risks, but the player always describes their action and rolls.
 

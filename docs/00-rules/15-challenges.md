@@ -52,6 +52,6 @@ If a single roll can logically settle the matter, do not use a challenge track.
 
 ## Burden Treatment
 
-Challenge tracks are the primary way to track the treatment of a [Burden](health.md#the-burden). Instead of a GM's arbitrary decision, a treatment challenge track (usually 4, 6, or 8 segments) makes the recovery a visible goal.
+Challenge tracks are the primary way to track the treatment of a [Burden](10-health.md#the-burden). Instead of a GM's arbitrary decision, a treatment challenge track (usually 4, 6, or 8 segments) makes the recovery a visible goal.
 
-Segments are ticked as the characters advance the treatment: through [Downtime](downtime.md), seeking a specific healer, or resolving the narrative cause of the Burden.
+Segments are ticked as the characters advance the treatment: through [Downtime](12-downtime.md), seeking a specific healer, or resolving the narrative cause of the Burden.

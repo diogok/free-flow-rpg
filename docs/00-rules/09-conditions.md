@@ -19,7 +19,7 @@ Conditions arise from the fiction:
 - **From environment**: Walking through smoke leaves you *Coughing*; a failed stealth roll leaves you *Spotted*.
 - **From a Power**: A hex, spell, or blessing (*Cursed*, *Charmed*, *Inspired*).
 
-Conditions are independent of hits. An Attack that deals a hit (see [Health](health.md)) may also create a Condition if the fiction supports it.
+Conditions are independent of hits. An Attack that deals a hit (see [Health](10-health.md)) may also create a Condition if the fiction supports it.
 
 ## Recording Conditions
 
@@ -31,11 +31,11 @@ NPC Conditions are tracked on the table, visually identical to Marks but attache
 
 Conditions clear when the fiction supports it: a wound is bound, fear fades, or a rope is cut.
 
-- **Healing Powers**: Can clear a Condition or recover one Health (healer's choice). See [Healing](health.md#healing).
+- **Healing Powers**: Can clear a Condition or recover one Health (healer's choice). See [Healing](10-health.md#healing).
 - **Aspect + Roll**: An Aspect that supports the action can be used to roll to clear a Condition.
 - **Consumables**: May clear a Condition without a roll.
 - **Scene End**: Most light Conditions (e.g., *Coughing*) clear naturally when the scene ends.
-- **[Downtime](downtime.md)**: Clears lingering Conditions that survived the scene.
+- **[Downtime](12-downtime.md)**: Clears lingering Conditions that survived the scene.
 
 Lasting or magical Conditions (e.g., *Cursed*) may require specific narrative resolution and will not fade automatically.
 
@@ -45,7 +45,7 @@ Some Conditions escalate if left untreated: *Poisoned*, *Burned*, *Cursed*, *Inf
 
 > *"If untreated by the end of the next scene, take a hit."*
 
-If the escalation is a gradual build rather than a single deadline, track it with a [Clock](clocks.md).
+If the escalation is a gradual build rather than a single deadline, track it with a [Challenge track](15-challenges.md).
 
 ## Examples
 

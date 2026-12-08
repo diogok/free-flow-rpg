@@ -6,7 +6,7 @@ When the outcome is certain or the result is trivial, no roll is needed; decide 
 
 **Roll 2D6 + Skill bonus** and compare the total to a difficulty number. If you beat it, you succeed. If you miss it, you fail. Ties go to the defender or the status quo.
 
-Players can spend **resources** to use special abilities that add to the roll, or **focus** an Aspect for a bonus.
+Players can spend **Resource tokens** to use special abilities that add to the roll, or **focus** an Aspect for a bonus.
 
 ## Difficulty table
 
@@ -25,7 +25,7 @@ When two characters act directly against each other, both roll 2D6 + Skill. The 
 
 Use static difficulty by default. Use opposed rolls only when both sides are actively engaged.
 
-**[Attack](moves.md#attack) and [Defend](moves.md#defend) are always opposed**: this is the core structure of the pair. Whenever harm is on the line, both sides roll.
+**[Attack](04-moves.md#attack) and [Defend](04-moves.md#defend) are always opposed**: this is the core structure of the pair. Whenever harm is on the line, both sides roll.
 
 ## Succeed at a cost
 

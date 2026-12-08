@@ -7,7 +7,7 @@ At the end of each session, characters undergo a Minor Milestone:
 - **Reset**: Focus tokens are restored to starting values.
 - **Aspects**: Optionally rewrite one Aspect or fill an empty Free Aspect slot if something emerged during play.
 - **Conditions**: Clear remaining Conditions unless the fiction insists they carry over.
-- **Burdens**: Clear a Burden only if its [treatment](downtime.md#the-burden-is-different) was completed; otherwise, it carries over.
+- **Burdens**: Clear a Burden only if its [treatment](12-downtime.md#the-burden-is-different) was completed; otherwise, it carries over.
 
 ## Major Milestone (End of Arc)
 
@@ -18,7 +18,7 @@ When a significant story arc is completed, each character gains a Major Mileston
 
 **Burdens**
 
-Clear a Burden if its [treatment](downtime.md#the-burden-is-different) was completed. Untreated Burdens carry forward; the Milestone provides the payoff for the treatment, not a free wipe.
+Clear a Burden if its [treatment](12-downtime.md#the-burden-is-different) was completed. Untreated Burdens carry forward; the Milestone provides the payoff for the treatment, not a free wipe.
 
 *Note: Health does not grow. All characters share the same three-Health pressure zone.*
 
