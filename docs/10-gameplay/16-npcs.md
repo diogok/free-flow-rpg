@@ -1,6 +1,6 @@
 # NPCs
 
-NPCs come in six types, scaled by complexity and threat level.
+Use these six NPC types as a starting point, depending on how much of a threat they should be.
 
 | Type | Aspects | Skills | Health | Powers | Focus | Notes |
 |------|--------|--------|--------|--------|-------|-------|
@@ -11,7 +11,7 @@ NPCs come in six types, scaled by complexity and threat level.
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players-1 actions (min 1)** |
 
-The **Powers** column is an approximate count of distinct abilities an NPC has at its disposal. There are no strict rules governing how these work: pick the number, write something thematic, and use your judgment in play. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
+The Powers column is a suggestion for how many abilities to give the NPC. Keep it thematic and use your judgment—there's no need for strict rules here. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 
@@ -21,7 +21,7 @@ NPCs don't track Conditions on a sheet: status effects that land on them go on t
 
 Three or more Mooks acting as a single entity. Base skill +2, plus **+1 per extra Mook** beyond the first. Three Mooks = +4. Five = +6. Eight = +9.
 
-Each hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob shrinks, its bonus drops. This creates a satisfying mechanical arc: the horde is overwhelming at first, then manageable, then scattered.
+Each hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob shrinks, its bonus drops. The horde starts overwhelming, then becomes manageable, and finally scatters.
 
 ## Boss Encounters
 
@@ -43,7 +43,7 @@ Distribute the Boss's actions across the round via Popcorn Initiative. Each acti
 
 ### Lair Actions
 
-A Boss's environment can act on its behalf. Place a Scene Mark representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
+The environment can act for the Boss. Place a Scene Mark representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
 
 The lair escalates as the Boss takes hits. When the Boss has taken two hits, the Scene Mark worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old Mark, write the new one.
 
@@ -55,7 +55,7 @@ The lair escalates as the Boss takes hits. When the Boss has taken two hits, the
 
 ### Phase Transitions
 
-A Boss can transform after taking a certain number of hits (usually 2, or when the Burden is taken). When the threshold lands, the Boss enters a new phase:
+Bosses often transform after taking a few hits (usually 2, or when they take a Burden). Once they hit that mark, they enter a new phase:
 
 - A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.
@@ -67,6 +67,6 @@ Two phases is standard. Three phases is for climactic campaign-ending encounters
 
 Every Boss should have a discoverable weakness: a specific vulnerability the players can exploit.
 
-Players discover weaknesses through **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or through a **Set Up** that creates a "Weak Spot" Mark on the Boss. Once discovered, anyone can focus the Mark.
+Players can find weaknesses by using **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or by creating a "Weak Spot" Mark through a **Set Up** roll. Once discovered, anyone can focus the Mark.
 
 The weakness should be fictional, not just mechanical. "The dragon's left eye is scarred shut, approach from that side" or "The lich's phylactery pulses in rhythm with its spells" gives the players something to act on in the fiction.
