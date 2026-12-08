@@ -21,7 +21,7 @@ The GM maintains a Focus pool that begins each session equal to the number of pl
 - **Gain**: Every Focus token spent by a player flows into the GM pool.
 - **Spend**: Every Risk accepted by a player is paid from the GM pool.
 
-NPCs have their own Focus values (see [NPCs](../10-gameplay/npcs.md)) and spend them similarly to players.
+NPCs have their own Focus values (see [NPCs](../10-gameplay/16-npcs.md)) and spend them similarly to players.
 
 ## Resource Tracks
 

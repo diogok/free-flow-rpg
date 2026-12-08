@@ -2,7 +2,7 @@
 
 This game leans into trouble: characters get hurt, Troubles fire, and the table plays to find out what happens. This only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear and ensure the game remains sustainable.
 
-The process is lightweight: a short conversation at [Session Zero](10-gameplay/session-zero.md) and a few shared signals used during play.
+The process is lightweight: a short conversation at [Session Zero](13-session-zero.md) and a few shared signals used during play.
 
 ## Open table
 

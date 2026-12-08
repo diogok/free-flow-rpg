@@ -42,7 +42,7 @@ Burdens are written on the character sheet, are focusable, and can be used as Ri
 
 **Examples of Burdens**: Broken Arm, Chronic Pain, Scarred, Missing Eye, Haunted, Paranoid, Exiled, Disgraced.
 
-Burdens do not clear via rests or session boundaries. They require **dedicated treatment**, a narrative thread or small quest (see [Downtime](12-downtime.md#the-burden-is-different)).
+Burdens do not clear via rests or session boundaries. They require **dedicated treatment**, a narrative thread or small quest (see [Downtime](12-downtime.md#handling-the-burden)).
 
 ## Concede
 
@@ -64,4 +64,4 @@ Healing is limited; characters hardly fully heal only by themselves.
 
 All healing requires fictional support: the healer must be able to reach the target, the Aspect must fit the moment, and items must be available. The GM determines if the situation allows for mid-scene healing.
 
-Healing tools do not affect Burdens, which only clear through dedicated treatment (see [Downtime](12-downtime.md#the-burden-is-different)).
+Healing tools do not affect Burdens, which only clear through dedicated treatment (see [Downtime](12-downtime.md#handling-the-burden)).

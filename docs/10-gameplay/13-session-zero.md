@@ -43,7 +43,7 @@ Before starting the Phases, conduct a brief safety and consent check.
 
 > "Is there anything anyone would like to keep off the table? Any themes, situations, or content that would make the game less fun for you? There are no wrong answers; if something doesn't work during play, we'll adjust."
 
-Give everyone a moment to speak. For the detailed consent checklist, X-Card, Lines and Veils, pacing tools, and after-game debrief, see [Safety & Consent](10-gameplay/safety.md) and introduce whichever tools your group wants now.
+Give everyone a moment to speak. For the detailed consent checklist, X-Card, Lines and Veils, pacing tools, and after-game debrief, see [Safety & Consent](12-safety.md) and introduce whichever tools your group wants now.
 
 ---
 
@@ -381,13 +381,13 @@ Confirm each player has:
 | Character: The Characters | Guide 7 Aspects one at a time |
 | Character: The Powers | Assign skill array, write 2 Powers, take tokens |
 
-When the table is ready, continue with **[Session One](10-gameplay/session-one.md)**.
+When the table is ready, continue with **[Session One](14-session-one.md)**.
 
 ---
 
 ## Final Notes for the GM
 
-**Read [Session One](10-gameplay/session-one.md) before your first game.** It picks up at the opening scene and provides a blueprint for teaching the remaining rules through play.
+**Read [Session One](14-session-one.md) before your first game.** It picks up at the opening scene and provides a blueprint for teaching the remaining rules through play.
 
 **Trust the process.** The guided sequence is designed so rules teach themselves. Introduce one concept at a time, let the player fill it in, and move on.
 

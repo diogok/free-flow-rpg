@@ -1,9 +1,9 @@
 
 build:
-	uvx --with mkdocs-material mkdocs build
+	uvx zensical build --clean --strict
 
 serve:
-	uvx --with mkdocs-material mkdocs serve --livereload
+	uvx zensical serve
 
 clean:
 	rm -rf site

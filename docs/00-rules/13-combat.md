@@ -38,7 +38,7 @@ Extra actions in a single turn are extraordinary. They are restricted to specifi
 
 ## Status Effects
 
-Status effects are simply [Conditions](09-conditions.md) (on PCs) or [Marks](08-marks.md#conditions-on-npcs) (on NPCs).
+Status effects are simply [Conditions](09-conditions.md) (on PCs) or [Marks](08-marks.md#status-effects-on-npcs) (on NPCs).
 
 **Players always act.** Conditions make acting harder, not impossible. A "Stunned" or "Blinded" character still takes their turn. These states provide opportunities for enemies to focus Aspects or offer Risks, but the player always describes their action and rolls.
 

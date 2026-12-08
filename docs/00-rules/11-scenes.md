@@ -18,7 +18,7 @@ A new location, a jump in time, or a change in cast usually marks a new scene. A
 
 ## Sessions
 
-A **session** is one sitting at the table. When it ends, most temporary states are reset: Focus and Resources return to their starting values, Health recovers, and Conditions clear unless the fiction insists they carry over. See [End of Session](14-growth.md#end-of-session) for details, including the optional Aspect rewrite.
+A **session** is one sitting at the table. When it ends, most temporary states are reset: Focus and Resources return to their starting values, Health recovers, and Conditions clear unless the fiction insists they carry over. See [End of Session](14-growth.md#minor-milestone-end-of-session) for details, including the optional Aspect rewrite.
 
 ## Arcs
 
@@ -26,4 +26,4 @@ An **arc** is a complete story: a mystery solved, a quest finished, or a threat 
 
 Completing an arc grants each character a [Major Milestone](14-growth.md#major-milestone-end-of-arc), the primary source of permanent growth.
 
-A Burden may also clear at the end of an arc, provided its [treatment](12-downtime.md#the-burden-is-different) was completed. Untreated Burdens persist.
+A Burden may also clear at the end of an arc, provided its [treatment](12-downtime.md#handling-the-burden) was completed. Untreated Burdens persist.
