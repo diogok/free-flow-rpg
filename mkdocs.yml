@@ -27,6 +27,7 @@ nav:
       - Marks: 00-rules/08-marks.md
       - Conditions: 00-rules/09-conditions.md
       - Health: 00-rules/10-health.md
+      - Challenges: 00-rules/15-challenges.md
       - Scenes: 00-rules/11-scenes.md
       - Downtime: 00-rules/12-downtime.md
       - Combat: 00-rules/13-combat.md
@@ -39,4 +40,3 @@ nav:
       - Session One: 10-gameplay/14-session-one.md
       - Example of Play: 10-gameplay/15-example-play.md
       - NPCs: 10-gameplay/16-npcs.md
-      - Clocks: 10-gameplay/17-clocks.md
