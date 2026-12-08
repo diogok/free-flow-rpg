@@ -342,7 +342,7 @@ This step requires more time. Encourage them to think about their character's si
 #### Tips
 
 - Limitations should be situational but choosable (e.g., "When defending an ally").
-- Powers are focusable: the GM can offer Risks on them, and players can spend Focus for +3 on top of the effect.
+- Powers are activated with Resource tokens, not Focus. The GM can still offer Risks on them, and accepting one earns Focus like any other Risk.
 - **Gear distinction:** Mundane gear is handled by Vocation/Skills. Signature gear is a Free Aspect. Only gear with an activated effect (e.g., a flaming sword) is a Power.
 - Powers can be rewritten between sessions.
 
