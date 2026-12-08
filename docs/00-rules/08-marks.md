@@ -25,7 +25,7 @@ Scene Marks are focusable and can be offered as Risks, but they are not created 
 
 Since NPCs do not use Conditions on character sheets, status effects (e.g., **Stunned**, **Blinded**, **Frightened**) are tracked as Marks on the table. They follow all normal Mark rules, including the free first focus.
 
-When a status effect lands on a PC, it is recorded as a [Condition](conditions.md). Mechanically they are similar—both are focusable and can be used for Risks—but Marks live on the table while Conditions live on the character sheet.
+When a status effect lands on a PC, it is recorded as a [Condition](conditions.md). Mechanically they are similar, both are focusable and can be used for Risks, but Marks live on the table while Conditions live on the character sheet.
 
 **Players always act.** A Stunned PC does not skip their turn. Instead, the Condition makes their action harder (the GM can focus it against them or offer Risks). The player still describes the action and rolls for the outcome.
 

@@ -13,7 +13,7 @@ This is an open table. Anyone can step away whenever they need to: for a break, 
 Before building the world and characters, the table should align on high-level goals and expectations using the CATS framework:
 
 - **Concept**: What is this game about? Define the core premise, the setting's nature, and how the game will be played (e.g., a fiction-first experience where the world is built collaboratively).
-- **Aim**: What kind of experience is the group seeking? Determine the goals for the campaign—whether it's a focused story of growth, a chaotic series of adventures, or a deep dive into character relationships.
+- **Aim**: What kind of experience is the group seeking? Determine the goals for the campaign, whether it's a focused story of growth, a chaotic series of adventures, or a deep dive into character relationships.
 - **Tone**: What is the mood? Decide together if the world is gritty and harsh, heroic and hopeful, or something in between.
 - **Subject Matter**: What are the boundaries? Identify the general themes and types of content that will be present, and establish a baseline for what is off-limits.
 

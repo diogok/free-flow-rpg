@@ -11,7 +11,7 @@ Use these six NPC types as a starting point, depending on how much of a threat t
 | **Supporter** | 2 | +3/+2 | 2 → Down | 1 | 1 | Set Up Power |
 | **Boss** | 5 | +5/+4/+3/+2 | 3 + Burden | 2 | 3 | **players-1 actions (min 1)** |
 
-The Powers column is a suggestion for how many abilities to give the NPC. Keep it thematic and use your judgment—there's no need for strict rules here. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
+The Powers column is a suggestion for how many abilities to give the NPC. Keep it thematic and use your judgment, there's no need for strict rules here. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
 
 NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
 

@@ -53,7 +53,7 @@ Give everyone a moment to speak. For the detailed consent checklist, X-Card, Lin
 
 ### What to Say
 
-> "Welcome. We're going to build a world, create characters, and start playing. I'll introduce the rules one at a time as we go—you'll learn by doing."
+> "Welcome. We're going to build a world, create characters, and start playing. I'll introduce the rules one at a time as we go, you'll learn by doing."
 
 Explain the core roll:
 
@@ -63,7 +63,7 @@ Explain the core roll:
 
 Then briefly introduce Aspects:
 
-> "An Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else—the moves, the economy, the combat—you'll learn by playing."
+> "An Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else, the moves, the economy, the combat, you'll learn by playing."
 
 ### Tips
 
@@ -175,7 +175,7 @@ Share aloud:
 
 - Traits with a built-in downside are most effective. "Stubborn" is both a strength and a weakness.
 - If someone picks a purely positive word (e.g., "Brave"), you can later offer Risks that turn bravery into recklessness.
-- Acknowledge the Traits briefly: "Paranoid—I can already see the Risks I'll be offering."
+- Acknowledge the Traits briefly: "Paranoid, I can already see the Risks I'll be offering."
 
 ### Vocation
 
@@ -196,7 +196,7 @@ Write, then share aloud. Together with the Trait, characters begin to emerge.
 
 #### What to Say
 
-> "Your Origin is where you come from or what shaped you. Examples: Of the Thornwall Marches, From the Stacks, Raised by the Iron Covenant, Survivor of the Burning. Look at the World Marks on the table—your Origin can connect to them or contrast with them."
+> "Your Origin is where you come from or what shaped you. Examples: Of the Thornwall Marches, From the Stacks, Raised by the Iron Covenant, Survivor of the Burning. Look at the World Marks on the table, your Origin can connect to them or contrast with them."
 
 #### What to Wait For
 
@@ -259,7 +259,7 @@ Allow players to negotiate and react to each other.
 
 #### What to Say
 
-> "Now for Trouble: the thing that keeps getting you into problems. Examples: 'I never leave anyone behind, even when I should,' 'I'll take any bet,' 'The authorities want me dead,' 'I can't resist a mystery.' Your Trouble is a story engine—I will offer Risks on it, and accepting them earns you Focus."
+> "Now for Trouble: the thing that keeps getting you into problems. Examples: 'I never leave anyone behind, even when I should,' 'I'll take any bet,' 'The authorities want me dead,' 'I can't resist a mystery.' Your Trouble is a story engine, I will offer Risks on it, and accepting them earns you Focus."
 
 #### What to Wait For
 
@@ -350,7 +350,7 @@ This step requires more time. Encourage them to think about their character's si
 
 #### What to Say
 
-> "Bold the first 3 circles on your Focus track—that's your starting Focus. It resets each session. Then take 2 tokens for each of your three Resource Tracks (6 total)."
+> "Bold the first 3 circles on your Focus track, that's your starting Focus. It resets each session. Then take 2 tokens for each of your three Resource Tracks (6 total)."
 >
 > "Focus is narrative fuel. Spend it to Focus Aspects, push rolls, declare facts, or decline Risks. You earn it by accepting Risks, taking Risks, and failing rolls."
 >
