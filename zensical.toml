@@ -1,0 +1,64 @@
+[project]
+site_name = "Free Flow RPG"
+site_description = "A generic tabletop RPG"
+repo_url = "https://github.com/diogok/free-flow-rpg"
+repo_name = "diogok/free-flow-rpg"
+copyright = 'Free Flow RPG © 2026 by Diogo Souza da Silva, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'
+
+plugins = ["search"]
+
+nav = [
+  { "The Game" = [
+    { "Introduction" = "index.md" },
+    { "Base rules" = [
+      { "Rolls" = "00-rules/02-tests.md" },
+      { "Aspects" = "00-rules/03-aspects.md" },
+      { "Moves" = "00-rules/04-moves.md" },
+      { "Resources" = "00-rules/05-resources.md" },
+      { "Skills" = "00-rules/06-skills.md" },
+      { "Powers" = "00-rules/07-powers.md" },
+      { "Marks" = "00-rules/08-marks.md" },
+      { "Conditions" = "00-rules/09-conditions.md" },
+      { "Health" = "00-rules/10-health.md" },
+      { "Challenges" = "00-rules/15-challenges.md" },
+      { "Scenes" = "00-rules/11-scenes.md" },
+      { "Downtime" = "00-rules/12-downtime.md" },
+      { "Combat" = "00-rules/13-combat.md" },
+      { "Growth" = "00-rules/14-growth.md" },
+    ]},
+    { "Running the game" = [
+      { "GM Principles" = "10-gameplay/10-gm-principles.md" },
+      { "Player Principles" = "10-gameplay/11-player-principles.md" },
+      { "Safety Tools" = "10-gameplay/12-safety.md" },
+      { "Session Zero" = "10-gameplay/13-session-zero.md" },
+      { "Session One" = "10-gameplay/14-session-one.md" },
+      { "Example of Play" = "10-gameplay/15-example-play.md" },
+      { "NPCs" = "10-gameplay/16-npcs.md" },
+    ]},
+  ]},
+]
+
+[project.theme]
+features = [
+  "search.suggest",
+  "search.highlight",
+  "content.tabs.link",
+]
+
+# Automatic light/dark detection via OS preference, with a manual toggle
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"

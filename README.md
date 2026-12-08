@@ -4,6 +4,8 @@
 
 *"Free Flow RPG" is a working title and may change.*
 
+**Read the rules online:** [diogok.github.io/free-flow-rpg](https://diogok.github.io/free-flow-rpg/)
+
 A tabletop RPG system.
 
 ## Local Preview
