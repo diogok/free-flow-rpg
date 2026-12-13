@@ -78,7 +78,7 @@ Then briefly introduce Aspects:
 
 ## World Phase: The World
 
-**Goal**: Pick a genre, name the sixteen skills, set the tone, and create three World Marks.
+**Goal**: Pick a genre, name the twenty skills, set the tone, and create three World Marks.
 
 ### Step 1: Choose the Genre
 
@@ -86,7 +86,7 @@ Present the genre options (verbally, on a board, or from the rules).
 
 #### What to Say
 
-> "Let's pick the kind of story we could tell: High Fantasy, Cyberpunk, Space Opera, Urban Horror, or other. The genre determines the sixteen skills your characters have and the general tone of the story."
+> "Let's pick the kind of story we could tell: High Fantasy, Cyberpunk, Space Opera, Urban Horror, or other. The genre determines the twenty skills your characters have and the general tone of the story."
 
 #### What to Wait For
 
@@ -103,15 +103,15 @@ Common patterns:
 Once chosen, note the following for everyone to see:
 
 - The genre name
-- The sixteen skills (four Physical, four Mental, four Social, four Special)
+- The twenty skills (five Physical, five Mental, five Social, five Special)
 - The tone
 
 Read the skills aloud as you write them:
-> "Our Physical skills are \_\_\_, \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Special: \_\_\_, \_\_\_, \_\_\_, \_\_\_. Every roll you make will use one of these."
+> "Our Physical skills are \_\_\_, \_\_\_, \_\_\_, \_\_\_, and \_\_\_. Mental: \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_. Social: \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_. Special: \_\_\_, \_\_\_, \_\_\_, \_\_\_, \_\_\_. Every roll you make will use one of these."
 
 #### Tips
 
-- If the group wants to rename or swap a skill, allow it. Keep the 4x4 structure.
+- If the group wants to rename or swap a skill, allow it. Keep the 5x4 structure.
 - Don't let genre selection drag. If the group is stuck, pick one and offer to adjust it after a few sessions.
 
 ### Step 2: Create the World Marks
@@ -298,7 +298,7 @@ Ensure each player has:
 
 #### What to Say
 
-> "You have sixteen skills. Assign numbers from the array: 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0. One Expert (+3), three Practiced (+2), six Novice (+1), and six Untrained (+0)."
+> "You have twenty skills. Assign numbers from the array: 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0. One Expert (+3), three Practiced (+2), seven Novice (+1), and ten Untrained (+0)."
 >
 > "Your +3 is what you're best at. Your zeros are where you struggle. Those gaps make teamwork essential."
 
@@ -361,7 +361,7 @@ This step requires more time. Encourage them to think about their character's si
 Confirm each player has:
 
 - Seven Aspects and two blanks
-- Full skill array (16 skills)
+- Full skill array (20 skills)
 - Two Powers
 - 3 Focus and 6 Resource tokens (2 per track)
 
@@ -391,7 +391,7 @@ When the table is ready, continue with **[Session One](14-session-one.md)**.
 
 **Trust the process.** The guided sequence is designed so rules teach themselves. Introduce one concept at a time, let the player fill it in, and move on.
 
-**The blanks are a feature.** Two blank Free Aspect slots and six untrained skills are intentional. They provide room for growth.
+**The blanks are a feature.** blank Aspect slots and untrained skills are intentional. They provide room for growth.
 
 **Offer Risks early and often.** The Focus economy depends on Risks. Offer them in the first scene, on Troubles, on Traits, and on Scene Marks. Every Risk is an offer: "Something interesting happens, and you get paid."
 

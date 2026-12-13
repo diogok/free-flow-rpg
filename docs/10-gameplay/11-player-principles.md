@@ -8,7 +8,7 @@ Say what your character *does* in the fiction before you reach for the dice. "I 
 
 ## Use your head, not just your sheet
 
-Your sheet has a handful of Aspects, sixteen skills, and two Powers. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
+Your sheet has a handful of Aspects, twenty skills, and two Powers. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
 
 ## Give life to your character, but stay free
 
