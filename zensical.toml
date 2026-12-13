@@ -36,6 +36,12 @@ nav = [
       { "Example of Play" = "10-gameplay/15-example-play.md" },
       { "NPCs" = "10-gameplay/16-npcs.md" },
     ]},
+    { "Alternative rules" = [
+      { "Power building" = "20-alt/21-power-building.md" },
+      { "Two columns" = "20-alt/22-two-columns.md" },
+      { "Full dice set" = "20-alt/23-dicefull.md" },
+      { "Vancian magic" = "20-alt/24-vancian-magic.md" },
+    ]},
   ]},
 ]
 
