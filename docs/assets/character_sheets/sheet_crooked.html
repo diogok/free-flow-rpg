@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Character Sheet</title>
+  <style>
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/fonts/PlayfairDisplay-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/fonts/Nunito-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/fonts/Nunito-Bold.ttf') format('truetype');
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #555;
+    }
+
+    .page h1,
+    .page h3,
+    .page h4,
+    .page h5,
+    .page h6 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      margin-bottom: 5mm;
+    }
+
+    .page h1 {
+      text-align: center;
+      font-size: 1rem;
+      margin-bottom: 0;
+      letter-spacing: 2px;
+    }
+
+    .page h2:first-child {
+      margin-top: 0;
+    }
+
+    .page h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      text-align: center;
+      font-size: 1rem;
+      margin-top: 6mm;
+      margin-bottom: 3mm;
+    }
+
+    .page h2>small{
+      text-transform: lowercase;
+    }
+
+    .page h3 {
+      text-align: left;
+    }
+
+    .columns {
+      display: flex;
+      gap: 0;
+    }
+
+    .help-text {
+      font-size: 0.60rem;
+      color: #888;
+      margin-bottom: 2mm;
+      text-transform: lowercase;
+    }
+
+    .input-dotted {
+      border: none;
+      border-bottom: 1px dotted #333;
+      background: transparent;
+      width: 100%;
+      font-family: 'Nunito', sans-serif;
+      font-size: inherit;
+      outline: none;
+      padding: 1mm 0;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 5mm;
+      background: #fff;
+      border: 1px dotted #333;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        background: none;
+        min-height: auto;
+        display: block;
+      }
+
+      .page,
+      .input-dotted {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    .page label {
+      text-transform: uppercase;
+      font-size: 0.65rem;
+      font-weight: bold;
+    }
+
+    .page h2>small{
+      text-transform: lowercase;
+      display: block;
+    }
+
+    .id-row {
+      display: flex;
+      gap: 4mm;
+      margin: 0 0 2mm 0;
+    }
+
+    .id-row > p {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .id-input-row {
+      display: flex;
+      gap: 1mm;
+      align-items: baseline;
+    }
+
+    .id-input-row label {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .id-input-row input {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .id-row small,
+    .skill-row small {
+      font-size: 0.60rem;
+      color: #888;
+      text-transform: lowercase;
+    }
+
+    .skills-stack {
+      display: flex;
+      gap: 3mm;
+      margin-top: 2mm;
+      margin-bottom: 4mm;
+    }
+    .skill-col {
+      flex: 1;
+    }
+
+    .skill-col h3 {
+      font-size: 0.95rem;
+      margin-bottom: 1mm;
+    }
+
+    .skill-group {
+      margin-bottom: 2mm;
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: stretch;
+      gap: 2mm;
+      margin-bottom: 1mm;
+    }
+
+    .skill-info-col {
+      flex: 4;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      min-width: 0;
+    }
+
+    .skill-box {
+      flex: 1;
+      width: 10mm;
+      height: 10mm;
+      border: 1px solid #ccc;
+      border-radius: 1px;
+      text-align: center;
+      font-size: 0.6rem;
+      padding: 0;
+      background: transparent;
+      outline: none;
+      align-self: stretch;
+    }
+
+    .resources-stack {
+      display: flex;
+      gap: 2mm;
+      flex-direction: column;
+    }
+
+    .column-resources {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .column-resource {
+      align-items: center;
+      gap: 2mm;
+    }
+
+    .column-resource label {
+      flex-shrink: 0;
+      white-space: nowrap;
+      flex: 1;
+      width: 100%;
+      margin-top: 5mm;
+      display:block;
+      }
+
+    .column-resource small{
+      display:block;
+    }
+
+    .column-dots {
+      display: flex;
+      gap: 2mm;
+      align-items: center;
+    }
+
+    .column-dot {
+      appearance: none;
+      width: 5mm;
+      height: 5mm;
+      border: 1px dotted #333;
+      background: #fff;
+      padding: 0;
+    }
+
+    .column-dot:checked {
+      background: #333;
+    }
+
+    .burden-input {
+      margin-top: 2mm;  
+      display: flex;
+      align-items: end;
+    }
+
+    .burden-input>label {
+      flex:1;
+    }
+
+    .burden-input>input {
+      flex: 4;
+    }
+
+    div.power-resource {
+      display: flex;
+      gap: 2mm;
+      margin-top: 4mm;
+    }
+
+    .powers {
+      flex: 4;
+    }
+
+    .resources {
+      flex: 1;
+    }
+
+    .mods-stack {
+      display: flex;
+      gap: 3mm;
+      margin-top: 2mm;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+
+    .mods-col {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .power-block {
+      margin-bottom: 3mm;
+      border: thin dotted #999;
+      padding: 1mm 1mm 0 1mm;
+      border-radius: 1mm;
+      flex: 1 0 30%;
+    }
+
+    .power-block textarea {
+      border-bottom: none;
+      height: 20mm;
+    }
+
+    .power-row {
+      display: flex;
+      gap: 4mm;
+    }
+
+    .power-row > label.power-name {
+      flex: 1;
+    }
+
+    .power-row > input.power-name-input {
+      flex: 6;
+      height: 5mm;
+    }
+
+    .power-row > label.power-resource {
+      flex: 1;
+    }
+
+    .power-row > input.power-resource-input {
+      flex: 3;
+    }
+
+    .power-name-input,
+    .power-resource-input {
+      border-bottom: none;
+    }
+
+    .extras {
+      flex: 2;
+    }
+
+    .middle-trio {
+      display: flex;
+      gap: 6mm;
+    }
+
+    .middle-skills {
+      flex: 3;
+    }
+
+    .middle-approaches {
+      flex: 3;
+    }
+
+    .middle-resources {
+      flex: 2;
+    }
+
+    .dices {
+    }
+
+    .dices img {
+      width: 8mm;
+    }
+
+    @media print {
+      input::placeholder {
+        color: transparent;
+      }
+
+      .skill-line,
+      .skill-box {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!--
+    <h1>Free Flow RPG - Cyberpunk</h1>
+    -->
+    <h2>
+      Aspects
+      <small class="help-text">Who you were and who you will be in this world.</small>
+    </h2>
+
+    <div class="id-row">
+      <p>
+        <label>Character Name</label> 
+        <small>How should we call you</small>
+        <input type="text" class="input-dotted">
+      </p>
+    </div>
+    <div class="id-row">
+      <p>
+        <label>Trait</label> 
+        <small>Adjective, personality, quality</small>
+        <input type="text" class="input-dotted">
+      </p>
+      <p>
+        <label>Role</label>
+        <small>Profession, calling, class</small>
+        <input type="text" class="input-dotted">
+      </p>
+      <p>
+        <label>Species</label> 
+        <small>Lineage, race, origin</small>
+        <input type="text" class="input-dotted">
+      </p>
+    </div>
+    <div class="id-row">
+      <p>
+          <label>Trouble</label> 
+          <small>Defining issue. Brings you problems</small>
+          <input type="text" class="input-dotted">
+      </p>
+      <p>
+        <label>Fate</label> 
+        <small>Your Thread of Fate</small>
+        <input type="text" class="input-dotted">
+      </p>
+      <p>
+        <label>Relation</label> 
+        <small>Connection to another character</small>
+        <input type="text" class="input-dotted">
+      </p>
+    </div>
+
+    <div class='middle-trio'>
+      <div class='middle-approaches'>
+        <h2>
+          Approaches
+          <small class="help-text">How you approach tasks</small>
+        </h2>
+
+        <div class="skills-stack">
+          <div class="skill-col">
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Careful</label> 
+                <small>Calm, attentivei, detailed</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Clever</label> 
+                <small>Smart, unexpected, complex</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Flashy</label> 
+                <small>Be seen, call attention, in style</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Forceful</label> 
+                <small>Brute, strength, powerful</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Quick</label> 
+                <small>Dexterity, fast</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Sneaky</label> 
+                <small>Unseen, discreet, deceiting</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class='middle-skills'>
+        <h2>
+          Skills
+          <small class="help-text">How good are you at these disciplines</small>
+        </h2>
+
+        <div class="skills-stack">
+          <div class="skill-col">
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Physical</label> 
+                <small>Body, motorics, resist</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Knowledge</label> 
+                <small>General subjects, smarts</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Perception</label> 
+                <small>Attention, investigate</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Persuasion</label> 
+                <small>Convincing, talking, influence</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Insight</label> 
+                <small>Empathy, understand people</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+            <div class="skill-row">
+              <div class="skill-info-col">
+                <label class="skill-line">Arcane</label> 
+                <small>Magic, casting, unkown forces</small>
+              </div>
+              <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="middle-resources">
+        <h2>
+          Resources
+          <small class="help-text">Spend to boost, keep track of you health</small>
+        </h2>
+        <div class="resources-stack">
+            <div class="column-resources">
+              <div class="column-resource">
+                <label>
+                 Focus 
+                </label>
+                <small class="help-text">invoke an Aspect</small>
+                <div class="column-dots">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                </div>
+              </div>
+              <div class="column-resource">
+                <label>Power</label>
+                <small class="help-text">activate your powers/gear </small>
+                <div class="column-dots">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                </div>
+              </div>
+              <div class="column-resource">
+                <label>Vitals</label>
+                <small class="help-text">Your health, stay conscious</small>
+                <div class="column-dots">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                  <input type="checkbox" class="column-dot">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+
+
+    <div class="power-resource">
+      <div class="powers">
+        <h2>
+          Powers &amp; Gear
+          <small class="help-text">Magic, magical items and special items</small>
+        </h2>
+        <div class="mods-stack">
+          <div class="power-block">
+            <div class="power-row">
+              <label class="power-name">Name</label> 
+              <input class="power-name-input input-dotted" type="text"> 
+              <label class="power-resource">Resource</label> 
+              <input class="power-resource-input input-dotted" type="text">
+            </div>
+            <label>Description</label>
+            <textarea class="input-dotted"></textarea>
+          </div>
+          <div class="power-block">
+            <div class="power-row">
+              <label class="power-name">Name</label> 
+              <input class="power-name-input input-dotted" type="text"> 
+              <label class="power-resource">Resource</label> 
+              <input class="power-resource-input input-dotted" type="text">
+            </div>
+            <label>Description</label> 
+            <textarea class="input-dotted"></textarea>
+          </div>
+          <div class="power-block">
+            <div class="power-row">
+              <label class="power-name">Name</label> 
+              <input class="power-name-input input-dotted" type="text"> 
+              <label class="power-resource">Resource</label> 
+              <input class="power-resource-input input-dotted" type="text">
+            </div>
+            <label>Description</label> 
+            <textarea class="input-dotted"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="extras">
+        <h2>
+          Extras
+          <small class="help-text">Any other note, extra item and etc.</small>
+        </h2>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

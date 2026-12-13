@@ -12,3 +12,11 @@ Ideally a game would adapt it use the vocabulary and rules specific to that sett
 - Default generic character sheet: [HTML](assets/character_sheets/sheet_generic.html), PDF.
 - Powers blank sheet: [HTML](assets/character_sheets/powers_blank.html), PDF.
 
+## Setting-specific sheets
+
+These adapt the sheets to a specific setting, with its own vocabulary and rules.
+
+- Cyberpunk: [HTML](assets/character_sheets/sheet_cyberpunk.html), PDF.
+- Crooked Moon: [HTML](assets/character_sheets/sheet_crooked.html), PDF.
+- Crooked Moon dice alternative: [HTML](assets/character_sheets/sheet_crooked_dice.html), PDF.
+
