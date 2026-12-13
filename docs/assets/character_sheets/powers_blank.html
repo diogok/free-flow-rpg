@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Character Sheet</title>
+  <style>
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/fonts/PlayfairDisplay-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/fonts/Nunito-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/fonts/Nunito-Bold.ttf') format('truetype');
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #555;
+    }
+
+    .page h1,
+    .page h3,
+    .page h4,
+    .page h5,
+    .page h6 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 5mm;
+    }
+
+    .page h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      text-align: left;
+      font-size: 1rem;
+      margin-bottom: 1.5mm;
+    }
+
+    .page h1 {
+      font-size: 1rem;
+      margin-bottom: 0;
+      letter-spacing: 2px;
+    }
+
+    .columns {
+      display: flex;
+      gap: 0;
+    }
+
+    .help-text {
+      font-size: 0.60rem;
+      color: #888;
+      margin-bottom: 2mm;
+    }
+
+    .input-dotted {
+      border: none;
+      border-bottom: 1px dotted #333;
+      background: transparent;
+      width: 100%;
+      font-family: 'Nunito', sans-serif;
+      font-size: inherit;
+      outline: none;
+      padding: 1mm 0;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 5mm;
+      background: #fff;
+      border: 1px dotted #333;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        background: none;
+        min-height: auto;
+        display: block;
+      }
+
+      .page,
+      .input-dotted {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    .page > h2, .page > p {
+      margin-left: 3mm;
+    }
+
+    .col-power {
+      flex: 1;
+      min-width: 0;
+      padding: 3mm;
+    }
+
+    .col-power label {
+      text-transform: uppercase;
+      font-size: 0.65rem;
+      font-weight: bold;
+    }
+
+    .power-block {
+      margin-bottom: 3mm;
+      border: thin solid #999;
+      padding: 1mm 1mm 0 1mm;
+      border-radius: 1mm;
+    }
+
+    .power-block textarea {
+      border-bottom: none;
+      height: 25mm;
+    }
+
+    .power-row {
+      display: flex;
+      gap: 4mm;
+    }
+
+    .power-row > label.power-name {
+      flex: 1;
+    }
+
+    .power-row > input.power-name-input {
+      flex: 6;
+    }
+
+    .power-row > label.power-resource {
+      flex: 1;
+    }
+
+    .power-row > input.power-resource-input {
+      flex: 3;
+    }
+
+    .power-name-input,
+    .power-resource-input {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Free Flow RPG - Eberron</h1>
+    <h2>Powers</h2>
+    <p class="help-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <div class="columns">
+      <div class="col-power">
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+        <p class="help-text">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <p class="help-text">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <p class="help-text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      </div>
+      <div class="col-power">
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+        <div class="power-block">
+          <div class="power-row">
+            <label class="power-name">Name</label> <input class="power-name-input input-dotted" type="text"> <label class="power-resource">Resource</label> <input class="power-resource-input input-dotted" type="text">
+          </div>
+          <label>Effect</label> <textarea class="input-dotted"></textarea>
+          <label>Restrictions</label> <input class="input-dotted" type="text">
+        </div>
+      </div>
+    </div>
+    <h2>Extras</h2>
+    <p class="help-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+</body>
+</html>
