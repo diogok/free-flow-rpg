@@ -8,6 +8,12 @@ When the outcome is certain or the result is trivial, no roll is needed; decide 
 
 Players can spend **Resource tokens** to use special abilities that add to the roll, or **focus** an Aspect for a bonus.
 
+??? example
+	This is an example
+
+??? note "Design notes"
+	The goal of the design is to give power of... The math is ...
+
 ## Difficulty table
 
 | Target | Name | When to Use |

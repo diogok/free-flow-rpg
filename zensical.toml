@@ -48,9 +48,17 @@ features = [
   "search.suggest",
   "search.highlight",
   "content.tabs.link",
+  "content.tooltips",
 ]
 
-# Automatic light/dark detection via OS preference, with a manual toggle
+[project.markdown_extensions]
+abbr = {}
+attr_list = {}
+admonition = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.snippets = {}
+
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 toggle.icon = "lucide/sun-moon"
