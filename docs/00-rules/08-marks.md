@@ -2,10 +2,12 @@
 
 A **Mark** is a temporary, focusable phrase created during play. It represents a tactical shift, an environmental change, or an opportunity seized: "Pinned Down," "Crackling Ozone," "High Ground," "Distracted," "Eyes Everywhere."
 
+A Mark is an Aspect.
+
 ## How Marks Work
 
-- **Creation**: Marks are created by Set Up Powers (automatic) or by rolling a skill to Set Up (difficulty set by the GM).
-- **Initial Focus**: When a Mark is created, place one Focus token on it. The first person to focus the Mark does so for free. Subsequent focuses cost 1 Focus token.
+- **Creation**: Marks are created by the [Set Up](04-moves.md#set-up) move, so Powers do it automatically and skill rolls do it with a difficulty set by the GM.
+- **Initial Focus**: When a Mark is created, place one Focus token on it. The first person to focus the Mark does so for free. Each subsequent focus costs 1 Focus token.
 - **Open Access**: Anyone can focus a Mark, including enemies.
 - **Removal**: Marks disappear when the fiction no longer supports them (e.g., "High Ground" vanishes if the building collapses).
 
@@ -19,13 +21,13 @@ Persistent Marks are used for summons, environmental effects, and sustained abil
 
 The GM establishes **Scene Marks** at the start of a scene to define the environment: "Moonless Night," "The Room Smells Like Smoke," "Narrow Catwalks."
 
-Scene Marks are focusable and can be offered as Risks, but they are not created by player actions. Like other Marks, they should be written where everyone can see them.
+Scene Marks are focusable and can be offered as [Risks](04-moves.md#accept-or-decline-a-risk), but they are not created by player actions. Like other Marks, they should be written where everyone can see them.
 
 ## Status Effects on NPCs
 
-Since NPCs do not use Conditions on character sheets, status effects (e.g., **Stunned**, **Blinded**, **Frightened**) are tracked as Marks on the table. They follow all normal Mark rules, including the free first focus.
+NPCs do not use Conditions on character sheets, so status effects (e.g., **Stunned**, **Blinded**, **Frightened**) are tracked as Marks on the table. They follow all normal Mark rules.
 
-When a status effect lands on a PC, it is recorded as a [Condition](09-conditions.md). Mechanically they are similar, both are focusable and can be used for Risks, but Marks live on the table while Conditions live on the character sheet.
+When a status effect happens to a PC, it is written as a [Condition](09-conditions.md). Mechanically they are similar, both are focusable and can be used for Risks, but Marks are kept on the table while Conditions are kept on the character sheet.
 
 **Players always act.** A Stunned PC does not skip their turn. Instead, the Condition makes their action harder (the GM can focus it against them or offer Risks). The player still describes the action and rolls for the outcome.
 

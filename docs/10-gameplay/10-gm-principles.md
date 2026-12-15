@@ -2,13 +2,10 @@
 
 These are the habits of mind behind running the game well. These are not rules of fixed procedures, but guidelines and reminders of good practices. When a moment is unclear, reach for one of these and it will usually tell you what to do.
 
-Three goals sit underneath all of them, the thing every principle is in service of:
 
 - **Play to find out what happens.** Set the situation in motion and discover the ending with the table. Don't script the ending; instead, ask questions and build on the players' answers to let the story land organically.
 - **Make the world feel real.** Honour the fiction, and let the world move under its own momentum whether or not the players are watching.
 - **Be a fan of the characters.** Want to see who they become, and aim the trouble straight at what they care about.
-
-Everything below is how you keep them.
 
 ## Lead with the fiction
 
@@ -21,7 +18,7 @@ Every scene should imply a question: *will the magistrate sign? do you reach the
 
 ## Offer Risks constantly
 
-The [Focus economy](../00-rules/05-resources.md) only breathes if [Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) flow. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk isn't a punishment, it's a fork with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
+The [Focus economy](../00-rules/05-resources.md) requires [Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) to be taken. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk shouldn't be a punishment but a narrative fork that also have a reward. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
 
 ## Make danger obvious
 
@@ -29,7 +26,7 @@ Name the danger before it lands. Write the [Scene Mark](../00-rules/08-marks.md#
 
 ## Fail forward
 
-A failed roll is never a dead stop. Offer [Succeed at a Cost](../00-rules/04-moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger challenge track. The cautious player who never fails stays dry on Focus; the bold one who pushes and falls short stays flush. Reward the push.
+A failed roll is never a dead stop. Offer [Succeed at a Cost](../00-rules/04-moves.md#succeed-at-a-cost), or let the miss change the situation: a new threat, a closing door, a tick on a danger challenge track. The cautious player who never fails stays low on Focus; the bold one who pushes and falls short stays charged. Reward the push and risk taking.
 
 ## Build around the characters
 
@@ -37,13 +34,11 @@ Be a fan of the characters by pointing trouble straight at the things they care 
 
 ## Swing the spotlight
 
-Everyone at the table should get to shine. Track who's been driving the scene and who's gone quiet, and aim the next beat at the quiet one: a moment that needs their Skill, a Risk on their Trouble, an NPC who turns to them. The bonds the players wrote (Party Ties especially) tell you how to pull someone in. A scene where one player solos while the rest watch isn't a scene going well, no matter how exciting it looks.
-
+Everyone at the table should get to shine. Track who's been driving the scene and who's gone quiet, and aim the next beat at the quiet one: a moment that needs their Skill, a Risk on their Trouble, an NPC who turns to them. The bonds the players wrote tell you how to pull someone in. A scene where one player solos while the rest watch isn't a scene going well, no matter how exciting it looks.
 
 ## Paint the world
 
 Make the world real by how you describe it and how you speak from inside it. Lead with the two or three most prominent things and stop; let the players ask for more and investigate the rest, so a description is a conversation rather than a monologue. Name everyone and everything: the guard is *Petra*, the tavern is *The Leaning Cup*. A named thing is one the players can grab onto. And address the characters, not the players: "You smell smoke on the wind," not "Your character would notice smoke." When you need a detail, reach for a sense (what you see, what it smells like, what you hear, what the light is doing, what it sounds like underfoot); the senses turn a location into a place.
-
 
 ## Know your table
 

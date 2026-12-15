@@ -6,13 +6,13 @@ When the outcome is certain or the result is trivial, no roll is needed; decide 
 
 **Roll 2D6 + Skill bonus** and compare the total to a difficulty number. If you beat it, you succeed. If you miss it, you fail. Ties go to the defender or the status quo.
 
-Players can spend **Resource tokens** to use special abilities that add to the roll, or **focus** an Aspect for a bonus.
+Players can spend **[activate a power](04-moves.md#activate-a-power)** to use special abilities that add to the roll, or **[focus an Aspect](04-moves.md#focus-an-aspect)** for a bonus.
 
 ??? example
-	This is an example
+	WIP.
 
 ??? note "Design notes"
-	The goal of the design is to give power of... The math is ...
+	WIP.
 
 ## Difficulty table
 
@@ -35,26 +35,40 @@ Use static difficulty by default. Use opposed rolls only when both sides are act
 
 ## Succeed at a cost
 
-When a player misses a roll, the GM can offer success at a price: the character takes a hit, attracts attention, damages gear, or creates a complication. The player decides whether to accept the cost or take a clean failure.
+When a player fails a roll, the GM can offer success at a price: the character takes a hit, attracts attention, damages gear, or creates a complication. The player decides whether to accept the cost or take a clean failure.
 
 Players can trade a complication for success. The GM should offer costs that introduce new narrative elements rather than simple mechanical penalties (e.g., "Your pack tears and spills" rather than "take a hit").
 
-A clean failure earns the same Focus payout as succeeding at a cost.
+See also the move [Succeed at a cost](04-moves.md#succeed-at-a-cost).
+
+??? example
+	WIP.
+
+??? note "Design notes"
+	WIP.
 
 ## Critical rolls
 
 Criticals trigger on specific dice combinations regardless of the total.
 
-**Both 6s**: Critical Success. The player or GM narrates a bonus: extra information, a dramatic flourish, or an unexpected Mark.
+**Both 6s**: Critical Success. The player or GM narrates a bonus: extra information, a dramatic flourish, or an unexpected [Mark](08-marks.md).
 
 **Both 1s**: Critical Failure. The GM escalates the situation: a weapon breaks, an alarm triggers, or a secret is revealed.
 
 If both Criticals happen (in opposed rolls), the action succeeds but carries dire consequences.
 
+
+??? note "Design notes"
+	WIP.
+
 ## Failure earns Focus
 
-Optional rule to increase Focus availability and reward risk-taking.
+Optional rule to increase [Focus](05-resources.md#focus) availability and reward risk-taking.
 
-Whenever a player misses a roll, they gain **1 Focus token**. This rewards proactive play by ensuring failure remains beneficial.
+Whenever a player fails a roll, they gain **1 Focus token**. This rewards proactive play by ensuring failure remains beneficial.
 
 **Exception: Attack and Defend.** Missing an Attack or a Defend does *not* grant Focus to prevent inflation in combat.
+
+
+??? note "Design notes"
+	WIP.

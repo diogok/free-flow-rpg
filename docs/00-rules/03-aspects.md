@@ -8,26 +8,24 @@ Aspects define character identity, capabilities, and complications. The GM uses 
 
 ## Using Aspects
 
-Players can **focus** an Aspect for a bonus; GMs can **press** them to offer Risks.
+Players can **[Focus an Aspect](04-moves.md#focus-an-aspect)** for a bonus; GMs can **press** them to offer Risks.
 
 - **Aspects:** Defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
-- **Conditions:** Temporary states ("Bleeding," "Rattled").
-- **Burden:** Lasting wounds ("Broken Ribs," "Known Liar").
-- **Marks:** Temporary phrases created during play ("Pinned Down," "High Ground").
+- **[Conditions](09-conditions.md):** Temporary states ("Bleeding," "Rattled").
+- **[Burden](10-health.md#the-burden):** Lasting wounds ("Broken Ribs," "Known Liar").
+- **[Marks](08-marks.md):** Temporary phrases created during play ("Pinned Down," "High Ground").
 - **World Marks:** Setting elements ("The Blight Is Spreading").
-- **Scene Marks:** Environmental details ("Moonless Night," "Narrow Catwalks").
+- **[Scene Marks](08-marks.md#scene-marks):** Environmental details ("Moonless Night," "Narrow Catwalks").
 
 All focusable elements are **always true**.
 
 ### Mechanics
 
-**[Focus](04-moves.md#focus):** Spend 1 Focus token to add a bonus to a roll. There must be a justification for why the Aspect helps.
+**[Focus an Aspect](04-moves.md#focus-an-aspect):** Spend 1 Focus token to add a bonus to a roll. There must be a justification for why the Aspect helps.
 
 **[Accept or Decline a Risk](04-moves.md#accept-or-decline-a-risk):** The GM Presses an Aspect to offer a complication. Accept it to gain 1 Focus token, or decline it by spending 1 Focus token.
 
 **[Take a Risk](04-moves.md#take-a-risk):** A player volunteers a complication tied to their own Aspect and gains 1 Focus token.
-
-See also [moves](04-moves.md).
 
 ## Character Aspects
 

@@ -1,18 +1,18 @@
 # Player Principles
 
-The [GM Principles](10-gm-principles.md) are the lenses the GM holds. These are yours. This is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of this is a rule you can break; it's how you get the most out of the game.
+This is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of this are hard rules, but suggestions on how to get the most out of the game.
 
 ## Describe before you roll
 
-Say what your character *does* in the fiction before you reach for the dice. "I want to use Stealth" is a mechanic; "I press into the shadow of the colonnade and wait for the patrol to pass" is a scene. A vivid, specific description often shapes which [Skill](../00-rules/06-skills.md) applies, which [Aspects](../00-rules/03-aspects.md) come into play, and sometimes whether a roll is needed at all. The fiction comes first; the dice answer a question the fiction has already asked.
+Say what your character *does* in the fiction before you reach for the dice. "I want to use Stealth" is a mechanic; "I press into the shadow of the colonnade and wait for the patrol to pass" is a scene. A vivid, specific description often shapes which rules come into play, and sometimes whether a roll is needed at all. The fiction comes first, the dice after.
 
 ## Use your head, not just your sheet
 
-Your sheet has a handful of Aspects, twenty skills, and two Powers. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
+Your sheet has a handful of Aspects, skills, Powers and more. It will not solve the situation for you. The lockpick you improvised, the question you thought to ask, the bluff that fit the moment: those come from you, not the page. Look at the world the table has painted and use what's in it. Don't worry about whether you're "allowed" to think past your sheet; that's the game, and it's where a lot of the fun lives.
 
 ## Give life to your character, but stay free
 
-Decide how your character does things and play them honestly: their voice, their habits, the way they'd handle a hard moment. You don't have to act it out or put on a voice; just think coherently about who they are and tell us. At the same time, don't get trapped by "it's what my character would do." The player is more important than the character. If staying perfectly in character would wreck the scene or sideline someone, bend. A character is a tool for making a good story with your friends, not a cage.
+Decide how your character does things and play them honestly: their voice, their habits, the way they'd handle a hard moment. You don't have to act it out or put on a voice; just think coherently about who they are and tell us. At the same time, don't get trapped by "it's what my character would do." The player is more important than the character. If staying perfectly in character would wreck the scene or sideline someone, then allow the character to change. A character is a tool for making a good story with your friends, not a cage.
 
 ## Explore and paint the world
 
@@ -24,7 +24,7 @@ You are one of the bold ones. Take action, set goals, push toward them. There's 
 
 ## Take Risks
 
-[Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) are the fuel of the [Focus economy](../00-rules/05-resources.md). When the GM offers one (usually pointed at your [Trouble](../00-rules/03-aspects.md) or another Aspect), accepting it earns you Focus and bends the story somewhere interesting; declining costs Focus to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Aspect would plausibly complicate the moment, say so and take the Risk yourself. A player who leans into their Trouble keeps their pool full and keeps the scene alive.
+[Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) are the enablers of the [Focus economy](../00-rules/05-resources.md). When the GM offers one (usually pointed at your [Trouble](../00-rules/03-aspects.md) or another Aspect), accepting it earns you a Focus token and bends the story somewhere interesting; declining costs a Focus token to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Aspect would plausibly complicate the moment, say so and take the Risk yourself. A player who leans into their Trouble keeps their pool full and keeps the scene alive.
 
 ---
 

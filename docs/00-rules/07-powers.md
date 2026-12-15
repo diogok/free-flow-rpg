@@ -1,6 +1,6 @@
 # Powers
 
-Powers are special abilities, spells, gear effects, or techniques that set your character apart. A Power consists of:
+Powers are special abilities, spells, gear effects, or techniques that set your character apart. They are activated with [Resource tokens](05-resources.md) via the [Activate a Power](04-moves.md#activate-a-power) move. A Power consists of:
 
 - **Name**: what you call it ("Shield Wall," "Flaming Sword," "Healing Touch").
 - **Resource cost**: usually 1 token from a specific Resource Track.
@@ -12,7 +12,7 @@ Most Powers fit one of four effect patterns. These are guidelines; exact details
 
 - **Skill bonus**: a conditional +2 to a skill. *Shield Wall (1 Stamina): +2 to Fight when defending an ally adjacent to me.* Narrow situation, reliable payoff.
 - **Skill swap**: use one skill where another would normally apply. *Arcane Sight (1 Mana): use Arcane instead of Perception to sense magic.* Specialists lean into their strongest skill.
-- **Set up a Mark** (automatic, no roll): place a Mark on the table without rolling. *Suppressing Fire (1 Ammo): set up a "Pinned Down" Mark on a target.* The first focus of the Mark is free, like any Mark.
+- **Set up a Mark** (automatic, no roll): place a [Mark](08-marks.md) on the table without rolling. *Suppressing Fire (1 Ammo): set up a "Pinned Down" Mark on a target.* The first focus of the Mark is free, like any Mark.
 - **Custom**: anything else that fits the fiction. *Lockpick (1 Stamina): open any mechanical lock without tools or a roll.* *Touch a Lock (1 Mana): speak to animals; they understand you.* Discuss the scope with the GM.
 
 ## Customizing Powers
@@ -29,9 +29,9 @@ Baseline Powers are broad but simple. You can increase a Power's strength or dec
 
 - **Situational**: only usable under specific conditions (from hiding, while braced, at range, against the already-wounded).
 - **Gear-bound**: tied to an item that can be dropped, stolen, or broken.
-- **Burnout**: spent after one use until Downtime.
-- **Self-cost**: using it leaves a mark on you (a Condition, a hit, or a Mark the enemy can focus).
-- **Standing hook**: a guaranteed vulnerability for the GM to Press. When Pressed, you gain Focus as with any Risk.
+- **Burnout**: spent after one use until [Downtime](12-downtime.md).
+- **Self-cost**: using it leaves a mark on you (a [Condition](09-conditions.md), a hit, or a Mark the enemy can focus).
+- **Standing hook**: a guaranteed vulnerability for the GM to Press. When Pressed, you gain a Focus token as with any [Risk](04-moves.md#accept-or-decline-a-risk).
 
 The limitation must be a genuine restriction. "Only on a full moon" is not a limitation if the campaign takes place during a perpetual full moon. "From hiding" is a limitation because hiding requires setup.
 
@@ -70,12 +70,12 @@ The Resource represents the gear's charge, attunement, or dramatic availability.
 
 Not all gear are Powers. Gears are distinguished in three ways:
 
-- **Mundane gear** is part of your fiction. Your Vocation covers the basics; your skills handle the rolls.
-- **Signature gear** is an **Aspect**. *"My father's dented shield is the only thing I own."* It is always true, focusable, and compellable, but has no activated effect.
+- **Mundane gear** is part of your fiction. Your Vocation covers the basics; your [skills](06-skills.md) handle the rolls.
+- **Signature gear** is an **[Aspect](03-aspects.md)**. *"My father's dented shield is the only thing I own."* It is always true, focusable, and compellable, but has no activated effect.
 - **Gear with an activated effect** is a **Power**.
 
 Rule of thumb: if the gear just *is*, it's an Aspect. If it *does* something on demand, it's a Power. If it's a standard tool for your Vocation, it's simply fiction.
 
 ## Starting Powers
 
-Characters start with **2 Powers**, with a maximum of **5**, gained through milestones.
+Characters start with **2 Powers**, with a maximum of **5**, gained through [milestones](14-growth.md).

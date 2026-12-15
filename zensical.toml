@@ -49,6 +49,7 @@ features = [
   "search.suggest",
   "search.highlight",
   "content.tabs.link",
+  "navigation.top",
 ]
 
 [project.markdown_extensions]
@@ -57,6 +58,7 @@ attr_list = {}
 admonition = {}
 pymdownx.details = {}
 pymdownx.superfences = {}
+toc.permalink = true
 
 [[project.markdown_extensions.zensical.extensions.preview.configurations]]
 sources.include = ["*"]

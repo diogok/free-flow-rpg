@@ -6,6 +6,7 @@ Characters normally have **twenty skills**, divided into four categories of five
 
 If you feel your setting or game require a different number of skills, feel free to change it, but it is recommended to balance them in the categories to keep the game varied (if that what you want).
 
+
 ## Skill Categories
 
 - **Physical**: Body and athleticism.
@@ -14,6 +15,12 @@ If you feel your setting or game require a different number of skills, feel free
 - **Special**: Genre-specific abilities (e.g., Magic, Hacking, Occult).
 
 The specific skills within each category are determined by the setting.
+
+
+??? note "Design notes"
+	The idea is to have clear "columns" of skill to help balance different types of actions.
+	Some games might be more focused on one or another, in that case it is OK to change it.
+	But most longish form games that fit this ruleset well will have balance set of challenges and players to explore each area.
 
 ### Example Skill Sets by Genre
 
@@ -30,7 +37,7 @@ These are suggestions; the group may rename, replace, or invent skills to fit th
 
 ## Determining the Skill
 
-Roll the skill that best matches the character's action (e.g., swinging a sword is **Fight**, picking a lock is **Stealth** or **Tech**).
+Roll the skill that best matches the character's action (e.g., swinging a sword is **Fight**, picking a lock is **Stealth** or **Tech**). See [Tests](02-tests.md) for how rolls work.
 
 When no skill is a perfect fit, the GM chooses the closest match. If the action is genuinely outside the character's training, the roll is made at **+0 (Untrained)**.
 
@@ -57,4 +64,4 @@ At character creation, distribute the following array across your twenty skills:
 - **6 skills**: +1 (Novice)
 - **10 skills**: +0 (Untrained)
 
-The maximum starting rating is **+3**, and the absolute growth limit is **+6**.
+The maximum starting rating is **+3**, and the absolute growth limit is **+6**. See [Growth](14-growth.md) for how skills improve between sessions.

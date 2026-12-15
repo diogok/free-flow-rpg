@@ -2,7 +2,7 @@
 
 **Downtime** is a deliberately framed scene where characters stop, breathe, and recover. It is the primary way characters restore their capacity during a session.
 
-Health and Resources do not recover automatically between scenes; they remain spent until a rest occurs: a night at an inn, a voyage home, or a quiet camp after shaking a pursuit. When the party reaches such a beat and the fiction supports it, the table calls Downtime.
+[Health](10-health.md#health) and [Resources](05-resources.md#resources) do not recover automatically between scenes; they remain spent until a rest occurs: a night at an inn, a voyage home, or a quiet camp after shaking a pursuit. When the party reaches such a beat and the fiction supports it, the table calls Downtime.
 
 ## Framing Downtime
 
@@ -16,7 +16,7 @@ Players may request Downtime ("Can we hole up and patch up?"), but the GM grants
 
 When Downtime is successfully completed:
 
-- **Health**: Recover one Health slot by default (e.g., 1/3 $\rightarrow$ 2/3). Additional recovery requires dedicated treatment, a healing Power, or a consumable.
+- **Health**: Recover one Health slot by default (e.g., 1/3 $\rightarrow$ 2/3). Additional recovery requires dedicated treatment, a [healing Power](07-powers.md), or a consumable.
 - **Resources**: Refill tracks as far as the fiction supports. Meditation restores Mana; sleep and food restore Stamina; resupply restores Ammo. Tracks that cannot be refilled in the current location remain as they are.
 - **Conditions**: Lingering [Conditions](09-conditions.md) resolve: wounds are bound, fear settles, and exhaustion lifts. Conditions with significant narrative weight (*Cursed*, *Infected*) require their own specific resolution.
 
@@ -26,14 +26,14 @@ Downtime does **not** clear the **Burden**.
 
 ## Activities during Downtime
 
-Downtime is more than resource recovery; it is a scene where characters can act:
+Downtime can also be used for other actions like any other scene, for example:
 
 - **Tend an ally**: Bind wounds, provide emotional support, or [heal](10-health.md#healing).
 - **Manage Ties**: Mend or strain a [Tie](03-aspects.md) through conversation.
 - **Prepare**: Gather information, train, or ready gear for future challenges.
 - **Treat a Burden**: Advance the work on a Burden's recovery.
 
-Downtime should remain a breath of air, not a secondary action phase.
+It is important to keep Downtime a slow paced scene, if it turns into action it is no longer downtime.
 
 ## Interrupting Downtime
 
@@ -41,10 +41,10 @@ Because Downtime is a scene, it can be interrupted. An ambush, a raid, or a comp
 
 ## Handling the Burden
 
-Downtime restores Health, Conditions, and Resources, but it does **not** clear a [Burden](10-health.md#the-burden). A Burden is a lasting wound that requires **dedicated treatment**, a specific narrative thread or small quest.
+Downtime does **not** clear a [Burden](10-health.md#the-burden). A Burden is a lasting wound that requires **dedicated treatment**, a specific narrative thread or small quest.
 
 A *Broken Arm* needs a healer and time to set; *Haunted* requires the ghost to be laid to rest; *Disgraced* requires the character's name to be cleared. Treat the Burden as a narrative hook. Treatment can be advanced during Downtime or through dedicated scenes.
 
-If the group prefers mechanical tracking, the GM can use a [Challenge track](15-challenges.md) (4, 6, or 8 segments) to track the progress of the cure.
+If the group prefers mechanical tracking, the GM can use a [Challenge track](15-challenges.md) to track the progress of the cure.
 
 A Burden clears only when its treatment is seen through. It does not clear automatically at the end of an arc unless the treatment was completed.

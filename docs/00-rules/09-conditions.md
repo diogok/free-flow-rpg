@@ -2,13 +2,13 @@
 
 A **Condition** is a temporary, focusable phrase attached to a character. It describes a current state that remains true until the fiction clears it.
 
-Conditions sit between Aspects and Marks in terms of duration:
+Conditions sit between Aspects and [Marks](08-marks.md) in terms of duration:
 
 - **Aspects**: Permanent identity. Always true.
 - **Conditions**: Temporary state. True right now.
 - **Marks**: Scene-based. True in the environment.
 
-Mechanically, a Condition behaves like a fading Aspect: anyone can focus it for +3, the GM can press it as a Risk, and it is always true while in play.
+A Condition is an [Aspect](03-aspects.md): It can be focused, used for [Risk](04-moves.md#accept-or-decline-a-risk), and it is always true while in play.
 
 ## Origins
 
@@ -49,17 +49,17 @@ If the escalation is a gradual build rather than a single deadline, track it wit
 
 ## Examples
 
-- **Physical**: Bleeding · Burned · Sprained · Stunned · Prone · Pinned · Tired · Winded · Coughing
-- **Mental**: Rattled · Confused · Frightened · Charmed · Deceived · Dazed
-- **Social**: Embarrassed · Insulted · Doubted · Ashamed · Caught Lying · Snubbed
-- **Situational**: Tied · Disguised · Hidden · Tracked · Cornered · Spotted
-- **Positive**: Inspired · Cloaked · Empowered · Blessed
+- **Physical**: Bleeding, Burned, Sprained, Stunned, Prone, Pinned, Tired, Winded, Coughing
+- **Mental**: Rattled, Confused, Frightened, Charmed, Deceived, Dazed
+- **Social**: Embarrassed, Insulted, Doubted, Ashamed, Caught Lying, Snubbed
+- **Situational**: Tied, Disguised, Hidden, Tracked, Cornered, Spotted
+- **Positive**: Inspired, Cloaked, Empowered, Blessed
 
 Conditions are not limited to harm; they are any named, temporary truth affecting a character.
 
 ## Conditions vs. Marks
 
-Both are temporary, focusable phrases. The difference is their location:
+Both are temporary, focusable phrases. The difference is their location (see [Marks](08-marks.md) for the full picture):
 
 - **Conditions** describe a character's state (PC or NPC).
 - **Marks** describe the scene, environment, advantages, or threats.

@@ -1,8 +1,8 @@
 # Safety tools
 
-This game leans into trouble: characters get hurt, Troubles fire, and the table plays to find out what happens. This only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear and ensure the game remains sustainable.
+These are tools, proccess and suggestion to help have a safe game for everyone.
 
-The process is lightweight: a short conversation at [Session Zero](13-session-zero.md) and a few shared signals used during play.
+This game leans into trouble, this only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear and ensure the game remains sustainable.
 
 ## Open table
 
@@ -10,20 +10,18 @@ This is an open table. Anyone can step away whenever they need to: for a break, 
 
 ## The CATS Framework
 
-Before building the world and characters, the table should align on high-level goals and expectations using the CATS framework:
+Before building the world and characters, the table should align on high-level goals and expectations using the following topics:
 
 - **Concept**: What is this game about? Define the core premise, the setting's nature, and how the game will be played (e.g., a fiction-first experience where the world is built collaboratively).
 - **Aim**: What kind of experience is the group seeking? Determine the goals for the campaign, whether it's a focused story of growth, a chaotic series of adventures, or a deep dive into character relationships.
 - **Tone**: What is the mood? Decide together if the world is gritty and harsh, heroic and hopeful, or something in between.
 - **Subject Matter**: What are the boundaries? Identify the general themes and types of content that will be present, and establish a baseline for what is off-limits.
 
-CATS provides the broad strokes of the game; the [consent conversation](#the-consent-conversation) then handles the specific boundaries.
-
 ## The consent conversation
 
-At session zero, before building the world, discuss what the game is and where it will and won't go. The CATS framework provides the initial alignment; the consent checklist below is the detailed part.
+At session zero, discuss what topics the game is allowed to include which ones it is not allowed.
 
-Run it as three lists, out loud or on a shared sheet:
+Run it as three lists openly shared with everyone, and make sure to read them aloud:
 
 - **Green:** What are we excited to explore? Themes, tones, and scenes people actively want. Green is permission, not just absence of objection.
 - **Yellow:** What should be handled with care? Things that are fine in small doses, "fade to black," or require a heads-up first.

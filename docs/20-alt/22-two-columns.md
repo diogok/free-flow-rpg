@@ -52,7 +52,7 @@ Difficulty targets are increased to account for the additional modifier.
 |--------|------|-------------|
 | 9 | Easy | Basic competence, but complications may arise |
 | **12** | **Standard** | **The default for most rolls.** |
-| 15 | Hard | Requires strong bonuses and a focused Aspect |
+| 15 | Hard | Requires strong bonuses and a focused [Aspect](../00-rules/03-aspects.md) |
 | 18 | Legendary | Requires exceptional bonuses and a high roll |
 
 When in doubt, the difficulty is **12**.

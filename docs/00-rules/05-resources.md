@@ -2,8 +2,8 @@
 
 Resources track the costs associated with using Aspects and Powers.
 
-- **Focus**: Fuels Aspect based moves (focusing Aspects, declaring facts, and declining Risks).
-- **Resources**: Fuel Powers (specialized abilities, spells, and gear effects).
+- **Focus**: Enhance Aspect based moves (**[Focus an Aspect](04-moves.md#focus-an-aspect)**, declaring facts, and declining Risks).
+- **Resources**: Enables [Powers](07-powers.md) (specialized abilities, spells, and gear effects).
 
 ## Focus
 
@@ -18,6 +18,7 @@ Focus tokens reset to your starting value at the end of each session. Permanent 
 ### The GM's Pool
 
 The GM maintains a Focus pool that begins each session equal to the number of players.
+
 - **Gain**: Every Focus token spent by a player flows into the GM pool.
 - **Spend**: Every Risk accepted by a player is paid from the GM pool.
 
@@ -40,7 +41,12 @@ Every character has **three Resource Tracks**. Two are defined by the genre; the
 | Modern Horror | Nerve | Supplies | *e.g., Sanity* |
 | Space Opera | Fuel | Tech | *e.g., Influence* |
 
-Powers specify which Resource Track they draw from. For example, a *Lightning Strike* power might draw from Mana, while a *Wardstone Shield* might draw from Stamina.
+[Powers](07-powers.md) specify which Resource Track they draw from. For example, a *Lightning Strike* power might draw from Mana, while a *Wardstone Shield* might draw from Stamina. 
+
+See [Powers](07-powers.md) for how tracks and costs work.
+
+??? design note
+	The idea is to have resources that are spent, not built up, so every "use" of resource goes in the same direction (like right to left spending).
 
 ## Recovery
 
@@ -48,8 +54,10 @@ Resources are restored during **[Downtime](12-downtime.md)** as supported by the
 
 ## Resource Separation
 
-Focus and Resources cannot be exchanged. Focus fuels narrative actions; Resources fuel Powers. If a track is empty, its associated Powers cannot be used.
+Focus and Resources cannot be exchanged. Focus enhances narrative actions; Resources enable Powers. If a track is empty, its associated Powers cannot be used.
 
 ## Tracking Resources
 
 Mark resources from right to left. On a character sheet, use permanent borders to indicate maximum capacity and fill boxes to track current totals. Erase boxes from right to left as resources are spent.
+
+Or use physical token to track it. Start with one token for each resource you have available, use different types of tokens for different resources. Still, in the end of the session is better to write down the quantity left and the maximum on the character sheet so you know how to start next session.

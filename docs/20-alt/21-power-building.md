@@ -1,6 +1,6 @@
 # Power Building (Alternative)
 
-This is an alternative system for creating Powers. Instead of using the guidelines in [Powers](../00-rules/07-powers.md), use this point-buy system.
+This is an alternative system for creating Powers. Instead of using the guidelines in [Powers](../00-rules/07-powers.md), use this point-buy system. Powers still cost [Resource tokens](../00-rules/05-resources.md) to activate.
 
 The goal is to have more structured powers, for crunchy power creation and more complex power systems.
 
@@ -50,10 +50,10 @@ Adding these effects costs **1 point** each. Higher effects can cost higher, to 
 
 | Points | Effect | Description |
 | :--- | :--- | :--- |
-| 1 | Heal | Restore health or remove a condition |
-| 1 | Skill Swap | Use one skill in place of another |
-| 1 | Create a Mark | Create a Mark or advantage on a target or area |
-| 1 | Help | Provide a bonus to another character's roll |
+| 1 | Heal | Restore health or remove a [condition](../00-rules/09-conditions.md) |
+| 1 | Skill Swap | Use one [skill](../00-rules/06-skills.md) in place of another |
+| 1 | Create a Mark | Create a [Mark](../00-rules/08-marks.md) or advantage on a target or area |
+| 1 | Help | Provide a bonus to another character's roll ([Help a Friend](../00-rules/04-moves.md#help-a-friend)) |
 | 1 | Targets | One for each extra target, could split the effect |
 
 ### Limitations
@@ -62,7 +62,7 @@ Limitations recoup **1 point** each:
 
 | Points | Limitation | Description |
 | :--- | :--- | :--- |
-| 1 | Resource usage | Costs a token from a Resource Track |
+| 1 | Resource usage | Costs a token from a [Resource Track](../00-rules/05-resources.md#resource-tracks) |
 | 1 | Randomness | The effect varies or requires a roll to determine strength |
 | 1 | Downside | Requires preparation, causes recoil, or creates a vulnerability |
 

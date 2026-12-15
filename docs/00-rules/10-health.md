@@ -11,7 +11,7 @@ When a hit lands, it may also leave a [Condition](09-conditions.md) (*Bleeding*,
 
 ## How Health Works
 
-Health is a shared pool visible to the whole table. Every character starts each session with **3 Health**. This pool is fixed and does not grow.
+Every character starts each session with **3 Health**. This pool is fixed and does not grow.
 
 When a hit lands, **lose one Health**. Health is lost in the following order: **Shaken -> Hurt -> Critical**. These labels provide a verbal shorthand for the character's state:
 
@@ -46,7 +46,7 @@ Burdens do not clear via rests or session boundaries. They require **dedicated t
 
 ## Concede
 
-If a character has taken at least one hit, they may **Concede** before another hit lands. By conceding, the character retreats or surrenders. They are removed from the scene, but take no further hits, no new Conditions, and no Burden. The opposition achieves their immediate goal.
+If a character has taken at least one hit, they may **[Concede](04-moves.md#concede)** before another hit lands. By conceding, the character retreats or surrenders. They are removed from the scene, but take no further hits, no new Conditions, and no Burden. The opposition achieves their immediate goal.
 
 Concede is a Reaction move. It is typically used when Health is nearly depleted, but it can be used earlier if the fiction supports it (e.g., a diplomat leaving a negotiation before it turns violent).
 
@@ -57,7 +57,7 @@ Healing is limited; characters hardly fully heal only by themselves.
 **Healing an ally** restores one Health or clears one [Condition](09-conditions.md). The healer chooses based on the fiction. There are three methods:
 
 - **Healing Power**: (e.g., *Healing Touch*) Automatic success.
-- **Aspect + Roll**: Use an Aspect establishing medical or therapeutic ability (e.g., "Brilliant Field Medic"). Spend 1 Focus token to focus the Aspect and roll the relevant skill against the difficulty.
+- **Aspect + Roll**: Use an Aspect establishing medical or therapeutic ability (e.g., "Brilliant Field Medic"). Spend 1 Focus token to [Focus an Aspect](04-moves.md#focus-an-aspect) and roll the relevant skill against the difficulty.
 - **Consumable**: Potions, medkits, or stims recover one Health or clear a Condition without a roll, but the item is consumed.
 
 **Self-healing** is significantly harder. The difficulty is **+3 higher** than healing an ally, and success always creates a complication.

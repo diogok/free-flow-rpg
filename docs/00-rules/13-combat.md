@@ -20,7 +20,7 @@ Marks created via [Set Up](04-moves.md#set-up) can be focused by **anyone**. Whe
 
 ## Resolution & Action Economy
 
-### One Roll, One Intent
+### Single action
 
 An action that describes multiple strikes (e.g., "I attack three times") is a single [Attack](04-moves.md#attack) roll resolving the intent "I strike with overwhelming speed." Narrate the action; the dice resolve the outcome once.
 
@@ -34,11 +34,11 @@ This is one roll with an enhanced effect, not two separate attacks.
 
 ### Extra Actions
 
-Extra actions in a single turn are extraordinary. They are restricted to specific Boss abilities and are usually not available to player characters.
+Extra actions in a single turn are extraordinary. They are restricted to specific [Boss](../10-gameplay/16-npcs.md#boss-encounters) abilities and are usually not available to player characters.
 
 ## Status Effects
 
-Status effects are simply [Conditions](09-conditions.md) (on PCs) or [Marks](08-marks.md#status-effects-on-npcs) (on NPCs).
+Status effects are simply [Conditions](09-conditions.md) (on PCs) or [Marks](08-marks.md#status-effects-on-npcs) (on NPCs). See [NPCs](../10-gameplay/16-npcs.md) for how status effects work against Mooks, Hitters, and Bosses.
 
 **Players always act.** Conditions make acting harder, not impossible. A "Stunned" or "Blinded" character still takes their turn. These states provide opportunities for enemies to focus Aspects or offer Risks, but the player always describes their action and rolls.
 

@@ -13,7 +13,7 @@ Use these six NPC types as a starting point, depending on how much of a threat t
 
 The Powers column is a suggestion for how many abilities to give the NPC. Keep it thematic and use your judgment, there's no need for strict rules here. A Hitter with one Power might be a duelist with a signature technique; a Boss with two might have a spell and a weapon trick. The GM describes what happens.
 
-NPCs spend Focus tokens to focus and Resources to use Powers, same as players. A Boss with 5 Aspects and 3 Focus should be focusing almost every round: that's what makes them terrifying.
+NPCs spend [Focus](../00-rules/05-resources.md#focus) tokens to [Focus an Aspect](../00-rules/04-moves.md#focus-an-aspect) and [Resources](../00-rules/05-resources.md) to use Powers, same as players. A Boss with 5 Aspects and 3 Focus tokens should be focusing almost every round: that's what makes them terrifying.
 
 NPCs don't track Conditions on a sheet: status effects that land on them go on the table as [Marks](../00-rules/08-marks.md#status-effects-on-npcs).
 
@@ -39,11 +39,11 @@ A **solo Boss** (no other NPCs in the scene) gets **+1 action** beyond the basel
 | 4 | 3 | 4 |
 | 5 | 4 | 5 |
 
-Distribute the Boss's actions across the round via Popcorn Initiative. Each action is a separate turn in the initiative order: the Boss does not take all its actions at once.
+Distribute the Boss's actions across the round via Initiative. Each action is a separate turn in the initiative order: the Boss does not take all its actions at once.
 
 ### Lair Actions
 
-The environment can act for the Boss. Place a Scene Mark representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
+The environment can act for the Boss. Place a [Scene Mark](../00-rules/08-marks.md#scene-marks) representing the lair at the start of the encounter. The Boss focuses this Scene Mark **for free** once per round (no Focus cost). This is the lair acting.
 
 The lair escalates as the Boss takes hits. When the Boss has taken two hits, the Scene Mark worsens. When the Boss takes the Burden, it escalates to its most dangerous form. Cross out the old Mark, write the new one.
 
@@ -67,6 +67,6 @@ Two phases is standard. Three phases is for climactic campaign-ending encounters
 
 Every Boss should have a discoverable weakness: a specific vulnerability the players can exploit.
 
-Players can find weaknesses by using **Overcome** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or by creating a "Weak Spot" Mark through a **Set Up** roll. Once discovered, anyone can focus the Mark.
+Players can find weaknesses by using **[Overcome](../00-rules/04-moves.md#overcome)** (Investigation, Lore, Perception, or another relevant skill) against difficulty **12**, or by creating a "Weak Spot" Mark through a **[Set Up](../00-rules/04-moves.md#set-up)** roll. Once discovered, anyone can focus the Mark.
 
 The weakness should be fictional, not just mechanical. "The dragon's left eye is scarred shut, approach from that side" or "The lich's phylactery pulses in rhythm with its spells" gives the players something to act on in the fiction.

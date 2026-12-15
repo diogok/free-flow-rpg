@@ -1,8 +1,6 @@
 # Session Zero
 
-> A GM script for running Session Zero. Use this as a guide; adapt it to your table's needs.
-
----
+This is A GM script for running Session Zero. Use this as a guide and adapt it to your table's needs.
 
 ## Before Players Arrive: Preparation Checklist
 
@@ -53,7 +51,7 @@ Give everyone a moment to speak. For the detailed consent checklist, X-Card, Lin
 
 ### What to Say
 
-> "Welcome. We're going to build a world, create characters, and start playing. I'll introduce the rules one at a time as we go, you'll learn by doing."
+> "We're going to build a world, create characters, and start playing. I'll introduce the rules one at a time as we go, you'll learn by doing."
 
 Explain the core roll:
 
@@ -61,7 +59,7 @@ Explain the core roll:
 >
 > "If you fail, something bad happens, but you may also gain 1 Focus token, which you can spend later to push your luck or shape the story."
 
-Then briefly introduce Aspects:
+Then briefly introduce [Aspects](../00-rules/03-aspects.md):
 
 > "An Aspect is a short phrase that's always true about your character. We're about to start creating those. Everything else, the moves, the economy, the combat, you'll learn by playing."
 
@@ -122,13 +120,13 @@ Prepare three index cards or a shared space for World Marks.
 
 > "Now we'll build three facts about this world: things everyone knows. These are World Marks. Like character Aspects, they're always true. We'll fill these in together."
 
-> "First: **A Place Everyone Knows.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of."
+> "First: **A Place.** What's a famous location in this world? A city, a ruin, a space station, a forbidden forest. It doesn't have to be somewhere your characters have been, just somewhere everyone's heard of."
 
 #### What to Wait For
 
 Let the table riff. Capture the first good idea the group agrees on.
 
-> "Next: **A Faction That Matters.** What's an organization, group, or power in this world? A guild, a government, a corporation, a cult, a resistance. Who's pulling strings? What do they want?"
+> "Next: **A Faction.** What's an organization, group, or power in this world? A guild, a government, a corporation, a cult, a resistance. Who's pulling strings? What do they want?"
 
 Repeat the process.
 
@@ -149,7 +147,7 @@ Repeat the process.
 
 ## Character Phase: The Characters
 
-**Goal**: Guide players through Aspects one at a time. Each player fills in the same Aspect before moving to the next.
+**Goal**: Guide players through Aspects one at a time.
 
 **Order**: Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble.
 
@@ -290,11 +288,11 @@ Ensure each player has:
 
 ---
 
-## Character Phase: The Powers
+## Character Phase: The [Powers](../00-rules/07-powers.md)
 
 **Goal**: Assign skills, write two Powers, take tokens.
 
-### Step 1: Assign Skills
+### Step 1: Assign [Skills](../00-rules/06-skills.md)
 
 #### What to Say
 
@@ -316,7 +314,7 @@ Have players write each skill and its rating on their sheet.
 
 #### Tips
 
-- If all high skills are in one area, warn them that they'll struggle in others.
+- If all high skills are in one area, this signals the type of challenges they want.
 - Zeros are a feature; they force creative problem-solving and teamwork.
 - Remind them: "At milestones, you can increase a skill by +1."
 
@@ -342,7 +340,7 @@ This step requires more time. Encourage them to think about their character's si
 #### Tips
 
 - Limitations should be situational but choosable (e.g., "When defending an ally").
-- Powers are activated with Resource tokens, not Focus. The GM can still offer Risks on them, and accepting one earns Focus like any other Risk.
+- Powers are activated with Resource tokens, not Focus tokens. The GM can still offer Risks on them, and accepting one earns Focus like any other Risk.
 - **Gear distinction:** Mundane gear is handled by Vocation/Skills. Signature gear is a Free Aspect. Only gear with an activated effect (e.g., a flaming sword) is a Power.
 - Powers can be rewritten between sessions.
 
@@ -352,9 +350,9 @@ This step requires more time. Encourage them to think about their character's si
 
 > "Bold the first 3 circles on your Focus track, that's your starting Focus. It resets each session. Then take 2 tokens for each of your three Resource Tracks (6 total)."
 >
-> "Focus is narrative fuel. Spend it to Focus Aspects, push rolls, declare facts, or decline Risks. You earn it by accepting Risks, taking Risks, and failing rolls."
+> "Focus is narrative control. Spend it to Focus an Aspect, push rolls, declare facts, or decline Risks. You earn it by accepting Risks, taking Risks, and failing rolls."
 >
-> "Resources fuel your Powers. They are recovered at Downtime, not scene by scene. If a track is empty, that Power cannot fire."
+> "Resources enable your Powers. They are recovered at [Downtime](../00-rules/12-downtime.md), not scene by scene. If a track is empty, that Power cannot be used."
 
 #### Character Sheet Check
 
@@ -363,7 +361,7 @@ Confirm each player has:
 - Seven Aspects and two blanks
 - Full skill array (20 skills)
 - Two Powers
-- 3 Focus and 6 Resource tokens (2 per track)
+- 3 Focus tokens and 6 Resource tokens (2 per track)
 
 ### Transition
 
@@ -393,7 +391,7 @@ When the table is ready, continue with **[Session One](14-session-one.md)**.
 
 **The blanks are a feature.** blank Aspect slots and untrained skills are intentional. They provide room for growth.
 
-**Offer Risks early and often.** The Focus economy depends on Risks. Offer them in the first scene, on Troubles, on Traits, and on Scene Marks. Every Risk is an offer: "Something interesting happens, and you get paid."
+**Offer Risks early and often.** The Focus economy depends on Risks. Offer them in the first scene, on Troubles, on Traits, and on Scene Marks.
 
 **Listen during session zero.** Aspects are plot hooks. A World Tie of "The Iron Covenant : Guilt" is a story arc. A Drive of "Find what's killing the farmlands" is your first adventure.
 
