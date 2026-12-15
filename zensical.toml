@@ -1,6 +1,7 @@
 [project]
 site_name = "Free Flow RPG"
 site_description = "A generic tabletop RPG"
+site_url = "http://localhost:8000"
 repo_url = "https://github.com/diogok/free-flow-rpg"
 repo_name = "diogok/free-flow-rpg"
 copyright = 'Free Flow RPG © 2026 by Diogo Souza da Silva, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.'
@@ -48,7 +49,6 @@ features = [
   "search.suggest",
   "search.highlight",
   "content.tabs.link",
-  "content.tooltips",
 ]
 
 [project.markdown_extensions]
@@ -57,7 +57,13 @@ attr_list = {}
 admonition = {}
 pymdownx.details = {}
 pymdownx.superfences = {}
-pymdownx.snippets = {}
+
+[[project.markdown_extensions.zensical.extensions.preview.configurations]]
+sources.include = ["*"]
+sources.exclude = []
+targets.include = ["*"] # (2)!
+targets.exclude = []
+
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
