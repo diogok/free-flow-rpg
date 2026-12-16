@@ -60,4 +60,4 @@ Focus and Resources cannot be exchanged. Focus enhances narrative actions; Resou
 
 Mark resources from right to left. On a character sheet, use permanent borders to indicate maximum capacity and fill boxes to track current totals. Erase boxes from right to left as resources are spent.
 
-Or use physical token to track it. Start with one token for each resource you have available, use different types of tokens for different resources. Still, in the end of the session is better to write down the quantity left and the maximum on the character sheet so you know how to start next session.
+Or use physical tokens to track them. Start with one token for each resource you have available, using different types of tokens for different resources. Still, at the end of the session it is better to write down the quantity left and the maximum on the character sheet so you know how to start next session.

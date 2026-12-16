@@ -31,6 +31,6 @@ When a status effect happens to a PC, it is written as a [Condition](09-conditio
 
 **Players always act.** A Stunned PC does not skip their turn. Instead, the Condition makes their action harder (the GM can focus it against them or offer Risks). The player still describes the action and rolls for the outcome.
 
-**NPCs can be limited by Marks.** A Stunned Mook may skip its turn, or a Blinded Hitter may act with reduced effectiveness. This asymmetry ensures PCs remain the protagonists.
+**NPCs can be limited by Marks.** A Stunned Mook may skip its turn, or a Blinded Hitter may act with reduced effectiveness. This asymmetry keeps PCs as the protagonists.
 
 Condition Marks disappear when the fiction supports it (the stun wears off, the blindness clears). The GM decides the timing.

@@ -55,7 +55,7 @@ If the escalation is a gradual build rather than a single deadline, track it wit
 - **Situational**: Tied, Disguised, Hidden, Tracked, Cornered, Spotted
 - **Positive**: Inspired, Cloaked, Empowered, Blessed
 
-Conditions are not limited to harm; they are any named, temporary truth affecting a character.
+Conditions are not only for harm: any named, temporary truth about a character counts.
 
 ## Conditions vs. Marks
 

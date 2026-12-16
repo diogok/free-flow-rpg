@@ -1,6 +1,6 @@
 # Player Principles
 
-This is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of this are hard rules, but suggestions on how to get the most out of the game.
+This is a game of shared narrative: the table builds the story together, and how you play shapes it as much as anything the GM prepares. None of these are hard rules, but suggestions for getting the most out of the game.
 
 ## Describe before you roll
 
@@ -20,11 +20,11 @@ Exploring is the life of an adventurer. Try new places, talk to people, poke at 
 
 ## Move the game forward
 
-You are one of the bold ones. Take action, set goals, push toward them. There's rarely a single correct answer, so don't stall waiting to find it; commit to something and see what happens. This is not a game of sitting and waiting for the GM to make the next thing occur. When a scene lulls, you can be the one who decides where the group goes next.
+You are one of the bold ones. Take action, set goals, push toward them. There's rarely a single correct answer, so don't stall waiting to find it; commit to something and see what happens. This is not a game of sitting and waiting for the GM to make something happen. When a scene lulls, you can be the one who decides where the group goes next.
 
 ## Take Risks
 
-[Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) are the enablers of the [Focus economy](../00-rules/05-resources.md). When the GM offers one (usually pointed at your [Trouble](../00-rules/03-aspects.md) or another Aspect), accepting it earns you a Focus token and bends the story somewhere interesting; declining costs a Focus token to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Aspect would plausibly complicate the moment, say so and take the Risk yourself. A player who leans into their Trouble keeps their pool full and keeps the scene alive.
+[Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) drive the [Focus economy](../00-rules/05-resources.md). When the GM offers one (usually pointed at your [Trouble](../00-rules/03-aspects.md) or another Aspect), accepting it earns you a Focus token and bends the story somewhere interesting; declining costs a Focus token to hold the line. Neither answer is wrong. But you don't have to wait to be offered one: when your own Aspect would plausibly complicate the moment, say so and take the Risk yourself. A player who plays into their Trouble keeps their pool full and keeps the scene alive.
 
 ---
 

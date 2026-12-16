@@ -2,7 +2,7 @@
 
 This alternative rule replaces the additive modifiers of the Two-Column system with a dice pool. It requires the [Two-Column System](22-two-columns.md) to be in effect.
 
-The goal is to bring the fun of rolling multiple dices, while keeping a similar balance.
+The goal is the fun of rolling multiple dice, while keeping a similar balance.
 
 ## Dice Rankings
 
@@ -15,7 +15,7 @@ Instead of numerical bonuses, Approaches and Skills are ranked by die size:
 
 ### Starting Ratings
 
-For both the Approaches and Skills columns, distribute the following dice for each column:
+For each column (Approaches and Skills), distribute the following dice:
 
 - **1 die**: D10
 - **2 dice**: D8
@@ -50,10 +50,10 @@ The number of successes required depends on the difficulty of the task:
 [Powers](../00-rules/07-powers.md) and special equipment grant additional dice to the pool, typically starting at **1D8** or higher. These dice follow the same success rule (6+).
 
 ??? note "Design note"
-	The goal of this one is to enable players to roll multiple dice and use their full dice set.
+	The goal of this one is to let players roll multiple dice and use their full dice set.
 
 	A lot of gamers have a collection of dice they want to use.
 	
-	The balance shift, this is actually more reliable rolls.
+	The balance shift: this system gives more reliable rolls.
 	
-	Not adding the dice makes resolution faster, as you just reads each value.
+	Skipping the sum makes resolution faster, as you just read each value.

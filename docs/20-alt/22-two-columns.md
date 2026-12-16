@@ -15,9 +15,9 @@ Approaches describe the general method used to tackle a task. There are six core
 - **Quick**: Dexterity and speed.
 - **Sneaky**: Unseen, discreet, and deceptive.
 
-This impact how to interpret each roll. For example "quick" will hardly be well done, and "careful" usually imply slow. So failure modes for each is also different. 
+This affects how you interpret each roll: "quick" will hardly be well done, and "careful" usually implies slow, so failure modes differ for each approach.
 
-Certain situations may require use of specific approaches, sometimes you can only be "quick" or "forceful".
+Certain situations may require a specific approach; sometimes you can only be "quick" or "forceful".
 
 This also ties into the personality of the character, as their preferred way to approach problems.
 
@@ -57,4 +57,4 @@ Difficulty targets are increased to account for the additional modifier.
 
 When in doubt, the difficulty is **12**.
 
-Opposed rolls function as normal, with both parties adding both their Approach and Skill modifiers.
+Opposed rolls work as normal, with each side adding their Approach and Skill modifiers.

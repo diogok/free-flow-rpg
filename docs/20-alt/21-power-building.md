@@ -2,7 +2,7 @@
 
 This is an alternative system for creating Powers. Instead of using the guidelines in [Powers](../00-rules/07-powers.md), use this point-buy system. Powers still cost [Resource tokens](../00-rules/05-resources.md) to activate.
 
-The goal is to have more structured powers, for crunchy power creation and more complex power systems.
+The goal is a crunchier approach: more structured powers and more complex choices.
 
 ### Base Cost
 
@@ -46,7 +46,7 @@ The first level of each effect is free. Higher levels cost additional points.
 
 ### Extra Effects
 
-Adding these effects costs **1 point** each. Higher effects can cost higher, to be negotiated with the GM.
+Adding these effects costs **1 point** each. Larger effects can cost more, as negotiated with the GM.
 
 | Points | Effect | Description |
 | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Adding these effects costs **1 point** each. Higher effects can cost higher, to 
 
 ### Limitations
 
-Limitations recoup **1 point** each:
+Limitations refund **1 point** each:
 
 | Points | Limitation | Description |
 | :--- | :--- | :--- |

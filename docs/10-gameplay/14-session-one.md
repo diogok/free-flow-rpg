@@ -14,7 +14,7 @@ Your job is to start the first scene and ask a question.
 
 ### Getting Started
 
-1. **Set a [Scene Mark](../00-rules/08-marks.md#scene-marks).** Write something evocative about the environment or mood where everyone can see it.
+1. **Set a [Scene Mark](../00-rules/08-marks.md#scene-marks).** Write the environment or mood, where everyone can see it.
 2. **Describe the scene.** Ground it in the world you just built. Link it to a World Mark and at least one player's Drive or World Tie.
 3. **Ask the question.**
 
@@ -71,7 +71,7 @@ Use the characters' Troubles. Find one that fits the scene and offer a Risk.
 > "Your Trouble is 'I never leave anyone behind.' You hear a cry for help from the ruins, but the group is heading the other way. That's a Risk on your Trouble. Accept it and you go in alone: gain 1 Focus token. Decline it and you push past the instinct: spend 1 Focus token."
 
 **What it teaches:** How Risks work (accept/decline) and the full Focus loop.
-**Why:** Risks are the engine of the game. When players see them as "getting paid" to make their character's life interesting, they'll lean into them.
+**Why:** Risks are the engine of the game. When players see them as "getting paid" to make their character's life interesting, they'll grab them.
 
 ### 4. The Fight
 

@@ -11,7 +11,7 @@ Powers are special abilities, spells, gear effects, or techniques that set your 
 Most Powers fit one of four effect patterns. These are guidelines; exact details are determined by the player and GM based on the fiction.
 
 - **Skill bonus**: a conditional +2 to a skill. *Shield Wall (1 Stamina): +2 to Fight when defending an ally adjacent to me.* Narrow situation, reliable payoff.
-- **Skill swap**: use one skill where another would normally apply. *Arcane Sight (1 Mana): use Arcane instead of Perception to sense magic.* Specialists lean into their strongest skill.
+- **Skill swap**: use one skill where another would normally apply. *Arcane Sight (1 Mana): use Arcane instead of Perception to sense magic.* Specialists concentrate on their strongest skill.
 - **Set up a Mark** (automatic, no roll): place a [Mark](08-marks.md) on the table without rolling. *Suppressing Fire (1 Ammo): set up a "Pinned Down" Mark on a target.* The first focus of the Mark is free, like any Mark.
 - **Custom**: anything else that fits the fiction. *Lockpick (1 Stamina): open any mechanical lock without tools or a roll.* *Touch a Lock (1 Mana): speak to animals; they understand you.* Discuss the scope with the GM.
 
@@ -68,7 +68,7 @@ Powers can be innate abilities or **gear with special effects**.
 
 The Resource represents the gear's charge, attunement, or dramatic availability.
 
-Not all gear are Powers. Gears are distinguished in three ways:
+Not all gear is a Power. There are three kinds:
 
 - **Mundane gear** is part of your fiction. Your Vocation covers the basics; your [skills](06-skills.md) handle the rolls.
 - **Signature gear** is an **[Aspect](03-aspects.md)**. *"My father's dented shield is the only thing I own."* It is always true, focusable, and compellable, but has no activated effect.

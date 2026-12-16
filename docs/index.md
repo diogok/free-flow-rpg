@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Free Flow RPG is a tabletop roleplaying game for fast-paced adventures, where characters are proactive, competent, dramatic and defined by their history and experiences.
+Free Flow RPG is a tabletop roleplaying game for fast-paced adventures, where characters are competent, dramatic, and defined by their history and experiences.
 
 The system uses [Aspects](00-rules/03-aspects.md) (short phrases defining truths about characters), tests based on 2D6 + Skill rolls, and a meta-currency of [Resources](00-rules/05-resources.md) for narrative control and special abilities.
 

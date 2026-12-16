@@ -1,8 +1,8 @@
 # Safety tools
 
-These are tools, proccess and suggestion to help have a safe game for everyone.
+These are tools, processes, and suggestions for keeping the game safe for everyone.
 
-This game leans into trouble, this only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear and ensure the game remains sustainable.
+This game leans into trouble. It only works when everyone trusts that the *story* can go to hard places while the *people* stay comfortable. These tools keep that line clear so the game stays sustainable.
 
 ## Open table
 
@@ -10,16 +10,16 @@ This is an open table. Anyone can step away whenever they need to: for a break, 
 
 ## The CATS Framework
 
-Before building the world and characters, the table should align on high-level goals and expectations using the following topics:
+Before building the world and characters, the table should agree on goals and expectations around these topics:
 
 - **Concept**: What is this game about? Define the core premise, the setting's nature, and how the game will be played (e.g., a fiction-first experience where the world is built collaboratively).
-- **Aim**: What kind of experience is the group seeking? Determine the goals for the campaign, whether it's a focused story of growth, a chaotic series of adventures, or a deep dive into character relationships.
+- **Aim**: What kind of experience is the group seeking? Determine the goals for the campaign, whether it's a focused story of growth, a chaotic series of adventures, or a story centered on character relationships.
 - **Tone**: What is the mood? Decide together if the world is gritty and harsh, heroic and hopeful, or something in between.
-- **Subject Matter**: What are the boundaries? Identify the general themes and types of content that will be present, and establish a baseline for what is off-limits.
+- **Subject Matter**: What are the boundaries? Identify the general themes and types of content that will be present, and decide what is off-limits.
 
 ## The consent conversation
 
-At session zero, discuss what topics the game is allowed to include which ones it is not allowed.
+At session zero, discuss which topics the game is allowed to include and which it is not.
 
 Run it as three lists openly shared with everyone, and make sure to read them aloud:
 

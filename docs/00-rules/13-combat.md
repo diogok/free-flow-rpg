@@ -12,7 +12,7 @@ Combat uses the following initiative system: GM decides who goes girst, characte
 
 ### Helping
 
-Refer to [Help a Friend](04-moves.md#help-a-friend). In combat, this is the most reliable way to ensure a critical action succeeds.
+Refer to [Help a Friend](04-moves.md#help-a-friend). In combat, this is the most reliable way to make an important roll succeed.
 
 ### Setting Up
 
@@ -34,7 +34,7 @@ This is one roll with an enhanced effect, not two separate attacks.
 
 ### Extra Actions
 
-Extra actions in a single turn are extraordinary. They are restricted to specific [Boss](../10-gameplay/16-npcs.md#boss-encounters) abilities and are usually not available to player characters.
+Extra actions in a single turn are exceptional: they are restricted to specific [Boss](../10-gameplay/16-npcs.md#boss-encounters) abilities and are usually not available to player characters.
 
 ## Status Effects
 

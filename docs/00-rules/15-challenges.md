@@ -20,13 +20,13 @@ Another way to decide the length of it is to have one action or step per player.
 
 Challenge tracks are advanced based on the results of rolls made within the fiction. You do not roll the challenge track itself, you roll the actions that move it.
 
-- **Clean Success**: Ticks **1 steps**.
+- **Clean Success**: Ticks **1 step**.
 - **Critical Success**: Ticks **2 steps** (or fills the challenge track if the fiction supports it).
-- **Succeed at a Cost**: Ticks **1 steps**, but the cost may trigger a tick on a separate danger challenge track.
+- **Succeed at a Cost**: Ticks **1 step**, but the cost may trigger a tick on a separate danger challenge track.
 - **Critical Failure**: May trigger a tick on an opposing danger challenge track instead of the progress challenge track.
 - **Decisive Action**: The GM may award extra steps for a perfectly fitting [Aspect](03-aspects.md), a specialized [Power](07-powers.md), or a particularly clever plan.
 
-A challenge track is spent and removed once the final steps is filled, at which point the objective is achieved or the threat triggers.
+A challenge track is spent and removed once the final step is filled, at which point the objective is achieved or the threat triggers.
 
 ## Progress and Danger
 

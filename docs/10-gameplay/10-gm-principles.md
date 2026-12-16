@@ -1,10 +1,10 @@
 # GM Principles
 
-These are the habits of mind behind running the game well. These are not rules of fixed procedures, but guidelines and reminders of good practices. When a moment is unclear, reach for one of these and it will usually tell you what to do.
+These are the habits of mind behind running the game well: not fixed procedures, but guidelines and reminders of good practice. When a moment is unclear, one of these will usually tell you what to do.
 
 
-- **Play to find out what happens.** Set the situation in motion and discover the ending with the table. Don't script the ending; instead, ask questions and build on the players' answers to let the story land organically.
-- **Make the world feel real.** Honour the fiction, and let the world move under its own momentum whether or not the players are watching.
+- **Play to find out what happens.** Set the situation in motion and discover the ending with the table. Don't script the ending; ask questions and build on the players' answers.
+- **Make the world feel real.** Honour the fiction, and let the world move under its own momentum, even when the players aren't watching.
 - **Be a fan of the characters.** Want to see who they become, and aim the trouble straight at what they care about.
 
 ## Lead with the fiction
@@ -18,7 +18,7 @@ Every scene should imply a question: *will the magistrate sign? do you reach the
 
 ## Offer Risks constantly
 
-The [Focus economy](../00-rules/05-resources.md) requires [Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) to be taken. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk shouldn't be a punishment but a narrative fork that also have a reward. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
+The [Focus economy](../00-rules/05-resources.md) requires [Risks](../00-rules/04-moves.md#accept-or-decline-a-risk) to be taken. Read the table's Aspects (especially each Trouble) and point at them: *your Trouble says the law wants you dead; that guard just looked twice.* A Risk is not a punishment; it is an offer with a reward attached. The more you offer, the more Focus moves, and the more the characters' own natures drive the scene.
 
 ## Make danger obvious
 
@@ -38,7 +38,7 @@ Everyone at the table should get to shine. Track who's been driving the scene an
 
 ## Paint the world
 
-Make the world real by how you describe it and how you speak from inside it. Lead with the two or three most prominent things and stop; let the players ask for more and investigate the rest, so a description is a conversation rather than a monologue. Name everyone and everything: the guard is *Petra*, the tavern is *The Leaning Cup*. A named thing is one the players can grab onto. And address the characters, not the players: "You smell smoke on the wind," not "Your character would notice smoke." When you need a detail, reach for a sense (what you see, what it smells like, what you hear, what the light is doing, what it sounds like underfoot); the senses turn a location into a place.
+Make the world real by how you describe it and how you speak from inside it. Lead with the two or three most prominent things and stop; let the players ask for more and investigate the rest, so a description is a conversation rather than a monologue. Name everyone and everything: the guard is *Petra*, the tavern is *The Leaning Cup*. A named thing is one the players can grab onto. And address the characters, not the players: "You smell smoke on the wind," not "Your character would notice smoke." When you need a detail, pick a sense (what you see, what it smells like, what you hear, what the light is doing, what it sounds like underfoot); the senses turn a location into a place.
 
 ## Know your table
 

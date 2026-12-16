@@ -4,7 +4,7 @@ An Aspect is a short phrase that is **always true** about a character, location,
 
 If an Aspect says "Retractable mono-blades in both forearms," the character is always armed. If it says "Member of the Iron Covenant," guards at their outposts recognize them. Aspects provide narrative justification without requiring Resource tokens.
 
-Aspects define character identity, capabilities, and complications. The GM uses them to create complications, and players can leverage them in the fiction.
+Aspects define who a character is and what they can do. The GM uses them to create complications, and players can use them in the fiction.
 
 ## Using Aspects
 
@@ -51,7 +51,7 @@ Together, these four Aspects create a descriptive title: *"Stubborn Shield-Beare
 
 **Free Aspect** (×2): Any signature item, reputation, or secret. "My father's dented shield." "I've been hit by worse."
 
-### Organic Development
+### Emergent Aspects
 
 Not all Aspects must be filled at character creation. Aspects can be determined during play, as characters are revealed through their actions.
 
@@ -59,4 +59,4 @@ Not all Aspects must be filled at character creation. Aspects can be determined 
 
 NPCs also have Aspects. Any relevant information that guides the game can be an Aspect, such as a room being "dark," a guard being "drunk," or a world facing "impending doom."
 
-If an Aspect is not declared but it is obvious that it should be there, the GM and Players can negotiate if there should be an Aspect, sometimes created by a dice roll to check if the characters can leverage it.
+If an Aspect is missing but it is obvious the character should have one, the GM and players can negotiate it, sometimes rolling to see if the characters can use it.

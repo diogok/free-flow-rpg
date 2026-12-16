@@ -29,7 +29,7 @@ Each hit dealt to a Mob removes one Mook. Area effects remove two. As the Mob sh
 
 A Boss acts **once per player character in the scene, minus one**, with a minimum of one action per round. A party of three faces a Boss with two actions. A party of five faces a Boss with four.
 
-A **solo Boss** (no other NPCs in the scene) gets **+1 action** beyond the baseline. This ensures a solo Boss is never action-starved.
+A **solo Boss** (no other NPCs in the scene) gets **+1 action** beyond the baseline, so it is never action-starved.
 
 | Players | Boss (with minions) | Solo Boss |
 |---------|:---:|:---:|
@@ -55,7 +55,7 @@ The lair escalates as the Boss takes hits. When the Boss has taken two hits, the
 
 ### Phase Transitions
 
-Bosses often transform after taking a few hits (usually 2, or when they take a Burden). Once they hit that mark, they enter a new phase:
+Bosses often transform after taking a few hits (usually 2, or when they take a Burden). Once they reach that point, they enter a new phase:
 
 - A new Scene Mark appears or the existing one transforms.
 - The Boss gains access to a new Power or changes an existing one.

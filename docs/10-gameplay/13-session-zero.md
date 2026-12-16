@@ -1,6 +1,6 @@
 # Session Zero
 
-This is A GM script for running Session Zero. Use this as a guide and adapt it to your table's needs.
+This is a GM script for running Session Zero. Use this as a guide and adapt it to your table's needs.
 
 ## Before Players Arrive: Preparation Checklist
 
@@ -15,7 +15,7 @@ Session zero runs smoothly when the materials are organized in advance.
 - **Scratch paper or index cards**: for World Marks, Scene Marks, and Marks during play.
 - **This script**, or your own notes from it.
 
-**Playing online?** Use shared counters (VTT pool, dice bot, pinned message) and shared documents instead of physical tokens and index cards. Ensure pools and Marks are visible to everyone.
+**Playing online?** Use shared counters (VTT pool, dice bot, pinned message) and shared documents instead of physical tokens and index cards. Keep pools and Marks visible to everyone.
 
 ---
 
@@ -281,7 +281,7 @@ Reassure those who hesitate:
 
 ### Character Sheet Check
 
-Ensure each player has:
+Check that each player has:
 
 - Seven Aspects (Trait, Vocation, Origin, World Tie, Drive, Party Tie, Trouble)
 - Two blank Free Aspect slots
@@ -315,7 +315,7 @@ Have players write each skill and its rating on their sheet.
 #### Tips
 
 - If all high skills are in one area, this signals the type of challenges they want.
-- Zeros are a feature; they force creative problem-solving and teamwork.
+- Zeros are a feature; they force creative solutions and teamwork.
 - Remind them: "At milestones, you can increase a skill by +1."
 
 ### Step 2: Write Powers
@@ -389,12 +389,12 @@ When the table is ready, continue with **[Session One](14-session-one.md)**.
 
 **Trust the process.** The guided sequence is designed so rules teach themselves. Introduce one concept at a time, let the player fill it in, and move on.
 
-**The blanks are a feature.** blank Aspect slots and untrained skills are intentional. They provide room for growth.
+**The blanks are a feature.** Empty Aspect slots and untrained skills are intentional. They leave room for growth.
 
 **Offer Risks early and often.** The Focus economy depends on Risks. Offer them in the first scene, on Troubles, on Traits, and on Scene Marks.
 
 **Listen during session zero.** Aspects are plot hooks. A World Tie of "The Iron Covenant : Guilt" is a story arc. A Drive of "Find what's killing the farmlands" is your first adventure.
 
-**The Party Tie closes the connection block.** By this point, players have enough information about each other to form specific, meaningful bonds.
+**The Party Tie closes the connection block.** By this point, players have enough information about each other to form bonds that mean something.
 
 **Collaborate.** Session zero is about building something together. If the group is engaged and excited about the world and characters, the session is a success.

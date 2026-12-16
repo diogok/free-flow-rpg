@@ -13,7 +13,7 @@ When a hit lands, it may also leave a [Condition](09-conditions.md) (*Bleeding*,
 
 Every character starts each session with **3 Health**. This pool is fixed and does not grow.
 
-When a hit lands, **lose one Health**. Health is lost in the following order: **Shaken -> Hurt -> Critical**. These labels provide a verbal shorthand for the character's state:
+When a hit lands, **lose one Health**. Health is lost in the following order: **Shaken -> Hurt -> Critical**. These labels are shorthand for the character's state:
 
 - **Shaken**: 1 hit landed.
 - **Hurt**: 2 hits landed.
@@ -25,7 +25,7 @@ Health is purely defensive. It is consumed by the world and cannot be spent by t
 
 ## Recovering Health
 
-Health does not recover automatically between scenes. It is restored at three specific moments:
+Health does not recover automatically between scenes. It is restored in these ways:
 
 - **[Downtime](12-downtime.md)**: Recover one Health slot during a dedicated calm scene.
 - **Mid-scene healing**: Use a [healing Power, a fitting Aspect, or a consumable](#healing) to recover one Health.
