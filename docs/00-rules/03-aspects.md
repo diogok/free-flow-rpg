@@ -10,7 +10,7 @@ Aspects define who a character is and what they can do. The GM uses them to crea
 
 Players can **[Focus an Aspect](04-moves.md#focus-an-aspect)** for a bonus; GMs can **press** them to offer Risks.
 
-- **Aspects:** Defining phrases (Trait, Vocation, Origin, World Tie, Party Tie, Drive, Trouble, Free Aspect ×2).
+- **Aspects:** Defining phrases (Trait, Vocation, Origin, World Bond, Party Bond, Drive, Trouble, Free Aspect ×2).
 - **[Conditions](09-conditions.md):** Temporary states ("Bleeding," "Rattled").
 - **[Burden](10-health.md#the-burden):** Lasting wounds ("Broken Ribs," "Known Liar").
 - **[Marks](08-marks.md):** Temporary phrases created during play ("Pinned Down," "High Ground").
@@ -25,7 +25,7 @@ All focusable elements are **always true**.
 
 **[Accept or Decline a Risk](04-moves.md#accept-or-decline-a-risk):** The GM Presses an Aspect to offer a complication. Accept it to gain 1 Focus token, or decline it by spending 1 Focus token.
 
-**[Take a Risk](04-moves.md#take-a-risk):** A player volunteers a complication tied to their own Aspect and gains 1 Focus token.
+**[Take a Risk](04-moves.md#take-a-risk):** A player volunteers a complication Bondd to their own Aspect and gains 1 Focus token.
 
 ## Character Aspects
 
@@ -41,9 +41,9 @@ Every character has a set of Aspects. Each is independently focusable and pressa
 
 Together, these four Aspects create a descriptive title: *"Stubborn Shield-Bearer Orc of the Thornwall Marches."*
 
-**World Tie**: A relationship with a person or faction. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt". This anchors the character to the world.
+**World Bond**: A relationship with a person or faction. "The Iron Covenant : Grudging Respect." "The Burned Library : Guilt". This anchors the character to the world.
 
-**Party Tie**: A relationship with another player character. "Sable : I owe her my life and that terrifies me". This establishes connection and tension between PCs from the start.
+**Party Bond**: A relationship with another player character. "Sable : I owe her my life and that terrifies me". This establishes connection and tension between PCs from the start.
 
 **Drive/Goal**: The character's current objective. "Protect my village." "Reach the orbital station.". The GM can use this to pull characters into the adventure.
 

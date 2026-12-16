@@ -8,8 +8,8 @@ These are generic character sheets based on the default rules.
 
 Ideally, a game would adapt them to use the vocabulary and rules specific to that setting.
 
-- Blank generic character sheet: HTML, PDF.
-- Default generic character sheet: [HTML](assets/character_sheets/sheet_generic.html), PDF.
+- Blank character sheet: [HTML](assets/character_sheets/character_sheet_blank.html), PDF.
+- Default character sheet: [HTML](assets/character_sheets/character_sheet_generic.html), PDF.
 - Powers blank sheet: [HTML](assets/character_sheets/powers_blank.html), PDF.
 
 ## Setting-specific sheets

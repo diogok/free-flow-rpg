@@ -20,6 +20,7 @@
 
     @font-face {
       font-family: 'Nunito';
+      font-family: 'Nunito';
       font-weight: 400;
       font-style: normal;
       src: url('/fonts/Nunito-Regular.ttf') format('truetype');
@@ -99,29 +100,9 @@
     .page {
       width: 210mm;
       height: 297mm;
-      padding: 5mm;
+      padding: 10mm;
       background: #fff;
       border: 1px dotted #333;
-    }
-
-    @media print {
-      @page {
-        size: A4;
-        margin: 0;
-      }
-
-      body {
-        background: none;
-        min-height: auto;
-        display: block;
-      }
-
-      .page,
-      .input-dotted {
-        margin: 0;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
     }
 
     .col-main {
@@ -216,25 +197,23 @@
       display: flex;
       align-items: center;
       gap: 2mm;
+      margin-bottom: 2mm;
     }
 
     .resource-input {
       flex: 1;
       min-width: 0;
+      padding: 0;
     }
 
     .resource-check {
       appearance: none;
       width: 5mm;
       height: 5mm;
-      border: 1px solid #333;
+      border: 1px dotted #333;
       background: #fff;
       vertical-align: middle;
       padding: 0;
-    }
-
-    .resource-row > .resource-check:nth-child(n+4) {
-      border: 1px dotted #333;
     }
 
     .resource-check:checked {
@@ -256,6 +235,7 @@
       align-items: center;
       justify-content: left;
       gap: 2mm;
+      margin-bottom: 2mm;
     }
 
     .tracks-stack h3 {
@@ -285,12 +265,30 @@
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        background: none;
+        min-height: auto;
+        display: block;
+      }
+
+      .page,
+      .input-dotted {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
     }
   </style>
 </head>
 <body>
   <div class="page">
-    <h1>Free Flow RPG - High Fantasy</h1>
+    <h1>Free Flow RPG</h1>
     <div class="columns">
       <div class="col-main">
         <h2>Identity</h2>
@@ -299,9 +297,9 @@
           <p><label>Character name</label> <input type="text" class="input-dotted"> <small>The name of your character, how should we call you</small></p>
         </div>
         <div class="id-row">
-          <p><label>Adjective</label> <input type="text" class="input-dotted"> <small>One trait, personality, quality</small></p>
-          <p><label>Vocation</label> <input type="text" class="input-dotted"> <small>Your best, profession, calling</small></p>
-          <p><label>Lineage</label> <input type="text" class="input-dotted"> <small>Your origin, descendency, </small></p>
+          <p><label>Trait</label> <input type="text" class="input-dotted"> <small>Adjective, personality, quality</small></p>
+          <p><label>Vocation</label> <input type="text" class="input-dotted"> <small>Your role, profession, calling</small></p>
+          <p><label>Origin</label> <input type="text" class="input-dotted"> <small>Your lineage, descendency, </small></p>
         </div>
         <div class="id-row">
           <p><label>Drive</label> <input type="text" class="input-dotted"> <small>What moves you, current goal</small></p>
@@ -323,15 +321,30 @@
         <div class="resources-stack">
           <div class="resource-row">
             <input class="resource-input input-dotted" type="text">
-            <input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
           </div>
           <div class="resource-row">
             <input class="resource-input input-dotted" type="text">
-            <input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
           </div>
           <div class="resource-row">
             <input class="resource-input input-dotted" type="text">
-            <input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check"><input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
           </div>
         </div>
         <p class="help-text">Sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
@@ -341,14 +354,24 @@
           <div class="track-col">
             <h3>Focus</h3>
             <div class="track-row">
-              <input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
             </div>
             <p class="help-text">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
           </div>
           <div class="track-col">
             <h3>Health</h3>
             <div class="track-row">
-              <input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check"><input type="checkbox" class="track-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
+            <input type="checkbox" class="resource-check">
             </div>
             <p class="help-text">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
           </div>
@@ -359,7 +382,7 @@
         <p class="help-text">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
         <div class="skills-stack">
           <div class="skill-col">
-            <h3>Mind</h3>
+            <h3>Physical</h3>
             <div class="skill-group">
               <div class="skill-row">
                 <div class="skill-info-col">
@@ -397,7 +420,7 @@
                 <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
               </div>
             </div>
-            <h3>Body</h3>
+            <h3>Mental</h3>
             <div class="skill-group">
               <div class="skill-row">
                 <div class="skill-info-col">
@@ -475,7 +498,7 @@
                 <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
               </div>
             </div>
-            <h3>Mystical</h3>
+            <h3>Special</h3>
             <div class="skill-group">
               <div class="skill-row">
                 <div class="skill-info-col">
