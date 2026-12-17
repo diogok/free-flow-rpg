@@ -20,7 +20,6 @@
 
     @font-face {
       font-family: 'Nunito';
-      font-family: 'Nunito';
       font-weight: 400;
       font-style: normal;
       src: url('/assets/fonts/Nunito-Regular.ttf') format('truetype');
@@ -48,6 +47,14 @@
       background: #555;
     }
 
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background: #fff;
+      border: 1px dotted #333;
+    }
+
     .page h1,
     .page h3,
     .page h4,
@@ -60,6 +67,12 @@
       margin-bottom: 5mm;
     }
 
+    .page h1 {
+      font-size: 1rem;
+      margin-bottom: 0;
+      letter-spacing: 2px;
+    }
+
     .page h2 {
       font-family: 'Playfair Display', serif;
       font-weight: normal;
@@ -67,12 +80,6 @@
       text-align: left;
       font-size: 1rem;
       margin-bottom: 1.5mm;
-    }
-
-    .page h1 {
-      font-size: 1rem;
-      margin-bottom: 0;
-      letter-spacing: 2px;
     }
 
     .help-text {
@@ -90,14 +97,6 @@
       font-size: inherit;
       outline: none;
       padding: 1mm 0;
-    }
-
-    .page {
-      width: 210mm;
-      height: 297mm;
-      padding: 12mm;
-      background: #fff;
-      border: 1px dotted #333;
     }
 
     .columns {
@@ -195,7 +194,7 @@
       padding: 0;
     }
 
-    .resources {
+    .resources, .powers {
       margin-top: 4mm;
     }
 
@@ -271,6 +270,55 @@
       background: #333;
     }
 
+    .col-power {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2mm;
+    }
+
+    .col-power label {
+      text-transform: uppercase;
+      font-size: 0.65rem;
+      font-weight: normal;
+    }
+
+    .power-block {
+      border: thin dotted #999;
+      padding: 1mm 1mm 0 1mm;
+      border-radius: 1mm;
+      flex-basis: calc(50% - 2mm);
+    }
+
+    .power-block textarea {
+      border-bottom: none;
+      height: 25mm;
+    }
+
+    .power-row {
+      display: flex;
+      gap: 4mm;
+    }
+
+    .power-row > label.power-name {
+      flex: 1;
+    }
+
+    .power-row > input.power-name-input {
+      flex: 6;
+    }
+
+    .power-row > label.power-resource {
+      flex: 1;
+    }
+
+    .power-row > input.power-resource-input {
+      flex: 3;
+    }
+
+    .power-block input.input-dotted {
+      border-bottom: none;
+    }
+
     @media print {
       .skill-line,
       .skill-box {
@@ -311,97 +359,65 @@
             <input type="text" class="input-dotted">
           </p>
         </div>
-        <h2>
-          Aspects
-        </h2>
-        <p class="help-text">Your identity, the core of this character.</p>
-        <div class="id-row">
-          <p>
-            <label>Trait</label>
-            <small>Adjective, personality</small>
-            <input type="text" class="input-dotted">
-          </p>
-          <p>
-            <label>Vocation</label>
-            <small>Role, profession</small>
-            <input type="text" class="input-dotted">
-          </p>
-          <p>
-            <label>Origin</label>
-            <small>Lineage, descendency</small>
-            <input type="text" class="input-dotted">
-          </p>
-        </div>
-        <div class="id-row">
-          <p>
-            <label>Drive</label>
-            <small>What moves you, current goal</small>
-            <input type="text" class="input-dotted">
-          </p>
-          <p>
-            <label>Trouble</label>
-            <small>Defining issue, brings you problems</small>
-            <input type="text" class="input-dotted">
-          </p>
-        </div>
-        <div class="id-row">
-          <p>
-            <label>World bond</label>
-            <small>Who/what you are connected to</small>
-            <input type="text" class="input-dotted">
-          </p>
-          <p>
-            <label>Party bond</label>
-            <small>connect to another party member</small>
-            <input type="text" class="input-dotted">
-          </p>
-        </div>
-        <div class="id-row">
-          <p>
-            <label>Other</label>
-            <small>Free aspect, anything else, fill later</small>
-            <input type="text" class="input-dotted">
-          </p>
-          <p>
-            <label>Other</label> 
-            <small>Free aspects, anything else, fill later</small>
-            <input type="text" class="input-dotted">
-          </p>
-        </div>
-
-        <div class='resources'>
-            <h2>Resources</h2>
-            <p class="help-text">Spend these to activate your powers and/or special gear, your special moves.</p>
-            <div class="resources-stack">
-              <div class="resource-row">
-                <input class="resource-input input-dotted" type="text">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-              </div>
-              <div class="resource-row">
-                <input class="resource-input input-dotted" type="text">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-              </div>
-              <div class="resource-row">
-                <input class="resource-input input-dotted" type="text">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-                <input type="checkbox" class="resource-check">
-              </div>
-            </div>
+        <div class='aspects'>
+          <h2>
+            Aspects
+          </h2>
+          <p class="help-text">Your identity, the core of this character.</p>
+          <div class="id-row">
+            <p>
+              <label>Trait</label>
+              <small>Adjective, personality</small>
+              <input type="text" class="input-dotted">
+            </p>
+            <p>
+              <label>Vocation</label>
+              <small>Role, profession</small>
+              <input type="text" class="input-dotted">
+            </p>
+            <p>
+              <label>Origin</label>
+              <small>Lineage, descendency</small>
+              <input type="text" class="input-dotted">
+            </p>
           </div>
+          <div class="id-row">
+            <p>
+              <label>Drive</label>
+              <small>What moves you, current goal</small>
+              <input type="text" class="input-dotted">
+            </p>
+            <p>
+              <label>Trouble</label>
+              <small>Defining issue, brings you problems</small>
+              <input type="text" class="input-dotted">
+            </p>
+          </div>
+          <div class="id-row">
+            <p>
+              <label>World bond</label>
+              <small>Who/what you are connected to</small>
+              <input type="text" class="input-dotted">
+            </p>
+            <p>
+              <label>Party bond</label>
+              <small>connect to another party member</small>
+              <input type="text" class="input-dotted">
+            </p>
+          </div>
+          <div class="id-row">
+            <p>
+              <label>Other</label>
+              <small>Free aspect, anything else, fill later</small>
+              <input type="text" class="input-dotted">
+            </p>
+            <p>
+              <label>Other</label> 
+              <small>Free aspects, anything else, fill later</small>
+              <input type="text" class="input-dotted">
+            </p>
+          </div>
+        </div> <!-- end of aspects -->
 
         <div class="tracks-stack">
           <div class="track-col">
@@ -439,8 +455,91 @@
               </p>
             </div>
           </div>
-        </div>
-      </div>
+        </div> <!-- end of tracks-stack -->
+
+        <div class='resources'>
+          <h2>Resources</h2>
+          <p class="help-text">Spend these to activate your powers and/or special gear, your special moves.</p>
+          <div class="resources-stack">
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+          </div>
+        </div> <!-- end of resources -->
+
+        <div class='powers'>
+          <h2>Power & Gear</h2>
+          <p class="help-text">Your special moves, powers and gears, enabled by resources.</p>
+
+          <div class="col-power">
+            <div class="power-block">
+              <div class="power-row">
+                <label class="power-name">Name</label>
+                <input class="power-name-input input-dotted" type="text">
+                <label class="power-resource">Resource</label>
+                <input class="power-resource-input input-dotted" type="text">
+              </div>
+              <label>Effect</label>
+              <textarea class="input-dotted"></textarea>
+            </div>
+            <div class="power-block">
+              <div class="power-row">
+                <label class="power-name">Name</label>
+                <input class="power-name-input input-dotted" type="text">
+                <label class="power-resource">Resource</label>
+                <input class="power-resource-input input-dotted" type="text">
+              </div>
+              <label>Effect</label>
+              <textarea class="input-dotted"></textarea>
+            </div>
+            <div class="power-block">
+              <div class="power-row">
+                <label class="power-name">Name</label>
+                <input class="power-name-input input-dotted" type="text">
+                <label class="power-resource">Resource</label>
+                <input class="power-resource-input input-dotted" type="text">
+              </div>
+              <label>Effect</label>
+              <textarea class="input-dotted"></textarea>
+            </div>
+            <div class="power-block">
+              <div class="power-row">
+                <label class="power-name">Name</label>
+                <input class="power-name-input input-dotted" type="text">
+                <label class="power-resource">Resource</label>
+                <input class="power-resource-input input-dotted" type="text">
+              </div>
+              <label>Effect</label>
+              <textarea class="input-dotted"></textarea>
+            </div>
+          </div>
+        </div> <!--  end of powers -->
+
+      </div> <!-- end of col-main -->
       <div class="col-side">
         <h2>Skills</h2>
         <p class="help-text">How good you are at these disciplines.</p>

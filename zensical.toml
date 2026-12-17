@@ -63,7 +63,7 @@ toc.permalink = true
 [[project.markdown_extensions.zensical.extensions.preview.configurations]]
 sources.include = ["*"]
 sources.exclude = []
-targets.include = ["*"] # (2)!
+targets.include = ["00-rules/*"]
 targets.exclude = []
 
 

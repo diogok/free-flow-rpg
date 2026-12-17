@@ -6,11 +6,8 @@ These are downloadable files to print and play.
 
 These are generic character sheets based on the default rules.
 
-Ideally, a game would adapt them to use the vocabulary and rules specific to that setting.
-
-- Blank character sheet: [HTML](assets/character_sheets/character_sheet_blank.html), PDF.
-- Default character sheet: [HTML](assets/character_sheets/character_sheet_generic.html), PDF.
-- Powers blank sheet: [HTML](assets/character_sheets/powers_blank.html), PDF.
+- [Default character sheet](assets/character_sheets/character_sheet_blank.html)
+- [Powers blank sheet](assets/character_sheets/powers_sheet.html).
 
 ## Setting-specific sheets
 
