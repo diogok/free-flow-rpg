@@ -111,6 +111,7 @@
 
     .col-side {
       flex: 4;
+      padding-top: 16mm;
     }
 
     .page label {
@@ -194,8 +195,12 @@
       padding: 0;
     }
 
-    .resources, .powers {
+    .resources, .extras, .powers {
       margin-top: 4mm;
+    }
+
+    .track-col>.resources {
+      margin-top: 0mm;
     }
 
     .resources-stack {
@@ -207,14 +212,11 @@
     .resource-row {
       display: flex;
       align-items: center;
-      gap: 2mm;
-      margin-bottom: 2mm;
+      gap: 2mm;    
     }
 
     .resource-input {
       flex: 1;
-      min-width: 0;
-      padding: 0;
     }
 
     .resource-check {
@@ -242,12 +244,17 @@
       min-width: 0;
     }
 
+    .track-col.res {
+      flex: 2;
+      min-width: 0;
+    }
+
     .track-row {
       display: flex;
       align-items: center;
       justify-content: left;
       gap: 2mm;
-      margin-bottom: 2mm;
+      margin-top: 4mm;
     }
 
     .tracks-stack h3 {
@@ -291,7 +298,7 @@
 
     .power-block textarea {
       border-bottom: none;
-      height: 25mm;
+      height: 28mm;
     }
 
     .power-row {
@@ -419,17 +426,72 @@
           </div>
         </div> <!-- end of aspects -->
 
+
         <div class="tracks-stack">
           <div class="track-col">
-            <h3>Focus</h3>
-            <p class="help-text">Spend to invoke an Aspect.</p>
-            <div class="track-row">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
+            <div class='conditions'>
+              <h2>Conditions</h2>
+              <p class='help-text'>
+                Temporary effects on your character.
+              </p>     
+              <div class="resources-stack">
+                <div class="resource-row">
+                  <input type="text" class="input-dotted">
+                </div>
+                <div class="resource-row">
+                  <input type="text" class="input-dotted">
+                </div>
+                <div class="resource-row">
+                  <input type="text" class="input-dotted">
+                </div>
+              </div>
+            </div> <!-- end of conditions -->
+          </div>
+          <div class="track-col res">
+            <div class='resources'>
+              <h2>Resources</h2>
+              <p class="help-text">Spend these to activate your powers and/or special gear, your special moves.</p>
+              <div class="resources-stack">
+                <div class="resource-row">
+                  <input class="resource-input input-dotted" type="text">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                </div>
+                <div class="resource-row">
+                  <input class="resource-input input-dotted" type="text">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                </div>
+                <div class="resource-row">
+                  <input class="resource-input input-dotted" type="text">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                  <input type="checkbox" class="resource-check">
+                </div>
+              </div>
+            </div> <!-- end of resources -->
+          </div>
+        </div>
+
+        <div class="tracks-stack">
+          <div class="track-col">
+            <h3>Burden</h3>
+              <p class='help-text'>A critical, long lasting issue.</p>
+            <div class="id-row">
+              <p>
+                <input type="text" class="input-dotted">
+              </p>
             </div>
           </div>
           <div class="track-col">
@@ -447,50 +509,19 @@
             </div>
           </div>
           <div class="track-col">
-            <h3>Burden</h3>
-              <p class='help-text'>A critical, long lasting issue.</p>
-            <div class="id-row">
-              <p>
-                <input type="text" class="input-dotted">
-              </p>
+            <h3>Focus</h3>
+            <p class="help-text">Spend to invoke an Aspect.</p>
+            <div class="track-row">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
             </div>
           </div>
         </div> <!-- end of tracks-stack -->
-
-        <div class='resources'>
-          <h2>Resources</h2>
-          <p class="help-text">Spend these to activate your powers and/or special gear, your special moves.</p>
-          <div class="resources-stack">
-            <div class="resource-row">
-              <input class="resource-input input-dotted" type="text">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-            </div>
-            <div class="resource-row">
-              <input class="resource-input input-dotted" type="text">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-            </div>
-            <div class="resource-row">
-              <input class="resource-input input-dotted" type="text">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-              <input type="checkbox" class="resource-check">
-            </div>
-          </div>
-        </div> <!-- end of resources -->
-
+    
         <div class='powers'>
           <h2>Power & Gear</h2>
           <p class="help-text">Your special moves, powers and gears, enabled by resources.</p>
@@ -638,18 +669,6 @@
                 <input class="skill-input input-dotted" type="text">
                 <input class="skill-box" type="text" inputmode="numeric" pattern="\d*">
               </div>
-            </div>
-
-            <h2>Conditions</h2>
-            <p class='help-text'>
-              Temporary effects on your character.
-            </p>
-            <div class="id-row">
-              <p>
-                <input type="text" class="input-dotted"><br />
-                <input type="text" class="input-dotted"><br />
-                <input type="text" class="input-dotted"><br />
-              </p>
             </div>
           </div>
 
