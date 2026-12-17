@@ -11,7 +11,9 @@ These are generic character sheets based on the default rules.
 - [Powers blank sheet](assets/character_sheets/powers_sheet.html)
 - [Powers cards sheet](assets/character_sheets/powers_card.html)
 
-## Setting-specific sheets and extra rules (WIP)
+### Setting-specific sheets and extra rules (WIP)
+
+> WIP.
 
 These adapt the sheets to a specific setting, with its own vocabulary and rules.
 
@@ -19,3 +21,13 @@ These adapt the sheets to a specific setting, with its own vocabulary and rules.
 - Crooked Moon: [HTML](assets/character_sheets/sheet_crooked.html), PDF.
 - Crooked Moon dice alternative: [HTML](assets/character_sheets/sheet_crooked_dice.html), PDF.
 
+## Quick references
+
+> WIP.
+
+Material for each player and to keep at the table for quick access.
+
+
+- Character creation
+- Quick rules and moves
+- Power building
