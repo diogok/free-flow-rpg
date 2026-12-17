@@ -7,9 +7,11 @@ These are downloadable files to print and play.
 These are generic character sheets based on the default rules.
 
 - [Default character sheet](assets/character_sheets/character_sheet_blank.html)
-- [Powers blank sheet](assets/character_sheets/powers_sheet.html).
+- [Default character sheet, with powers](assets/character_sheets/character_sheet_blank_with_powers.html)
+- [Powers blank sheet](assets/character_sheets/powers_sheet.html)
+- [Powers cards sheet](assets/character_sheets/powers_card.html)
 
-## Setting-specific sheets
+## Setting-specific sheets and extra rules (WIP)
 
 These adapt the sheets to a specific setting, with its own vocabulary and rules.
 
