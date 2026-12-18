@@ -10,7 +10,12 @@ These are generic character sheets based on the default rules.
 - [Default character sheet, vertical layout, with powers](assets/character_sheets/character_sheet_02.html)
 - [Default character sheet, horizontal layout, with extras](assets/character_sheets/character_sheet_04.html)
 - [Default character sheet, horizontal layout, with powers](assets/character_sheets/character_sheet_03.html)
-- [Default character sheet, horizontal layout, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
+
+## Alternative rules
+
+- [Default character sheet, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
+- [Default character sheet, approaches/skills columns, with dices, with powers](assets/character_sheets/character_sheet_06.html)
+
 
 ## Other sheets 
 
@@ -23,7 +28,6 @@ These are generic character sheets based on the default rules.
 
 Material for each player and to keep at the table for quick access.
 
-
 - Character creation
-- Quick rules and moves
+- Moves references
 - Power building
