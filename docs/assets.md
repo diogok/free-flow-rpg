@@ -6,8 +6,8 @@ These are downloadable files to print and play.
 
 These are generic character sheets based on the default rules.
 
-- [Default character sheet, with extras](assets/character_sheets/character_sheet_blank.html)
-- [Default character sheet, with powers](assets/character_sheets/character_sheet_blank_with_powers.html)
+- [Default character sheet, with extras](assets/character_sheets/character_sheet_01.html)
+- [Default character sheet, with powers](assets/character_sheets/character_sheet_02.html)
 - [Powers blank sheet](assets/character_sheets/powers_sheet.html)
 - [Powers cards sheet](assets/character_sheets/powers_card.html)
 

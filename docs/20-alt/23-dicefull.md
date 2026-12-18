@@ -50,8 +50,9 @@ The number of successes required depends on the difficulty of the task:
 [Powers](../00-rules/07-powers.md) and special equipment grant additional dice to the pool, typically starting at **1D8** or higher. These dice follow the same success rule (6+).
 
 ??? note "Design note"
+	
 	The goal of this one is to let players roll multiple dice and use their full dice set.
-
+	
 	A lot of gamers have a collection of dice they want to use.
 	
 	The balance shift: this system gives more reliable rolls.
