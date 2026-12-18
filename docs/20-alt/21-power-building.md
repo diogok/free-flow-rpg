@@ -46,7 +46,7 @@ The first level of each effect is free. Higher levels cost additional points. Yo
 
 ### Extra Effects
  
-Adding these effects costs **1 point** each. These are equivalent to [Power Enhancements](../00-rules/07-powers.md#power-enhancements) but codified for this system. Larger effects can cost more, as negotiated with the GM.
+Adding these effects costs **1 point** each. These are equivalent to [Power Enhancements](../00-rules/07-powers.md#customizing-powers) but codified for this system. Larger effects can cost more, as negotiated with the GM.
 
 | Points | Effect | Description |
 | :--- | :--- | :--- |

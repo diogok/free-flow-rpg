@@ -13,8 +13,10 @@ These are generic character sheets based on the default rules.
 
 ## Alternative rules
 
-- [Default character sheet, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
-- [Default character sheet, approaches/skills columns, with dices, with powers](assets/character_sheets/character_sheet_06.html)
+- [Alternative character sheet, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
+- [Alternative character sheet, approaches/skills columns, with dices, with powers](assets/character_sheets/character_sheet_06.html)
+- [Alternative character sheet, compact rules](assets/character_sheets/character_sheet_07.html)
+- [Alternative character sheet, compact rules, with dices](assets/character_sheets/character_sheet_07.html)
 
 
 ## Other sheets 

@@ -1,9 +1,16 @@
-# Compact 
+# Compact rules
 
-This version of rules compact Resources. Instead of multiple resources, this uses a single resource for all your powers, usually called something like "Energy" or similar.
+This is the version of the rules with minimal parts.
 
-This allows basically to group Energy, Focus and Health into a Resources group, as they work similar.
+In this version, we basically reduce the rules to the bare minimum. In doing so, we change:
 
-It also goes away with Burden, for simplified health management.
+- Remove Conditions, and use Marks on the character if needed.
+- Replace Skills with the Two Columns system using six Approaches and six Skills/Attributes.
+- Consolidate all Resources into a single already name pool, call it Energy or similar.
+- Remove Burden, again use a Mark or just take note of it in case of concede.
+- Only 3 powers per character.
 
-It works better with "Approaches" (from two columns).
+??? note "Design note"
+	This is just a way to redux specially the character sheet.
+	I think is better for one-shots, but also short campaigns will be fine.
+	We keep all the Aspects, that is the most fun and important part.
