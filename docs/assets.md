@@ -10,17 +10,12 @@ These are generic character sheets based on the default rules.
 - [Default character sheet, vertical layout, with powers](assets/character_sheets/character_sheet_02.html)
 - [Default character sheet, horizontal layout, with extras](assets/character_sheets/character_sheet_04.html)
 - [Default character sheet, horizontal layout, with powers](assets/character_sheets/character_sheet_03.html)
+- [Default character sheet, horizontal layout, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
+
+## Other sheets 
+
 - [Powers blank sheet](assets/character_sheets/powers_sheet.html)
 - [Powers cards sheet](assets/character_sheets/powers_card.html)
-
-### Setting-specific sheets and extra rules (WIP)
-
-> WIP.
-
-These adapt the sheets to a specific setting, with its own vocabulary and rules.
-
-- Crooked Moon: [HTML](assets/character_sheets/sheet_crooked.html), PDF.
-- Crooked Moon dice alternative: [HTML](assets/character_sheets/sheet_crooked_dice.html), PDF.
 
 ## Quick references
 
