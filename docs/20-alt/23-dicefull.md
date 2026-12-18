@@ -45,6 +45,15 @@ The number of successes required depends on the difficulty of the task:
 - **Critical Success**: A roll of **20** on the D20.
 - **Critical Failure**: A roll of **1** on the D20.
 
+### Other Modifiers
+
+If a rule, power, or piece of gear provides a numerical bonus (e.g., "+1 bonus"), translate it as follows:
+
+- **+1 Bonus**: Add one **D6** to the pool.
+- **+2 Bonus**: Add one **D8** to the pool.
+- **+3 Bonus**: Add one **D10** to the pool.
+- **+4 Bonus**: Add one **D12** to the pool.
+
 ### Powers & Gear
 
 [Powers](../00-rules/07-powers.md) and special equipment grant additional dice to the pool, typically starting at **1D8** or higher. These dice follow the same success rule (6+).

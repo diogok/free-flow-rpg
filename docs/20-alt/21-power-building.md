@@ -10,7 +10,7 @@ Each Power costs a base of **1 point**.
 
 ### Effects
 
-The first level of each effect is free. Higher levels cost additional points.
+The first level of each effect is free. Higher levels cost additional points. You can always use a power limiting it effects to lower levels.
 
 #### Range
 
@@ -45,8 +45,8 @@ The first level of each effect is free. Higher levels cost additional points.
 | 2 | +3 | Powerful bonus |
 
 ### Extra Effects
-
-Adding these effects costs **1 point** each. Larger effects can cost more, as negotiated with the GM.
+ 
+Adding these effects costs **1 point** each. These are equivalent to [Power Enhancements](../00-rules/07-powers.md#power-enhancements) but codified for this system. Larger effects can cost more, as negotiated with the GM.
 
 | Points | Effect | Description |
 | :--- | :--- | :--- |
@@ -69,3 +69,44 @@ Limitations refund **1 point** each:
 ### Starting Powers
 
 When using this system, replace the starting Power count in [Powers](../00-rules/07-powers.md) with the **3 point** budget. The maximum of **5 Powers** still applies.
+
+### Example Powers
+
+These are some escalating powers:
+
+**1. Fire hands/weapon (1 points)**
+
+- Base: 1pt
+- Range: Medium (1pt)
+- Area: Self/Small (0pt)
+- Duration: Instant (0pt)
+- Potency: +1 (0pt)
+
+**2. Firebolt (2 points)**
+
+- Base: 1pt
+- Range: Medium (1pt)
+- Area: Self/Small (0pt)
+- Duration: Instant (0pt)
+- Potency: +1 (0pt)
+
+**3. Fireball (3 points)**
+
+- Base: 1pt
+- Range: Medium (1pt)
+- Area: Medium (1pt)
+- Duration: Instant (0pt)
+- Potency: +1 (0pt)
+
+
+A different one, with skill swap and a limitation.
+
+**Shadow Step (2 points)**
+
+- Base: 1pt
+- Range: Medium (1pt)
+- Area: Small (0pt)
+- Duration: Instant (0pt)
+- Potency: N/A (0pt)
+- Extra: Skill Swap (Stealth for movement instead of Athletics) (1pt)
+- Limitation: Downside (leaves a trail) (refund 1pt)

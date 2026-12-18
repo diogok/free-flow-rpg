@@ -17,6 +17,17 @@ Approaches describe the general method used to tackle a task. There are six core
 
 This affects how you interpret each roll: "quick" will hardly be well done, and "careful" usually implies slow, so failure modes differ for each approach.
 
+### Failure Modes by Approach
+
+When a roll fails or succeeds at a cost, the "how" of the failure depends on the approach:
+
+- **Careful**: Too slow or missed a window of opportunity.
+- **Quick**: Clumsy or left a trail of chaos.
+- **Forceful**: Caused collateral damage or overextended yourself.
+- **Sneaky**: Spotted or left a clue.
+- **Clever**: The plan was too complex and collapsed.
+- **Flashy**: Drew too much attention or overestimated your style.
+
 Certain situations may require a specific approach; sometimes you can only be "quick" or "forceful".
 
 This also ties into the personality of the character, as their preferred way to approach problems.
@@ -56,5 +67,3 @@ Difficulty targets are increased to account for the additional modifier.
 | 18 | Legendary | Requires exceptional bonuses and a high roll |
 
 When in doubt, the difficulty is **12**.
-
-Opposed rolls work as normal, with each side adding their Approach and Skill modifiers.
