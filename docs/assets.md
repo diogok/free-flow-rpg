@@ -2,29 +2,27 @@
 
 These are downloadable files to print and play.
 
-## Character sheets
+## Character Sheets
 
-These are generic character sheets based on the default rules.
+Choose the character sheet that best fits your campaign's needs.
 
-- [Default character sheet, vertical layout, with extras](assets/character_sheets/character_sheet_01.html)
-- [Default character sheet, vertical layout, with powers](assets/character_sheets/character_sheet_02.html)
-- [Default character sheet, horizontal layout, with extras](assets/character_sheets/character_sheet_04.html)
-- [Default character sheet, horizontal layout, with powers](assets/character_sheets/character_sheet_03.html)
+| Layout | Features | Link |
+| :--- | :--- | :--- |
+| **Default (Vertical)** | Base sheet with extras | [Download](assets/character_sheets/character_sheet_01.html) |
+| **Default (Vertical)** | Base sheet with powers | [Download](assets/character_sheets/character_sheet_02.html) |
+| **Default (Horizontal)** | Base sheet with extras | [Download](assets/character_sheets/character_sheet_04.html) |
+| **Default (Horizontal)** | Base sheet with powers | [Download](assets/character_sheets/character_sheet_03.html) |
+| **Alternative (Two Columns)** | Approaches & Skills, Powers | [Download](assets/character_sheets/character_sheet_05.html) |
+| **Alternative (Two Columns + Dice set)** | Approaches & Skills, Full dice set & Powers | [Download](assets/character_sheets/character_sheet_06.html) |
+| **Compact (Two Columns)** | Base compact rules, Powers & Extras | [Download](assets/character_sheets/character_sheet_08.html) |
+| **Compact (Full dice set)** | Compact rules with Full dice set, Powers & Extras | [Download](assets/character_sheets/character_sheet_07.html) |
 
-## Alternative rules
-
-- [Alternative character sheet, approaches/skills columns, with powers](assets/character_sheets/character_sheet_05.html)
-- [Alternative character sheet, approaches/skills columns, with dices, with powers](assets/character_sheets/character_sheet_06.html)
-- [Alternative character sheet, compact rules](assets/character_sheets/character_sheet_07.html)
-- [Alternative character sheet, compact rules, with dices](assets/character_sheets/character_sheet_07.html)
-
-
-## Other sheets 
+## Other Sheets
 
 - [Powers blank sheet](assets/character_sheets/powers_sheet.html)
 - [Powers cards sheet](assets/character_sheets/powers_card.html)
 
-## Quick references
+## Quick References
 
 > WIP.
 
