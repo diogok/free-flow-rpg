@@ -40,8 +40,12 @@ nav = [
     { "Power building" = "20-alt/21-power-building.md" },
     { "Two columns" = "20-alt/22-two-columns.md" },
     { "Full dice set" = "20-alt/23-dicefull.md" },
-    { "Vancian magic" = "20-alt/24-vancian-magic.md" },
     { "Compact resources" = "20-alt/25-compact.md" },
+  ]},
+  { "Magic systems" = [
+    { "Vancian" = "30-magic/31-vancian.md" },
+    { "Elemental" = "30-magic/32-elemental.md" },
+
   ]},
 ]
 
