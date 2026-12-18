@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Character Sheet</title>
+  <style>
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/assets/fonts/PlayfairDisplay-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Playfair Display';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/assets/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 400;
+      font-style: normal;
+      src: url('/assets/fonts/Nunito-Regular.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'Nunito';
+      font-weight: 700;
+      font-style: normal;
+      src: url('/assets/fonts/Nunito-Bold.ttf') format('truetype');
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #555;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background: #fff;
+      border: 1px dotted #333;
+    }
+
+    .page h1,
+    .page h3,
+    .page h4,
+    .page h5,
+    .page h6 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 5mm;
+    }
+
+    .page h1 {
+      font-size: 1rem;
+      margin-bottom: 0;
+      letter-spacing: 2px;
+    }
+
+    .page h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: normal;
+      text-transform: uppercase;
+      font-size: 1rem;
+      margin-top: 6mm;
+      margin-bottom: 3mm;
+    }
+
+    .page h2 > small {
+      text-transform: lowercase;
+    }
+
+    .page h3 {
+      text-align: left;
+    }
+
+    .help-text {
+      font-size: 0.60rem;
+      color: #888;
+      margin-bottom: 2mm;
+    }
+
+    .input-dotted {
+      border: none;
+      border-bottom: 1px dotted #333;
+      background: transparent;
+      width: 100%;
+      font-family: 'Nunito', sans-serif;
+      font-size: inherit;
+      outline: none;
+      padding: 1mm 0;
+    }
+
+    .page label {
+      text-transform: uppercase;
+      font-size: 0.65rem;
+      font-weight: bold;
+    }
+
+    .id-row {
+      display: flex;
+      gap: 4mm;
+      margin: 0 0 1mm 0;
+    }
+
+    .id-row > p {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .id-row > p.char-name {
+      flex: 2;
+    }
+
+    .id-row > p.drive-field {
+      flex: 1;
+    }
+
+    small {
+      font-size: 0.60rem;
+      color: #888;
+    }
+
+    .id-row small {
+      text-transform: lowercase;
+    }
+
+    .skills-stack {
+      display: flex;
+      gap:2mm;
+      margin-top: 2mm;
+      margin-bottom: 2mm;
+    }
+
+    .skill-col {
+      flex: 2;
+      min-width: 0;
+    }
+
+    .skill-col h3 {
+      font-size: 0.95rem;
+      margin-bottom: 1mm;
+    }
+
+    .skill-group {
+      margin-bottom: 2mm;
+    }
+
+    .skill-row {
+      display: flex;
+      align-items: stretch;
+      gap: 2mm;
+      margin-bottom: 1mm;
+    }
+
+    .skill-input {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .skill-box {
+      width: 8mm;
+      height: 8mm;
+      border: 1px solid #ccc;
+      border-radius: 1px;
+      text-align: center;
+      font-size: 0.6rem;
+      padding: 0;
+      background: transparent;
+      outline: none;
+      align-self: stretch;
+      flex-shrink: 0;
+    }
+
+    .tracks-stack {
+      margin-top: 2mm;
+      display: flex;
+      gap: 2mm;
+    }
+
+    .track-col {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .track-col.res {
+      flex: 3;
+      min-width: 0;
+    }
+
+    .track-col.conds {
+      flex: 2;
+      min-width: 0;
+    }
+
+    .conditions > h2,
+    .resources > h2 {
+      margin-top: 0;
+    }
+
+    .resources-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .resource-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+
+    .resource-input {
+      flex: 1;
+    }
+
+    .resource-check {
+      appearance: none;
+      width: 5mm;
+      height: 5mm;
+      border: 1px dotted #333;
+      background: #fff;
+      vertical-align: middle;
+      padding: 0;
+    }
+
+    .resource-check:checked {
+      background: #333;
+    }
+
+    .track-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .extras {
+      flex: 1;
+    }
+
+    .trackers {
+      flex: 1;
+      min-width: 0;
+      padding-top: 2mm;
+    }
+
+    .trackers h3 {
+      font-size: 0.95rem;
+      margin-top: 4mm;
+      margin-bottom: 1mm;
+    }
+
+    .dices {
+      display: flex;
+    }
+
+    .dices img {
+      width: 8mm;
+      flex: 1;
+    }
+
+    @media print {
+      input::placeholder {
+        color: transparent;
+      }
+
+      .skill-line,
+      .skill-box {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        background: none;
+        min-height: auto;
+        display: block;
+      }
+
+      .page,
+      .input-dotted {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Free Flow RPG - Character sheet</h1>
+
+    <div class='aspects'>
+      <h2>
+        Aspects
+        <small class="help-text">Your identity, the core of this character.</small>
+      </h2>
+      <div class="id-row">
+        <p class="char-name">
+          <label>Character name</label>
+          <small>The name of your character, how should we call you.</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p class="drive-field">
+          <label>Drive</label>
+          <small>What moves you, current goal</small>
+          <input type="text" class="input-dotted">
+        </p>
+      </div>
+      <div class="id-row">
+        <p>
+          <label>Trait</label>
+          <small>Adjective, personality</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p>
+          <label>Vocation</label>
+          <small>Role, profession</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p>
+          <label>Origin</label>
+          <small>Lineage, descendency</small>
+          <input type="text" class="input-dotted">
+        </p>
+      </div>
+      <div class="id-row">
+        <p>
+          <label>Trouble</label>
+          <small>Defining issue, brings you problems</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p>
+          <label>World bond</label>
+          <small>Who/what you are connected to</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p>
+          <label>Party bond</label>
+          <small>connect to another party member</small>
+          <input type="text" class="input-dotted">
+        </p>
+      </div>
+      <div class="id-row">
+        <p>
+          <label>Other</label>
+          <small>Free aspect, anything else, fill later</small>
+          <input type="text" class="input-dotted">
+        </p>
+        <p>
+          <label>Other</label>
+          <small>Free aspects, anything else, fill later</small>
+          <input type="text" class="input-dotted">
+        </p>
+      </div>
+    </div> <!-- end of aspects -->
+
+    <div class='skills'>
+      <div class="skills-stack">
+        <div class="skill-col">
+          <h2>
+            Approaches
+            <small class="help-text">How you approach tasks.</small>
+          </h2>
+          <div class="skill-group">
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-col">
+          <h2>
+            Skills
+            <small class="help-text">How good you are at these disciplines.</small>
+          </h2>
+          <div class="skill-group">
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+            <div class="skill-row">
+              <input class="skill-input input-dotted" type="text">
+              <div class='dices'>
+                <img src='../imgs/d6.png' alt='d6' />
+                <img src='../imgs/d8.png' alt='d8' />
+                <img src='../imgs/d10.png' alt='d1' />
+                <img src='../imgs/d12.png' alt='d12' />
+              </div>
+            </div>
+          </div>
+        </div>
+      <div class="trackers">
+        <h3>Focus</h3>
+        <p class="help-text">Spend to invoke an Aspect.</p>
+        <div class="track-row">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+        </div>
+        <h3>Health</h3>
+        <p class='help-text'>
+          Vitals, loose one for each "hit".
+        </p>
+        <div class="track-row">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+          <input type="checkbox" class="resource-check">
+        </div>
+        <h3>Burden</h3>
+        <p class='help-text'>A critical, long lasting issue.</p>
+        <div class="id-row">
+          <p>
+            <input type="text" class="input-dotted">
+          </p>
+        </div>
+      </div> <!-- end of trackers -->
+      </div>
+    </div> <!-- end of skills -->
+
+
+    <div class="tracks-stack">
+      <div class="track-col conds">
+        <div class='conditions'>
+          <h2>
+            Conditions
+            <small class="help-text">Temporary effects on your character.</small>
+          </h2>
+          <div class="resources-stack">
+            <div class="resource-row">
+              <input type="text" class="input-dotted">
+            </div>
+            <div class="resource-row">
+              <input type="text" class="input-dotted">
+            </div>
+            <div class="resource-row">
+              <input type="text" class="input-dotted">
+            </div>
+          </div>
+        </div> <!-- end of conditions -->
+      </div>
+      <div class="track-col res">
+        <div class='resources'>
+          <h2>
+            Resources
+            <small class="help-text">Spend these to activate your powers, gear, special moves.</small>
+          </h2>
+          <div class="resources-stack">
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+            <div class="resource-row">
+              <input class="resource-input input-dotted" type="text">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+              <input type="checkbox" class="resource-check">
+            </div>
+          </div>
+        </div> <!-- end of resources -->
+      </div>
+    </div> <!-- end of tracks-stack -->
+
+    <div class="extras">
+      <h2>
+        Extras
+        <small class="help-text">Other important information you might want to record.</small>
+      </h2>
+    </div> <!-- end of extras -->
+  </div>
+</body>
+</html>

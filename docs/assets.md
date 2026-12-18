@@ -13,7 +13,9 @@ Choose the character sheet that best fits your campaign's needs.
 | **Default (Horizontal)** | Base sheet with extras | [Download](assets/character_sheets/character_sheet_04.html) |
 | **Default (Horizontal)** | Base sheet with powers | [Download](assets/character_sheets/character_sheet_03.html) |
 | **Alternative (Two Columns)** | Approaches & Skills, Powers | [Download](assets/character_sheets/character_sheet_05.html) |
+| **Alternative (Two Columns)** | Approaches & Skills, Extras | [Download](assets/character_sheets/character_sheet_09.html) |
 | **Alternative (Two Columns + Dice set)** | Approaches & Skills, Full dice set & Powers | [Download](assets/character_sheets/character_sheet_06.html) |
+| **Alternative (Two Columns + Dice set)** | Approaches & Skills, Full dice set & Extras | [Download](assets/character_sheets/character_sheet_10.html) |
 | **Compact (Two Columns)** | Base compact rules, Powers & Extras | [Download](assets/character_sheets/character_sheet_08.html) |
 | **Compact (Full dice set)** | Compact rules with Full dice set, Powers & Extras | [Download](assets/character_sheets/character_sheet_07.html) |
 
